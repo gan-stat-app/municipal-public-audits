@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T17:01:57.451Z",
-  "archive_parent_commit": "344a36d8a245e92334e991cbb2949bf0c12f9d78",
+  "checked_at_utc": "2026-12-09T17:02:05.002Z",
+  "archive_parent_commit": "a291ecfc71c1164f773b6f7713db2f9420451241",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "b1ed9ccd8c45dd79d394b3c9e453874e0b74600c",
     "last_processed_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
-    "ready_registration_count": 402,
+    "ready_registration_count": 410,
     "ready_batches": [
       {
         "prefecture_code": "27",
@@ -834,6 +834,26 @@
         "evidence_path": "excel-inspection/acquisition/osaka-resident-register-2026-12-10-419.json",
         "archive_commit": "344a36d8a245e92334e991cbb2949bf0c12f9d78",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "15",
+        "first_ready_at_utc": "2026-12-09T17:02:05.002Z",
+        "count": 8,
+        "registration_ids": [
+          "niigata-migration-yearbooks-622a44f37e9798b6fa8d",
+          "niigata-migration-yearbooks-7f7d13a82ccd70ea7e6c",
+          "niigata-migration-yearbooks-903102db2bc1712b33f1",
+          "niigata-migration-yearbooks-ba0367e17e60b232317a",
+          "niigata-migration-yearbooks-026caedb99c1800922e9",
+          "niigata-migration-yearbooks-86a0ee654d507e3da2b5",
+          "niigata-migration-yearbooks-4f1500e4655515a1358a",
+          "niigata-migration-yearbooks-bab668617dcfbb41c2ff"
+        ],
+        "batch_sha256": "ef89e4eeef86ead54c7263a79c12211ffe230e7a0fc0a5516a1f0ac53f41c016",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/niigata-migration-yearbooks-2026-12-10-165.json",
+        "archive_commit": "a291ecfc71c1164f773b6f7713db2f9420451241",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -846,9 +866,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T17:01:57.451Z",
+      "checked_at_utc": "2026-12-09T17:02:05.002Z",
       "active_publication_pr": null,
-      "ready_registrations": 402,
+      "ready_registrations": 410,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
       "held_registrations": 75,
@@ -864,14 +884,14 @@
       "workers_build_id": "2d1d67b0-6239-40ff-a8dd-074549e0cb83",
       "most_recent_published_pr": 1180,
       "ready_registrations_by_prefecture": {
-        "15": 65,
+        "15": 73,
         "27": 337
       },
       "ready_reconciled_main_commit": "b1ed9ccd8c45dd79d394b3c9e453874e0b74600c",
       "held_source_page_count": 14,
       "next_operation": "PR #1180の統合コミットの限定CI・Workers・本番照合を続ける。照合後に対象693登録を公開待ちから外す。",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 402,
+      "ready_not_selected_for_active_publication": 410,
       "run_started_at_utc": "2026-12-09T16:58:47.488Z"
     },
     "held_batches": [
@@ -10610,18 +10630,18 @@
       "last_registration_id": "osaka-resident-register-60d3d47ea0d654a68ff1"
     },
     "niigata-migration-yearbooks": {
-      "read": 10,
-      "complete": 8,
-      "readback": 8,
+      "read": 18,
+      "complete": 16,
+      "readback": 16,
       "duplicate_count": 2,
       "duplicate_bytes": 46941,
-      "acquisition_and_scan_seconds": 95.613,
+      "acquisition_and_scan_seconds": 177.355,
       "holds": [],
-      "archive_commit": "4e295267d4d8178181611fafe0f09c951d34ea08",
-      "evidence_path": "excel-inspection/acquisition/niigata-migration-yearbooks-2026-12-10-155.json",
+      "archive_commit": "a291ecfc71c1164f773b6f7713db2f9420451241",
+      "evidence_path": "excel-inspection/acquisition/niigata-migration-yearbooks-2026-12-10-165.json",
       "source_page": "https://www.pref.niigata.lg.jp/sec/tokei/1356860406875.html",
-      "last_source_url": "https://www.pref.niigata.lg.jp/uploaded/attachment/8488.xlsx",
-      "last_registration_id": "niigata-migration-yearbooks-1143f032d1ac768343c9"
+      "last_source_url": "https://www.pref.niigata.lg.jp/uploaded/attachment/8496.xlsx",
+      "last_registration_id": "niigata-migration-yearbooks-bab668617dcfbb41c2ff"
     },
     "sakai-city-ward-zip": {
       "read": 42,
