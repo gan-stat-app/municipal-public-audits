@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T19:26:40.333Z",
-  "archive_parent_commit": "b54f10c84c11c2f68bee7c91673e2d56496996ed",
+  "checked_at_utc": "2026-12-09T19:26:45.967Z",
+  "archive_parent_commit": "1792ec7e48242163e7cdb67d0c3357cc11f40edd",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "69d5e4fdafcf8fafc722259eea8ba389473ac32c",
     "last_processed_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
-    "ready_registration_count": 497,
+    "ready_registration_count": 505,
     "ready_batches": [
       {
         "prefecture_code": "27",
@@ -1181,6 +1181,26 @@
         "evidence_path": "excel-inspection/acquisition/niigata-monthly-archive-2026-12-10-121.json",
         "archive_commit": "b54f10c84c11c2f68bee7c91673e2d56496996ed",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "40",
+        "first_ready_at_utc": "2026-12-09T19:26:45.966Z",
+        "count": 8,
+        "registration_ids": [
+          "ed6286cc-1a11-4e14-a958-55b8083927dc",
+          "3a0df948-fc07-4418-ad7b-ed14d6f12da7",
+          "129b7207-963d-4543-abac-368d930048b7",
+          "7cfce5d9-0410-4110-8ea4-5e36905ecc91",
+          "8bbd1f2b-2de1-4a38-9b2f-b9b277e7c3a7",
+          "a079f0b6-ce85-4f5b-9b19-6ab7617bbff4",
+          "bf0d4da5-5d02-47b6-b975-327806597c7d",
+          "3565f66d-134c-4bcf-8cdb-710b5673f80c"
+        ],
+        "batch_sha256": "3c46004ddc84b5ee4d9312d78b0f470b6431873241760207cdaaf2fec7076d30",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/fukuoka-bodik-population-2026-12-10-048.json",
+        "archive_commit": "1792ec7e48242163e7cdb67d0c3357cc11f40edd",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -1193,9 +1213,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T19:26:40.333Z",
+      "checked_at_utc": "2026-12-09T19:26:45.966Z",
       "active_publication_pr": null,
-      "ready_registrations": 497,
+      "ready_registrations": 505,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
       "held_registrations": 108,
@@ -1214,13 +1234,13 @@
         "14": 161,
         "15": 127,
         "27": 162,
-        "40": 47
+        "40": 55
       },
       "ready_reconciled_main_commit": "69d5e4fdafcf8fafc722259eea8ba389473ac32c",
       "held_source_page_count": 14,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 497,
+      "ready_not_selected_for_active_publication": 505,
       "run_started_at_utc": "2026-12-09T19:01:38.831Z"
     },
     "held_batches": [
@@ -12583,18 +12603,18 @@
       "last_registration_id": "kawasaki-population-2013-2017-013a81e700362eeed04f"
     },
     "fukuoka-bodik-population": {
-      "read": 47,
-      "complete": 47,
-      "readback": 47,
+      "read": 55,
+      "complete": 55,
+      "readback": 55,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 428.4,
+      "acquisition_and_scan_seconds": 504.194,
       "holds": [],
-      "archive_commit": "029e98c409a686c19226394f5eaade2997a1a5f9",
-      "evidence_path": "excel-inspection/acquisition/fukuoka-bodik-population-2026-12-10-040.json",
-      "source_page": "https://data.bodik.jp/dataset/401307_tourokujinkoukousyoutyou4",
-      "last_source_url": "https://www.city.fukuoka.lg.jp/soki/tokeichosa/shisei/toukei/jinkou/tourokujinkou/documents/kousyoutyou5sai-200109.xls",
-      "last_registration_id": "faeede12-fc3e-405f-8a8c-a3350d2d8560"
+      "archive_commit": "1792ec7e48242163e7cdb67d0c3357cc11f40edd",
+      "evidence_path": "excel-inspection/acquisition/fukuoka-bodik-population-2026-12-10-048.json",
+      "source_page": "https://data.bodik.jp/dataset/401307_tourokujinkoukousyoutyou5",
+      "last_source_url": "https://www.city.fukuoka.lg.jp/soki/tokeichosa/shisei/toukei/jinkou/tourokujinkou/documents/setaiinsuu202209.xlsx",
+      "last_registration_id": "3565f66d-134c-4bcf-8cdb-710b5673f80c"
     },
     "yokohama-foreign-population": {
       "read": 7,
