@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T20:19:47.896Z",
-  "archive_parent_commit": "5727f2e0aafd1e348a07fb8c2684c7e1e8277bbb",
+  "checked_at_utc": "2026-12-09T20:20:05.836Z",
+  "archive_parent_commit": "76b735462ad1456a7b21e15966f98c4f54bde9d8",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "d0ae9485b05a3a7d458a4fcc1c73de07fbaafbb1",
     "last_processed_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
-    "ready_registration_count": 497,
+    "ready_registration_count": 504,
     "ready_batches": [
       {
         "prefecture_code": "27",
@@ -1205,6 +1205,25 @@
         "evidence_path": "excel-inspection/acquisition/yokohama-foreign-population-2026-12-10-147.json",
         "archive_commit": "5727f2e0aafd1e348a07fb8c2684c7e1e8277bbb",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "27",
+        "first_ready_at_utc": "2026-12-09T20:20:05.836Z",
+        "count": 7,
+        "registration_ids": [
+          "osaka-resident-register-3b7b576e7dfc20175514",
+          "osaka-resident-register-5bfd43921cb70c23e3a4",
+          "osaka-resident-register-39a1576a9d574186734d",
+          "osaka-resident-register-3da461a891fbed3063b1",
+          "osaka-resident-register-f181b8828521e9db1ec5",
+          "osaka-resident-register-062b45cd81a2456b19db",
+          "osaka-resident-register-55068103bd7422ee0eba"
+        ],
+        "batch_sha256": "d844c9924337a3243d96b6c240c15dcfcbf913a83583b9291b588047011baeef",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/osaka-resident-register-2026-12-10-897.json",
+        "archive_commit": "76b735462ad1456a7b21e15966f98c4f54bde9d8",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -1217,9 +1236,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T20:19:47.896Z",
+      "checked_at_utc": "2026-12-09T20:20:05.836Z",
       "active_publication_pr": null,
-      "ready_registrations": 497,
+      "ready_registrations": 504,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
       "held_registrations": 108,
@@ -1237,14 +1256,14 @@
       "ready_registrations_by_prefecture": {
         "14": 148,
         "15": 116,
-        "27": 121,
+        "27": 128,
         "40": 112
       },
       "ready_reconciled_main_commit": "d0ae9485b05a3a7d458a4fcc1c73de07fbaafbb1",
       "held_source_page_count": 14,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 497,
+      "ready_not_selected_for_active_publication": 504,
       "run_started_at_utc": "2026-12-09T20:06:43.312Z"
     },
     "held_batches": [
@@ -13112,18 +13131,18 @@
   ],
   "current_inspection": {
     "osaka-resident-register": {
-      "read": 85,
-      "complete": 85,
-      "readback": 85,
+      "read": 92,
+      "complete": 92,
+      "readback": 92,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 715.288,
+      "acquisition_and_scan_seconds": 776.65,
       "holds": [],
-      "archive_commit": "dc0ed779b783a268a3683577f7b3623bd2d54001",
-      "evidence_path": "excel-inspection/acquisition/osaka-resident-register-2026-12-10-890.json",
+      "archive_commit": "76b735462ad1456a7b21e15966f98c4f54bde9d8",
+      "evidence_path": "excel-inspection/acquisition/osaka-resident-register-2026-12-10-897.json",
       "source_page": "https://www.city.osaka.lg.jp/shimin/page/0000006893.html",
-      "last_source_url": "https://www.city.osaka.lg.jp/shimin/cmsfiles/contents/0000006/6893/02-18_jyu-ki(turumi)-----24_9.xls",
-      "last_registration_id": "osaka-resident-register-6e59a584851390248d28"
+      "last_source_url": "https://www.city.osaka.lg.jp/shimin/cmsfiles/contents/0000006/6893/03_kubetu(5sai)-----24-9.xls",
+      "last_registration_id": "osaka-resident-register-55068103bd7422ee0eba"
     },
     "fukuoka-bodik-population": {
       "read": 52,
