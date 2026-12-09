@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T12:27:57.376Z",
-  "archive_parent_commit": "9263e6663c79b677c191728d4ecaf16bd21e6758",
+  "checked_at_utc": "2026-12-09T12:28:04.072Z",
+  "archive_parent_commit": "876da44f78c498137c106f8e8c9f7c45bddb8f56",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "d16280c0e194fd359c3edae4c8a25527346fb475",
     "last_processed_scheduled_slot_jst": "2026-12-09T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
-    "ready_registration_count": 719,
+    "ready_registration_count": 727,
     "ready_batches": [
       {
         "prefecture_code": "26",
@@ -2114,6 +2114,26 @@
         "evidence_path": "excel-inspection/acquisition/osaka-yearbook-archive-2026-12-09-281.json",
         "archive_commit": "9263e6663c79b677c191728d4ecaf16bd21e6758",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "15",
+        "first_ready_at_utc": "2026-12-09T12:28:04.072Z",
+        "count": 8,
+        "registration_ids": [
+          "niigata-nenkan-2004-5966",
+          "niigata-nenkan-2004-6399",
+          "niigata-nenkan-2004-6400",
+          "niigata-nenkan-2004-6401",
+          "niigata-nenkan-2004-6402",
+          "niigata-nenkan-2004-6181",
+          "niigata-nenkan-2004-6182",
+          "niigata-nenkan-2004-6183"
+        ],
+        "batch_sha256": "43a697ed150972d73a1a32e2e7c7f1fe8ebab167124fa012c726fc6add35e66c",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/niigata-yearbook-2004-2026-12-09-001.json",
+        "archive_commit": "876da44f78c498137c106f8e8c9f7c45bddb8f56",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2144,9 +2164,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T12:27:57.375Z",
+      "checked_at_utc": "2026-12-09T12:28:04.072Z",
       "active_publication_pr": 1174,
-      "ready_registrations": 719,
+      "ready_registrations": 727,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
       "held_registrations": 75,
@@ -8151,6 +8171,20 @@
       "source_page": "https://www.pref.niigata.lg.jp/sec/tokei/1194970554688.html",
       "last_source_url": "https://www.pref.niigata.lg.jp/uploaded/attachment/5637.xls",
       "last_registration_id": "niigata-nenkan-2005-5637"
+    },
+    "niigata_yearbook_2004": {
+      "read": 8,
+      "complete": 8,
+      "readback": 8,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 69.345,
+      "holds": [],
+      "archive_commit": "876da44f78c498137c106f8e8c9f7c45bddb8f56",
+      "evidence_path": "excel-inspection/acquisition/niigata-yearbook-2004-2026-12-09-001.json",
+      "source_page": "https://www.pref.niigata.lg.jp/sec/tokei/1195488972512.html",
+      "last_source_url": "https://www.pref.niigata.lg.jp/uploaded/attachment/6183.xls",
+      "last_registration_id": "niigata-nenkan-2004-6183"
     }
   },
   "source_scope_holds": [
