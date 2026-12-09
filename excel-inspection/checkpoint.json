@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T21:06:45.767Z",
-  "archive_parent_commit": "90c0531ca20a82343c571ccc969698233ab4dc04",
+  "checked_at_utc": "2026-12-09T21:06:51.864Z",
+  "archive_parent_commit": "f5f84a19f1a8ef428a700b389f6cc30a1a110a08",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "33dace526cd107d9fc4a7434f71a71c9333fd65b",
     "last_processed_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
-    "ready_registration_count": 186,
+    "ready_registration_count": 194,
     "ready_batches": [
       {
         "prefecture_code": "15",
@@ -462,6 +462,26 @@
         "evidence_path": "excel-inspection/acquisition/kawasaki-monthly-households-2026-12-10-105.json",
         "archive_commit": "90c0531ca20a82343c571ccc969698233ab4dc04",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "27",
+        "first_ready_at_utc": "2026-12-09T21:06:51.864Z",
+        "count": 8,
+        "registration_ids": [
+          "osaka-metropolitan-comparison-c0db6d378aa409f47070",
+          "osaka-metropolitan-comparison-46310c6b510ae426dfe4",
+          "osaka-metropolitan-comparison-613ba6db5357ca4dcc88",
+          "osaka-metropolitan-comparison-ad2a4d56a3ab3491e8c3",
+          "osaka-metropolitan-comparison-467f0ef322095efd6854",
+          "osaka-metropolitan-comparison-84198c8c68a80c7ec701",
+          "osaka-metropolitan-comparison-de08911d85bc69e67ba4",
+          "osaka-metropolitan-comparison-da5ac58e11d43228d0b9"
+        ],
+        "batch_sha256": "bd02a35ede99ecfdedceca302278a1626be7a3493b77ab8e52f8f88a30296058",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/osaka-metropolitan-comparison-2026-12-10-001.json",
+        "archive_commit": "f5f84a19f1a8ef428a700b389f6cc30a1a110a08",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -474,9 +494,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T21:06:45.767Z",
+      "checked_at_utc": "2026-12-09T21:06:51.864Z",
       "active_publication_pr": null,
-      "ready_registrations": 186,
+      "ready_registrations": 194,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
       "held_registrations": 108,
@@ -494,13 +514,13 @@
       "ready_registrations_by_prefecture": {
         "14": 97,
         "15": 69,
-        "27": 20
+        "27": 28
       },
       "ready_reconciled_main_commit": "33dace526cd107d9fc4a7434f71a71c9333fd65b",
       "held_source_page_count": 16,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 186,
+      "ready_not_selected_for_active_publication": 194,
       "run_started_at_utc": "2026-12-09T21:03:32.168Z"
     },
     "held_batches": [
@@ -13497,6 +13517,20 @@
       "source_page": "https://www.city.kawasaki.jp/170/page/0000088071.html",
       "last_source_url": "https://www.city.kawasaki.jp/170/cmsfiles/contents/0000088/88071/1706(no629).xls",
       "last_registration_id": "kawasaki-monthly-households-a2dee675c992b11e9041"
+    },
+    "osaka-metropolitan-comparison": {
+      "read": 8,
+      "complete": 8,
+      "readback": 8,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 73.544,
+      "holds": [],
+      "archive_commit": "f5f84a19f1a8ef428a700b389f6cc30a1a110a08",
+      "evidence_path": "excel-inspection/acquisition/osaka-metropolitan-comparison-2026-12-10-001.json",
+      "source_page": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000677212.html",
+      "last_source_url": "https://www.city.osaka.lg.jp/toshikeikaku/cmsfiles/contents/0000677/677212/08.xlsx",
+      "last_registration_id": "osaka-metropolitan-comparison-da5ac58e11d43228d0b9"
     }
   },
   "source_scope_holds": [
