@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T15:34:14.285Z",
-  "archive_parent_commit": "aae4aafaf0391b41ee9aea0fbd00d2985f8772c9",
+  "checked_at_utc": "2026-12-09T15:34:20.661Z",
+  "archive_parent_commit": "d68b9035d6a07ce448a0dbebaba7ff114d6e0c9c",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -2623,7 +2623,12 @@
           }
         ],
         "passed": true
-      }
+      },
+      "main_ci_run": 48337841949,
+      "main_ci_status": "in_progress",
+      "main_ci_conclusion": null,
+      "workers_deployment": null,
+      "production_artifacts_matched": false
     },
     "checked_prs_url": "https://github.com/gan-stat-app/municipal-smr-site/pulls",
     "issue_url": "https://github.com/gan-stat-app/municipal-smr-site/issues/671",
@@ -2641,13 +2646,8 @@
       "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
       "held_registrations": 75,
       "site_publication_increment": 1019,
-      "ci_run": 48333645972,
-      "workers_deployment": {
-        "id": "6fe9dde7-f647-49f6-92bc-485f914d3c5a",
-        "commit": "a3bd6da37a6e0189da25679c5b946cf43139e551",
-        "status": "completed",
-        "conclusion": "success"
-      },
+      "ci_run": 48337841949,
+      "workers_deployment": null,
       "scope_match": "Targeted checks passed before and after merge. Production HTML (excluding the injected analytics beacon), embedded 16-item CSV and JSON, and nationwide catalogue matched.",
       "workers_build_id": "6fe9dde7-f647-49f6-92bc-485f914d3c5a",
       "most_recent_published_pr": 1178,
@@ -2658,7 +2658,7 @@
       },
       "ready_reconciled_main_commit": "a3bd6da37a6e0189da25679c5b946cf43139e551",
       "held_source_page_count": 14,
-      "next_operation": "Verify the targeted main workflow, Workers deployment, and live data for the merged commit.",
+      "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 716,
       "ready_not_selected_for_active_publication": 348,
       "run_started_at_utc": "2026-12-09T15:02:52.865Z"
