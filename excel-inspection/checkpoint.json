@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T10:52:40.447Z",
-  "archive_parent_commit": "1d63e59b34ecb312bc126012e5aee4aeabd6f7ce",
+  "checked_at_utc": "2026-12-09T10:53:18.693Z",
+  "archive_parent_commit": "b3c11fe479c4cc936abca6673407a52566363890",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -1863,7 +1863,9 @@
       },
       "ready_reconciled_main_commit": "ef2e9384d22e5e8c5f3dd760d954038aa2bb26a4",
       "held_source_page_count": 8,
-      "next_operation": "Verify the targeted scope and national-inspection-table jobs for the merged commit."
+      "next_operation": "Verify the targeted scope and national-inspection-table jobs for the merged commit.",
+      "active_selected_registrations": 505,
+      "ready_not_selected_for_active_publication": 125
     },
     "held_batches": [
       {
@@ -5713,6 +5715,54 @@
         "archive_commit": "7cfe4463065952804e5a603140f052093d207b47",
         "stop_status": "checkpoint_cutoff",
         "stream_complete": false
+      }
+    ],
+    "finish_reason": "実行枠の上限に備え、原本読込を19:52 JSTに終了。記録のコミット読戻しと公開照合を継続。",
+    "ready_not_selected_for_active_publication": 125,
+    "assessment_pending_or_failed": 1,
+    "resumption_candidates": [
+      {
+        "prefecture_code": "14",
+        "publisher": "横浜市",
+        "source": "横浜市統計書",
+        "source_page": "https://www.city.yokohama.lg.jp/city-info/yokohamashi/tokei-chosa/portal/tokeisho/16.html",
+        "next_source_url": "https://www.city.yokohama.lg.jp/city-info/yokohamashi/tokei-chosa/portal/tokeisho/16.files/t162005.xlsx",
+        "previous_completed_registration_id": "yokohama-93053dd93da681da69f9",
+        "position": "保存済み配布URLとSHAを除外し、指定したページと配布URLから再開"
+      },
+      {
+        "prefecture_code": "15",
+        "publisher": "新潟県",
+        "source": "新潟県統計年鑑2011",
+        "source_page": "https://www.pref.niigata.lg.jp/sec/tokei/1331240425220.html",
+        "next_source_url": "https://www.pref.niigata.lg.jp/uploaded/attachment/4783.xls",
+        "previous_completed_registration_id": "niigata-nenkan-2011-4782",
+        "position": "保存済み配布URLとSHAを除外し、指定したページと配布URLから再開"
+      },
+      {
+        "prefecture_code": "26",
+        "publisher": "京都市",
+        "source": "京都市の住民基本台帳人口（年齢別人口・令和7年4月以降）",
+        "source_page": "https://data.city.kyoto.lg.jp/dataset/00683/",
+        "next_source_url": "https://www2.city.kyoto.lg.jp/sogo/toukei/Population/Data/Resident/Data/202601/Age/10_202601_chobetunenrei.xlsx",
+        "previous_completed_registration_id": "kyoto-resident-age-8cf30db164fb2afbad8e",
+        "position": "保存済み配布URLとSHAを除外し、指定したページと配布URLから再開"
+      },
+      {
+        "prefecture_code": "23",
+        "publisher": "名古屋市",
+        "source": "令和6年愛知県人口動向調査結果（名古屋市分）",
+        "source_page": "https://www.city.nagoya.jp/shisei/toukei/1003703/1003773/1003776/1003777.html",
+        "next_source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/003/777/ca0280d.xlsx",
+        "previous_completed_registration_id": "nagoya-population-survey-5e8690ec4ee6812d9d71",
+        "position": "保存済み配布URLとSHAを除外し、指定したページと配布URLから再開"
+      },
+      {
+        "prefecture_code": "29",
+        "publisher": "奈良市",
+        "source": "統計書 平成28年版 除外13章",
+        "source_page": "https://www.city.nara.lg.jp/soshiki/7/4793.html",
+        "position": "公式176リンクから既往158候補の対応を確認。照合後に未処理の範囲を確定"
       }
     ]
   },
