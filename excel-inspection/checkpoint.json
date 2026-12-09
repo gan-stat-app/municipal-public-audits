@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T10:35:52.003Z",
-  "archive_parent_commit": "63a31211010ad3be7ddbc2c38e134e2dc204ab8d",
+  "checked_at_utc": "2026-12-09T10:35:57.734Z",
+  "archive_parent_commit": "9633a548bca4f28a19082f9f8eb57e2a045bb77a",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "ef2e9384d22e5e8c5f3dd760d954038aa2bb26a4",
     "last_processed_scheduled_slot_jst": "2026-12-09T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
-    "ready_registration_count": 759,
+    "ready_registration_count": 767,
     "ready_batches": [
       {
         "prefecture_code": "23",
@@ -2119,6 +2119,26 @@
         "evidence_path": "excel-inspection/acquisition/niigata-yearbook-2013-2026-12-09-024.json",
         "archive_commit": "63a31211010ad3be7ddbc2c38e134e2dc204ab8d",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "23",
+        "first_ready_at_utc": "2026-12-09T10:35:57.734Z",
+        "count": 8,
+        "registration_ids": [
+          "nagoya-population-754243994a51e4afca22",
+          "nagoya-population-ffb71840815b2a6ae1ec",
+          "nagoya-population-6578ff09d1627b309e9b",
+          "nagoya-population-991672fcf3f90dfa99e7",
+          "nagoya-population-98a03504ec2f19a639a6",
+          "nagoya-population-5b949c68b0177af78301",
+          "nagoya-population-e67ae3d1cb6306bfd784",
+          "nagoya-population-8b8b6d0aeb098b568809"
+        ],
+        "batch_sha256": "5ca394e8ac05a720801f5f24d7e5e7f62654677ddb8f4e0ce053ebf8c7ffb8ea",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/nagoya-population-2026-12-09-001.json",
+        "archive_commit": "9633a548bca4f28a19082f9f8eb57e2a045bb77a",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2182,9 +2202,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T10:35:52.003Z",
+      "checked_at_utc": "2026-12-09T10:35:57.734Z",
       "active_publication_pr": 1169,
-      "ready_registrations": 759,
+      "ready_registrations": 767,
       "status": "main_ci_pending",
       "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
       "held_registrations": 75,
@@ -5449,6 +5469,20 @@
       "source_page": "https://data.city.kyoto.lg.jp/dataset/00124/",
       "last_source_url": "https://www2.city.kyoto.lg.jp/sogo/toukei/Population/Data/Resident/Data/202301/cho_202301.xlsx",
       "last_registration_id": "kyoto-population-3dac2bfa7a0eeaace175"
+    },
+    "nagoya-population": {
+      "read": 8,
+      "complete": 8,
+      "readback": 8,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 66.006,
+      "holds": [],
+      "archive_commit": "9633a548bca4f28a19082f9f8eb57e2a045bb77a",
+      "evidence_path": "excel-inspection/acquisition/nagoya-population-2026-12-09-001.json",
+      "source_page": "https://www.city.nagoya.jp/shisei/toukei/1003703/1003706/1003708.html",
+      "last_source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/003/708/ca0020f_2021.xlsx",
+      "last_registration_id": "nagoya-population-8b8b6d0aeb098b568809"
     }
   },
   "source_scope_holds": [
