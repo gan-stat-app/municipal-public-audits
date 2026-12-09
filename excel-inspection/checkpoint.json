@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T12:02:07.757Z",
-  "archive_parent_commit": "4dcde011e8590336b457d4f354884abd59bef367",
+  "checked_at_utc": "2026-12-09T12:02:37.966Z",
+  "archive_parent_commit": "71cf4fddb46fcac642e24de5535fa2f6aad804c9",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "34c8b21282d4258e02681b73729e54acc2a79264",
     "last_processed_scheduled_slot_jst": "2026-12-09T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
-    "ready_registration_count": 650,
+    "ready_registration_count": 656,
     "ready_batches": [
       {
         "prefecture_code": "26",
@@ -1937,6 +1937,24 @@
         "evidence_path": "excel-inspection/acquisition/kyoto-resident-age-older-2026-12-09-247.json",
         "archive_commit": "4dcde011e8590336b457d4f354884abd59bef367",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "15",
+        "first_ready_at_utc": "2026-12-09T12:02:37.965Z",
+        "count": 6,
+        "registration_ids": [
+          "niigata-nenkan-2007-3702",
+          "niigata-nenkan-2007-6582",
+          "niigata-nenkan-2007-4917",
+          "niigata-nenkan-2007-5361",
+          "niigata-nenkan-2007-5746",
+          "niigata-nenkan-2007-5747"
+        ],
+        "batch_sha256": "117de6fa2997d413d1b329dbb3f190413c031aa572e81010bff334665203065f",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/niigata-yearbook-2007-2026-12-09-029.json",
+        "archive_commit": "71cf4fddb46fcac642e24de5535fa2f6aad804c9",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1998,9 +2016,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T12:02:07.757Z",
+      "checked_at_utc": "2026-12-09T12:02:37.965Z",
       "active_publication_pr": 1172,
-      "ready_registrations": 650,
+      "ready_registrations": 656,
       "status": "main_ci_pending",
       "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
       "held_registrations": 75,
@@ -7279,6 +7297,20 @@
       "source_page": "https://data.city.kyoto.lg.jp/dataset/00630/?page=4",
       "last_source_url": "https://www2.city.kyoto.lg.jp/sogo/toukei/Population/Data/Resident/Data/2022010/Age/28_202210_chobetunenrei.xlsx",
       "last_registration_id": "kyoto-resident-age-older-044897e8dcbd47e8f2e7"
+    },
+    "niigata_yearbook_2007": {
+      "read": 7,
+      "complete": 6,
+      "readback": 6,
+      "duplicate_count": 1,
+      "duplicate_bytes": 154624,
+      "acquisition_and_scan_seconds": 63.798,
+      "holds": [],
+      "archive_commit": "71cf4fddb46fcac642e24de5535fa2f6aad804c9",
+      "evidence_path": "excel-inspection/acquisition/niigata-yearbook-2007-2026-12-09-029.json",
+      "source_page": "https://www.pref.niigata.lg.jp/sec/tokei/1205255755334.html",
+      "last_source_url": "https://www.pref.niigata.lg.jp/uploaded/attachment/5747.xls",
+      "last_registration_id": "niigata-nenkan-2007-5747"
     }
   },
   "source_scope_holds": [
