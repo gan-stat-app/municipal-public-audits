@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T10:05:17.893Z",
-  "archive_parent_commit": "e1fbcde14781cda0c7964c416ae13ca8763036cc",
+  "checked_at_utc": "2026-12-09T10:05:23.641Z",
+  "archive_parent_commit": "b21f20d141441ffc5bdc10c6246876ac51f2548d",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "959f505b3bc5d2438b8e5c8c84fab891c05b1d2b",
     "last_processed_scheduled_slot_jst": "2026-12-09T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
-    "ready_registration_count": 632,
+    "ready_registration_count": 640,
     "ready_batches": [
       {
         "prefecture_code": "23",
@@ -1774,6 +1774,26 @@
         "evidence_path": "excel-inspection/acquisition/yokohama-2026-12-09-001.json",
         "archive_commit": "e1fbcde14781cda0c7964c416ae13ca8763036cc",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "26",
+        "first_ready_at_utc": "2026-12-09T10:05:23.641Z",
+        "count": 8,
+        "registration_ids": [
+          "kyoto-948fd6df9fa3e9f3741b",
+          "kyoto-903781a6a0f20c446eca",
+          "kyoto-ad8561539372d3fdfa18",
+          "kyoto-c1bef4cd782b8abe5ff0",
+          "kyoto-61e37a67e7d51b53e1a9",
+          "kyoto-968f4df7dfbac1bf6593",
+          "kyoto-1f9744e6954c39ece1c6",
+          "kyoto-cae58cb9f764d2adcbbf"
+        ],
+        "batch_sha256": "450a1603824e1e75d6fd675cb45ee200118be802b7920d7539e177de679d78a3",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/kyoto-2026-12-09-001.json",
+        "archive_commit": "b21f20d141441ffc5bdc10c6246876ac51f2548d",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1848,9 +1868,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T10:05:17.893Z",
+      "checked_at_utc": "2026-12-09T10:05:23.641Z",
       "active_publication_pr": 1168,
-      "ready_registrations": 632,
+      "ready_registrations": 640,
       "status": "main_ci_and_workers_pending",
       "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
       "held_registrations": 75,
@@ -4436,6 +4456,20 @@
       "source_page": "https://www.city.yokohama.lg.jp/city-info/yokohamashi/tokei-chosa/portal/tokeisho/01.html",
       "last_source_url": "https://www.city.yokohama.lg.jp/city-info/yokohamashi/tokei-chosa/portal/tokeisho/01.files/t010601.xlsx",
       "last_registration_id": "yokohama-9e7fec64f6cea93b4c06"
+    },
+    "kyoto": {
+      "read": 8,
+      "complete": 8,
+      "readback": 8,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 76.029,
+      "holds": [],
+      "archive_commit": "b21f20d141441ffc5bdc10c6246876ac51f2548d",
+      "evidence_path": "excel-inspection/acquisition/kyoto-2026-12-09-001.json",
+      "source_page": "https://data.city.kyoto.lg.jp/dataset/00074/",
+      "last_source_url": "https://www2.city.kyoto.lg.jp/sogo/toukei/Publish/Monthly/Magazine/Monthly0804.xlsx",
+      "last_registration_id": "kyoto-cae58cb9f764d2adcbbf"
     }
   },
   "source_scope_holds": [
