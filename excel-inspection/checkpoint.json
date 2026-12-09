@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T20:08:14.635Z",
-  "archive_parent_commit": "c8ce52503c0de3c2d73fd4ce33bc46816035b359",
+  "checked_at_utc": "2026-12-09T20:08:33.933Z",
+  "archive_parent_commit": "e1bb69c480b6290b9d52e78c8326c97e336fa001",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "d0ae9485b05a3a7d458a4fcc1c73de07fbaafbb1",
     "last_processed_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
-    "ready_registration_count": 734,
+    "ready_registration_count": 742,
     "ready_batches": [
       {
         "prefecture_code": "27",
@@ -1913,6 +1913,26 @@
         "evidence_path": "excel-inspection/acquisition/fukuoka-bodik-population-2026-12-10-118.json",
         "archive_commit": "c8ce52503c0de3c2d73fd4ce33bc46816035b359",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "15",
+        "first_ready_at_utc": "2026-12-09T20:08:33.933Z",
+        "count": 8,
+        "registration_ids": [
+          "niigata-monthly-archive-c019709385870dc072a4",
+          "niigata-monthly-archive-14aa0d55d884ddb8166b",
+          "niigata-monthly-archive-0f05b4af603ce573d866",
+          "niigata-monthly-archive-dbc8a34285dd73c259b5",
+          "niigata-monthly-archive-5be4b8d209f47cb78d71",
+          "niigata-monthly-archive-c6433a014d8d3d917daf",
+          "niigata-monthly-archive-30d00023dd0ed74301e6",
+          "niigata-monthly-archive-70208ec307f385acf9f9"
+        ],
+        "batch_sha256": "5a9c140f38abf764b533dff2895b7aa53a30c9e5c50b2781f5370757fafad2a0",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/niigata-monthly-archive-2026-12-10-180.json",
+        "archive_commit": "e1bb69c480b6290b9d52e78c8326c97e336fa001",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1973,9 +1993,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T20:08:14.635Z",
+      "checked_at_utc": "2026-12-09T20:08:33.933Z",
       "active_publication_pr": 1184,
-      "ready_registrations": 734,
+      "ready_registrations": 742,
       "status": "main_ci_pending",
       "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
       "held_registrations": 108,
@@ -1992,7 +2012,7 @@
       "most_recent_published_pr": 1183,
       "ready_registrations_by_prefecture": {
         "14": 227,
-        "15": 179,
+        "15": 187,
         "27": 205,
         "40": 123
       },
@@ -2000,7 +2020,7 @@
       "held_source_page_count": 14,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 505,
-      "ready_not_selected_for_active_publication": 229,
+      "ready_not_selected_for_active_publication": 237,
       "run_started_at_utc": "2026-12-09T20:06:43.312Z"
     },
     "held_batches": [
@@ -13333,6 +13353,20 @@
       "source_page": "https://data.bodik.jp/dataset/401307_tourokujinnkoukoukubetsu2",
       "last_source_url": "https://www.city.fukuoka.lg.jp/soki/tokeichosa/shisei/toukei/jinkou/tourokujinkou/documents/koukubetu201312.xls",
       "last_registration_id": "fb0c3b85-8cac-415b-b33d-008f6050ad81"
+    },
+    "niigata-monthly-archive": {
+      "read": 8,
+      "complete": 8,
+      "readback": 8,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 71.159,
+      "holds": [],
+      "archive_commit": "e1bb69c480b6290b9d52e78c8326c97e336fa001",
+      "evidence_path": "excel-inspection/acquisition/niigata-monthly-archive-2026-12-10-180.json",
+      "source_page": "https://www.pref.niigata.lg.jp/site/tokei/jinkou20230301.html",
+      "last_source_url": "https://www.pref.niigata.lg.jp/uploaded/attachment/358263.xlsx",
+      "last_registration_id": "niigata-monthly-archive-70208ec307f385acf9f9"
     }
   },
   "source_scope_holds": [
