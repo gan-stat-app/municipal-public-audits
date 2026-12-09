@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T14:24:52.308Z",
-  "archive_parent_commit": "2a2bfa5ac70aa80bed9383025412251625d70095",
+  "checked_at_utc": "2026-12-09T14:24:58.486Z",
+  "archive_parent_commit": "414a96c917d4be703e2c59189f514a9529bbaecd",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "0f9a024901fabe1affde4407e0db23c099332cd8",
     "last_processed_scheduled_slot_jst": "2026-12-09T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
-    "ready_registration_count": 608,
+    "ready_registration_count": 616,
     "ready_batches": [
       {
         "prefecture_code": "26",
@@ -1898,6 +1898,26 @@
         "evidence_path": "excel-inspection/acquisition/osaka-population-series-2026-12-09-043.json",
         "archive_commit": "2a2bfa5ac70aa80bed9383025412251625d70095",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "15",
+        "first_ready_at_utc": "2026-12-09T14:24:58.485Z",
+        "count": 8,
+        "registration_ids": [
+          "niigata-nenkan-2000-5234",
+          "niigata-nenkan-2000-4960",
+          "niigata-nenkan-2000-4961",
+          "niigata-nenkan-2000-6157",
+          "niigata-nenkan-2000-5135",
+          "niigata-nenkan-2000-5136",
+          "niigata-nenkan-2000-5137",
+          "niigata-nenkan-2000-5615"
+        ],
+        "batch_sha256": "29af350dbf9b1eee5c4b012fadfd6efc6f422468f6504c38fc2b87cfa1f41c07",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/niigata-yearbook-2000-2026-12-09-017.json",
+        "archive_commit": "414a96c917d4be703e2c59189f514a9529bbaecd",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1928,9 +1948,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T14:24:52.307Z",
+      "checked_at_utc": "2026-12-09T14:24:58.485Z",
       "active_publication_pr": 1177,
-      "ready_registrations": 608,
+      "ready_registrations": 616,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
       "held_registrations": 75,
@@ -1946,7 +1966,7 @@
       "workers_build_id": "626c682b-a87e-4219-8350-9e83762f993c",
       "most_recent_published_pr": 1175,
       "ready_registrations_by_prefecture": {
-        "15": 134,
+        "15": 142,
         "23": 148,
         "26": 190,
         "27": 82,
@@ -1956,7 +1976,7 @@
       "held_source_page_count": 9,
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 506,
-      "ready_not_selected_for_active_publication": 102,
+      "ready_not_selected_for_active_publication": 110,
       "run_started_at_utc": "2026-12-09T14:00:21.591Z"
     },
     "held_batches": [
@@ -9358,18 +9378,18 @@
       "last_registration_id": "nagoya-population-followup-fa723f4dabc917b4abc0"
     },
     "niigata_yearbook_2000": {
-      "read": 16,
-      "complete": 16,
-      "readback": 16,
+      "read": 24,
+      "complete": 24,
+      "readback": 24,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 168.265,
+      "acquisition_and_scan_seconds": 252.423,
       "holds": [],
-      "archive_commit": "563f115f41f659faa7471f6f297504220c8ce400",
-      "evidence_path": "excel-inspection/acquisition/niigata-yearbook-2000-2026-12-09-009.json",
-      "source_page": "https://www.pref.niigata.lg.jp/sec/tokei/1195488937371.html",
-      "last_source_url": "https://www.pref.niigata.lg.jp/uploaded/attachment/5233.xls",
-      "last_registration_id": "niigata-nenkan-2000-5233"
+      "archive_commit": "414a96c917d4be703e2c59189f514a9529bbaecd",
+      "evidence_path": "excel-inspection/acquisition/niigata-yearbook-2000-2026-12-09-017.json",
+      "source_page": "https://www.pref.niigata.lg.jp/sec/tokei/1195488938331.html",
+      "last_source_url": "https://www.pref.niigata.lg.jp/uploaded/attachment/5615.xls",
+      "last_registration_id": "niigata-nenkan-2000-5615"
     },
     "kyoto-resident-age-earliest": {
       "read": 8,
