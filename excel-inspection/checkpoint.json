@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T17:12:33.198Z",
-  "archive_parent_commit": "4131a170b4249bdcbb2958100148884dd2be467c",
+  "checked_at_utc": "2026-12-09T17:12:42.402Z",
+  "archive_parent_commit": "73cfc50526d5dc1c190958a266e2aae9840590f0",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "b1ed9ccd8c45dd79d394b3c9e453874e0b74600c",
     "last_processed_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
-    "ready_registration_count": 685,
+    "ready_registration_count": 691,
     "ready_batches": [
       {
         "prefecture_code": "27",
@@ -1546,6 +1546,24 @@
         "evidence_path": "excel-inspection/acquisition/sakai-city-ward-zip-2026-12-10-212.json",
         "archive_commit": "4131a170b4249bdcbb2958100148884dd2be467c",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "14",
+        "first_ready_at_utc": "2026-12-09T17:12:42.402Z",
+        "count": 6,
+        "registration_ids": [
+          "kawasaki-population-2018-2022-ceeb50392c1cd9d71e58",
+          "kawasaki-population-2018-2022-c0296dd8c62ad720cbf8",
+          "kawasaki-population-2018-2022-2232579318e48b8d4a2f",
+          "kawasaki-population-2018-2022-a3b57880c5d53f6c4b3b",
+          "kawasaki-population-2018-2022-b7c2cdc7f2046529f7d1",
+          "kawasaki-population-2018-2022-46e4f36aa658540be0fa"
+        ],
+        "batch_sha256": "1a2a8c38f3019f62bf6c29e35dddc29f5fc7e46ff8035212600248435a1e6844",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/kawasaki-population-2018-2022-2026-12-10-001.json",
+        "archive_commit": "73cfc50526d5dc1c190958a266e2aae9840590f0",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1573,9 +1591,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T17:12:33.198Z",
+      "checked_at_utc": "2026-12-09T17:12:42.402Z",
       "active_publication_pr": 1181,
-      "ready_registrations": 685,
+      "ready_registrations": 691,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
       "held_registrations": 108,
@@ -1591,6 +1609,7 @@
       "workers_build_id": "2d1d67b0-6239-40ff-a8dd-074549e0cb83",
       "most_recent_published_pr": 1180,
       "ready_registrations_by_prefecture": {
+        "14": 6,
         "15": 107,
         "27": 578
       },
@@ -1598,7 +1617,7 @@
       "held_source_page_count": 14,
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 542,
-      "ready_not_selected_for_active_publication": 143,
+      "ready_not_selected_for_active_publication": 149,
       "run_started_at_utc": "2026-12-09T16:58:47.488Z"
     },
     "held_batches": [
@@ -11458,6 +11477,20 @@
       "last_source_url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/003/592/162syotoku-r8.xls",
       "last_registration_id": "akita-city-statistics-c94a5d3b2648b1c6dbb3",
       "publication_held": 33
+    },
+    "kawasaki-population-2018-2022": {
+      "read": 8,
+      "complete": 6,
+      "readback": 6,
+      "duplicate_count": 2,
+      "duplicate_bytes": 204800,
+      "acquisition_and_scan_seconds": 80.456,
+      "holds": [],
+      "archive_commit": "73cfc50526d5dc1c190958a266e2aae9840590f0",
+      "evidence_path": "excel-inspection/acquisition/kawasaki-population-2018-2022-2026-12-10-001.json",
+      "source_page": "https://www.city.kawasaki.jp/170/page/0000128136.html",
+      "last_source_url": "https://www.city.kawasaki.jp/170/cmsfiles/contents/0000128/128136/chouchou(r0212).xls",
+      "last_registration_id": "kawasaki-population-2018-2022-7f22bf11e0435d997b01"
     }
   },
   "source_scope_holds": [
