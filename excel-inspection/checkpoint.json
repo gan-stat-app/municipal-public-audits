@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T12:04:06.899Z",
-  "archive_parent_commit": "bd15d2364986a6260c51a2d51b58cbbc32f4b3d3",
+  "checked_at_utc": "2026-12-09T12:04:13.183Z",
+  "archive_parent_commit": "064f2ad729c02d1391dff1b6d6f7c1662194e8d3",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "34c8b21282d4258e02681b73729e54acc2a79264",
     "last_processed_scheduled_slot_jst": "2026-12-09T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
-    "ready_registration_count": 695,
+    "ready_registration_count": 700,
     "ready_batches": [
       {
         "prefecture_code": "26",
@@ -2054,6 +2054,23 @@
         "evidence_path": "excel-inspection/acquisition/osaka-yearbook-archive-2026-12-09-116.json",
         "archive_commit": "bd15d2364986a6260c51a2d51b58cbbc32f4b3d3",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "15",
+        "first_ready_at_utc": "2026-12-09T12:04:13.183Z",
+        "count": 5,
+        "registration_ids": [
+          "niigata-nenkan-2007-4730",
+          "niigata-nenkan-2007-3898",
+          "niigata-nenkan-2007-5318",
+          "niigata-nenkan-2007-4447",
+          "niigata-nenkan-2007-5432"
+        ],
+        "batch_sha256": "dd7e753dddb360906cff739de068dde009f2208216a8e92581f52318f17c87e5",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/niigata-yearbook-2007-2026-12-09-036.json",
+        "archive_commit": "064f2ad729c02d1391dff1b6d6f7c1662194e8d3",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2115,9 +2132,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T12:04:06.899Z",
+      "checked_at_utc": "2026-12-09T12:04:13.183Z",
       "active_publication_pr": 1172,
-      "ready_registrations": 695,
+      "ready_registrations": 700,
       "status": "main_ci_pending",
       "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
       "held_registrations": 75,
@@ -7398,18 +7415,18 @@
       "last_registration_id": "kyoto-resident-age-older-94053c3bf0a8f8ea75ae"
     },
     "niigata_yearbook_2007": {
-      "read": 7,
-      "complete": 6,
-      "readback": 6,
+      "read": 12,
+      "complete": 11,
+      "readback": 11,
       "duplicate_count": 1,
       "duplicate_bytes": 154624,
-      "acquisition_and_scan_seconds": 63.798,
+      "acquisition_and_scan_seconds": 109.268,
       "holds": [],
-      "archive_commit": "71cf4fddb46fcac642e24de5535fa2f6aad804c9",
-      "evidence_path": "excel-inspection/acquisition/niigata-yearbook-2007-2026-12-09-029.json",
-      "source_page": "https://www.pref.niigata.lg.jp/sec/tokei/1205255755334.html",
-      "last_source_url": "https://www.pref.niigata.lg.jp/uploaded/attachment/5747.xls",
-      "last_registration_id": "niigata-nenkan-2007-5747"
+      "archive_commit": "064f2ad729c02d1391dff1b6d6f7c1662194e8d3",
+      "evidence_path": "excel-inspection/acquisition/niigata-yearbook-2007-2026-12-09-036.json",
+      "source_page": "https://www.pref.niigata.lg.jp/sec/tokei/1205255756168.html",
+      "last_source_url": "https://www.pref.niigata.lg.jp/uploaded/attachment/5432.xls",
+      "last_registration_id": "niigata-nenkan-2007-5432"
     }
   },
   "source_scope_holds": [
