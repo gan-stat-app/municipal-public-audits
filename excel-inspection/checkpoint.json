@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T09:05:36.875Z",
-  "archive_parent_commit": "429e474d0b952902d9453d2331aa78a6692e5fe4",
+  "checked_at_utc": "2026-12-09T09:08:01.969Z",
+  "archive_parent_commit": "2bc9b9021acf27d0c9e13db0f70e851b03adf70c",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "703b14136ba99283dc7ac1661920404b2c965b9f",
     "last_processed_scheduled_slot_jst": "2026-12-09T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
-    "ready_registration_count": 124,
+    "ready_registration_count": 132,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -352,6 +352,26 @@
         "evidence_path": "excel-inspection/acquisition/niigata-yearbook-2021-2026-12-09-022.json",
         "archive_commit": "c30f66bb23c71becdcd6ae7cea9a2da9d79264dd",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "15",
+        "first_ready_at_utc": "2026-12-09T09:08:01.210Z",
+        "count": 8,
+        "registration_ids": [
+          "niigata-nenkan-2021-309796",
+          "niigata-nenkan-2021-309793",
+          "niigata-nenkan-2021-309791",
+          "niigata-nenkan-2021-309789",
+          "niigata-nenkan-2021-309848",
+          "niigata-nenkan-2021-309786",
+          "niigata-nenkan-2021-309784",
+          "niigata-nenkan-2021-309782"
+        ],
+        "batch_sha256": "07b9cf2a0c10ed4e2a7770f810956076b1d522db650f69aebbddaf77a35e0438",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/niigata-yearbook-2021-2026-12-09-027.json",
+        "archive_commit": "2bc9b9021acf27d0c9e13db0f70e851b03adf70c",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -364,9 +384,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T08:52:09.633Z",
+      "checked_at_utc": "2026-12-09T09:08:01.210Z",
       "active_publication_pr": null,
-      "ready_registrations": 124,
+      "ready_registrations": 132,
       "status": "awaiting_publication_window",
       "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
       "held_registrations": 75,
@@ -2047,7 +2067,22 @@
       "position": "公式176リンクから既往158候補の対応を確認。照合後に未処理の範囲を確定"
     }
   ],
-  "current_inspection": {},
+  "current_inspection": {
+    "niigata_yearbook_2021": {
+      "read": 8,
+      "complete": 8,
+      "readback": 8,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 67.304,
+      "holds": [],
+      "archive_commit": "2bc9b9021acf27d0c9e13db0f70e851b03adf70c",
+      "evidence_path": "excel-inspection/acquisition/niigata-yearbook-2021-2026-12-09-027.json",
+      "source_page": "https://www.pref.niigata.lg.jp/sec/tokei/nenkanr3syou25.html",
+      "last_source_url": "https://www.pref.niigata.lg.jp/uploaded/attachment/309782.xlsx",
+      "last_registration_id": "niigata-nenkan-2021-309782"
+    }
+  },
   "source_scope_holds": [
     {
       "prefecture_code": "15",
