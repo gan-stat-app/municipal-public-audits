@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T17:28:03.151Z",
-  "archive_parent_commit": "04eac79430c2ffee2c8d036e54578bbe9be7b236",
+  "checked_at_utc": "2026-12-09T17:28:20.451Z",
+  "archive_parent_commit": "b568befda133e3648a455b5505b812d6598f7388",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "f3b381b86eea9668ac8537ade09ac9a2de3ff8e9",
     "last_processed_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
-    "ready_registration_count": 1071,
+    "ready_registration_count": 1081,
     "ready_batches": [
       {
         "prefecture_code": "27",
@@ -2460,6 +2460,28 @@
         "evidence_path": "excel-inspection/acquisition/yokohama-resident-neighborhoods-2026-12-10-059.json",
         "archive_commit": "04eac79430c2ffee2c8d036e54578bbe9be7b236",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "27",
+        "first_ready_at_utc": "2026-12-09T17:28:20.450Z",
+        "count": 10,
+        "registration_ids": [
+          "sakai-resident-zip-0790c03fa81cd1b1fd6b-01",
+          "sakai-resident-zip-0790c03fa81cd1b1fd6b-02",
+          "sakai-resident-zip-3630fba9f6d249e3491d-01",
+          "sakai-resident-zip-3630fba9f6d249e3491d-02",
+          "sakai-resident-zip-563054e10e813554fb23-01",
+          "sakai-resident-zip-563054e10e813554fb23-02",
+          "sakai-resident-zip-776439db14db4051aaa5-01",
+          "sakai-resident-zip-776439db14db4051aaa5-02",
+          "sakai-resident-zip-c57d2f000c3fb68f0a7e-01",
+          "sakai-resident-zip-c57d2f000c3fb68f0a7e-02"
+        ],
+        "batch_sha256": "65b39ccffc8553bceaa83fa0f3da01f1c510fa550194697cbbea82c68bee042d",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/sakai-city-ward-zip-2026-12-10-406.json",
+        "archive_commit": "b568befda133e3648a455b5505b812d6598f7388",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2518,9 +2540,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T17:28:03.151Z",
+      "checked_at_utc": "2026-12-09T17:28:20.450Z",
       "active_publication_pr": 1181,
-      "ready_registrations": 1071,
+      "ready_registrations": 1081,
       "status": "main_ci_pending",
       "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
       "held_registrations": 108,
@@ -2538,13 +2560,13 @@
       "ready_registrations_by_prefecture": {
         "14": 78,
         "15": 202,
-        "27": 791
+        "27": 801
       },
       "ready_reconciled_main_commit": "b1ed9ccd8c45dd79d394b3c9e453874e0b74600c",
       "held_source_page_count": 14,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 542,
-      "ready_not_selected_for_active_publication": 529,
+      "ready_not_selected_for_active_publication": 539,
       "run_started_at_utc": "2026-12-09T16:58:47.488Z"
     },
     "held_batches": [
@@ -12377,18 +12399,18 @@
       "last_registration_id": "niigata-migration-yearbooks-c7fb874dc90b485b87f7"
     },
     "sakai-city-ward-zip": {
-      "read": 405,
-      "complete": 405,
-      "readback": 405,
+      "read": 415,
+      "complete": 415,
+      "readback": 415,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 2.476,
+      "acquisition_and_scan_seconds": 2.538,
       "holds": [],
-      "archive_commit": "1563031fe8adf32b6811f0c76087a5348febbaa6",
-      "evidence_path": "excel-inspection/acquisition/sakai-city-ward-zip-2026-12-10-396.json",
+      "archive_commit": "b568befda133e3648a455b5505b812d6598f7388",
+      "evidence_path": "excel-inspection/acquisition/sakai-city-ward-zip-2026-12-10-406.json",
       "source_page": "https://www.city.sakai.lg.jp/shisei/tokei/nenreibetsu/zensikunenrei.html",
-      "last_source_url": "https://www.city.sakai.lg.jp/shisei/tokei/nenreibetsu/zensikunenrei.files/H24.07_ZSKBNBJ.zip",
-      "last_registration_id": "sakai-resident-zip-41fa13486808b46859f3-02"
+      "last_source_url": "https://www.city.sakai.lg.jp/shisei/tokei/nenreibetsu/zensikunenrei.files/H24.12_ZSKBNBJ.zip",
+      "last_registration_id": "sakai-resident-zip-c57d2f000c3fb68f0a7e-02"
     },
     "akita-city-statistics": {
       "read": 33,
