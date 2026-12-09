@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T14:22:25.276Z",
-  "archive_parent_commit": "05acf7099b371e9389c858f5a0e58daa13878e41",
+  "checked_at_utc": "2026-12-09T14:22:44.282Z",
+  "archive_parent_commit": "cac47f0a117fa4c50d5dd8d920c2f3d115ef6c18",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "0f9a024901fabe1affde4407e0db23c099332cd8",
     "last_processed_scheduled_slot_jst": "2026-12-09T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
-    "ready_registration_count": 556,
+    "ready_registration_count": 564,
     "ready_batches": [
       {
         "prefecture_code": "26",
@@ -1762,6 +1762,26 @@
         "evidence_path": "excel-inspection/acquisition/kyoto-resident-age-older-2026-12-09-685.json",
         "archive_commit": "05acf7099b371e9389c858f5a0e58daa13878e41",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "27",
+        "first_ready_at_utc": "2026-12-09T14:22:44.282Z",
+        "count": 8,
+        "registration_ids": [
+          "osaka-population-series-fad5e8858d8358e197d6",
+          "osaka-population-series-02c1d7d0c484521d52fb",
+          "osaka-population-series-98c500d049a30070eb3a",
+          "osaka-population-series-4425a75c9dd3b62344b6",
+          "osaka-population-series-3f0b8494c4c0b641553e",
+          "osaka-population-series-fd0c71308f219b5d55fb",
+          "osaka-population-series-f995a4fcdaa987ef6d79",
+          "osaka-population-series-90c9c4a416bfeadd354b"
+        ],
+        "batch_sha256": "468ea167ca0ac21349188d973a38abcb174344b190c546415c2ef5cb51106b8a",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/osaka-population-series-2026-12-09-028.json",
+        "archive_commit": "cac47f0a117fa4c50d5dd8d920c2f3d115ef6c18",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1792,9 +1812,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T14:22:25.276Z",
+      "checked_at_utc": "2026-12-09T14:22:44.282Z",
       "active_publication_pr": 1177,
-      "ready_registrations": 556,
+      "ready_registrations": 564,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
       "held_registrations": 75,
@@ -9027,12 +9047,12 @@
       "last_registration_id": "niigata-nenkan-2002-6108"
     },
     "osaka-population-series": {
-      "read": 25,
-      "complete": 25,
-      "readback": 25,
+      "read": 33,
+      "complete": 33,
+      "readback": 33,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 283.53,
+      "acquisition_and_scan_seconds": 361.937,
       "holds": [
         {
           "registration_id": "osaka-population-series-633f97c14864c76e7489",
@@ -9049,11 +9069,11 @@
           "retry_after": "2026-12-09T23:17:52.145719+09:00"
         }
       ],
-      "archive_commit": "9fd702e672c748da838c987da7f3eca8d0eaf787",
-      "evidence_path": "excel-inspection/acquisition/osaka-population-series-2026-12-09-027.json",
+      "archive_commit": "cac47f0a117fa4c50d5dd8d920c2f3d115ef6c18",
+      "evidence_path": "excel-inspection/acquisition/osaka-population-series-2026-12-09-028.json",
       "source_page": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000015211.html",
-      "last_source_url": "https://www.city.osaka.lg.jp/toshikeikaku/cmsfiles/contents/0000015/15211/nenrei(syusei)201910.xlsx",
-      "last_registration_id": "osaka-population-series-fad5e8858d8358e197d6"
+      "last_source_url": "https://www.city.osaka.lg.jp/toshikeikaku/cmsfiles/contents/0000015/15211/suikei-nenreiH23.xlsx",
+      "last_registration_id": "osaka-population-series-90c9c4a416bfeadd354b"
     },
     "nagoya-census-2000": {
       "read": 12,
