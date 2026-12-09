@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T20:08:07.205Z",
-  "archive_parent_commit": "0abdcea7f787808a5dc3f798991b843a02f05aca",
+  "checked_at_utc": "2026-12-09T20:08:14.635Z",
+  "archive_parent_commit": "c8ce52503c0de3c2d73fd4ce33bc46816035b359",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "d0ae9485b05a3a7d458a4fcc1c73de07fbaafbb1",
     "last_processed_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
-    "ready_registration_count": 726,
+    "ready_registration_count": 734,
     "ready_batches": [
       {
         "prefecture_code": "27",
@@ -1893,6 +1893,26 @@
         "evidence_path": "excel-inspection/acquisition/osaka-resident-register-2026-12-10-812.json",
         "archive_commit": "0abdcea7f787808a5dc3f798991b843a02f05aca",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "40",
+        "first_ready_at_utc": "2026-12-09T20:08:14.635Z",
+        "count": 8,
+        "registration_ids": [
+          "97041d06-e22b-4a0b-ab97-eb2c43aba7db",
+          "13dd7ae6-4aee-441c-8b8a-e000f4c8027c",
+          "4e333bcf-484a-4827-bc4b-2566dafbcdd9",
+          "963f3136-0f37-43b9-802d-a03d644d4595",
+          "9c67b25a-8adf-425b-8d5f-1be3a13a2a67",
+          "7dd67d28-d05d-4c71-9417-6327979ce026",
+          "9ebcd5dd-f209-4055-89aa-9750e61d69fe",
+          "fb0c3b85-8cac-415b-b33d-008f6050ad81"
+        ],
+        "batch_sha256": "a77041845a70dd88a186f0efa6dcc17cdffd288d6d3058f4f4f39b3e18a12fa5",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/fukuoka-bodik-population-2026-12-10-118.json",
+        "archive_commit": "c8ce52503c0de3c2d73fd4ce33bc46816035b359",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1953,9 +1973,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T20:08:07.205Z",
+      "checked_at_utc": "2026-12-09T20:08:14.635Z",
       "active_publication_pr": 1184,
-      "ready_registrations": 726,
+      "ready_registrations": 734,
       "status": "main_ci_pending",
       "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
       "held_registrations": 108,
@@ -1974,13 +1994,13 @@
         "14": 227,
         "15": 179,
         "27": 205,
-        "40": 115
+        "40": 123
       },
       "ready_reconciled_main_commit": "69d5e4fdafcf8fafc722259eea8ba389473ac32c",
       "held_source_page_count": 14,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 505,
-      "ready_not_selected_for_active_publication": 221,
+      "ready_not_selected_for_active_publication": 229,
       "run_started_at_utc": "2026-12-09T20:06:43.312Z"
     },
     "held_batches": [
@@ -13299,6 +13319,20 @@
       "source_page": "https://www.city.osaka.lg.jp/shimin/page/0000006893.html",
       "last_source_url": "https://www.city.osaka.lg.jp/shimin/cmsfiles/contents/0000006/6893/01_jyu-ki(osaka)----H25_9.xls",
       "last_registration_id": "osaka-resident-register-19db51faa6a355b5efdd"
+    },
+    "fukuoka-bodik-population": {
+      "read": 8,
+      "complete": 8,
+      "readback": 8,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 71.358,
+      "holds": [],
+      "archive_commit": "c8ce52503c0de3c2d73fd4ce33bc46816035b359",
+      "evidence_path": "excel-inspection/acquisition/fukuoka-bodik-population-2026-12-10-118.json",
+      "source_page": "https://data.bodik.jp/dataset/401307_tourokujinnkoukoukubetsu2",
+      "last_source_url": "https://www.city.fukuoka.lg.jp/soki/tokeichosa/shisei/toukei/jinkou/tourokujinkou/documents/koukubetu201312.xls",
+      "last_registration_id": "fb0c3b85-8cac-415b-b33d-008f6050ad81"
     }
   },
   "source_scope_holds": [
