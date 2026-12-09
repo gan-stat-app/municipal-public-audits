@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T10:50:40.408Z",
-  "archive_parent_commit": "37afc979515b840522492bc2f78da848fb88cf4b",
+  "checked_at_utc": "2026-12-09T10:50:46.699Z",
+  "archive_parent_commit": "b67651376f3d283452c72f1b04f3537792f74bc0",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "ef2e9384d22e5e8c5f3dd760d954038aa2bb26a4",
     "last_processed_scheduled_slot_jst": "2026-12-09T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
-    "ready_registration_count": 570,
+    "ready_registration_count": 578,
     "ready_batches": [
       {
         "prefecture_code": "23",
@@ -1628,6 +1628,26 @@
         "evidence_path": "excel-inspection/acquisition/kyoto-resident-age-2026-12-09-032.json",
         "archive_commit": "37afc979515b840522492bc2f78da848fb88cf4b",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "23",
+        "first_ready_at_utc": "2026-12-09T10:50:46.699Z",
+        "count": 8,
+        "registration_ids": [
+          "nagoya-population-survey-a33ad9515b571a7dda3d",
+          "nagoya-population-survey-264c4a9ee0df73e14bf0",
+          "nagoya-population-survey-5326c0f61898205f6f7f",
+          "nagoya-population-survey-056c28b1ff8e789772e7",
+          "nagoya-population-survey-036f7c47eb11c0ef7b60",
+          "nagoya-population-survey-d047b29d000d82785404",
+          "nagoya-population-survey-39fb24561bf1e1e8456a",
+          "nagoya-population-survey-efa6d9aa644a7d70ec5a"
+        ],
+        "batch_sha256": "53a25f69114896496c8c8f1508c956f2facb93e5c27c37140628d02c517ecf21",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/nagoya-population-survey-2026-12-09-009.json",
+        "archive_commit": "b67651376f3d283452c72f1b04f3537792f74bc0",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1658,9 +1678,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T10:50:40.407Z",
+      "checked_at_utc": "2026-12-09T10:50:46.699Z",
       "active_publication_pr": 1170,
-      "ready_registrations": 570,
+      "ready_registrations": 578,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
       "held_registrations": 75,
@@ -5645,18 +5665,18 @@
       "last_registration_id": "kyoto-resident-age-80830c221377d8cf6265"
     },
     "nagoya-population-survey": {
-      "read": 8,
-      "complete": 8,
-      "readback": 8,
+      "read": 16,
+      "complete": 16,
+      "readback": 16,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 63.123,
+      "acquisition_and_scan_seconds": 125.971,
       "holds": [],
-      "archive_commit": "6cb6f32535a71373443b04b48b01d7b7ccd65abf",
-      "evidence_path": "excel-inspection/acquisition/nagoya-population-survey-2026-12-09-001.json",
+      "archive_commit": "b67651376f3d283452c72f1b04f3537792f74bc0",
+      "evidence_path": "excel-inspection/acquisition/nagoya-population-survey-2026-12-09-009.json",
       "source_page": "https://www.city.nagoya.jp/shisei/toukei/1003703/1003773/1003776/1003777.html",
-      "last_source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/003/777/ca0080d.xlsx",
-      "last_registration_id": "nagoya-population-survey-507224005f82e844488c"
+      "last_source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/003/777/ca0160d.xlsx",
+      "last_registration_id": "nagoya-population-survey-efa6d9aa644a7d70ec5a"
     }
   },
   "source_scope_holds": [
