@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T15:46:39.429Z",
-  "archive_parent_commit": "aee692e02586f8a0589e3b04a297f09b50b6b1cb",
+  "checked_at_utc": "2026-12-09T15:46:47.316Z",
+  "archive_parent_commit": "c8b2e0bda788184b689f7b31a244e879a2850afc",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "cd344bda9c99644f6afd6d704c75166bd897131a",
     "last_processed_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
-    "ready_registration_count": 782,
+    "ready_registration_count": 798,
     "ready_batches": [
       {
         "prefecture_code": "27",
@@ -1718,6 +1718,34 @@
         "evidence_path": "excel-inspection/acquisition/niigata-migration-yearbooks-2026-12-10-114.json",
         "archive_commit": "aee692e02586f8a0589e3b04a297f09b50b6b1cb",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "27",
+        "first_ready_at_utc": "2026-12-09T15:46:47.315Z",
+        "count": 16,
+        "registration_ids": [
+          "sakai-resident-zip-ec5e465a314cb6ed0aa7-01",
+          "sakai-resident-zip-ec5e465a314cb6ed0aa7-02",
+          "sakai-resident-zip-ec5e465a314cb6ed0aa7-03",
+          "sakai-resident-zip-ec5e465a314cb6ed0aa7-04",
+          "sakai-resident-zip-ec5e465a314cb6ed0aa7-05",
+          "sakai-resident-zip-ec5e465a314cb6ed0aa7-06",
+          "sakai-resident-zip-ec5e465a314cb6ed0aa7-07",
+          "sakai-resident-zip-3632051ab8ab1df49c58-01",
+          "sakai-resident-zip-3632051ab8ab1df49c58-02",
+          "sakai-resident-zip-3632051ab8ab1df49c58-03",
+          "sakai-resident-zip-3632051ab8ab1df49c58-04",
+          "sakai-resident-zip-3632051ab8ab1df49c58-05",
+          "sakai-resident-zip-3632051ab8ab1df49c58-06",
+          "sakai-resident-zip-3632051ab8ab1df49c58-07",
+          "sakai-resident-zip-81fd00843cfdcbb98eb2-01",
+          "sakai-resident-zip-81fd00843cfdcbb98eb2-02"
+        ],
+        "batch_sha256": "dd87c26682b803ab7ab31094592b257e41c5531c80611c424a1bab9ba4d350e0",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/sakai-resident-zip-2012-2013-2026-12-10-001.json",
+        "archive_commit": "c8b2e0bda788184b689f7b31a244e879a2850afc",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1746,9 +1774,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T15:46:39.429Z",
+      "checked_at_utc": "2026-12-09T15:46:47.315Z",
       "active_publication_pr": 1180,
-      "ready_registrations": 782,
+      "ready_registrations": 798,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
       "held_registrations": 75,
@@ -1766,13 +1794,13 @@
       "ready_registrations_by_prefecture": {
         "14": 7,
         "15": 120,
-        "27": 655
+        "27": 671
       },
       "ready_reconciled_main_commit": "cd344bda9c99644f6afd6d704c75166bd897131a",
       "held_source_page_count": 14,
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 693,
-      "ready_not_selected_for_active_publication": 89,
+      "ready_not_selected_for_active_publication": 105,
       "run_started_at_utc": "2026-12-09T15:02:52.865Z"
     },
     "held_batches": [
@@ -11258,6 +11286,20 @@
       "source_page": "https://www.city.sakai.lg.jp/shisei/tokei/nenreibetsu/kako_chouchounenrei_bh27.html",
       "last_source_url": "https://www.city.sakai.lg.jp/shisei/tokei/nenreibetsu/kako_chouchounenrei_bh27.files/H26.12_CTBNBJ.zip",
       "last_registration_id": "sakai-resident-zip-e00b4af61a6a205ebb51-07"
+    },
+    "sakai-resident-zip-2012-2013": {
+      "read": 16,
+      "complete": 16,
+      "readback": 16,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 0.832,
+      "holds": [],
+      "archive_commit": "c8b2e0bda788184b689f7b31a244e879a2850afc",
+      "evidence_path": "excel-inspection/acquisition/sakai-resident-zip-2012-2013-2026-12-10-001.json",
+      "source_page": "https://www.city.sakai.lg.jp/shisei/tokei/nenreibetsu/kako_chouchounenrei_bh24.html",
+      "last_source_url": "https://www.city.sakai.lg.jp/shisei/tokei/nenreibetsu/kako_chouchounenrei_bh24.files/H25.03_CTBNBJ.zip",
+      "last_registration_id": "sakai-resident-zip-81fd00843cfdcbb98eb2-02"
     }
   },
   "source_scope_holds": [
