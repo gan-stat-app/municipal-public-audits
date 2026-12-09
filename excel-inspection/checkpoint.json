@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T12:00:33.513Z",
-  "archive_parent_commit": "162eeb5e13a127f12191360b8e8e4e233202faf3",
+  "checked_at_utc": "2026-12-09T12:01:43.154Z",
+  "archive_parent_commit": "034c17824b5413203a11d4b335d78ac0ae0a9451",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "34c8b21282d4258e02681b73729e54acc2a79264",
     "last_processed_scheduled_slot_jst": "2026-12-09T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
-    "ready_registration_count": 629,
+    "ready_registration_count": 636,
     "ready_batches": [
       {
         "prefecture_code": "26",
@@ -1880,6 +1880,25 @@
         "evidence_path": "excel-inspection/acquisition/niigata-yearbook-2007-2026-12-09-024.json",
         "archive_commit": "8a8284ed6ca278d4c98514095ef8aae1ff748d14",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "23",
+        "first_ready_at_utc": "2026-12-09T12:01:43.153Z",
+        "count": 7,
+        "registration_ids": [
+          "nagoya-census-2015-aa3474e887fa8a610c6b",
+          "nagoya-census-2015-24a1d1314bee373a1405",
+          "nagoya-census-2015-4700e213108f87d72b6e",
+          "nagoya-census-2015-421e4b3847e4d28858d4",
+          "nagoya-census-2015-c5c43710c353a727d9db",
+          "nagoya-census-2015-c759d5803feb8663f086",
+          "nagoya-census-2015-d85f0dbd6da3955d7fa7"
+        ],
+        "batch_sha256": "a076bf1e66330afc2d1abc71a4db1eaca0b6926e88688a40c24d6ca2d9362ff3",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/nagoya-census-2015-2026-12-09-101.json",
+        "archive_commit": "034c17824b5413203a11d4b335d78ac0ae0a9451",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1941,9 +1960,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T11:52:40.628Z",
+      "checked_at_utc": "2026-12-09T12:01:43.153Z",
       "active_publication_pr": 1172,
-      "ready_registrations": 629,
+      "ready_registrations": 636,
       "status": "main_ci_pending",
       "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
       "held_registrations": 75,
@@ -7172,7 +7191,22 @@
       "position": "公式176リンクから既往158候補の対応を確認。照合後に未処理の範囲を確定"
     }
   ],
-  "current_inspection": {},
+  "current_inspection": {
+    "nagoya-census-2015": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 55.777,
+      "holds": [],
+      "archive_commit": "034c17824b5413203a11d4b335d78ac0ae0a9451",
+      "evidence_path": "excel-inspection/acquisition/nagoya-census-2015-2026-12-09-101.json",
+      "source_page": "https://www.city.nagoya.jp/shisei/toukei/1003703/1003773/1003809/1034255/1003834.html",
+      "last_source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/003/834/01_h27chikusa.xls",
+      "last_registration_id": "nagoya-census-2015-d85f0dbd6da3955d7fa7"
+    }
+  },
   "source_scope_holds": [
     {
       "prefecture_code": "15",
