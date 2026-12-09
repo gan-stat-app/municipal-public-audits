@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T14:52:08.877Z",
-  "archive_parent_commit": "6f06e291a22e5bbb8befffd8c32c53ddffeacad0",
+  "checked_at_utc": "2026-12-09T14:52:29.725Z",
+  "archive_parent_commit": "a0b74024e4fb7912ef2179ad557b8bf3111f9473",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -1217,13 +1217,13 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T14:52:08.877Z",
+      "checked_at_utc": "2026-12-09T14:52:29.157Z",
       "active_publication_pr": null,
       "ready_registrations": 437,
-      "status": "publication_verified",
+      "status": "awaiting_publication_window",
       "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
       "held_registrations": 75,
-      "site_publication_increment": 1020,
+      "site_publication_increment": 1019,
       "ci_run": 48324432703,
       "workers_deployment": {
         "id": "cd3833c2-752d-4b00-8744-ad7eb2835867",
@@ -1242,8 +1242,8 @@
         "29": 7
       },
       "ready_reconciled_main_commit": "a7655f8358677b51022ccc577aa8894a0bb8630d",
-      "held_source_page_count": 9,
-      "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
+      "held_source_page_count": 14,
+      "next_operation": "Resume the recorded source positions and publish at the applicable threshold.",
       "active_selected_registrations": 0,
       "ready_not_selected_for_active_publication": 437,
       "run_started_at_utc": "2026-12-09T14:00:21.591Z"
@@ -8821,74 +8821,208 @@
     "next_chapter_page": null
   },
   "last_inspection_summary": {
-    "first_valid_retrieval": "2026-12-09T21:00:39+09:00",
-    "last_valid_retrieval": "2026-12-09T21:52:07+09:00",
-    "retrieval_span_seconds": 3088,
-    "original_workbooks_read": 1138,
-    "complete_16_item_records": 1132,
-    "inspection_records_readback_verified": 1132,
-    "duplicate_workbooks_excluded": 6,
-    "duplicate_bytes_excluded_from_records": 315578,
+    "first_valid_retrieval": "2026-12-09T23:00:35+09:00",
+    "last_valid_retrieval": "2026-12-09T23:51:53+09:00",
+    "retrieval_span_seconds": 3078,
+    "original_workbooks_read": 734,
+    "complete_16_item_records": 713,
+    "prior_inspection_records_saved_and_readback": 2,
+    "inspection_records_readback_verified": 715,
+    "duplicate_workbooks_excluded": 21,
+    "duplicate_bytes_excluded_from_records": 902242,
     "new_originals_archived": 0,
     "new_original_archive_bytes": 0,
-    "acquisition_and_scan_seconds": 9930.052,
+    "acquisition_and_scan_seconds": 7614.828,
     "official_zip_workbooks_read": 0,
     "official_zip_requests": 0,
-    "direct_workbooks_read": 1138,
+    "direct_workbooks_read": 734,
     "prefecture_record_counts": {
-      "15": 203,
-      "23": 319,
-      "26": 332,
-      "27": 278
+      "15": 193,
+      "23": 88,
+      "26": 239,
+      "27": 141,
+      "29": 54
     },
-    "published_registrations": 1020,
+    "prefecture_new_16_item_counts": {
+      "15": 193,
+      "23": 88,
+      "26": 239,
+      "27": 141,
+      "29": 52
+    },
+    "published_registrations": 1019,
     "site_publications": [
       {
-        "number": 1172,
-        "count": 514,
+        "number": 1175,
+        "count": 513,
         "counts": {
-          "15": 87,
-          "23": 139,
-          "26": 163,
+          "15": 95,
+          "23": 145,
+          "26": 148,
           "27": 125
         },
         "totals": {
-          "15": 1108,
-          "23": 1077,
-          "26": 577,
-          "27": 189
+          "15": 1282,
+          "23": 1363,
+          "26": 867,
+          "27": 458
         },
-        "merge": "34c8b21282d4258e02681b73729e54acc2a79264"
+        "merge": "0f9a024901fabe1affde4407e0db23c099332cd8"
       },
       {
-        "number": 1174,
+        "number": 1177,
         "count": 506,
         "counts": {
-          "15": 79,
-          "23": 141,
-          "26": 142,
-          "27": 144
+          "15": 118,
+          "23": 116,
+          "26": 163,
+          "27": 62,
+          "29": 47
         },
         "totals": {
-          "15": 1187,
-          "23": 1218,
-          "26": 719,
-          "27": 333
+          "15": 1400,
+          "23": 1479,
+          "26": 1030,
+          "27": 520,
+          "29": 607
         },
-        "merge": "bd2ce272ce10f8970b8e45e2d97ccb30bfbe50c8"
+        "merge": "a7655f8358677b51022ccc577aa8894a0bb8630d"
       }
     ],
-    "previous_ready_registrations": 629,
-    "new_ready_registrations": 1132,
-    "ready_after_publication": 741,
-    "ready_not_selected_for_active_publication": 228,
+    "previous_ready_registrations": 741,
+    "new_ready_registrations": 715,
+    "ready_after_publication": 437,
+    "ready_not_selected_for_active_publication": 437,
     "partial_or_failed_attempts": [
       {
-        "registration_id": "kyoto-resident-age-older-044897e8dcbd47e8f2e7",
-        "source_url": "https://www2.city.kyoto.lg.jp/sogo/toukei/Population/Data/Resident/Data/2022010/Age/28_202210_chobetunenrei.xlsx",
-        "source_page": "https://data.city.kyoto.lg.jp/dataset/00630/?page=4",
+        "registration_id": "kyoto-resident-age-older-fa0a5d719ee8e843f4e7",
+        "source_url": "https://www2.city.kyoto.lg.jp/sogo/toukei/Population/Data/Resident/Data/201304/Age/28_26108_201304.xls",
+        "source_page": "https://data.city.kyoto.lg.jp/dataset/00122/?page=5",
+        "outcome": "transport_error",
+        "error_type": "URLError"
+      },
+      {
+        "registration_id": "kyoto-resident-age-older-fa0a5d719ee8e843f4e7",
+        "source_url": "https://www2.city.kyoto.lg.jp/sogo/toukei/Population/Data/Resident/Data/201304/Age/28_26108_201304.xls",
+        "source_page": "https://data.city.kyoto.lg.jp/dataset/00122/?page=5",
         "outcome": "http_error",
-        "http_status": 404
+        "http_status": 522
+      },
+      {
+        "registration_id": "kyoto-resident-age-older-d76827ac0bc96d32223c",
+        "source_url": "https://www2.city.kyoto.lg.jp/sogo/toukei/Population/Data/Resident/Data/201304/Age/30_26111_201304.xls",
+        "source_page": "https://data.city.kyoto.lg.jp/dataset/00122/?page=5",
+        "outcome": "http_error",
+        "http_status": 522
+      },
+      {
+        "registration_id": "niigata-nenkan-2002-6108",
+        "source_url": "https://www.pref.niigata.lg.jp/uploaded/attachment/6108.xls",
+        "source_page": "https://www.pref.niigata.lg.jp/sec/tokei/1196007386188.html",
+        "outcome": "transport_error",
+        "error_type": "URLError"
+      },
+      {
+        "registration_id": "nagoya-census-2000-1a4ea7ef590dce561cd5",
+        "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/003/888/cb0103e.xls",
+        "source_page": "https://www.city.nagoya.jp/shisei/toukei/1003703/1003773/1003809/1034261/1003888.html",
+        "outcome": "transport_error",
+        "error_type": "URLError"
+      },
+      {
+        "registration_id": "osaka-population-series-633f97c14864c76e7489",
+        "source_url": "https://www.city.osaka.lg.jp/toshikeikaku/cmsfiles/contents/0000015/15211/R8-11_nennrei.xlsx",
+        "source_page": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000015211.html",
+        "outcome": "transport_error",
+        "error_type": "URLError"
+      },
+      {
+        "registration_id": "osaka-population-series-fad5e8858d8358e197d6",
+        "source_url": "https://www.city.osaka.lg.jp/toshikeikaku/cmsfiles/contents/0000015/15211/nenrei(syusei)201910.xlsx",
+        "source_page": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000015211.html",
+        "outcome": "http_deferred",
+        "retry_after": "2026-12-09T23:17:52.145719+09:00"
+      },
+      {
+        "registration_id": "osaka-resident-register-613aa101ff7cf6a25a4a",
+        "source_url": "https://www.city.osaka.lg.jp/shimin/cmsfiles/contents/0000006/6893/(0803)01_gyousei-danjo-setai.xlsx",
+        "source_page": "https://www.city.osaka.lg.jp/shimin/page/0000006893.html",
+        "outcome": "transport_error",
+        "error_type": "URLError"
+      },
+      {
+        "registration_id": "osaka-resident-register-f064f733ce650394b96f",
+        "source_url": "https://www.city.osaka.lg.jp/shimin/cmsfiles/contents/0000006/6893/(0703)01_gyousei-danjo-setai.xlsx",
+        "source_page": "https://www.city.osaka.lg.jp/shimin/page/0000006893.html",
+        "outcome": "http_deferred",
+        "retry_after": "2026-12-09T23:53:45.737818+09:00"
+      }
+    ],
+    "unresolved_attempts": [
+      {
+        "registration_id": "kyoto-resident-age-older-fa0a5d719ee8e843f4e7",
+        "source_url": "https://www2.city.kyoto.lg.jp/sogo/toukei/Population/Data/Resident/Data/201304/Age/28_26108_201304.xls",
+        "source_page": "https://data.city.kyoto.lg.jp/dataset/00122/?page=5",
+        "outcome": "transport_error",
+        "error_type": "URLError"
+      },
+      {
+        "registration_id": "kyoto-resident-age-older-fa0a5d719ee8e843f4e7",
+        "source_url": "https://www2.city.kyoto.lg.jp/sogo/toukei/Population/Data/Resident/Data/201304/Age/28_26108_201304.xls",
+        "source_page": "https://data.city.kyoto.lg.jp/dataset/00122/?page=5",
+        "outcome": "http_error",
+        "http_status": 522
+      },
+      {
+        "registration_id": "kyoto-resident-age-older-d76827ac0bc96d32223c",
+        "source_url": "https://www2.city.kyoto.lg.jp/sogo/toukei/Population/Data/Resident/Data/201304/Age/30_26111_201304.xls",
+        "source_page": "https://data.city.kyoto.lg.jp/dataset/00122/?page=5",
+        "outcome": "http_error",
+        "http_status": 522
+      },
+      {
+        "registration_id": "niigata-nenkan-2002-6108",
+        "source_url": "https://www.pref.niigata.lg.jp/uploaded/attachment/6108.xls",
+        "source_page": "https://www.pref.niigata.lg.jp/sec/tokei/1196007386188.html",
+        "outcome": "transport_error",
+        "error_type": "URLError"
+      },
+      {
+        "registration_id": "osaka-resident-register-f064f733ce650394b96f",
+        "source_url": "https://www.city.osaka.lg.jp/shimin/cmsfiles/contents/0000006/6893/(0703)01_gyousei-danjo-setai.xlsx",
+        "source_page": "https://www.city.osaka.lg.jp/shimin/page/0000006893.html",
+        "outcome": "http_deferred",
+        "retry_after": "2026-12-09T23:53:45.737818+09:00"
+      }
+    ],
+    "resolved_attempts": [
+      {
+        "registration_id": "nagoya-census-2000-1a4ea7ef590dce561cd5",
+        "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/003/888/cb0103e.xls",
+        "source_page": "https://www.city.nagoya.jp/shisei/toukei/1003703/1003773/1003809/1034261/1003888.html",
+        "outcome": "transport_error",
+        "error_type": "URLError"
+      },
+      {
+        "registration_id": "osaka-population-series-633f97c14864c76e7489",
+        "source_url": "https://www.city.osaka.lg.jp/toshikeikaku/cmsfiles/contents/0000015/15211/R8-11_nennrei.xlsx",
+        "source_page": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000015211.html",
+        "outcome": "transport_error",
+        "error_type": "URLError"
+      },
+      {
+        "registration_id": "osaka-population-series-fad5e8858d8358e197d6",
+        "source_url": "https://www.city.osaka.lg.jp/toshikeikaku/cmsfiles/contents/0000015/15211/nenrei(syusei)201910.xlsx",
+        "source_page": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000015211.html",
+        "outcome": "http_deferred",
+        "retry_after": "2026-12-09T23:17:52.145719+09:00"
+      },
+      {
+        "registration_id": "osaka-resident-register-613aa101ff7cf6a25a4a",
+        "source_url": "https://www.city.osaka.lg.jp/shimin/cmsfiles/contents/0000006/6893/(0803)01_gyousei-danjo-setai.xlsx",
+        "source_page": "https://www.city.osaka.lg.jp/shimin/page/0000006893.html",
+        "outcome": "transport_error",
+        "error_type": "URLError"
       }
     ],
     "source_results": [
@@ -8896,155 +9030,12 @@
         "source": "住民基本台帳人口（過年度の町別・年齢別人口）",
         "publisher": "京都市",
         "prefecture_code": "26",
-        "original_workbooks_read": 332,
-        "complete_16_item_records": 332,
-        "inspection_records_readback": 332,
-        "last_registration_id": "kyoto-resident-age-older-00ef0c6b5dc58fccab25",
-        "evidence_path": "excel-inspection/acquisition/kyoto-resident-age-older-2026-12-09-575.json",
-        "archive_commit": "4d370874f06bc5b16b127cbaedf128347d97f0e8",
-        "stop_status": "checkpoint_cutoff",
-        "stream_complete": false
-      },
-      {
-        "source": "平成27年国勢調査 公表資料",
-        "publisher": "名古屋市",
-        "prefecture_code": "23",
-        "original_workbooks_read": 22,
-        "complete_16_item_records": 22,
-        "inspection_records_readback": 22,
-        "last_registration_id": "nagoya-census-2015-0642cd82e926c5db6ab3",
-        "evidence_path": "excel-inspection/acquisition/nagoya-census-2015-2026-12-09-116.json",
-        "archive_commit": "df8aa4cdc63a444b8e2efde512b9739c5a77cb37",
-        "stop_status": "",
-        "stream_complete": true
-      },
-      {
-        "source": "大阪市統計書（アーカイブ版）",
-        "publisher": "大阪市",
-        "prefecture_code": "27",
-        "original_workbooks_read": 184,
-        "complete_16_item_records": 184,
-        "inspection_records_readback": 184,
-        "last_registration_id": "osaka-yearbook-archive-144b9a1fe794751b6833",
-        "evidence_path": "excel-inspection/acquisition/osaka-yearbook-archive-2026-12-09-281.json",
-        "archive_commit": "9263e6663c79b677c191728d4ecaf16bd21e6758",
-        "stop_status": "",
-        "stream_complete": true
-      },
-      {
-        "source": "新潟県統計年鑑2007",
-        "publisher": "新潟県",
-        "prefecture_code": "15",
-        "original_workbooks_read": 12,
-        "complete_16_item_records": 11,
-        "inspection_records_readback": 11,
-        "last_registration_id": "niigata-nenkan-2007-5432",
-        "evidence_path": "excel-inspection/acquisition/niigata-yearbook-2007-2026-12-09-036.json",
-        "archive_commit": "064f2ad729c02d1391dff1b6d6f7c1662194e8d3",
-        "stop_status": "",
-        "stream_complete": true
-      },
-      {
-        "source": "新潟県統計年鑑2006",
-        "publisher": "新潟県",
-        "prefecture_code": "15",
-        "original_workbooks_read": 40,
-        "complete_16_item_records": 40,
-        "inspection_records_readback": 40,
-        "last_registration_id": "niigata-nenkan-2006-3866",
-        "evidence_path": "excel-inspection/acquisition/niigata-yearbook-2006-2026-12-09-040.json",
-        "archive_commit": "e11feb8ce249c8de4797f816da0fb188e63cb29a",
-        "stop_status": "",
-        "stream_complete": true
-      },
-      {
-        "source": "平成22年国勢調査 公表資料",
-        "publisher": "名古屋市",
-        "prefecture_code": "23",
-        "original_workbooks_read": 139,
-        "complete_16_item_records": 139,
-        "inspection_records_readback": 139,
-        "last_registration_id": "nagoya-census-2010-8de9a5f3a6741dfd5ad8",
-        "evidence_path": "excel-inspection/acquisition/nagoya-census-2010-2026-12-09-135.json",
-        "archive_commit": "749dc893bbe049a10797fec7ed6eda9fdb4d3f91",
-        "stop_status": "",
-        "stream_complete": true
-      },
-      {
-        "source": "新潟県統計年鑑2005",
-        "publisher": "新潟県",
-        "prefecture_code": "15",
-        "original_workbooks_read": 40,
-        "complete_16_item_records": 40,
-        "inspection_records_readback": 40,
-        "last_registration_id": "niigata-nenkan-2005-5637",
-        "evidence_path": "excel-inspection/acquisition/niigata-yearbook-2005-2026-12-09-040.json",
-        "archive_commit": "6d124fa0e422c1073faf7251067f90e62d6a4a1d",
-        "stop_status": "",
-        "stream_complete": true
-      },
-      {
-        "source": "新潟県統計年鑑2004",
-        "publisher": "新潟県",
-        "prefecture_code": "15",
-        "original_workbooks_read": 39,
-        "complete_16_item_records": 39,
-        "inspection_records_readback": 39,
-        "last_registration_id": "niigata-nenkan-2004-4054",
-        "evidence_path": "excel-inspection/acquisition/niigata-yearbook-2004-2026-12-09-039.json",
-        "archive_commit": "5ab8d072cf9347ab90df49cc6adbf64976322165",
-        "stop_status": "",
-        "stream_complete": true
-      },
-      {
-        "source": "令和7年国勢調査 公表資料",
-        "publisher": "名古屋市",
-        "prefecture_code": "23",
-        "original_workbooks_read": 32,
-        "complete_16_item_records": 32,
-        "inspection_records_readback": 32,
-        "last_registration_id": "nagoya-census-2025-21867509cbeae541a328",
-        "evidence_path": "excel-inspection/acquisition/nagoya-census-2025-2026-12-09-025.json",
-        "archive_commit": "f3b4aa21278cd92ec6296cfd1c58f7991aadc6ac",
-        "stop_status": "",
-        "stream_complete": true
-      },
-      {
-        "source": "平成17年国勢調査 公表資料",
-        "publisher": "名古屋市",
-        "prefecture_code": "23",
-        "original_workbooks_read": 119,
-        "complete_16_item_records": 119,
-        "inspection_records_readback": 119,
-        "last_registration_id": "nagoya-census-2005-69a638c97e11d3694b83",
-        "evidence_path": "excel-inspection/acquisition/nagoya-census-2005-2026-12-09-116.json",
-        "archive_commit": "b8345a28294604a1730b95daa255a00c11952965",
-        "stop_status": "",
-        "stream_complete": true
-      },
-      {
-        "source": "区政概要 令和8～6年度版",
-        "publisher": "大阪市",
-        "prefecture_code": "27",
-        "original_workbooks_read": 99,
-        "complete_16_item_records": 94,
-        "inspection_records_readback": 94,
-        "last_registration_id": "osaka-ward-overview-ecd7548d78f52e5b0402",
-        "evidence_path": "excel-inspection/acquisition/osaka-ward-overview-2026-12-09-099.json",
-        "archive_commit": "dcdb0069d70344b2c057a6efd1f5544e7476e06c",
-        "stop_status": "",
-        "stream_complete": true
-      },
-      {
-        "source": "新潟県統計年鑑2003",
-        "publisher": "新潟県",
-        "prefecture_code": "15",
-        "original_workbooks_read": 39,
-        "complete_16_item_records": 39,
-        "inspection_records_readback": 39,
-        "last_registration_id": "niigata-nenkan-2003-4474",
-        "evidence_path": "excel-inspection/acquisition/niigata-yearbook-2003-2026-12-09-033.json",
-        "archive_commit": "de1d4914f0240c6ee5845d164173b3769eb87311",
+        "original_workbooks_read": 105,
+        "complete_16_item_records": 105,
+        "inspection_records_readback": 105,
+        "last_registration_id": "kyoto-resident-age-older-e7cec528b7dd087b016f",
+        "evidence_path": "excel-inspection/acquisition/kyoto-resident-age-older-2026-12-09-685.json",
+        "archive_commit": "05acf7099b371e9389c858f5a0e58daa13878e41",
         "stop_status": "",
         "stream_complete": true
       },
@@ -9052,25 +9043,181 @@
         "source": "新潟県統計年鑑2002",
         "publisher": "新潟県",
         "prefecture_code": "15",
-        "original_workbooks_read": 34,
-        "complete_16_item_records": 34,
-        "inspection_records_readback": 34,
-        "last_registration_id": "niigata-nenkan-2002-3962",
-        "evidence_path": "excel-inspection/acquisition/niigata-yearbook-2002-2026-12-09-032.json",
-        "archive_commit": "8647d0aff9774ca6036cd6de420d227d5da1bad7",
-        "stop_status": "checkpoint_cutoff",
+        "original_workbooks_read": 14,
+        "complete_16_item_records": 14,
+        "inspection_records_readback": 14,
+        "last_registration_id": "niigata-nenkan-2002-6108",
+        "evidence_path": "excel-inspection/acquisition/niigata-yearbook-2002-2026-12-09-049.json",
+        "archive_commit": "53d4979305b5a3c93939a010d18d7e4259a98387",
+        "stop_status": "next_after_source_hold",
         "stream_complete": false
       },
       {
         "source": "平成12年以前の国勢調査 公表資料",
         "publisher": "名古屋市",
         "prefecture_code": "23",
-        "original_workbooks_read": 7,
-        "complete_16_item_records": 7,
-        "inspection_records_readback": 7,
-        "last_registration_id": "nagoya-census-2000-8afaa08e5bdbc9d21be6",
-        "evidence_path": "excel-inspection/acquisition/nagoya-census-2000-2026-12-09-001.json",
-        "archive_commit": "e2d44fa111ed5613072e18a0e505caa39a58b4ea",
+        "original_workbooks_read": 12,
+        "complete_16_item_records": 12,
+        "inspection_records_readback": 12,
+        "last_registration_id": "nagoya-census-2000-1724361c97e51ab0d3a3",
+        "evidence_path": "excel-inspection/acquisition/nagoya-census-2000-2026-12-09-018.json",
+        "archive_commit": "b70494058c6030ffdd93ebcf1b41133395104951",
+        "stop_status": "",
+        "stream_complete": true
+      },
+      {
+        "source": "大阪市時系列統計表 第1編・国勢調査",
+        "publisher": "大阪市",
+        "prefecture_code": "27",
+        "original_workbooks_read": 45,
+        "complete_16_item_records": 45,
+        "inspection_records_readback": 45,
+        "last_registration_id": "osaka-population-series-d967936d3ef9c0eeb98e",
+        "evidence_path": "excel-inspection/acquisition/osaka-population-series-2026-12-09-043.json",
+        "archive_commit": "2a2bfa5ac70aa80bed9383025412251625d70095",
+        "stop_status": "",
+        "stream_complete": true
+      },
+      {
+        "source": "新潟県統計年鑑2001",
+        "publisher": "新潟県",
+        "prefecture_code": "15",
+        "original_workbooks_read": 55,
+        "complete_16_item_records": 55,
+        "inspection_records_readback": 55,
+        "last_registration_id": "niigata-nenkan-2001-6829",
+        "evidence_path": "excel-inspection/acquisition/niigata-yearbook-2001-2026-12-09-053.json",
+        "archive_commit": "8cd4903fe2fa146a79b915f4b02cbf9089afa777",
+        "stop_status": "",
+        "stream_complete": true
+      },
+      {
+        "source": "統計書 平成28年版（市がオープンデータの対象と明示する章）",
+        "publisher": "奈良市",
+        "prefecture_code": "29",
+        "original_workbooks_read": 54,
+        "complete_16_item_records": 54,
+        "inspection_records_readback": 54,
+        "last_registration_id": "nara-statistics-2016-14200-xls",
+        "evidence_path": "excel-inspection/acquisition/nara-clear-2026-12-09-048.json",
+        "archive_commit": "1fd78ffbf09eb38be7daec659f6589e725c40925",
+        "stop_status": "",
+        "stream_complete": true
+      },
+      {
+        "source": "国勢調査結果の長期推移",
+        "publisher": "名古屋市",
+        "prefecture_code": "23",
+        "original_workbooks_read": 8,
+        "complete_16_item_records": 8,
+        "inspection_records_readback": 8,
+        "last_registration_id": "nagoya-census-timeline-b95c1cbfb7a107932fe2",
+        "evidence_path": "excel-inspection/acquisition/nagoya-census-timeline-2026-12-09-001.json",
+        "archive_commit": "e12e14bc37bfa5049ff0f6fd14f74a1aa4729b68",
+        "stop_status": "",
+        "stream_complete": true
+      },
+      {
+        "source": "統計なごやweb版 人口の関連統計",
+        "publisher": "名古屋市",
+        "prefecture_code": "23",
+        "original_workbooks_read": 68,
+        "complete_16_item_records": 68,
+        "inspection_records_readback": 68,
+        "last_registration_id": "nagoya-population-followup-cf4b2aee8b5ea0d7354f",
+        "evidence_path": "excel-inspection/acquisition/nagoya-population-followup-2026-12-09-064.json",
+        "archive_commit": "1bdd1fe9f4aa81cf36705db8ab6e2cea5a5a5502",
+        "stop_status": "",
+        "stream_complete": true
+      },
+      {
+        "source": "新潟県統計年鑑2000",
+        "publisher": "新潟県",
+        "prefecture_code": "15",
+        "original_workbooks_read": 56,
+        "complete_16_item_records": 56,
+        "inspection_records_readback": 56,
+        "last_registration_id": "niigata-nenkan-2000-5125",
+        "evidence_path": "excel-inspection/acquisition/niigata-yearbook-2000-2026-12-09-054.json",
+        "archive_commit": "f04bab1f865e5ac36231a754036cc6a2c3a8f010",
+        "stop_status": "",
+        "stream_complete": true
+      },
+      {
+        "source": "住民基本台帳人口（平成元年4月～平成20年7月の元学区別年齢別人口）",
+        "publisher": "京都市",
+        "prefecture_code": "26",
+        "original_workbooks_read": 120,
+        "complete_16_item_records": 120,
+        "inspection_records_readback": 120,
+        "last_registration_id": "kyoto-resident-age-earliest-15e9ebe0a54dbe7e2c5c",
+        "evidence_path": "excel-inspection/acquisition/kyoto-resident-age-earliest-2026-12-09-119.json",
+        "archive_commit": "53be742d17c4196627c6a6dea9f7369383797565",
+        "stop_status": "",
+        "stream_complete": true
+      },
+      {
+        "source": "住民基本台帳人口・外国人人口",
+        "publisher": "大阪市",
+        "prefecture_code": "27",
+        "original_workbooks_read": 96,
+        "complete_16_item_records": 96,
+        "inspection_records_readback": 96,
+        "last_registration_id": "osaka-resident-register-f064f733ce650394b96f",
+        "evidence_path": "excel-inspection/acquisition/osaka-resident-register-2026-12-09-095.json",
+        "archive_commit": "03db8a4d1bf18531bf2526bf9e3ddf30df598958",
+        "stop_status": "next_after_source_hold",
+        "stream_complete": false
+      },
+      {
+        "source": "統計書 令和7年版（公開範囲を確認した章）",
+        "publisher": "奈良市",
+        "prefecture_code": "29",
+        "original_workbooks_read": 21,
+        "complete_16_item_records": 0,
+        "inspection_records_readback": 0,
+        "last_registration_id": "nara-yearbook-2025-4a1159ffa51b0210911f",
+        "evidence_path": "excel-inspection/acquisition/nara-yearbook-2025-2026-12-09-016.json",
+        "archive_commit": "5be4d0533e4d0538fe6c9ced0a8444d4b73de2c5",
+        "stop_status": "",
+        "stream_complete": false
+      },
+      {
+        "source": "新潟県統計年鑑1999",
+        "publisher": "新潟県",
+        "prefecture_code": "15",
+        "original_workbooks_read": 56,
+        "complete_16_item_records": 56,
+        "inspection_records_readback": 56,
+        "last_registration_id": "niigata-nenkan-1999-3645",
+        "evidence_path": "excel-inspection/acquisition/niigata-yearbook-1999-2026-12-09-054.json",
+        "archive_commit": "ca511dbc2afdbe4b1b6ac6aebd5489eb75cb31e3",
+        "stop_status": "",
+        "stream_complete": true
+      },
+      {
+        "source": "国勢調査（京都市集計）と推計人口",
+        "publisher": "京都市",
+        "prefecture_code": "26",
+        "original_workbooks_read": 14,
+        "complete_16_item_records": 14,
+        "inspection_records_readback": 14,
+        "last_registration_id": "kyoto-census-population-59fab198c75d0e002278",
+        "evidence_path": "excel-inspection/acquisition/kyoto-census-population-2026-12-09-008.json",
+        "archive_commit": "779786f871d28eb8a780a3a930a5b0126f1d9b87",
+        "stop_status": "",
+        "stream_complete": true
+      },
+      {
+        "source": "新潟県統計年鑑1998",
+        "publisher": "新潟県",
+        "prefecture_code": "15",
+        "original_workbooks_read": 12,
+        "complete_16_item_records": 12,
+        "inspection_records_readback": 12,
+        "last_registration_id": "niigata-nenkan-1998-6593",
+        "evidence_path": "excel-inspection/acquisition/niigata-yearbook-1998-2026-12-09-008.json",
+        "archive_commit": "6f06e291a22e5bbb8befffd8c32c53ddffeacad0",
         "stop_status": "checkpoint_cutoff",
         "stream_complete": false
       }
@@ -9078,43 +9225,35 @@
     "finish_reason": "次の枠への保存と読戻しのため取得を締め、検査記録と公開状態を照合。",
     "resumption_candidates": [
       {
-        "prefecture_code": "26",
-        "publisher": "京都市",
-        "source": "住民基本台帳人口（過年度の町別・年齢別人口）",
-        "route": "kyoto-resident-age-older",
-        "source_page": "https://data.city.kyoto.lg.jp/dataset/00122/?page=5",
-        "next_source_url": "https://www2.city.kyoto.lg.jp/sogo/toukei/Population/Data/Resident/Data/201301/Age/10_26101_201301.xls",
-        "previous_completed_registration_id": "kyoto-resident-age-older-00ef0c6b5dc58fccab25",
-        "position": "記録済み配布URLとSHAを照合し、指定位置から再開",
-        "unattempted_links_on_resume_page": 45
-      },
-      {
         "prefecture_code": "15",
         "publisher": "新潟県",
         "source": "新潟県統計年鑑2002",
         "route": "niigata_yearbook_2002",
-        "source_page": "https://www.pref.niigata.lg.jp/sec/tokei/1196007385388.html",
-        "next_source_url": "https://www.pref.niigata.lg.jp/uploaded/attachment/4768.xls",
-        "previous_completed_registration_id": "niigata-nenkan-2002-3962",
-        "position": "記録済み配布URLとSHAを照合し、指定位置から再開",
-        "unattempted_links_on_resume_page": 1
-      },
-      {
-        "prefecture_code": "23",
-        "publisher": "名古屋市",
-        "source": "平成12年以前の国勢調査 公表資料",
-        "route": "nagoya-census-2000",
-        "source_page": "https://www.city.nagoya.jp/shisei/toukei/1003703/1003773/1003809/1034261/1003878.html",
-        "previous_completed_registration_id": "nagoya-census-2000-8afaa08e5bdbc9d21be6",
-        "position": "記録済み配布URLとSHAを照合し、指定位置から再開"
+        "source_page": "https://www.pref.niigata.lg.jp/sec/tokei/1196007386188.html",
+        "next_source_url": "https://www.pref.niigata.lg.jp/uploaded/attachment/6108.xls",
+        "previous_completed_registration_id": "niigata-nenkan-2002-6108",
+        "position": "通信保留と再試行期限を照合し、指定ページから再開"
       },
       {
         "prefecture_code": "27",
         "publisher": "大阪市",
-        "source": "大阪市時系列統計表 第1編・国勢調査",
-        "route": "osaka-population-series",
-        "source_page": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000066885.html",
-        "position": "独立の資料群。第1編の掲載ページから、既存の配布URL・原本SHAと重複しないExcelを確認して開始。"
+        "source": "住民基本台帳人口・外国人人口",
+        "route": "osaka-resident-register",
+        "source_page": "https://www.city.osaka.lg.jp/shimin/page/0000006893.html",
+        "next_source_url": "https://www.city.osaka.lg.jp/shimin/cmsfiles/contents/0000006/6893/(0703)01_gyousei-danjo-setai.xlsx",
+        "retry_after": "2026-12-09T23:53:45.737818+09:00",
+        "previous_completed_registration_id": "osaka-resident-register-f064f733ce650394b96f",
+        "position": "通信保留と再試行期限を照合し、指定ページから再開"
+      },
+      {
+        "prefecture_code": "15",
+        "publisher": "新潟県",
+        "source": "新潟県統計年鑑1998",
+        "route": "niigata_yearbook_1998",
+        "source_page": "https://www.pref.niigata.lg.jp/sec/tokei/1194970541017.html",
+        "next_source_url": "https://www.pref.niigata.lg.jp/uploaded/attachment/6219.xls",
+        "previous_completed_registration_id": "niigata-nenkan-1998-6593",
+        "position": "記録済み配布URLとSHAを照合し、指定位置から再開"
       },
       {
         "prefecture_code": "29",
@@ -9127,43 +9266,35 @@
   },
   "next_sources": [
     {
-      "prefecture_code": "26",
-      "publisher": "京都市",
-      "source": "住民基本台帳人口（過年度の町別・年齢別人口）",
-      "route": "kyoto-resident-age-older",
-      "source_page": "https://data.city.kyoto.lg.jp/dataset/00122/?page=5",
-      "next_source_url": "https://www2.city.kyoto.lg.jp/sogo/toukei/Population/Data/Resident/Data/201301/Age/10_26101_201301.xls",
-      "previous_completed_registration_id": "kyoto-resident-age-older-00ef0c6b5dc58fccab25",
-      "position": "記録済み配布URLとSHAを照合し、指定位置から再開",
-      "unattempted_links_on_resume_page": 45
-    },
-    {
       "prefecture_code": "15",
       "publisher": "新潟県",
       "source": "新潟県統計年鑑2002",
       "route": "niigata_yearbook_2002",
-      "source_page": "https://www.pref.niigata.lg.jp/sec/tokei/1196007385388.html",
-      "next_source_url": "https://www.pref.niigata.lg.jp/uploaded/attachment/4768.xls",
-      "previous_completed_registration_id": "niigata-nenkan-2002-3962",
-      "position": "記録済み配布URLとSHAを照合し、指定位置から再開",
-      "unattempted_links_on_resume_page": 1
-    },
-    {
-      "prefecture_code": "23",
-      "publisher": "名古屋市",
-      "source": "平成12年以前の国勢調査 公表資料",
-      "route": "nagoya-census-2000",
-      "source_page": "https://www.city.nagoya.jp/shisei/toukei/1003703/1003773/1003809/1034261/1003878.html",
-      "previous_completed_registration_id": "nagoya-census-2000-8afaa08e5bdbc9d21be6",
-      "position": "記録済み配布URLとSHAを照合し、指定位置から再開"
+      "source_page": "https://www.pref.niigata.lg.jp/sec/tokei/1196007386188.html",
+      "next_source_url": "https://www.pref.niigata.lg.jp/uploaded/attachment/6108.xls",
+      "previous_completed_registration_id": "niigata-nenkan-2002-6108",
+      "position": "通信保留と再試行期限を照合し、指定ページから再開"
     },
     {
       "prefecture_code": "27",
       "publisher": "大阪市",
-      "source": "大阪市時系列統計表 第1編・国勢調査",
-      "route": "osaka-population-series",
-      "source_page": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000066885.html",
-      "position": "独立の資料群。第1編の掲載ページから、既存の配布URL・原本SHAと重複しないExcelを確認して開始。"
+      "source": "住民基本台帳人口・外国人人口",
+      "route": "osaka-resident-register",
+      "source_page": "https://www.city.osaka.lg.jp/shimin/page/0000006893.html",
+      "next_source_url": "https://www.city.osaka.lg.jp/shimin/cmsfiles/contents/0000006/6893/(0703)01_gyousei-danjo-setai.xlsx",
+      "retry_after": "2026-12-09T23:53:45.737818+09:00",
+      "previous_completed_registration_id": "osaka-resident-register-f064f733ce650394b96f",
+      "position": "通信保留と再試行期限を照合し、指定ページから再開"
+    },
+    {
+      "prefecture_code": "15",
+      "publisher": "新潟県",
+      "source": "新潟県統計年鑑1998",
+      "route": "niigata_yearbook_1998",
+      "source_page": "https://www.pref.niigata.lg.jp/sec/tokei/1194970541017.html",
+      "next_source_url": "https://www.pref.niigata.lg.jp/uploaded/attachment/6219.xls",
+      "previous_completed_registration_id": "niigata-nenkan-1998-6593",
+      "position": "記録済み配布URLとSHAを照合し、指定位置から再開"
     },
     {
       "prefecture_code": "29",
@@ -9523,6 +9654,46 @@
       "prefecture_code": "27",
       "publisher": "大阪市",
       "source_page": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000161534.html",
+      "stage": "source_scope",
+      "reason": "掲載ページの利用条件または対象の対応を追加照合",
+      "workbook_fetch_attempted": false
+    },
+    {
+      "prefecture_code": "23",
+      "publisher": "名古屋市",
+      "source_page": "https://www.city.nagoya.jp/shisei/toukei/1003703/1003773/1003809/1034261/1003883.html",
+      "stage": "source_scope",
+      "reason": "掲載ページの利用条件または対象の対応を追加照合",
+      "workbook_fetch_attempted": false
+    },
+    {
+      "prefecture_code": "23",
+      "publisher": "名古屋市",
+      "source_page": "https://www.city.nagoya.jp/shisei/toukei/1003703/1003706/1034251.html",
+      "stage": "source_scope",
+      "reason": "掲載ページの利用条件または対象の対応を追加照合",
+      "workbook_fetch_attempted": false
+    },
+    {
+      "prefecture_code": "23",
+      "publisher": "名古屋市",
+      "source_page": "https://www.city.nagoya.jp/shisei/toukei/1003703/1003706/1003705.html",
+      "stage": "source_scope",
+      "reason": "掲載ページの利用条件または対象の対応を追加照合",
+      "workbook_fetch_attempted": false
+    },
+    {
+      "prefecture_code": "23",
+      "publisher": "名古屋市",
+      "source_page": "https://www.city.nagoya.jp/shisei/toukei/1003703/1003706/1003710.html",
+      "stage": "source_scope",
+      "reason": "掲載ページの利用条件または対象の対応を追加照合",
+      "workbook_fetch_attempted": false
+    },
+    {
+      "prefecture_code": "23",
+      "publisher": "名古屋市",
+      "source_page": "https://www.city.nagoya.jp/shisei/toukei/1003703/1003706/1003717.html",
       "stage": "source_scope",
       "reason": "掲載ページの利用条件または対象の対応を追加照合",
       "workbook_fetch_attempted": false
