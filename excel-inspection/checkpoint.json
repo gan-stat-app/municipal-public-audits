@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T19:21:20.579Z",
-  "archive_parent_commit": "a99919344e6d1516b1c59aef4628abe1d2867eaf",
+  "checked_at_utc": "2026-12-09T19:21:36.586Z",
+  "archive_parent_commit": "9b261fefd1a2d10cd19be9c421bebded1a4db14c",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "69d5e4fdafcf8fafc722259eea8ba389473ac32c",
     "last_processed_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
-    "ready_registration_count": 370,
+    "ready_registration_count": 377,
     "ready_batches": [
       {
         "prefecture_code": "27",
@@ -850,6 +850,25 @@
         "evidence_path": "excel-inspection/acquisition/niigata-monthly-archive-2026-12-10-091.json",
         "archive_commit": "a99919344e6d1516b1c59aef4628abe1d2867eaf",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "40",
+        "first_ready_at_utc": "2026-12-09T19:21:36.585Z",
+        "count": 7,
+        "registration_ids": [
+          "3969ca66-9fba-44ee-af26-510227a2d36c",
+          "d7b24921-a698-4839-a6f0-64a3feb78955",
+          "27e6259a-52a1-42d8-acd3-0f3393981ad9",
+          "2c8329ca-5d32-46bb-add4-07be9d34991b",
+          "ba88d43e-4f11-4ba1-b897-6552cbf7531a",
+          "6c3d6b5c-e554-4524-ba26-5b14a8cfc654",
+          "5c8762fb-92a6-49fd-a3be-c4b40a568439"
+        ],
+        "batch_sha256": "38bac2c9ec7b041064d3fa990fc01bf00aae5d998a3bd81c5c33e4dec6cae5a4",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/fukuoka-bodik-population-2026-12-10-016.json",
+        "archive_commit": "9b261fefd1a2d10cd19be9c421bebded1a4db14c",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -862,9 +881,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T19:21:20.579Z",
+      "checked_at_utc": "2026-12-09T19:21:36.585Z",
       "active_publication_pr": null,
-      "ready_registrations": 370,
+      "ready_registrations": 377,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
       "held_registrations": 108,
@@ -883,13 +902,13 @@
         "14": 133,
         "15": 97,
         "27": 125,
-        "40": 15
+        "40": 22
       },
       "ready_reconciled_main_commit": "69d5e4fdafcf8fafc722259eea8ba389473ac32c",
       "held_source_page_count": 14,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 370,
+      "ready_not_selected_for_active_publication": 377,
       "run_started_at_utc": "2026-12-09T19:01:38.831Z"
     },
     "held_batches": [
@@ -12252,18 +12271,18 @@
       "last_registration_id": "kawasaki-population-2013-2017-013a81e700362eeed04f"
     },
     "fukuoka-bodik-population": {
-      "read": 15,
-      "complete": 15,
-      "readback": 15,
+      "read": 22,
+      "complete": 22,
+      "readback": 22,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 142.64,
+      "acquisition_and_scan_seconds": 206.838,
       "holds": [],
-      "archive_commit": "8c732ecf1fc7991aab32b0fc5bafaeb265c9c114",
-      "evidence_path": "excel-inspection/acquisition/fukuoka-bodik-population-2026-12-10-008.json",
+      "archive_commit": "9b261fefd1a2d10cd19be9c421bebded1a4db14c",
+      "evidence_path": "excel-inspection/acquisition/fukuoka-bodik-population-2026-12-10-016.json",
       "source_page": "https://data.bodik.jp/dataset/401307_tourokujinkoukousyoutyou3",
-      "last_source_url": "https://www.city.fukuoka.lg.jp/soki/tokeichosa/shisei/toukei/jinkou/tourokujinkou/documents/2009matibetu.xls",
-      "last_registration_id": "cb55680c-8a0e-4b08-9741-9b4c4ddc21f7"
+      "last_source_url": "https://www.city.fukuoka.lg.jp/soki/tokeichosa/shisei/toukei/jinkou/tourokujinkou/documents/2002matibetu.xls",
+      "last_registration_id": "5c8762fb-92a6-49fd-a3be-c4b40a568439"
     }
   },
   "source_scope_holds": [
