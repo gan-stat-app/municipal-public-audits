@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T05:05:04Z",
-  "archive_parent_commit": "091fabb0acc7ca27cb429a43bf268be55abe6132",
+  "checked_at_utc": "2026-12-09T05:09:00Z",
+  "archive_parent_commit": "1c92c1204cf30b67945b560d6523686ec2591590",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "a2cc1ac377e23f36b441e22b7ed9a896b5c2ebd8",
     "last_processed_scheduled_slot_jst": "2026-12-09T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
-    "ready_registration_count": 1,
+    "ready_registration_count": 8,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -25,6 +25,25 @@
         "evidence_path": "excel-inspection/manifests/susono-2017-council-08.json",
         "archive_commit": "091fabb0acc7ca27cb429a43bf268be55abe6132",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "22",
+        "first_ready_at_utc": "2026-12-09T05:09:00Z",
+        "count": 7,
+        "registration_ids": [
+          "susono-2017-02kasaihasseijyoukyou",
+          "susono-2017-03genninnbetukasaihasseijyoukyou",
+          "susono-2017-04tukibetukyuukyuujyoukyou",
+          "susono-2017-01ippannkaikeisaisyuukessanngaku",
+          "susono-2017-02ippannkaikeijisyuzaigennizonnzaigennbetusainyuukessanngaku",
+          "susono-2017-03ippannkaikeimokutekibetusaisyutukessanngaku",
+          "susono-2017-04ippannkaikeiseisitubetusaisyutukessanngaku"
+        ],
+        "batch_sha256": "16261325c1be9ff29bcda13cbbb1380d5af9c6f2e33a4f622920bd775c5f0a27",
+        "batch_digest_basis": "SHA-256 of sorted lower-case original SHA-256 digests, one per line with final LF",
+        "evidence_path": "excel-inspection/acquisition/susono-2017-20261209.json",
+        "archive_commit": "1c92c1204cf30b67945b560d6523686ec2591590",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -32,23 +51,49 @@
     "issue_url": "https://github.com/gan-stat-app/municipal-smr-site/issues/671"
   },
   "original_storage": {
-    "saved_and_readback_verified": 1,
-    "new_bytes": 14756,
+    "saved_and_readback_verified": 8,
+    "new_bytes": 113645,
     "duplicate_bytes_avoided": 0
   },
-  "next": "裾野市統計書・平成29年版の未試行分を、公開条件と公開済み索引に照合して順次処理。",
+  "next": "裾野市は再配布確認中の原本を再取得せず、別の未試行資料群の配布条件を確認する。",
   "last_verified_bundle": {
-    "parent_commit": "732649b446a57259c0fa974d847436db4639533f",
-    "commit": "091fabb0acc7ca27cb429a43bf268be55abe6132",
+    "parent_commit": "86dd8bb9ec2959173ca07c6de0e646ebe544e8ad",
+    "commit": "1c92c1204cf30b67945b560d6523686ec2591590",
     "registration_ids": [
-      "susono-2017-council-08"
+      "susono-2017-02kasaihasseijyoukyou",
+      "susono-2017-03genninnbetukasaihasseijyoukyou",
+      "susono-2017-04tukibetukyuukyuujyoukyou",
+      "susono-2017-01ippannkaikeisaisyuukessanngaku",
+      "susono-2017-02ippannkaikeijisyuzaigennizonnzaigennbetusainyuukessanngaku",
+      "susono-2017-03ippannkaikeimokutekibetusaisyutukessanngaku",
+      "susono-2017-04ippannkaikeiseisitubetusaisyutukessanngaku"
     ],
     "manifest_paths": [
-      "excel-inspection/manifests/susono-2017-council-08.json"
+      "excel-inspection/manifests/susono-2017-02kasaihasseijyoukyou.json",
+      "excel-inspection/manifests/susono-2017-03genninnbetukasaihasseijyoukyou.json",
+      "excel-inspection/manifests/susono-2017-04tukibetukyuukyuujyoukyou.json",
+      "excel-inspection/manifests/susono-2017-01ippannkaikeisaisyuukessanngaku.json",
+      "excel-inspection/manifests/susono-2017-02ippannkaikeijisyuzaigennizonnzaigennbetusainyuukessanngaku.json",
+      "excel-inspection/manifests/susono-2017-03ippannkaikeimokutekibetusaisyutukessanngaku.json",
+      "excel-inspection/manifests/susono-2017-04ippannkaikeiseisitubetusaisyutukessanngaku.json"
     ],
     "original_sha256": [
-      "07f05a37b949a713aff5d8831315169b548fec8b4d66e63919a9b147ae6d9e28"
+      "200f546d4d8603baced843393c7b3868637ab134d384d602a9071e0e6098e9a4",
+      "4d0acef5ede716e8011feb77f64dd8f36bed3a20653ece48f545855433048b21",
+      "6996a3b75df93987c8ddca21d36dfd5bff0bd6cb97ed3523f0b8abea5a78b6d0",
+      "93b1e4975f39425f85591e676f94bfa73c99696054d4a7dcd8ee117dccd248d1",
+      "a549fe87724a363c2cbf579bcdc3a95be180428553051a53d7de63e24ec515d9",
+      "a55ca67dba8039eaccea31bb02cfee3134067119f3f4f58ffb0dc0aa1c629a84",
+      "a95042c3c4617e16ebd1752e44ebef2006504becfb83c552d0a79ddf484184b6"
     ],
-    "verified_at_utc": "2026-12-09T05:05:04Z"
+    "verified_at_utc": "2026-12-09T05:09:00Z",
+    "batch_sha256": "16261325c1be9ff29bcda13cbbb1380d5af9c6f2e33a4f622920bd775c5f0a27"
+  },
+  "acquisition": {
+    "original_downloads": 21,
+    "structural_checks_run": 21,
+    "verified_and_saved_with_all_16_items": 8,
+    "needs_redistribution_review": 13,
+    "continuation": "excel-inspection/acquisition/susono-2017-20261209.json"
   }
 }
