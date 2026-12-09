@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T09:08:22.754Z",
-  "archive_parent_commit": "2119db1a9425f82c3110e203061f390b3261c463",
+  "checked_at_utc": "2026-12-09T09:08:30.401Z",
+  "archive_parent_commit": "bacbe8446f7df8f273e7d174d3822b88190381ba",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "703b14136ba99283dc7ac1661920404b2c965b9f",
     "last_processed_scheduled_slot_jst": "2026-12-09T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
-    "ready_registration_count": 140,
+    "ready_registration_count": 148,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -392,6 +392,26 @@
         "evidence_path": "excel-inspection/acquisition/nagoya-2026-12-09-001.json",
         "archive_commit": "2119db1a9425f82c3110e203061f390b3261c463",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "04",
+        "first_ready_at_utc": "2026-12-09T09:08:29.787Z",
+        "count": 8,
+        "registration_ids": [
+          "kesennuma-c058ee849eca41145ebd",
+          "kesennuma-0be2d39f60303d8039db",
+          "kesennuma-9e4b74addba395dfedbb",
+          "kesennuma-461ef85c9a2a4b556fa7",
+          "kesennuma-81007539f3f973027161",
+          "kesennuma-e9ad844e438ef2a1e4bd",
+          "kesennuma-cd4e7c13b952ed80b0ce",
+          "kesennuma-5e0dbb97afef078957a4"
+        ],
+        "batch_sha256": "43884cd9adf8d2f59f508257d199a1b125d798c75b290f402c617dc272c1cd30",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/kesennuma-2026-12-09-001.json",
+        "archive_commit": "bacbe8446f7df8f273e7d174d3822b88190381ba",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -404,9 +424,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T09:08:22.052Z",
+      "checked_at_utc": "2026-12-09T09:08:29.787Z",
       "active_publication_pr": null,
-      "ready_registrations": 140,
+      "ready_registrations": 148,
       "status": "awaiting_publication_window",
       "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
       "held_registrations": 75,
@@ -2115,6 +2135,20 @@
       "source_page": "https://www.city.nagoya.jp/shisei/toukei/1003703/1004106/1034280.html",
       "last_source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/034/280/01-98.xlsx",
       "last_registration_id": "nagoya-3e5e500e53ac78e184b5"
+    },
+    "kesennuma": {
+      "read": 8,
+      "complete": 8,
+      "readback": 8,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 60.308,
+      "holds": [],
+      "archive_commit": "bacbe8446f7df8f273e7d174d3822b88190381ba",
+      "evidence_path": "excel-inspection/acquisition/kesennuma-2026-12-09-001.json",
+      "source_page": "https://www.kesennuma.miyagi.jp/sec/s021/010/020/130/20200218174617.html",
+      "last_source_url": "https://www.kesennuma.miyagi.jp/sec/s021/010/020/130/018/08toukeiR6.xlsx",
+      "last_registration_id": "kesennuma-5e0dbb97afef078957a4"
     }
   },
   "source_scope_holds": [
