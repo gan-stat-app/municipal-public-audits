@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T06:04:29.469Z",
-  "archive_parent_commit": "173ca094099af77edeb2df32efad292284a7b3cd",
+  "checked_at_utc": "2026-12-09T06:05:54.010Z",
+  "archive_parent_commit": "792119928645cf1682733e07393369740a34353d",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "c824b248e18c60ea1882025cae03192c3cca097c",
     "last_processed_scheduled_slot_jst": "2026-12-09T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
-    "ready_registration_count": 8,
+    "ready_registration_count": 12,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -44,6 +44,22 @@
         "evidence_path": "excel-inspection/acquisition/susono-2017-20261209.json",
         "archive_commit": "1c92c1204cf30b67945b560d6523686ec2591590",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "22",
+        "first_ready_at_utc": "2026-12-09T06:05:54.010Z",
+        "count": 4,
+        "registration_ids": [
+          "susono-2017-01siikinohenni",
+          "susono-2017-02ichimennseki",
+          "susono-2017-03timokubetumennsekihyoukagaku",
+          "susono-2017-04takutihyouka"
+        ],
+        "batch_sha256": "0e2c4316262122f140423e1162a7eb2252ac29e5b65e75fae1c30137b9b704c3",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/susono-2017-records-001.json",
+        "archive_commit": "792119928645cf1682733e07393369740a34353d",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -56,9 +72,9 @@
       "susono_source_present": false
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T06:04:29.469Z",
+      "checked_at_utc": "2026-12-09T06:05:54.010Z",
       "active_publication_pr": null,
-      "ready_registrations": 8,
+      "ready_registrations": 12,
       "status": "awaiting_publication_window",
       "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00"
     }
@@ -68,7 +84,7 @@
     "new_bytes": 113645,
     "duplicate_bytes_avoided": 0
   },
-  "next": "新潟県統計年鑑2025の第2章から、公式配布URLと既往の受領を照合し、未取得を確認した原本だけ処理する。",
+  "next": "裾野市統計書平成29年版の未試行位置 susono-2017-01nennbetutikubetujyuuminntourokujinnkou。旧受領済みおよび配布元保留の原本は再要求しない。",
   "last_verified_bundle": {
     "parent_commit": "86dd8bb9ec2959173ca07c6de0e646ebe544e8ad",
     "commit": "1c92c1204cf30b67945b560d6523686ec2591590",
@@ -113,7 +129,24 @@
       "collection": "第136回 新潟県統計年鑑 2025",
       "candidate_urls": 35,
       "start_page": "https://www.pref.niigata.lg.jp/site/tokei/nenkanr7syou2.html",
-      "state": "source_and_prior_receipt_reconciliation_pending"
+      "state": "robots_http_404_existing_hold"
     }
+  },
+  "inspection_record_run": {
+    "source": "https://www.city.susono.shizuoka.jp/shisei/12/4/8560.html",
+    "started_at_utc": "2026-12-09T06:05:54.010Z",
+    "original_downloads": 4,
+    "complete_inspections": 4,
+    "records_readback": 4,
+    "duplicate_bytes_avoided": 0,
+    "new_original_preservations": 0,
+    "http_seconds": 30.416,
+    "publication_increment": 0,
+    "checked_at_utc": "2026-12-09T06:05:54.010Z",
+    "untouched_count": 49,
+    "last_evidence_path": "excel-inspection/acquisition/susono-2017-records-001.json",
+    "last_evidence_commit": "792119928645cf1682733e07393369740a34353d",
+    "last_evidence_parent": "6a3154465e80d89a8ad1c45ce9c8634e37f22cf9",
+    "next_registration_id": "susono-2017-01nennbetutikubetujyuuminntourokujinnkou"
   }
 }
