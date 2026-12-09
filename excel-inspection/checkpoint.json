@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T12:05:36.134Z",
-  "archive_parent_commit": "83edf28c6d519753895a7bb1f9be1bb90eb5a93a",
+  "checked_at_utc": "2026-12-09T12:05:55.360Z",
+  "archive_parent_commit": "483088a9fc894ad05fe4b41185abc42f46b76142",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "34c8b21282d4258e02681b73729e54acc2a79264",
     "last_processed_scheduled_slot_jst": "2026-12-09T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
-    "ready_registration_count": 722,
+    "ready_registration_count": 730,
     "ready_batches": [
       {
         "prefecture_code": "26",
@@ -2129,6 +2129,26 @@
         "evidence_path": "excel-inspection/acquisition/nagoya-census-2010-2026-12-09-001.json",
         "archive_commit": "83edf28c6d519753895a7bb1f9be1bb90eb5a93a",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "26",
+        "first_ready_at_utc": "2026-12-09T12:05:55.360Z",
+        "count": 8,
+        "registration_ids": [
+          "kyoto-resident-age-older-b5c7fb14ee8d50545a97",
+          "kyoto-resident-age-older-54d7fdf950b4b5524cb3",
+          "kyoto-resident-age-older-04d2331e54f0f3812250",
+          "kyoto-resident-age-older-18aeda286da69c2c06bb",
+          "kyoto-resident-age-older-4a3160c3faf56684606f",
+          "kyoto-resident-age-older-b7b63602ce9e783758a1",
+          "kyoto-resident-age-older-d1a484449b5c1c368192",
+          "kyoto-resident-age-older-ae4e51a61922ed5be304"
+        ],
+        "batch_sha256": "cd3bc6f72d84c26a5f16ab87eec6b13013c8985de66c6ef179ccfa074d9b3bdd",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/kyoto-resident-age-older-2026-12-09-271.json",
+        "archive_commit": "483088a9fc894ad05fe4b41185abc42f46b76142",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2190,9 +2210,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T12:05:36.134Z",
+      "checked_at_utc": "2026-12-09T12:05:55.360Z",
       "active_publication_pr": 1172,
-      "ready_registrations": 722,
+      "ready_registrations": 730,
       "status": "main_ci_pending",
       "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
       "held_registrations": 75,
@@ -7451,12 +7471,12 @@
       "last_registration_id": "osaka-yearbook-archive-c0a104cba0abb6606803"
     },
     "kyoto-resident-age-older": {
-      "read": 23,
-      "complete": 23,
-      "readback": 23,
+      "read": 31,
+      "complete": 31,
+      "readback": 31,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 228.388,
+      "acquisition_and_scan_seconds": 300.978,
       "holds": [
         {
           "registration_id": "kyoto-resident-age-older-044897e8dcbd47e8f2e7",
@@ -7466,11 +7486,11 @@
           "http_status": 404
         }
       ],
-      "archive_commit": "b2037ec0464b0789216a4d45b9c148a39f521c59",
-      "evidence_path": "excel-inspection/acquisition/kyoto-resident-age-older-2026-12-09-263.json",
+      "archive_commit": "483088a9fc894ad05fe4b41185abc42f46b76142",
+      "evidence_path": "excel-inspection/acquisition/kyoto-resident-age-older-2026-12-09-271.json",
       "source_page": "https://data.city.kyoto.lg.jp/dataset/00121/?page=2",
-      "last_source_url": "https://www2.city.kyoto.lg.jp/sogo/toukei/Population/Data/Resident/Data/202110/Age/30_202110_chobetunenrei.xlsx",
-      "last_registration_id": "kyoto-resident-age-older-56d38ab8eca602594dcf"
+      "last_source_url": "https://www2.city.kyoto.lg.jp/sogo/toukei/Population/Data/Resident/Data/202107/Age/14_202107_chobetunenrei.xlsx",
+      "last_registration_id": "kyoto-resident-age-older-ae4e51a61922ed5be304"
     },
     "niigata_yearbook_2007": {
       "read": 12,
