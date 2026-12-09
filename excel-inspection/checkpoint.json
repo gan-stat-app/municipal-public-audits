@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T20:42:45.710Z",
-  "archive_parent_commit": "3bed66faad91a2a61a848066893a090d0f1ed4b2",
+  "checked_at_utc": "2026-12-09T20:43:13.678Z",
+  "archive_parent_commit": "73386ca8fd6886128ce90f951001a58b03775018",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "d035e24358efe3ed75a6d6932b1d9d55715e80aa",
     "last_processed_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
-    "ready_registration_count": 478,
+    "ready_registration_count": 485,
     "ready_batches": [
       {
         "prefecture_code": "27",
@@ -1138,6 +1138,25 @@
         "evidence_path": "excel-inspection/acquisition/kawasaki-monthly-households-2026-12-10-059.json",
         "archive_commit": "3bed66faad91a2a61a848066893a090d0f1ed4b2",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "14",
+        "first_ready_at_utc": "2026-12-09T20:43:13.678Z",
+        "count": 7,
+        "registration_ids": [
+          "yokohama-long-term-population-92bf90c6a9df261aafb8",
+          "yokohama-long-term-population-413f7358a5ca5121d89c",
+          "yokohama-long-term-population-1ee80680fb22c6158062",
+          "yokohama-long-term-population-de0fa1b86c92f404445f",
+          "yokohama-long-term-population-27fb12a5fb50ca9c304b",
+          "yokohama-long-term-population-58691d4d2c7685aedcce",
+          "yokohama-long-term-population-531e0fb0f136da16cb97"
+        ],
+        "batch_sha256": "078180889905867bd912f29a760c4808ca2f1daf5f58a1db77ed1edd35fd378e",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/yokohama-long-term-population-2026-12-10-001.json",
+        "archive_commit": "73386ca8fd6886128ce90f951001a58b03775018",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -1150,9 +1169,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T20:42:45.710Z",
+      "checked_at_utc": "2026-12-09T20:43:13.678Z",
       "active_publication_pr": null,
-      "ready_registrations": 478,
+      "ready_registrations": 485,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
       "held_registrations": 108,
@@ -1168,7 +1187,7 @@
       "workers_build_id": "f76786b6-4558-42c8-9d91-0d71926c8009",
       "most_recent_published_pr": 1185,
       "ready_registrations_by_prefecture": {
-        "14": 216,
+        "14": 223,
         "15": 128,
         "27": 134
       },
@@ -1176,7 +1195,7 @@
       "held_source_page_count": 14,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 478,
+      "ready_not_selected_for_active_publication": 485,
       "run_started_at_utc": "2026-12-09T20:06:43.312Z"
     },
     "held_batches": [
@@ -13711,6 +13730,20 @@
       "source_page": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000068151.html",
       "last_source_url": "https://www.city.osaka.lg.jp/toshikeikaku/cmsfiles/contents/0000068/68151/7-28(2).xlsx",
       "last_registration_id": "osaka-statistical-time-series-d46064f283852685f7b0"
+    },
+    "yokohama-long-term-population": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 58.916,
+      "holds": [],
+      "archive_commit": "73386ca8fd6886128ce90f951001a58b03775018",
+      "evidence_path": "excel-inspection/acquisition/yokohama-long-term-population-2026-12-10-001.json",
+      "source_page": "https://www.city.yokohama.lg.jp/city-info/yokohamashi/tokei-chosa/portal/jinko/choki.html",
+      "last_source_url": "https://www.city.yokohama.lg.jp/city-info/yokohamashi/tokei-chosa/portal/jinko/choki.files/7.xlsx",
+      "last_registration_id": "yokohama-long-term-population-531e0fb0f136da16cb97"
     }
   },
   "source_scope_holds": [
