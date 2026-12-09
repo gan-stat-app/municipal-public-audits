@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T12:58:35.156Z",
-  "archive_parent_commit": "9c7d536f8d5c15c69571971b38d8865989e0d435",
+  "checked_at_utc": "2026-12-09T12:58:54.331Z",
+  "archive_parent_commit": "00110bf914b41c5f338c5d75f15044c9e392f32c",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -2249,7 +2249,65 @@
         "status": "completed",
         "conclusion": "success"
       },
-      "production_artifacts_matched": true
+      "production_artifacts_matched": true,
+      "production_readback": {
+        "checked_at_utc": "2026-12-09T12:58:53.871Z",
+        "pages": [
+          {
+            "url": "https://municipal-smr.jp/analysis/document-inspection/",
+            "sha256": "bd03840f13ba6fccca8c5932df1838a132f936dd80c21d807a8f093e7b21f4dd",
+            "expected_content_sha256": "6dbcd6e25146cdf0cad3f27f59eb683723f80259ef03f13b0b8691a09f4a1afa",
+            "readback_content_sha256": "6dbcd6e25146cdf0cad3f27f59eb683723f80259ef03f13b0b8691a09f4a1afa"
+          },
+          {
+            "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
+            "prefectures": 47,
+            "sha256": "76461ea374e543024d7727aaefc4c5c8c5c08fa38442fa6e5903ee7e55319fdf",
+            "expected_content_sha256": "76461ea374e543024d7727aaefc4c5c8c5c08fa38442fa6e5903ee7e55319fdf",
+            "readback_content_sha256": "76461ea374e543024d7727aaefc4c5c8c5c08fa38442fa6e5903ee7e55319fdf"
+          },
+          {
+            "url": "https://municipal-smr.jp/analysis/document-inspection/15/",
+            "registrations": 1282,
+            "sha256": "76e508daadf56d393b26d03f147bd71bf497dc02d34e96838aa0dd5ee2146f7d",
+            "expected_content_sha256": "c8c897f9318b122d731485e0ce1abb9eb01b341311bc0fb87e5b1fbcffdf0514",
+            "readback_content_sha256": "c8c897f9318b122d731485e0ce1abb9eb01b341311bc0fb87e5b1fbcffdf0514",
+            "csv_items": 16,
+            "csv_matches": true,
+            "json_matches": true
+          },
+          {
+            "url": "https://municipal-smr.jp/analysis/document-inspection/23/",
+            "registrations": 1363,
+            "sha256": "049864a852c506097a461bbb67964768cfdf45b5053e09e34facf84bda20e280",
+            "expected_content_sha256": "6c93ce1226f2c79fdb6b1a1a6d91e088b3ce3ce779e204430898888ba492d613",
+            "readback_content_sha256": "6c93ce1226f2c79fdb6b1a1a6d91e088b3ce3ce779e204430898888ba492d613",
+            "csv_items": 16,
+            "csv_matches": true,
+            "json_matches": true
+          },
+          {
+            "url": "https://municipal-smr.jp/analysis/document-inspection/26/",
+            "registrations": 867,
+            "sha256": "6020e6b5469700939a6cb6532c1246d678c1f71ebb64e44cdbf82c98f8ec76f7",
+            "expected_content_sha256": "7e5a907e565143a9edd81a363444c2981d8b5f0dd6b846efba03b96f2545254b",
+            "readback_content_sha256": "7e5a907e565143a9edd81a363444c2981d8b5f0dd6b846efba03b96f2545254b",
+            "csv_items": 16,
+            "csv_matches": true,
+            "json_matches": true
+          },
+          {
+            "url": "https://municipal-smr.jp/analysis/document-inspection/27/",
+            "registrations": 458,
+            "sha256": "98dd6caa355ad473751d5fe8654965a7dba77936403b44de438095c4f45cdb0b",
+            "expected_content_sha256": "907de9dbcff9d2ca0a0c24b561bbfefe498c8350fc2edbde4a3353b729935a13",
+            "readback_content_sha256": "907de9dbcff9d2ca0a0c24b561bbfefe498c8350fc2edbde4a3353b729935a13",
+            "csv_items": 16,
+            "csv_matches": true,
+            "json_matches": true
+          }
+        ]
+      }
     },
     "checked_prs_url": "https://github.com/gan-stat-app/municipal-smr-site/pulls",
     "issue_url": "https://github.com/gan-stat-app/municipal-smr-site/issues/671",
@@ -2285,7 +2343,7 @@
       },
       "ready_reconciled_main_commit": "bd2ce272ce10f8970b8e45e2d97ccb30bfbe50c8",
       "held_source_page_count": 9,
-      "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
+      "next_operation": "Confirm completion of the main national-inspection-table job for the recorded commit, then retire the selected registrations.",
       "active_selected_registrations": 513,
       "ready_not_selected_for_active_publication": 228,
       "run_started_at_utc": "2026-12-09T12:00:33.139Z"
