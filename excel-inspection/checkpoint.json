@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T06:58:38.379Z",
-  "archive_parent_commit": "82eb25d5b6965a78185ec13e4c2ec345e71507e7",
+  "checked_at_utc": "2026-12-09T07:01:28.797Z",
+  "archive_parent_commit": "d9828f07ca6f0da13fcb8b85869e8dba9c832569",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "c824b248e18c60ea1882025cae03192c3cca097c",
     "last_processed_scheduled_slot_jst": "2026-12-09T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
-    "ready_registration_count": 348,
+    "ready_registration_count": 355,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -912,6 +912,25 @@
         "evidence_path": "excel-inspection/acquisition/niigata-building-2026-records-033.json",
         "archive_commit": "e553fadc3950193b995c5e77547c5df121dfc788",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "22",
+        "first_ready_at_utc": "2026-12-09T07:01:28.797Z",
+        "count": 7,
+        "registration_ids": [
+          "susono-2019-001",
+          "susono-2019-003",
+          "susono-2019-004",
+          "susono-2019-005",
+          "susono-2019-006",
+          "susono-2019-007",
+          "susono-2019-008"
+        ],
+        "batch_sha256": "d84da5a0f1d32ee7c67aff54c6fae9fb083cf3b42ca9cd43d082f6e2698e5764",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/susono-2019-2026-12-09-001.json",
+        "archive_commit": "d9828f07ca6f0da13fcb8b85869e8dba9c832569",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -924,9 +943,9 @@
       "susono_source_present": false
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T06:58:38.379Z",
+      "checked_at_utc": "2026-12-09T07:01:28.797Z",
       "active_publication_pr": null,
-      "ready_registrations": 348,
+      "ready_registrations": 355,
       "status": "awaiting_publication_window",
       "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
       "held_registrations": 75,
@@ -1390,5 +1409,20 @@
       "source_page": "https://www.city.nara.lg.jp/soshiki/7/4793.html",
       "position": "公式176リンクから既往158候補の対応を確認。照合後に未処理の範囲を確定"
     }
-  ]
+  ],
+  "current_inspection": {
+    "susono": {
+      "read": 8,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 1,
+      "duplicate_bytes": 11188,
+      "acquisition_and_scan_seconds": 62.859,
+      "holds": [],
+      "evidence_path": "excel-inspection/acquisition/susono-2019-2026-12-09-001.json",
+      "archive_commit": "d9828f07ca6f0da13fcb8b85869e8dba9c832569",
+      "last_registration_id": "susono-2019-008",
+      "source_page": "https://www.city.susono.shizuoka.jp/soshiki/3/1/10/2/15327.html"
+    }
+  }
 }
