@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T14:31:26.973Z",
-  "archive_parent_commit": "8c1524d6aecd9696cf65043f359f8b035092f790",
+  "checked_at_utc": "2026-12-09T14:31:45.645Z",
+  "archive_parent_commit": "b103c8e1205e744f044806c857ba396d18ab5055",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "a7655f8358677b51022ccc577aa8894a0bb8630d",
     "last_processed_scheduled_slot_jst": "2026-12-09T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
-    "ready_registration_count": 711,
+    "ready_registration_count": 718,
     "ready_batches": [
       {
         "prefecture_code": "26",
@@ -2181,6 +2181,25 @@
         "evidence_path": "excel-inspection/acquisition/osaka-resident-register-2026-12-09-031.json",
         "archive_commit": "8c1524d6aecd9696cf65043f359f8b035092f790",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "26",
+        "first_ready_at_utc": "2026-12-09T14:31:45.645Z",
+        "count": 7,
+        "registration_ids": [
+          "kyoto-resident-age-earliest-0e7c9f18cd323e517b48",
+          "kyoto-resident-age-earliest-eaf34874d64e3cf4277e",
+          "kyoto-resident-age-earliest-252269c57abea94ce257",
+          "kyoto-resident-age-earliest-e96d63c5aa76660d264b",
+          "kyoto-resident-age-earliest-8867be7855b44631ceda",
+          "kyoto-resident-age-earliest-c7274d6b4c3c04e88d02",
+          "kyoto-resident-age-earliest-3c19d9b37fc54fed793f"
+        ],
+        "batch_sha256": "aaa8e676a2223f967d112432f09c0ca04a0bfbc2033d91e4281a43c6f0a707d6",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/kyoto-resident-age-earliest-2026-12-09-045.json",
+        "archive_commit": "b103c8e1205e744f044806c857ba396d18ab5055",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2242,9 +2261,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T14:31:26.973Z",
+      "checked_at_utc": "2026-12-09T14:31:45.645Z",
       "active_publication_pr": 1177,
-      "ready_registrations": 711,
+      "ready_registrations": 718,
       "status": "main_ci_pending",
       "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
       "held_registrations": 75,
@@ -2262,7 +2281,7 @@
       "ready_registrations_by_prefecture": {
         "15": 164,
         "23": 153,
-        "26": 226,
+        "26": 233,
         "27": 114,
         "29": 54
       },
@@ -2270,7 +2289,7 @@
       "held_source_page_count": 9,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 506,
-      "ready_not_selected_for_active_publication": 205,
+      "ready_not_selected_for_active_publication": 212,
       "run_started_at_utc": "2026-12-09T14:00:21.591Z"
     },
     "held_batches": [
@@ -9686,18 +9705,18 @@
       "last_registration_id": "niigata-nenkan-2000-4922"
     },
     "kyoto-resident-age-earliest": {
-      "read": 44,
-      "complete": 44,
-      "readback": 44,
+      "read": 51,
+      "complete": 51,
+      "readback": 51,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 447.823,
+      "acquisition_and_scan_seconds": 526.337,
       "holds": [],
-      "archive_commit": "8e690d95ed9d509073baea33e25d4f9498e2def2",
-      "evidence_path": "excel-inspection/acquisition/kyoto-resident-age-earliest-2026-12-09-038.json",
-      "source_page": "https://data.city.kyoto.lg.jp/dataset/00672/",
-      "last_source_url": "https://www2.city.kyoto.lg.jp/sogo/toukei/Population/Data/Resident/Data/200710/Age/24_26106_200710.xls",
-      "last_registration_id": "kyoto-resident-age-earliest-6f67829dce9e89e0820c"
+      "archive_commit": "b103c8e1205e744f044806c857ba396d18ab5055",
+      "evidence_path": "excel-inspection/acquisition/kyoto-resident-age-earliest-2026-12-09-045.json",
+      "source_page": "https://data.city.kyoto.lg.jp/dataset/00672/?page=2",
+      "last_source_url": "https://www2.city.kyoto.lg.jp/sogo/toukei/Population/Data/Resident/Data/200707/Age/12_26102_200707.xls",
+      "last_registration_id": "kyoto-resident-age-earliest-3c19d9b37fc54fed793f"
     },
     "osaka-resident-register": {
       "read": 32,
