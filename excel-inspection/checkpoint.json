@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T23:08:54.452Z",
-  "archive_parent_commit": "a6f5e69e483370f2cc8c5f523db28c8d859dce6e",
+  "checked_at_utc": "2026-12-09T23:09:01.624Z",
+  "archive_parent_commit": "72994947e974616b1c3160fdf60ba9735231062f",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "72bdcdac1d0fa984179707da1e2535c83e256040",
     "last_processed_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
-    "ready_registration_count": 611,
+    "ready_registration_count": 620,
     "ready_batches": [
       {
         "prefecture_code": "15",
@@ -1763,6 +1763,27 @@
         "evidence_path": "excel-inspection/acquisition/fukuoka-bodik-census-2026-12-10-129.json",
         "archive_commit": "a6f5e69e483370f2cc8c5f523db28c8d859dce6e",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "27",
+        "first_ready_at_utc": "2026-12-09T23:09:01.624Z",
+        "count": 9,
+        "registration_ids": [
+          "osaka-department-financial-statements-1b750ca5f842b4ac13cf",
+          "osaka-department-financial-statements-fdee0a1e99433e5de562",
+          "osaka-department-financial-statements-074e4d325bbdcee871af",
+          "osaka-department-financial-statements-2d506467ab13229c5aa5",
+          "osaka-department-financial-statements-d52c2724c529bf7e8c13",
+          "osaka-department-financial-statements-66a5315dc41862d50d20",
+          "osaka-department-financial-statements-d7b0bf85852983757d8f",
+          "osaka-department-financial-statements-7533bb68b931dde80724",
+          "osaka-department-financial-statements-ec2f82cd2305dee98ed3"
+        ],
+        "batch_sha256": "f6098517631e3c08415c407d58382f846d82dcd64723e88ad3537773b66445c2",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/osaka-department-financial-statements-2026-12-10-018.json",
+        "archive_commit": "72994947e974616b1c3160fdf60ba9735231062f",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1826,9 +1847,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T23:08:54.452Z",
+      "checked_at_utc": "2026-12-09T23:09:01.624Z",
       "active_publication_pr": 1189,
-      "ready_registrations": 611,
+      "ready_registrations": 620,
       "status": "main_ci_pending",
       "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
       "held_registrations": 108,
@@ -1847,14 +1868,14 @@
         "14": 65,
         "15": 176,
         "22": 218,
-        "27": 17,
+        "27": 26,
         "40": 135
       },
       "ready_reconciled_main_commit": "b7fa3a76128e74d6b923f332e412a17f41bcf9bf",
       "held_source_page_count": 112,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 530,
-      "ready_not_selected_for_active_publication": 81,
+      "ready_not_selected_for_active_publication": 90,
       "run_started_at_utc": "2026-12-09T23:05:30.104Z"
     },
     "held_batches": [
@@ -15467,18 +15488,18 @@
       "last_registration_id": "e03e44cf-2606-4145-8ce6-71a44ae6a35e"
     },
     "osaka-department-financial-statements": {
-      "read": 17,
-      "complete": 17,
-      "readback": 17,
+      "read": 26,
+      "complete": 26,
+      "readback": 26,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 131.612,
+      "acquisition_and_scan_seconds": 200.399,
       "holds": [],
-      "archive_commit": "b098afb167f50335c5b895ebe85c7ae27fcbfb08",
-      "evidence_path": "excel-inspection/acquisition/osaka-department-financial-statements-2026-12-10-011.json",
-      "source_page": "https://www.city.osaka.lg.jp/ictsenryakushitsu/page/0000637747.html",
-      "last_source_url": "https://www.city.osaka.lg.jp/ictsenryakushitsu/cmsfiles/contents/0000637/637747/01_main_jigyo.xls",
-      "last_registration_id": "osaka-department-financial-statements-1166ac2920b289ec6f61"
+      "archive_commit": "72994947e974616b1c3160fdf60ba9735231062f",
+      "evidence_path": "excel-inspection/acquisition/osaka-department-financial-statements-2026-12-10-018.json",
+      "source_page": "https://www.city.osaka.lg.jp/somu/page/0000688537.html",
+      "last_source_url": "https://www.city.osaka.lg.jp/somu/cmsfiles/contents/0000688/688537/soumu_gaiyou.xls",
+      "last_registration_id": "osaka-department-financial-statements-ec2f82cd2305dee98ed3"
     },
     "niigata-monthly-archive": {
       "read": 16,
