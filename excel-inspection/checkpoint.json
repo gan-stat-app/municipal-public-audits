@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T20:43:31.317Z",
-  "archive_parent_commit": "44492ad6fb9eba5c2b4acdc8d303760e065f85b7",
+  "checked_at_utc": "2026-12-09T20:43:48.867Z",
+  "archive_parent_commit": "d3146ae2889664ad5d85181db98d922bc1869882",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "d035e24358efe3ed75a6d6932b1d9d55715e80aa",
     "last_processed_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
-    "ready_registration_count": 492,
+    "ready_registration_count": 500,
     "ready_batches": [
       {
         "prefecture_code": "27",
@@ -1176,6 +1176,26 @@
         "evidence_path": "excel-inspection/acquisition/niigata-monthly-archive-2026-12-10-380.json",
         "archive_commit": "44492ad6fb9eba5c2b4acdc8d303760e065f85b7",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "27",
+        "first_ready_at_utc": "2026-12-09T20:43:48.867Z",
+        "count": 8,
+        "registration_ids": [
+          "osaka-statistical-time-series-f9a564a7e97ef7b19dde",
+          "osaka-statistical-time-series-e8be9654e531155dccf0",
+          "osaka-statistical-time-series-85c6183f2b6fa2e3af16",
+          "osaka-statistical-time-series-ce6f3bdf0bd2e1e30949",
+          "osaka-statistical-time-series-b9edae45ffd818a610ac",
+          "osaka-statistical-time-series-94ff35d1c55e24460f47",
+          "osaka-statistical-time-series-67df2c1c65e4d28c5bcd",
+          "osaka-statistical-time-series-1aad3fe0cb3e63cfaa7f"
+        ],
+        "batch_sha256": "56c38744318bf778ed269f0280fcc051670a6ddd35e2afe16720f1c7f868e56a",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/osaka-statistical-time-series-2026-12-10-016.json",
+        "archive_commit": "d3146ae2889664ad5d85181db98d922bc1869882",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -1188,9 +1208,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T20:43:31.317Z",
+      "checked_at_utc": "2026-12-09T20:43:48.867Z",
       "active_publication_pr": null,
-      "ready_registrations": 492,
+      "ready_registrations": 500,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
       "held_registrations": 108,
@@ -1208,13 +1228,13 @@
       "ready_registrations_by_prefecture": {
         "14": 223,
         "15": 135,
-        "27": 134
+        "27": 142
       },
       "ready_reconciled_main_commit": "d035e24358efe3ed75a6d6932b1d9d55715e80aa",
       "held_source_page_count": 14,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 492,
+      "ready_not_selected_for_active_publication": 500,
       "run_started_at_utc": "2026-12-09T20:06:43.312Z"
     },
     "held_batches": [
@@ -13737,18 +13757,18 @@
       "last_registration_id": "kawasaki-monthly-households-d1bb7e6a16adda484367"
     },
     "osaka-statistical-time-series": {
-      "read": 15,
-      "complete": 15,
-      "readback": 15,
+      "read": 23,
+      "complete": 23,
+      "readback": 23,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 119.744,
+      "acquisition_and_scan_seconds": 186.438,
       "holds": [],
-      "archive_commit": "17b9ac886e3b904a9811567847a8345e19d77e71",
-      "evidence_path": "excel-inspection/acquisition/osaka-statistical-time-series-2026-12-10-001.json",
-      "source_page": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000068151.html",
-      "last_source_url": "https://www.city.osaka.lg.jp/toshikeikaku/cmsfiles/contents/0000068/68151/7-28(2).xlsx",
-      "last_registration_id": "osaka-statistical-time-series-d46064f283852685f7b0"
+      "archive_commit": "d3146ae2889664ad5d85181db98d922bc1869882",
+      "evidence_path": "excel-inspection/acquisition/osaka-statistical-time-series-2026-12-10-016.json",
+      "source_page": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000068356.html",
+      "last_source_url": "https://www.city.osaka.lg.jp/toshikeikaku/cmsfiles/contents/0000068/68356/09_36.xlsx",
+      "last_registration_id": "osaka-statistical-time-series-1aad3fe0cb3e63cfaa7f"
     },
     "yokohama-long-term-population": {
       "read": 7,
