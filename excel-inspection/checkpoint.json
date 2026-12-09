@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T14:52:29.725Z",
-  "archive_parent_commit": "a0b74024e4fb7912ef2179ad557b8bf3111f9473",
+  "checked_at_utc": "2026-12-09T14:53:06.799Z",
+  "archive_parent_commit": "78a889acb54cef5a5d8f538ff493a921345cf2a3",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -1243,7 +1243,7 @@
       },
       "ready_reconciled_main_commit": "a7655f8358677b51022ccc577aa8894a0bb8630d",
       "held_source_page_count": 14,
-      "next_operation": "Resume the recorded source positions and publish at the applicable threshold.",
+      "next_operation": "12月10日0時の定時枠で公開待ち437登録を最新main・本番と再照合する。取得は新潟県統計年鑑1998・2002年版と、再試行期限後の大阪市住民基本台帳人口から再開。",
       "active_selected_registrations": 0,
       "ready_not_selected_for_active_publication": 437,
       "run_started_at_utc": "2026-12-09T14:00:21.591Z"
@@ -9231,8 +9231,9 @@
         "route": "niigata_yearbook_2002",
         "source_page": "https://www.pref.niigata.lg.jp/sec/tokei/1196007386188.html",
         "next_source_url": "https://www.pref.niigata.lg.jp/uploaded/attachment/6108.xls",
-        "previous_completed_registration_id": "niigata-nenkan-2002-6108",
-        "position": "通信保留と再試行期限を照合し、指定ページから再開"
+        "previous_completed_registration_id": "niigata-nenkan-2002-6107",
+        "position": "通信保留と再試行期限を照合し、指定ページから再開",
+        "last_attempt_registration_id": "niigata-nenkan-2002-6108"
       },
       {
         "prefecture_code": "27",
@@ -9242,8 +9243,9 @@
         "source_page": "https://www.city.osaka.lg.jp/shimin/page/0000006893.html",
         "next_source_url": "https://www.city.osaka.lg.jp/shimin/cmsfiles/contents/0000006/6893/(0703)01_gyousei-danjo-setai.xlsx",
         "retry_after": "2026-12-09T23:53:45.737818+09:00",
-        "previous_completed_registration_id": "osaka-resident-register-f064f733ce650394b96f",
-        "position": "通信保留と再試行期限を照合し、指定ページから再開"
+        "previous_completed_registration_id": "osaka-resident-register-3e871069a1100dbb4fe9",
+        "position": "通信保留と再試行期限を照合し、指定ページから再開",
+        "last_attempt_registration_id": "osaka-resident-register-f064f733ce650394b96f"
       },
       {
         "prefecture_code": "15",
@@ -9260,9 +9262,10 @@
         "publisher": "奈良市",
         "source": "統計書 平成28年版 除外13章",
         "source_page": "https://www.city.nara.lg.jp/soshiki/7/4793.html",
-        "position": "公式176リンクから既往158候補の対応を確認。照合後に未処理の範囲を確定"
+        "position": "公式176リンクと既往158候補を配布URLで照合し、未処理範囲を確定。原本の再配布条件と構造集計の公開可否は個別に確認。"
       }
-    ]
+    ],
+    "published_registrations_day_slot_detail": "23時台に統合後CIと本番照合まで到達した登録数。"
   },
   "next_sources": [
     {
@@ -9272,8 +9275,9 @@
       "route": "niigata_yearbook_2002",
       "source_page": "https://www.pref.niigata.lg.jp/sec/tokei/1196007386188.html",
       "next_source_url": "https://www.pref.niigata.lg.jp/uploaded/attachment/6108.xls",
-      "previous_completed_registration_id": "niigata-nenkan-2002-6108",
-      "position": "通信保留と再試行期限を照合し、指定ページから再開"
+      "previous_completed_registration_id": "niigata-nenkan-2002-6107",
+      "position": "通信保留と再試行期限を照合し、指定ページから再開",
+      "last_attempt_registration_id": "niigata-nenkan-2002-6108"
     },
     {
       "prefecture_code": "27",
@@ -9283,8 +9287,9 @@
       "source_page": "https://www.city.osaka.lg.jp/shimin/page/0000006893.html",
       "next_source_url": "https://www.city.osaka.lg.jp/shimin/cmsfiles/contents/0000006/6893/(0703)01_gyousei-danjo-setai.xlsx",
       "retry_after": "2026-12-09T23:53:45.737818+09:00",
-      "previous_completed_registration_id": "osaka-resident-register-f064f733ce650394b96f",
-      "position": "通信保留と再試行期限を照合し、指定ページから再開"
+      "previous_completed_registration_id": "osaka-resident-register-3e871069a1100dbb4fe9",
+      "position": "通信保留と再試行期限を照合し、指定ページから再開",
+      "last_attempt_registration_id": "osaka-resident-register-f064f733ce650394b96f"
     },
     {
       "prefecture_code": "15",
@@ -9301,7 +9306,7 @@
       "publisher": "奈良市",
       "source": "統計書 平成28年版 除外13章",
       "source_page": "https://www.city.nara.lg.jp/soshiki/7/4793.html",
-      "position": "公式176リンクから既往158候補の対応を確認。照合後に未処理の範囲を確定"
+      "position": "公式176リンクと既往158候補を配布URLで照合し、未処理範囲を確定。原本の再配布条件と構造集計の公開可否は個別に確認。"
     }
   ],
   "current_inspection": {
