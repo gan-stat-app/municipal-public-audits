@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T17:42:56.516Z",
-  "archive_parent_commit": "81f1d760eafcbc8183fbcb50e1214279760d8968",
+  "checked_at_utc": "2026-12-09T17:43:25.852Z",
+  "archive_parent_commit": "734b1db9075f3d5e791d5aa6c0857443f98f1890",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "daa62f352748d8b2160d599c5535c962906ea825",
     "last_processed_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
-    "ready_registration_count": 946,
+    "ready_registration_count": 953,
     "ready_batches": [
       {
         "prefecture_code": "27",
@@ -2347,6 +2347,25 @@
         "evidence_path": "excel-inspection/acquisition/yokohama-resident-neighborhoods-2026-12-10-149.json",
         "archive_commit": "81f1d760eafcbc8183fbcb50e1214279760d8968",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "27",
+        "first_ready_at_utc": "2026-12-09T17:43:25.852Z",
+        "count": 7,
+        "registration_ids": [
+          "sakai-population-tables-f0338c51e8b8db748ab9",
+          "sakai-population-tables-cd00fc287563be6bf225",
+          "sakai-population-tables-6f86aacdc0a7a19ec183",
+          "sakai-population-tables-29aaabce946c0986350b",
+          "sakai-population-tables-774c4f95513b6b499515",
+          "sakai-population-tables-4a400dfec9a54fd1636a",
+          "sakai-population-tables-f895f1066c1c26471d63"
+        ],
+        "batch_sha256": "2ff0780f84fa8224e738457f2d10f607de420a3c585a0921477135501ab3ad82",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/sakai-population-tables-2026-12-10-001.json",
+        "archive_commit": "734b1db9075f3d5e791d5aa6c0857443f98f1890",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2406,9 +2425,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T17:42:56.515Z",
+      "checked_at_utc": "2026-12-09T17:43:25.852Z",
       "active_publication_pr": 1182,
-      "ready_registrations": 946,
+      "ready_registrations": 953,
       "status": "main_ci_pending",
       "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
       "held_registrations": 108,
@@ -2426,13 +2445,13 @@
       "ready_registrations_by_prefecture": {
         "14": 166,
         "15": 196,
-        "27": 584
+        "27": 591
       },
       "ready_reconciled_main_commit": "f3b381b86eea9668ac8537ade09ac9a2de3ff8e9",
       "held_source_page_count": 14,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 557,
-      "ready_not_selected_for_active_publication": 389,
+      "ready_not_selected_for_active_publication": 396,
       "run_started_at_utc": "2026-12-09T16:58:47.488Z"
     },
     "held_batches": [
@@ -12770,6 +12789,20 @@
       "source_page": "https://www.city.yokohama.lg.jp/city-info/yokohamashi/tokei-chosa/portal/jinko/chocho/juki/h25cho.html",
       "last_source_url": "https://www.city.yokohama.lg.jp/city-info/yokohamashi/tokei-chosa/portal/jinko/chocho/juki/h25cho.files/cp1312.xlsx",
       "last_registration_id": "yokohama-resident-neighborhoods-9057ba29d20e07790dd9"
+    },
+    "sakai-population-tables": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 61.509,
+      "holds": [],
+      "archive_commit": "734b1db9075f3d5e791d5aa6c0857443f98f1890",
+      "evidence_path": "excel-inspection/acquisition/sakai-population-tables-2026-12-10-001.json",
+      "source_page": "https://www.city.sakai.lg.jp/shisei/tokei/jyukijinkou.html",
+      "last_source_url": "https://www.city.sakai.lg.jp/shisei/tokei/jyukijinkou.files/jyukiH29.xls",
+      "last_registration_id": "sakai-population-tables-f895f1066c1c26471d63"
     }
   },
   "source_scope_holds": [
