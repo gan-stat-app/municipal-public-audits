@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T10:35:21.207Z",
-  "archive_parent_commit": "32b0530125191d6b1708c49888c12cc13f77dcc9",
+  "checked_at_utc": "2026-12-09T10:35:26.920Z",
+  "archive_parent_commit": "bb13572631f2baea808fc8b3f76ab59c5cc8fe5d",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -2121,7 +2121,17 @@
           }
         ],
         "passed": true
-      }
+      },
+      "main_ci_run": 48281955334,
+      "main_ci_status": "in_progress",
+      "main_ci_conclusion": null,
+      "workers_deployment": {
+        "id": "6f695394-df25-4d53-9068-56276ffcde8d",
+        "commit": "ef2e9384d22e5e8c5f3dd760d954038aa2bb26a4",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      "production_artifacts_matched": false
     },
     "checked_prs_url": "https://github.com/gan-stat-app/municipal-smr-site/pulls",
     "issue_url": "https://github.com/gan-stat-app/municipal-smr-site/issues/671",
@@ -2139,8 +2149,13 @@
       "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
       "held_registrations": 75,
       "site_publication_increment": 515,
-      "ci_run": 48280436784,
-      "workers_deployment": null,
+      "ci_run": 48281955334,
+      "workers_deployment": {
+        "id": "6f695394-df25-4d53-9068-56276ffcde8d",
+        "commit": "ef2e9384d22e5e8c5f3dd760d954038aa2bb26a4",
+        "status": "in_progress",
+        "conclusion": null
+      },
       "scope_match": "Targeted checks passed before and after merge. Production HTML (excluding the injected analytics beacon), embedded 16-item CSV and JSON, and nationwide catalogue matched.",
       "workers_build_id": "7c0de035-ff0f-40fc-89e1-aeba5eb20112",
       "most_recent_published_pr": 1168,
@@ -2152,7 +2167,7 @@
       },
       "ready_reconciled_main_commit": "959f505b3bc5d2438b8e5c8c84fab891c05b1d2b",
       "held_source_page_count": 8,
-      "next_operation": "Verify the exact main commit limited checks, Workers delivery and production HTML, CSV, JSON, and catalogue."
+      "next_operation": "Verify the targeted scope and national-inspection-table jobs for the merged commit."
     },
     "held_batches": [
       {
