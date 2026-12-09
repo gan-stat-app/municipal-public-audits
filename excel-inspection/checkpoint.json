@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T12:04:32.396Z",
-  "archive_parent_commit": "dd1ad1fffe2585fc4211d26c08d607c2ea2d60c2",
+  "checked_at_utc": "2026-12-09T12:04:48.787Z",
+  "archive_parent_commit": "b2037ec0464b0789216a4d45b9c148a39f521c59",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "34c8b21282d4258e02681b73729e54acc2a79264",
     "last_processed_scheduled_slot_jst": "2026-12-09T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
-    "ready_registration_count": 700,
+    "ready_registration_count": 708,
     "ready_batches": [
       {
         "prefecture_code": "26",
@@ -2071,6 +2071,26 @@
         "evidence_path": "excel-inspection/acquisition/niigata-yearbook-2007-2026-12-09-036.json",
         "archive_commit": "064f2ad729c02d1391dff1b6d6f7c1662194e8d3",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "26",
+        "first_ready_at_utc": "2026-12-09T12:04:48.787Z",
+        "count": 8,
+        "registration_ids": [
+          "kyoto-resident-age-older-748797fa3b32d071b1f9",
+          "kyoto-resident-age-older-1463000672c3b2360a74",
+          "kyoto-resident-age-older-34a3fc2a4efc2ba20b5b",
+          "kyoto-resident-age-older-7d39c2719ab29e171cae",
+          "kyoto-resident-age-older-dba638297a2fd8017ab4",
+          "kyoto-resident-age-older-7dc543c49e81882d39cb",
+          "kyoto-resident-age-older-c36967340cc4a165f2cf",
+          "kyoto-resident-age-older-56d38ab8eca602594dcf"
+        ],
+        "batch_sha256": "8b0971350651d12c3ce8be227daae5565fb38fb4bc174c829a72068a674547e4",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/kyoto-resident-age-older-2026-12-09-263.json",
+        "archive_commit": "b2037ec0464b0789216a4d45b9c148a39f521c59",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2132,9 +2152,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T12:04:13.183Z",
+      "checked_at_utc": "2026-12-09T12:04:48.787Z",
       "active_publication_pr": 1172,
-      "ready_registrations": 700,
+      "ready_registrations": 708,
       "status": "main_ci_pending",
       "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
       "held_registrations": 75,
@@ -7393,12 +7413,12 @@
       "last_registration_id": "osaka-yearbook-archive-a173bdc83f8bb00e58bf"
     },
     "kyoto-resident-age-older": {
-      "read": 15,
-      "complete": 15,
-      "readback": 15,
+      "read": 23,
+      "complete": 23,
+      "readback": 23,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 148.989,
+      "acquisition_and_scan_seconds": 228.388,
       "holds": [
         {
           "registration_id": "kyoto-resident-age-older-044897e8dcbd47e8f2e7",
@@ -7408,11 +7428,11 @@
           "http_status": 404
         }
       ],
-      "archive_commit": "0fa79205b6a454eb495b66532f7f74c44a6a0e6a",
-      "evidence_path": "excel-inspection/acquisition/kyoto-resident-age-older-2026-12-09-255.json",
+      "archive_commit": "b2037ec0464b0789216a4d45b9c148a39f521c59",
+      "evidence_path": "excel-inspection/acquisition/kyoto-resident-age-older-2026-12-09-263.json",
       "source_page": "https://data.city.kyoto.lg.jp/dataset/00121/?page=2",
-      "last_source_url": "https://www2.city.kyoto.lg.jp/sogo/toukei/Population/Data/Resident/Data/202110/Age/14_202110_chobetunenrei.xlsx",
-      "last_registration_id": "kyoto-resident-age-older-94053c3bf0a8f8ea75ae"
+      "last_source_url": "https://www2.city.kyoto.lg.jp/sogo/toukei/Population/Data/Resident/Data/202110/Age/30_202110_chobetunenrei.xlsx",
+      "last_registration_id": "kyoto-resident-age-older-56d38ab8eca602594dcf"
     },
     "niigata_yearbook_2007": {
       "read": 12,
