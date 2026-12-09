@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T10:38:22.280Z",
-  "archive_parent_commit": "66c444b180cb832bb040a539a01a180fd2145c2f",
+  "checked_at_utc": "2026-12-09T10:38:28.594Z",
+  "archive_parent_commit": "d26aabd73a78ad574037746eceb2b83245d340df",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "ef2e9384d22e5e8c5f3dd760d954038aa2bb26a4",
     "last_processed_scheduled_slot_jst": "2026-12-09T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
-    "ready_registration_count": 824,
+    "ready_registration_count": 832,
     "ready_batches": [
       {
         "prefecture_code": "23",
@@ -2292,6 +2292,26 @@
         "evidence_path": "excel-inspection/acquisition/niigata-yearbook-2013-2026-12-09-039.json",
         "archive_commit": "66c444b180cb832bb040a539a01a180fd2145c2f",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "26",
+        "first_ready_at_utc": "2026-12-09T10:38:28.593Z",
+        "count": 8,
+        "registration_ids": [
+          "kyoto-population-196c70406c75c58c8420",
+          "kyoto-population-4c6f0e038b00a866a41c",
+          "kyoto-population-b705e87dd027420ec71f",
+          "kyoto-population-c0816b950ff9de98808e",
+          "kyoto-population-60399826d4c501adbb63",
+          "kyoto-population-2ad6274cbc7ec1cd3467",
+          "kyoto-population-1e6e132bb4a826aa95e4",
+          "kyoto-population-4a1959eaf17c3506fb29"
+        ],
+        "batch_sha256": "68ea0fb4d9a40ca00e6e3cf1cfa7cc2ec46ccad03d0a565e20db697a9d7dba8f",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/kyoto-population-2026-12-09-033.json",
+        "archive_commit": "d26aabd73a78ad574037746eceb2b83245d340df",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2355,9 +2375,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T10:38:22.280Z",
+      "checked_at_utc": "2026-12-09T10:38:28.593Z",
       "active_publication_pr": 1169,
-      "ready_registrations": 824,
+      "ready_registrations": 832,
       "status": "main_ci_pending",
       "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
       "held_registrations": 75,
@@ -5610,18 +5630,18 @@
       "last_registration_id": "niigata-nenkan-2013-4957"
     },
     "kyoto-population": {
-      "read": 32,
-      "complete": 32,
-      "readback": 32,
+      "read": 40,
+      "complete": 40,
+      "readback": 40,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 268.367,
+      "acquisition_and_scan_seconds": 337.381,
       "holds": [],
-      "archive_commit": "e36d6e873f1b0bd87f5e58b35fbe1fc9b476cec4",
-      "evidence_path": "excel-inspection/acquisition/kyoto-population-2026-12-09-025.json",
+      "archive_commit": "d26aabd73a78ad574037746eceb2b83245d340df",
+      "evidence_path": "excel-inspection/acquisition/kyoto-population-2026-12-09-033.json",
       "source_page": "https://data.city.kyoto.lg.jp/dataset/00125/",
-      "last_source_url": "https://www2.city.kyoto.lg.jp/sogo/toukei/Population/Data/Resident/Data/202607/setai_202607.xlsx",
-      "last_registration_id": "kyoto-population-3ace7bc25394f98e974d"
+      "last_source_url": "https://www2.city.kyoto.lg.jp/sogo/toukei/Population/Data/Resident/Data/202407/setai_202407.xlsx",
+      "last_registration_id": "kyoto-population-4a1959eaf17c3506fb29"
     },
     "nagoya-population": {
       "read": 24,
