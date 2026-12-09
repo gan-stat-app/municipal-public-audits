@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T14:04:44.711Z",
-  "archive_parent_commit": "632c0bd7f9a5eb728c084e980ca81441d55076d1",
+  "checked_at_utc": "2026-12-09T14:04:52.869Z",
+  "archive_parent_commit": "b5da535a11edd50c7634fe7aeb94b15fcd5b535c",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "0f9a024901fabe1affde4407e0db23c099332cd8",
     "last_processed_scheduled_slot_jst": "2026-12-09T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
-    "ready_registration_count": 287,
+    "ready_registration_count": 288,
     "ready_batches": [
       {
         "prefecture_code": "26",
@@ -803,6 +803,19 @@
         "evidence_path": "excel-inspection/acquisition/nagoya-census-2000-2026-12-09-015.json",
         "archive_commit": "632c0bd7f9a5eb728c084e980ca81441d55076d1",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "27",
+        "first_ready_at_utc": "2026-12-09T14:04:52.869Z",
+        "count": 1,
+        "registration_ids": [
+          "osaka-population-series-554df12bc604a1067fa9"
+        ],
+        "batch_sha256": "a90cf5332dd5806c082c0e7849c25cb2d8d38ce393fd31640c6438039588b5e4",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/osaka-population-series-2026-12-09-017.json",
+        "archive_commit": "b5da535a11edd50c7634fe7aeb94b15fcd5b535c",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -815,9 +828,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T14:04:44.711Z",
+      "checked_at_utc": "2026-12-09T14:04:52.869Z",
       "active_publication_pr": null,
-      "ready_registrations": 287,
+      "ready_registrations": 288,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
       "held_registrations": 75,
@@ -8027,18 +8040,26 @@
       "last_registration_id": "niigata-nenkan-2002-6108"
     },
     "osaka-population-series": {
-      "read": 16,
-      "complete": 16,
-      "readback": 16,
+      "read": 17,
+      "complete": 17,
+      "readback": 17,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 164.565,
-      "holds": [],
-      "archive_commit": "4b35045c565cd1de19ffd66985d8f448243e17f8",
-      "evidence_path": "excel-inspection/acquisition/osaka-population-series-2026-12-09-009.json",
-      "source_page": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000066963.html",
-      "last_source_url": "https://www.city.osaka.lg.jp/toshikeikaku/cmsfiles/contents/0000066/66963/2-12-2.xlsx",
-      "last_registration_id": "osaka-population-series-61c40bb433e2ac848a54"
+      "acquisition_and_scan_seconds": 200.132,
+      "holds": [
+        {
+          "registration_id": "osaka-population-series-633f97c14864c76e7489",
+          "source_url": "https://www.city.osaka.lg.jp/toshikeikaku/cmsfiles/contents/0000015/15211/R8-11_nennrei.xlsx",
+          "source_page": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000015211.html",
+          "outcome": "transport_error",
+          "error_type": "URLError"
+        }
+      ],
+      "archive_commit": "b5da535a11edd50c7634fe7aeb94b15fcd5b535c",
+      "evidence_path": "excel-inspection/acquisition/osaka-population-series-2026-12-09-017.json",
+      "source_page": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000015211.html",
+      "last_source_url": "https://www.city.osaka.lg.jp/toshikeikaku/cmsfiles/contents/0000015/15211/R8-11_nennrei.xlsx",
+      "last_registration_id": "osaka-population-series-633f97c14864c76e7489"
     },
     "nagoya-census-2000": {
       "read": 9,
