@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T14:45:01.344Z",
-  "archive_parent_commit": "47f475c56ca4155b30c93f9cd67eb53fead18ce5",
+  "checked_at_utc": "2026-12-09T14:46:10.303Z",
+  "archive_parent_commit": "2b66b160a4cda8d0cca0d9d46197479634f0c4ef",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "a7655f8358677b51022ccc577aa8894a0bb8630d",
     "last_processed_scheduled_slot_jst": "2026-12-09T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
-    "ready_registration_count": 401,
+    "ready_registration_count": 408,
     "ready_batches": [
       {
         "prefecture_code": "26",
@@ -1097,6 +1097,25 @@
         "evidence_path": "excel-inspection/acquisition/niigata-yearbook-1999-2026-12-09-040.json",
         "archive_commit": "47f475c56ca4155b30c93f9cd67eb53fead18ce5",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "26",
+        "first_ready_at_utc": "2026-12-09T14:46:10.303Z",
+        "count": 7,
+        "registration_ids": [
+          "kyoto-census-population-4fe89b467104e7aea6fb",
+          "kyoto-census-population-3c1c971a96b96df70f6d",
+          "kyoto-census-population-25e058716f704b92fbb4",
+          "kyoto-census-population-f3c99c3488a16f21ec2f",
+          "kyoto-census-population-4ab69c5f1826289900e6",
+          "kyoto-census-population-c3f661f4d94d34d3f62c",
+          "kyoto-census-population-ae3eb51100511c98e9de"
+        ],
+        "batch_sha256": "46e36b048b2bb02f3f59c1474aa6871abbb68175377ae4d2bcb90f8a69bdd54e",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/kyoto-census-population-2026-12-09-001.json",
+        "archive_commit": "2b66b160a4cda8d0cca0d9d46197479634f0c4ef",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -1109,9 +1128,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T14:45:01.344Z",
+      "checked_at_utc": "2026-12-09T14:46:10.303Z",
       "active_publication_pr": null,
-      "ready_registrations": 401,
+      "ready_registrations": 408,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
       "held_registrations": 75,
@@ -1129,7 +1148,7 @@
       "ready_registrations_by_prefecture": {
         "15": 102,
         "23": 37,
-        "26": 139,
+        "26": 146,
         "27": 116,
         "29": 7
       },
@@ -1137,7 +1156,7 @@
       "held_source_page_count": 9,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 401,
+      "ready_not_selected_for_active_publication": 408,
       "run_started_at_utc": "2026-12-09T14:00:21.591Z"
     },
     "held_batches": [
@@ -9315,6 +9334,20 @@
       "source_page": "https://www.pref.niigata.lg.jp/sec/tokei/1195056522390.html",
       "last_source_url": "https://www.pref.niigata.lg.jp/uploaded/attachment/4259.xls",
       "last_registration_id": "niigata-nenkan-1999-4259"
+    },
+    "kyoto-census-population": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 65.845,
+      "holds": [],
+      "archive_commit": "2b66b160a4cda8d0cca0d9d46197479634f0c4ef",
+      "evidence_path": "excel-inspection/acquisition/kyoto-census-population-2026-12-09-001.json",
+      "source_page": "https://data.city.kyoto.lg.jp/dataset/00702/",
+      "last_source_url": "https://www2.city.kyoto.lg.jp/sogo/toukei/Population/Data/Estimate/Monthly/Monthly0806.xlsx",
+      "last_registration_id": "kyoto-census-population-ae3eb51100511c98e9de"
     }
   },
   "source_scope_holds": [
