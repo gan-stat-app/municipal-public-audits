@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T20:49:29.770Z",
-  "archive_parent_commit": "70ab6e88a78cfea4b1ab370228884b52813b38ad",
+  "checked_at_utc": "2026-12-09T20:49:48.810Z",
+  "archive_parent_commit": "5b8d112af62612c5dfa6f574ea22547de8600240",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "d035e24358efe3ed75a6d6932b1d9d55715e80aa",
     "last_processed_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
-    "ready_registration_count": 628,
+    "ready_registration_count": 633,
     "ready_batches": [
       {
         "prefecture_code": "27",
@@ -1663,6 +1663,23 @@
         "evidence_path": "excel-inspection/acquisition/yokohama-long-term-population-2026-12-10-048.json",
         "archive_commit": "70ab6e88a78cfea4b1ab370228884b52813b38ad",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "27",
+        "first_ready_at_utc": "2026-12-09T20:49:48.809Z",
+        "count": 5,
+        "registration_ids": [
+          "osaka-fiscal-statements-e8de17440ae97ccf29cc",
+          "osaka-fiscal-statements-75d2de22214ea1b05525",
+          "osaka-fiscal-statements-191509066c82dcc1ad1d",
+          "osaka-fiscal-statements-c0e228341560c20087d4",
+          "osaka-fiscal-statements-3aa0ffc328eddec2b72e"
+        ],
+        "batch_sha256": "d9b315944bb1d43ecbf019aaec1a25a76e3fd9313d0749521f87a8b95437b620",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/osaka-fiscal-statements-2026-12-10-008.json",
+        "archive_commit": "5b8d112af62612c5dfa6f574ea22547de8600240",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1691,9 +1708,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T20:49:29.770Z",
+      "checked_at_utc": "2026-12-09T20:49:48.809Z",
       "active_publication_pr": 1186,
-      "ready_registrations": 628,
+      "ready_registrations": 633,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
       "held_registrations": 108,
@@ -1711,13 +1728,13 @@
       "ready_registrations_by_prefecture": {
         "14": 300,
         "15": 171,
-        "27": 157
+        "27": 162
       },
       "ready_reconciled_main_commit": "d035e24358efe3ed75a6d6932b1d9d55715e80aa",
       "held_source_page_count": 14,
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 500,
-      "ready_not_selected_for_active_publication": 128,
+      "ready_not_selected_for_active_publication": 133,
       "run_started_at_utc": "2026-12-09T20:06:43.312Z"
     },
     "held_batches": [
@@ -14268,18 +14285,18 @@
       "last_registration_id": "yokohama-long-term-population-8231019c679602c207c7"
     },
     "osaka-fiscal-statements": {
-      "read": 7,
-      "complete": 7,
-      "readback": 7,
+      "read": 12,
+      "complete": 12,
+      "readback": 12,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 52.688,
+      "acquisition_and_scan_seconds": 90.545,
       "holds": [],
-      "archive_commit": "673141d079c2e19ab882e9435f3a3167cc2291f2",
-      "evidence_path": "excel-inspection/acquisition/osaka-fiscal-statements-2026-12-10-001.json",
+      "archive_commit": "5b8d112af62612c5dfa6f574ea22547de8600240",
+      "evidence_path": "excel-inspection/acquisition/osaka-fiscal-statements-2026-12-10-008.json",
       "source_page": "https://www.city.osaka.lg.jp/zaisei/page/0000561022.html",
-      "last_source_url": "https://www.city.osaka.lg.jp/zaisei/cmsfiles/contents/0000561/561022/seigohyou.xlsx",
-      "last_registration_id": "osaka-fiscal-statements-b53b008df1ae205277ab"
+      "last_source_url": "https://www.city.osaka.lg.jp/zaisei/cmsfiles/contents/0000561/561022/07_H26zaiseijyoukyousiryoushuExcel.xlsx",
+      "last_registration_id": "osaka-fiscal-statements-3aa0ffc328eddec2b72e"
     }
   },
   "source_scope_holds": [
