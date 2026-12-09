@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T10:21:11.836Z",
-  "archive_parent_commit": "697343a74848952d07845670ad19ae57ed67defa",
+  "checked_at_utc": "2026-12-09T10:21:17.881Z",
+  "archive_parent_commit": "7c7f041a02388c046dc22c5f9ba9d07c471ae970",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "959f505b3bc5d2438b8e5c8c84fab891c05b1d2b",
     "last_processed_scheduled_slot_jst": "2026-12-09T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
-    "ready_registration_count": 479,
+    "ready_registration_count": 486,
     "ready_batches": [
       {
         "prefecture_code": "23",
@@ -1271,6 +1271,25 @@
         "evidence_path": "excel-inspection/acquisition/nagoya-2026-12-09-472.json",
         "archive_commit": "697343a74848952d07845670ad19ae57ed67defa",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "15",
+        "first_ready_at_utc": "2026-12-09T10:21:17.881Z",
+        "count": 7,
+        "registration_ids": [
+          "niigata-nenkan-2014-5995",
+          "niigata-nenkan-2014-6763",
+          "niigata-nenkan-2014-6764",
+          "niigata-nenkan-2014-4598",
+          "niigata-nenkan-2014-4599",
+          "niigata-nenkan-2014-4600",
+          "niigata-nenkan-2014-6150"
+        ],
+        "batch_sha256": "95fb02f531dbfd1ea2fc8f2e02db7251f794058b08c27c420e268bec5129d5ad",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/niigata-yearbook-2014-2026-12-09-001.json",
+        "archive_commit": "7c7f041a02388c046dc22c5f9ba9d07c471ae970",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -1283,9 +1302,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T10:21:11.836Z",
+      "checked_at_utc": "2026-12-09T10:21:17.881Z",
       "active_publication_pr": null,
-      "ready_registrations": 479,
+      "ready_registrations": 486,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
       "held_registrations": 75,
@@ -4503,6 +4522,20 @@
       "source_page": "https://data.city.kyoto.lg.jp/dataset/00198/",
       "last_source_url": "https://www2.city.kyoto.lg.jp/sogo/toukei/Population/Data/Estimate/Monthly/R0607/Monthly0607.xlsx",
       "last_registration_id": "kyoto-estimate-2e4ae737102de7a6f4e8"
+    },
+    "niigata_yearbook_2014": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 60.104,
+      "holds": [],
+      "archive_commit": "7c7f041a02388c046dc22c5f9ba9d07c471ae970",
+      "evidence_path": "excel-inspection/acquisition/niigata-yearbook-2014-2026-12-09-001.json",
+      "source_page": "https://www.pref.niigata.lg.jp/sec/tokei/1356806697226.html",
+      "last_source_url": "https://www.pref.niigata.lg.jp/uploaded/attachment/6150.xlsx",
+      "last_registration_id": "niigata-nenkan-2014-6150"
     }
   },
   "source_scope_holds": [
