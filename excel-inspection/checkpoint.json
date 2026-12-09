@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T17:21:38.947Z",
-  "archive_parent_commit": "983a67f09f181a156cb81bcf5ccdeab88dfa0e28",
+  "checked_at_utc": "2026-12-09T17:21:45.972Z",
+  "archive_parent_commit": "22071e573f8911d8aa6c3b611b84bc28d8aca97d",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "f3b381b86eea9668ac8537ade09ac9a2de3ff8e9",
     "last_processed_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
-    "ready_registration_count": 886,
+    "ready_registration_count": 894,
     "ready_batches": [
       {
         "prefecture_code": "27",
@@ -2023,6 +2023,26 @@
         "evidence_path": "excel-inspection/acquisition/niigata-migration-yearbooks-2026-12-10-260.json",
         "archive_commit": "983a67f09f181a156cb81bcf5ccdeab88dfa0e28",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "14",
+        "first_ready_at_utc": "2026-12-09T17:21:45.971Z",
+        "count": 8,
+        "registration_ids": [
+          "yokohama-resident-neighborhoods-ec24538089ff964bfdd4",
+          "yokohama-resident-neighborhoods-7444a20a11417f15bc40",
+          "yokohama-resident-neighborhoods-f02bf8ed6b96abd0d7a9",
+          "yokohama-resident-neighborhoods-3cff105336ce1dc41bf3",
+          "yokohama-resident-neighborhoods-6413b51a99670c0ced36",
+          "yokohama-resident-neighborhoods-f4269e836a53e5da7dd8",
+          "yokohama-resident-neighborhoods-0d67c448fa3eee420370",
+          "yokohama-resident-neighborhoods-771b89fc783530a0beb9"
+        ],
+        "batch_sha256": "30ccb937ddb28262685295b801791afc569a306beb9315250eb7d241e0810604",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/yokohama-resident-neighborhoods-2026-12-10-026.json",
+        "archive_commit": "22071e573f8911d8aa6c3b611b84bc28d8aca97d",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2081,9 +2101,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T17:21:38.947Z",
+      "checked_at_utc": "2026-12-09T17:21:45.971Z",
       "active_publication_pr": 1181,
-      "ready_registrations": 886,
+      "ready_registrations": 894,
       "status": "main_ci_pending",
       "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
       "held_registrations": 108,
@@ -2099,7 +2119,7 @@
       "workers_build_id": "2d1d67b0-6239-40ff-a8dd-074549e0cb83",
       "most_recent_published_pr": 1180,
       "ready_registrations_by_prefecture": {
-        "14": 36,
+        "14": 44,
         "15": 166,
         "27": 684
       },
@@ -2107,7 +2127,7 @@
       "held_source_page_count": 14,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 542,
-      "ready_not_selected_for_active_publication": 344,
+      "ready_not_selected_for_active_publication": 352,
       "run_started_at_utc": "2026-12-09T16:58:47.488Z"
     },
     "held_batches": [
@@ -11983,18 +12003,18 @@
       "last_registration_id": "kawasaki-population-2018-2022-e316672f0a08de843196"
     },
     "yokohama-resident-neighborhoods": {
-      "read": 25,
-      "complete": 25,
-      "readback": 25,
+      "read": 33,
+      "complete": 33,
+      "readback": 33,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 247.599,
+      "acquisition_and_scan_seconds": 329.307,
       "holds": [],
-      "archive_commit": "87cc1f226bbfc0c9c80e880366843b3a820da2b0",
-      "evidence_path": "excel-inspection/acquisition/yokohama-resident-neighborhoods-2026-12-10-017.json",
+      "archive_commit": "22071e573f8911d8aa6c3b611b84bc28d8aca97d",
+      "evidence_path": "excel-inspection/acquisition/yokohama-resident-neighborhoods-2026-12-10-026.json",
       "source_page": "https://www.city.yokohama.lg.jp/city-info/yokohamashi/tokei-chosa/portal/jinko/chocho/juki/r6cho.html",
-      "last_source_url": "https://www.city.yokohama.lg.jp/city-info/yokohamashi/tokei-chosa/portal/jinko/chocho/juki/r6cho.files/cp2410.xlsx",
-      "last_registration_id": "yokohama-resident-neighborhoods-3e2df1c743c44c90a692"
+      "last_source_url": "https://www.city.yokohama.lg.jp/city-info/yokohamashi/tokei-chosa/portal/jinko/chocho/juki/r6cho.files/cp2402.xlsx",
+      "last_registration_id": "yokohama-resident-neighborhoods-771b89fc783530a0beb9"
     }
   },
   "source_scope_holds": [
