@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T14:08:20.851Z",
-  "archive_parent_commit": "9fd702e672c748da838c987da7f3eca8d0eaf787",
+  "checked_at_utc": "2026-12-09T14:08:29.938Z",
+  "archive_parent_commit": "6b90d6e39e68d43dfd8796d7f905ed90c2e7fe6c",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "0f9a024901fabe1affde4407e0db23c099332cd8",
     "last_processed_scheduled_slot_jst": "2026-12-09T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
-    "ready_registration_count": 301,
+    "ready_registration_count": 309,
     "ready_batches": [
       {
         "prefecture_code": "26",
@@ -865,6 +865,26 @@
         "evidence_path": "excel-inspection/acquisition/osaka-population-series-2026-12-09-019.json",
         "archive_commit": "7c0c52110d8302cf17960968809285bd64676961",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "15",
+        "first_ready_at_utc": "2026-12-09T14:08:29.938Z",
+        "count": 8,
+        "registration_ids": [
+          "niigata-nenkan-2001-4806",
+          "niigata-nenkan-2001-4807",
+          "niigata-nenkan-2001-5174",
+          "niigata-nenkan-2001-5175",
+          "niigata-nenkan-2001-5176",
+          "niigata-nenkan-2001-5177",
+          "niigata-nenkan-2001-6583",
+          "niigata-nenkan-2001-6584"
+        ],
+        "batch_sha256": "e38bb79f7d224305695e6898aa14ea272925338bde21c121ab25afa4ba97a762",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/niigata-yearbook-2001-2026-12-09-001.json",
+        "archive_commit": "6b90d6e39e68d43dfd8796d7f905ed90c2e7fe6c",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -877,9 +897,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T14:08:20.851Z",
+      "checked_at_utc": "2026-12-09T14:08:29.938Z",
       "active_publication_pr": null,
-      "ready_registrations": 301,
+      "ready_registrations": 309,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
       "held_registrations": 75,
@@ -8161,6 +8181,20 @@
       "source_page": "https://www.city.nara.lg.jp/soshiki/7/5657.html",
       "last_source_url": "https://www.city.nara.lg.jp/uploaded/attachment/17923.xls",
       "last_registration_id": "nara-statistics-2016-17923-xls"
+    },
+    "niigata_yearbook_2001": {
+      "read": 8,
+      "complete": 8,
+      "readback": 8,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 92.331,
+      "holds": [],
+      "archive_commit": "6b90d6e39e68d43dfd8796d7f905ed90c2e7fe6c",
+      "evidence_path": "excel-inspection/acquisition/niigata-yearbook-2001-2026-12-09-001.json",
+      "source_page": "https://www.pref.niigata.lg.jp/sec/tokei/1195661759151.html",
+      "last_source_url": "https://www.pref.niigata.lg.jp/uploaded/attachment/6584.xls",
+      "last_registration_id": "niigata-nenkan-2001-6584"
     }
   },
   "source_scope_holds": [
