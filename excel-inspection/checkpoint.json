@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T19:05:31.288Z",
-  "archive_parent_commit": "0f4ffff753fe580b58436083d19919a20031bdfa",
+  "checked_at_utc": "2026-12-09T19:05:38.107Z",
+  "archive_parent_commit": "a71fee5c10ce1d4deb71afa9887b37218fba7ca5",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "69d5e4fdafcf8fafc722259eea8ba389473ac32c",
     "last_processed_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
-    "ready_registration_count": 544,
+    "ready_registration_count": 552,
     "ready_batches": [
       {
         "prefecture_code": "27",
@@ -1489,6 +1489,26 @@
         "evidence_path": "excel-inspection/acquisition/yokohama-resident-neighborhoods-2026-12-10-221.json",
         "archive_commit": "0f4ffff753fe580b58436083d19919a20031bdfa",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "15",
+        "first_ready_at_utc": "2026-12-09T19:05:38.106Z",
+        "count": 8,
+        "registration_ids": [
+          "niigata-monthly-archive-98442455dff77c174c5b",
+          "niigata-monthly-archive-c40751d6563ef138dab2",
+          "niigata-monthly-archive-23f89ebcfadce438479c",
+          "niigata-monthly-archive-ca7b706e64ccdc7b1daf",
+          "niigata-monthly-archive-c92cc37f3b385127e749",
+          "niigata-monthly-archive-c520a920fe6a7ad70c0a",
+          "niigata-monthly-archive-8ded66731f836856e450",
+          "niigata-monthly-archive-f836e6f5a1314f6ad115"
+        ],
+        "batch_sha256": "dce7afe5198dac0c8c6da95d2a5e332d7a2e4a09d0e8f9be0f15bb5ce8667a6d",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/niigata-monthly-archive-2026-12-10-001.json",
+        "archive_commit": "a71fee5c10ce1d4deb71afa9887b37218fba7ca5",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1550,9 +1570,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T19:05:31.288Z",
+      "checked_at_utc": "2026-12-09T19:05:38.106Z",
       "active_publication_pr": 1183,
-      "ready_registrations": 544,
+      "ready_registrations": 552,
       "status": "main_ci_pending",
       "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
       "held_registrations": 108,
@@ -1569,14 +1589,14 @@
       "most_recent_published_pr": 1182,
       "ready_registrations_by_prefecture": {
         "14": 162,
-        "15": 96,
+        "15": 104,
         "27": 286
       },
       "ready_reconciled_main_commit": "daa62f352748d8b2160d599c5535c962906ea825",
       "held_source_page_count": 14,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 500,
-      "ready_not_selected_for_active_publication": 44,
+      "ready_not_selected_for_active_publication": 52,
       "run_started_at_utc": "2026-12-09T19:01:38.831Z"
     },
     "held_batches": [
@@ -12356,6 +12376,20 @@
       "source_page": "https://www.city.yokohama.lg.jp/city-info/yokohamashi/tokei-chosa/portal/jinko/chocho/juki/h19cho.html",
       "last_source_url": "https://www.city.yokohama.lg.jp/city-info/yokohamashi/tokei-chosa/portal/jinko/chocho/juki/h19cho.files/cp0710.xlsx",
       "last_registration_id": "yokohama-resident-neighborhoods-08a46a3851e65175bf39"
+    },
+    "niigata-monthly-archive": {
+      "read": 8,
+      "complete": 8,
+      "readback": 8,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 74.57,
+      "holds": [],
+      "archive_commit": "a71fee5c10ce1d4deb71afa9887b37218fba7ca5",
+      "evidence_path": "excel-inspection/acquisition/niigata-monthly-archive-2026-12-10-001.json",
+      "source_page": "https://www.pref.niigata.lg.jp/site/tokei/0781265.html",
+      "last_source_url": "https://www.pref.niigata.lg.jp/uploaded/attachment/515632.xlsx",
+      "last_registration_id": "niigata-monthly-archive-f836e6f5a1314f6ad115"
     }
   },
   "source_scope_holds": [
