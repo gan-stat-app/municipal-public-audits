@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T15:37:23.819Z",
-  "archive_parent_commit": "c896edf403091fec97637cfc988161896f1d6446",
+  "checked_at_utc": "2026-12-09T15:38:13.608Z",
+  "archive_parent_commit": "8946d7f432bd36fb22069e75c7c5054dbc23d443",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "cd344bda9c99644f6afd6d704c75166bd897131a",
     "last_processed_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
-    "ready_registration_count": 1221,
+    "ready_registration_count": 1229,
     "ready_batches": [
       {
         "prefecture_code": "15",
@@ -2898,6 +2898,26 @@
         "evidence_path": "excel-inspection/acquisition/niigata-migration-yearbooks-2026-12-10-061.json",
         "archive_commit": "c896edf403091fec97637cfc988161896f1d6446",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "27",
+        "first_ready_at_utc": "2026-12-09T15:38:13.607Z",
+        "count": 8,
+        "registration_ids": [
+          "osaka-resident-register-d23e84dbba489fc0c3af",
+          "osaka-resident-register-621a2def160d27adba30",
+          "osaka-resident-register-df22f535708943080986",
+          "osaka-resident-register-b2fa4d5242e3f8f7722b",
+          "osaka-resident-register-87ef449f674a35a44c33",
+          "osaka-resident-register-835ed4669f73869067e6",
+          "osaka-resident-register-c418fdb7084ea991771a",
+          "osaka-resident-register-64e2a30f11132778ab79"
+        ],
+        "batch_sha256": "1ca0a9b0394ef44a949d2f444830327cb603b3232eb6bd304903b54b13ecc023",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/osaka-resident-register-2026-12-10-309.json",
+        "archive_commit": "8946d7f432bd36fb22069e75c7c5054dbc23d443",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2957,9 +2977,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T15:37:23.819Z",
+      "checked_at_utc": "2026-12-09T15:38:13.607Z",
       "active_publication_pr": 1179,
-      "ready_registrations": 1221,
+      "ready_registrations": 1229,
       "status": "main_ci_pending",
       "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
       "held_registrations": 75,
@@ -2977,13 +2997,13 @@
       "ready_registrations_by_prefecture": {
         "14": 13,
         "15": 88,
-        "27": 1120
+        "27": 1128
       },
       "ready_reconciled_main_commit": "a3bd6da37a6e0189da25679c5b946cf43139e551",
       "held_source_page_count": 14,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 716,
-      "ready_not_selected_for_active_publication": 505,
+      "ready_not_selected_for_active_publication": 513,
       "run_started_at_utc": "2026-12-09T15:02:52.865Z"
     },
     "held_batches": [
@@ -11668,18 +11688,18 @@
       "last_registration_id": "niigata-nenkan-2002-4079"
     },
     "osaka-resident-register": {
-      "read": 210,
-      "complete": 210,
-      "readback": 210,
+      "read": 218,
+      "complete": 218,
+      "readback": 218,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 2035.565,
+      "acquisition_and_scan_seconds": 2110.478,
       "holds": [],
-      "archive_commit": "6ae6c3c72c0bfd1f9750ea2237d09c17109d9f9c",
-      "evidence_path": "excel-inspection/acquisition/osaka-resident-register-2026-12-10-302.json",
+      "archive_commit": "8946d7f432bd36fb22069e75c7c5054dbc23d443",
+      "evidence_path": "excel-inspection/acquisition/osaka-resident-register-2026-12-10-309.json",
       "source_page": "https://www.city.osaka.lg.jp/shimin/page/0000006893.html",
-      "last_source_url": "https://www.city.osaka.lg.jp/shimin/cmsfiles/contents/0000006/6893/(0403)02-17_jyu-ki(jyoutou).xlsx",
-      "last_registration_id": "osaka-resident-register-6388e48167af04e97c03"
+      "last_source_url": "https://www.city.osaka.lg.jp/shimin/cmsfiles/contents/0000006/6893/(0403)03_gyousei-danjo-5sai_setai.xlsx",
+      "last_registration_id": "osaka-resident-register-64e2a30f11132778ab79"
     },
     "sakai-resident-zip": {
       "read": 574,
