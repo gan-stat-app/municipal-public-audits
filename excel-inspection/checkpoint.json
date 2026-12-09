@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T06:33:08.609Z",
-  "archive_parent_commit": "962163ad366df7c3ef3817f2724cc2dca700bb06",
+  "checked_at_utc": "2026-12-09T06:34:06.762Z",
+  "archive_parent_commit": "52f78d13ff8ef1421389be023401863053ca06dd",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "c824b248e18c60ea1882025cae03192c3cca097c",
     "last_processed_scheduled_slot_jst": "2026-12-09T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
-    "ready_registration_count": 292,
+    "ready_registration_count": 296,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -712,6 +712,22 @@
         "evidence_path": "excel-inspection/acquisition/niigata-population-2026-records-045.json",
         "archive_commit": "962163ad366df7c3ef3817f2724cc2dca700bb06",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "22",
+        "first_ready_at_utc": "2026-12-09T06:34:06.762Z",
+        "count": 4,
+        "registration_ids": [
+          "susono-2020-071",
+          "susono-2020-072",
+          "susono-2020-073",
+          "susono-2020-074"
+        ],
+        "batch_sha256": "f8e97faddc1dad586423fa68a9053742bd0354ee0962c6fb8dd9d1bf00413e4a",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/susono-2020-records-071.json",
+        "archive_commit": "52f78d13ff8ef1421389be023401863053ca06dd",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -724,9 +740,9 @@
       "susono_source_present": false
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T06:33:08.609Z",
+      "checked_at_utc": "2026-12-09T06:34:06.762Z",
       "active_publication_pr": null,
-      "ready_registrations": 292,
+      "ready_registrations": 296,
       "status": "awaiting_publication_window",
       "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00"
     }
@@ -864,20 +880,20 @@
   "susono_2020_record_run": {
     "source": "https://www.city.susono.shizuoka.jp/shisei/12/4/16800.html",
     "started_at_utc": "2026-12-09T06:21:33.968Z",
-    "original_downloads": 70,
-    "complete_inspections": 69,
-    "records_readback": 69,
+    "original_downloads": 74,
+    "complete_inspections": 73,
+    "records_readback": 73,
     "duplicate_bytes_avoided": 11150,
     "new_original_preservations": 0,
-    "http_seconds": 754.904,
+    "http_seconds": 792.111,
     "publication_increment": 0,
-    "checked_at_utc": "2026-12-09T06:32:00.921Z",
-    "untouched_count": 4,
-    "last_evidence_path": "excel-inspection/acquisition/susono-2020-records-063.json",
-    "last_evidence_commit": "e85eeeffe23c88a529c4c73a559699e90cd094fa",
-    "last_evidence_parent": "fe0f918ba8d43841fc37b5426dfca119774bc601",
-    "next_registration_id": "susono-2020-071",
-    "next_source_url": "https://www.city.susono.shizuoka.jp/material/files/group/11/2020toukei_05tokubetukaikeikessanngaku.xlsx"
+    "checked_at_utc": "2026-12-09T06:34:06.762Z",
+    "untouched_count": 0,
+    "last_evidence_path": "excel-inspection/acquisition/susono-2020-records-071.json",
+    "last_evidence_commit": "52f78d13ff8ef1421389be023401863053ca06dd",
+    "last_evidence_parent": "c7c4e14951c6dadea030dcb773b34233c082c33b",
+    "next_registration_id": null,
+    "next_source_url": null
   },
   "niigata_monthly_record_run": {
     "source": "https://www.pref.niigata.lg.jp/site/opendata/list1442-3890.html",
