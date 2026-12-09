@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T19:25:23.047Z",
-  "archive_parent_commit": "029e98c409a686c19226394f5eaade2997a1a5f9",
+  "checked_at_utc": "2026-12-09T19:26:00.019Z",
+  "archive_parent_commit": "108dc167d048ce3dd1fb0e01d0e95199165db190",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "69d5e4fdafcf8fafc722259eea8ba389473ac32c",
     "last_processed_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
-    "ready_registration_count": 475,
+    "ready_registration_count": 482,
     "ready_batches": [
       {
         "prefecture_code": "27",
@@ -1123,6 +1123,25 @@
         "evidence_path": "excel-inspection/acquisition/fukuoka-bodik-population-2026-12-10-040.json",
         "archive_commit": "029e98c409a686c19226394f5eaade2997a1a5f9",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "14",
+        "first_ready_at_utc": "2026-12-09T19:26:00.019Z",
+        "count": 7,
+        "registration_ids": [
+          "yokohama-foreign-population-ad7030cd30cdd0d53084",
+          "yokohama-foreign-population-fe13c3349bf38760c4fd",
+          "yokohama-foreign-population-227b0931614cfbab41a7",
+          "yokohama-foreign-population-e251f51d8132e5ecbfab",
+          "yokohama-foreign-population-b7d727e69e798fc2cf6f",
+          "yokohama-foreign-population-7e73cbde77c8f8cd9951",
+          "yokohama-foreign-population-cbbd3d71f6b6ca176648"
+        ],
+        "batch_sha256": "d1bc15bbad089fd41f6d2076f08682bec2e291e77fe04e3987edfc9f6c0e4ad4",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/yokohama-foreign-population-2026-12-10-001.json",
+        "archive_commit": "108dc167d048ce3dd1fb0e01d0e95199165db190",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -1135,9 +1154,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T19:25:23.047Z",
+      "checked_at_utc": "2026-12-09T19:26:00.019Z",
       "active_publication_pr": null,
-      "ready_registrations": 475,
+      "ready_registrations": 482,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
       "held_registrations": 108,
@@ -1153,7 +1172,7 @@
       "workers_build_id": "137c2d71-f5e0-4c60-8ee6-00b54b2c3dd4",
       "most_recent_published_pr": 1183,
       "ready_registrations_by_prefecture": {
-        "14": 154,
+        "14": 161,
         "15": 120,
         "27": 154,
         "40": 47
@@ -1162,7 +1181,7 @@
       "held_source_page_count": 14,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 475,
+      "ready_not_selected_for_active_publication": 482,
       "run_started_at_utc": "2026-12-09T19:01:38.831Z"
     },
     "held_batches": [
@@ -12537,6 +12556,20 @@
       "source_page": "https://data.bodik.jp/dataset/401307_tourokujinkoukousyoutyou4",
       "last_source_url": "https://www.city.fukuoka.lg.jp/soki/tokeichosa/shisei/toukei/jinkou/tourokujinkou/documents/kousyoutyou5sai-200109.xls",
       "last_registration_id": "faeede12-fc3e-405f-8a8c-a3350d2d8560"
+    },
+    "yokohama-foreign-population": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 62.689,
+      "holds": [],
+      "archive_commit": "108dc167d048ce3dd1fb0e01d0e95199165db190",
+      "evidence_path": "excel-inspection/acquisition/yokohama-foreign-population-2026-12-10-001.json",
+      "source_page": "https://www.city.yokohama.lg.jp/city-info/yokohamashi/tokei-chosa/portal/jinko/gaikokujin/r8gaikokujin.html",
+      "last_source_url": "https://www.city.yokohama.lg.jp/city-info/yokohamashi/tokei-chosa/portal/jinko/gaikokujin/r8gaikokujin.files/g202605.xlsx",
+      "last_registration_id": "yokohama-foreign-population-cbbd3d71f6b6ca176648"
     }
   },
   "source_scope_holds": [
