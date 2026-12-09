@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T14:47:19.956Z",
-  "archive_parent_commit": "ca511dbc2afdbe4b1b6ac6aebd5489eb75cb31e3",
+  "checked_at_utc": "2026-12-09T14:47:26.512Z",
+  "archive_parent_commit": "779786f871d28eb8a780a3a930a5b0126f1d9b87",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "a7655f8358677b51022ccc577aa8894a0bb8630d",
     "last_processed_scheduled_slot_jst": "2026-12-09T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
-    "ready_registration_count": 418,
+    "ready_registration_count": 425,
     "ready_batches": [
       {
         "prefecture_code": "26",
@@ -1150,6 +1150,25 @@
         "evidence_path": "excel-inspection/acquisition/niigata-yearbook-1999-2026-12-09-054.json",
         "archive_commit": "ca511dbc2afdbe4b1b6ac6aebd5489eb75cb31e3",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "26",
+        "first_ready_at_utc": "2026-12-09T14:47:26.512Z",
+        "count": 7,
+        "registration_ids": [
+          "kyoto-census-population-c631d5b5914ecc44b624",
+          "kyoto-census-population-44d23eea896bd1baea09",
+          "kyoto-census-population-5e5f703f1d67e33e74ad",
+          "kyoto-census-population-c320a2ef01e0526de97b",
+          "kyoto-census-population-620e9991009554df8876",
+          "kyoto-census-population-bb241f8dbdeacd97d334",
+          "kyoto-census-population-59fab198c75d0e002278"
+        ],
+        "batch_sha256": "8c29a5d6236419f0065ac8d30cd7025be69dfa3c7358b0eafaaf8f2bcbeefb68",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/kyoto-census-population-2026-12-09-008.json",
+        "archive_commit": "779786f871d28eb8a780a3a930a5b0126f1d9b87",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -1162,9 +1181,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T14:47:19.956Z",
+      "checked_at_utc": "2026-12-09T14:47:26.512Z",
       "active_publication_pr": null,
-      "ready_registrations": 418,
+      "ready_registrations": 425,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
       "held_registrations": 75,
@@ -1182,7 +1201,7 @@
       "ready_registrations_by_prefecture": {
         "15": 112,
         "23": 37,
-        "26": 146,
+        "26": 153,
         "27": 116,
         "29": 7
       },
@@ -1190,7 +1209,7 @@
       "held_source_page_count": 9,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 418,
+      "ready_not_selected_for_active_publication": 425,
       "run_started_at_utc": "2026-12-09T14:00:21.591Z"
     },
     "held_batches": [
@@ -9370,18 +9389,18 @@
       "last_registration_id": "niigata-nenkan-1999-3645"
     },
     "kyoto-census-population": {
-      "read": 7,
-      "complete": 7,
-      "readback": 7,
+      "read": 14,
+      "complete": 14,
+      "readback": 14,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 65.845,
+      "acquisition_and_scan_seconds": 138.844,
       "holds": [],
-      "archive_commit": "2b66b160a4cda8d0cca0d9d46197479634f0c4ef",
-      "evidence_path": "excel-inspection/acquisition/kyoto-census-population-2026-12-09-001.json",
+      "archive_commit": "779786f871d28eb8a780a3a930a5b0126f1d9b87",
+      "evidence_path": "excel-inspection/acquisition/kyoto-census-population-2026-12-09-008.json",
       "source_page": "https://data.city.kyoto.lg.jp/dataset/00702/",
-      "last_source_url": "https://www2.city.kyoto.lg.jp/sogo/toukei/Population/Data/Estimate/Monthly/Monthly0806.xlsx",
-      "last_registration_id": "kyoto-census-population-ae3eb51100511c98e9de"
+      "last_source_url": "https://www2.city.kyoto.lg.jp/sogo/toukei/Population/Data/Estimate/Monthly/Monthly0711.xlsx",
+      "last_registration_id": "kyoto-census-population-59fab198c75d0e002278"
     }
   },
   "source_scope_holds": [
