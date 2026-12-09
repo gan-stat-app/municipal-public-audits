@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T12:37:39.899Z",
-  "archive_parent_commit": "d2e5ef9fc64513c14207c76dc3046298c6b610c4",
+  "checked_at_utc": "2026-12-09T12:37:46.160Z",
+  "archive_parent_commit": "c20d2e47912ffc197ce7ac426844977760c713e7",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "bd2ce272ce10f8970b8e45e2d97ccb30bfbe50c8",
     "last_processed_scheduled_slot_jst": "2026-12-09T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
-    "ready_registration_count": 405,
+    "ready_registration_count": 413,
     "ready_batches": [
       {
         "prefecture_code": "26",
@@ -1077,6 +1077,26 @@
         "evidence_path": "excel-inspection/acquisition/osaka-ward-overview-2026-12-09-023.json",
         "archive_commit": "d2e5ef9fc64513c14207c76dc3046298c6b610c4",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "15",
+        "first_ready_at_utc": "2026-12-09T12:37:46.160Z",
+        "count": 8,
+        "registration_ids": [
+          "niigata-nenkan-2003-6090",
+          "niigata-nenkan-2003-6886",
+          "niigata-nenkan-2003-6887",
+          "niigata-nenkan-2003-6888",
+          "niigata-nenkan-2003-6889",
+          "niigata-nenkan-2003-4087",
+          "niigata-nenkan-2003-4088",
+          "niigata-nenkan-2003-4089"
+        ],
+        "batch_sha256": "82a4e5eb5fe5c8f0925006d9011d9270dac43930004ca2b17522d14da20881f9",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/niigata-yearbook-2003-2026-12-09-001.json",
+        "archive_commit": "c20d2e47912ffc197ce7ac426844977760c713e7",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -1089,9 +1109,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T12:37:39.899Z",
+      "checked_at_utc": "2026-12-09T12:37:46.160Z",
       "active_publication_pr": null,
-      "ready_registrations": 405,
+      "ready_registrations": 413,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
       "held_registrations": 75,
@@ -7787,6 +7807,20 @@
       "source_page": "https://www.city.osaka.lg.jp/shimin/page/0000686304.html",
       "last_source_url": "https://www.city.osaka.lg.jp/shimin/cmsfiles/contents/0000686/686304/04-13syoukougyounogaikyou.xls",
       "last_registration_id": "osaka-ward-overview-01d0fe600bfc60095957"
+    },
+    "niigata_yearbook_2003": {
+      "read": 8,
+      "complete": 8,
+      "readback": 8,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 72.569,
+      "holds": [],
+      "archive_commit": "c20d2e47912ffc197ce7ac426844977760c713e7",
+      "evidence_path": "excel-inspection/acquisition/niigata-yearbook-2003-2026-12-09-001.json",
+      "source_page": "https://www.pref.niigata.lg.jp/sec/tokei/1195575384242.html",
+      "last_source_url": "https://www.pref.niigata.lg.jp/uploaded/attachment/4089.xls",
+      "last_registration_id": "niigata-nenkan-2003-4089"
     }
   },
   "source_scope_holds": [
