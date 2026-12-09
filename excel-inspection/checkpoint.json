@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T19:18:41.964Z",
-  "archive_parent_commit": "6913e74fff1cf67f4cc81e8d82087e813c396e32",
+  "checked_at_utc": "2026-12-09T19:19:20.097Z",
+  "archive_parent_commit": "c664bbd0a6aad8e205a3f112701b99c400914e3f",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "69d5e4fdafcf8fafc722259eea8ba389473ac32c",
     "last_processed_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
-    "ready_registration_count": 310,
+    "ready_registration_count": 317,
     "ready_batches": [
       {
         "prefecture_code": "27",
@@ -694,6 +694,25 @@
         "evidence_path": "excel-inspection/acquisition/niigata-monthly-archive-2026-12-10-070.json",
         "archive_commit": "6913e74fff1cf67f4cc81e8d82087e813c396e32",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "40",
+        "first_ready_at_utc": "2026-12-09T19:19:20.097Z",
+        "count": 7,
+        "registration_ids": [
+          "cf5f0d53-13e4-4e2c-a0c3-a68c1e719d42",
+          "fcd41375-9bc1-4b5e-902a-732c0ba7d421",
+          "5305fb96-306d-454e-b8fd-ab50f64c4577",
+          "90958a50-fc18-4a21-bf78-ff4d9de6cd16",
+          "11e61460-68f2-4f21-ac0e-e107387e61eb",
+          "94f92a1d-489c-468a-948d-ff50db596062",
+          "183f18d1-90d6-4143-9037-ea31350b1bce"
+        ],
+        "batch_sha256": "97beaf62174ca6304bb27e67fbc7e04c260d9c2c44747cf67033837aefa90b35",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/fukuoka-bodik-population-2026-12-10-001.json",
+        "archive_commit": "c664bbd0a6aad8e205a3f112701b99c400914e3f",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -706,9 +725,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T19:18:41.964Z",
+      "checked_at_utc": "2026-12-09T19:19:20.097Z",
       "active_publication_pr": null,
-      "ready_registrations": 310,
+      "ready_registrations": 317,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
       "held_registrations": 108,
@@ -726,13 +745,14 @@
       "ready_registrations_by_prefecture": {
         "14": 118,
         "15": 83,
-        "27": 109
+        "27": 109,
+        "40": 7
       },
       "ready_reconciled_main_commit": "69d5e4fdafcf8fafc722259eea8ba389473ac32c",
       "held_source_page_count": 14,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 310,
+      "ready_not_selected_for_active_publication": 317,
       "run_started_at_utc": "2026-12-09T19:01:38.831Z"
     },
     "held_batches": [
@@ -12093,6 +12113,20 @@
       "source_page": "https://www.city.kawasaki.jp/170/page/0000047486.html",
       "last_source_url": "https://www.city.kawasaki.jp/170/cmsfiles/contents/0000047/47486/chouchou.xls",
       "last_registration_id": "kawasaki-population-2013-2017-013a81e700362eeed04f"
+    },
+    "fukuoka-bodik-population": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 73.579,
+      "holds": [],
+      "archive_commit": "c664bbd0a6aad8e205a3f112701b99c400914e3f",
+      "evidence_path": "excel-inspection/acquisition/fukuoka-bodik-population-2026-12-10-001.json",
+      "source_page": "https://data.bodik.jp/dataset/401307_tourokujinkoukousyoutyou3",
+      "last_source_url": "https://www.city.fukuoka.lg.jp/soki/tokeichosa/shisei/toukei/jinkou/tourokujinkou/documents/2017matibetu.xls",
+      "last_registration_id": "183f18d1-90d6-4143-9037-ea31350b1bce"
     }
   },
   "source_scope_holds": [
