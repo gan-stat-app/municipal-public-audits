@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T23:06:58.897Z",
-  "archive_parent_commit": "9fffcd0260caaf3f665e6cc9d65879323c9e6ab5",
+  "checked_at_utc": "2026-12-09T23:07:16.080Z",
+  "archive_parent_commit": "47d5585b497dfedae8c2129f99fb40312dacaa77",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "72bdcdac1d0fa984179707da1e2535c83e256040",
     "last_processed_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
-    "ready_registration_count": 557,
+    "ready_registration_count": 566,
     "ready_batches": [
       {
         "prefecture_code": "15",
@@ -1625,6 +1625,27 @@
         "evidence_path": "excel-inspection/acquisition/osaka-department-financial-statements-2026-12-10-001.json",
         "archive_commit": "9fffcd0260caaf3f665e6cc9d65879323c9e6ab5",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "15",
+        "first_ready_at_utc": "2026-12-09T23:07:16.080Z",
+        "count": 9,
+        "registration_ids": [
+          "niigata-monthly-archive-4b01b46024513b5cde7b",
+          "niigata-monthly-archive-eda96824f6acde45998e",
+          "niigata-monthly-archive-1ea85b5548b9167becb9",
+          "niigata-monthly-archive-41c35acf83c4cb8a0e9b",
+          "niigata-monthly-archive-c81766b9f1a5fccae39b",
+          "niigata-monthly-archive-1f25a5eed365c3cc6c72",
+          "niigata-monthly-archive-b0e06ae5fe4e238fc72f",
+          "niigata-monthly-archive-bb81afb32915cd3a7194",
+          "niigata-monthly-archive-4e3f46bad9176a7aa3bc"
+        ],
+        "batch_sha256": "e5dc89c20bd5596305b079df8aca5cd51ccce5a83f14b4ae34feeceb6a999165",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/niigata-monthly-archive-2026-12-10-703.json",
+        "archive_commit": "47d5585b497dfedae8c2129f99fb40312dacaa77",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1688,9 +1709,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T23:06:58.897Z",
+      "checked_at_utc": "2026-12-09T23:07:16.080Z",
       "active_publication_pr": 1189,
-      "ready_registrations": 557,
+      "ready_registrations": 566,
       "status": "main_ci_pending",
       "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
       "held_registrations": 108,
@@ -1707,7 +1728,7 @@
       "most_recent_published_pr": 1188,
       "ready_registrations_by_prefecture": {
         "14": 65,
-        "15": 160,
+        "15": 169,
         "22": 203,
         "27": 10,
         "40": 119
@@ -1716,7 +1737,7 @@
       "held_source_page_count": 112,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 530,
-      "ready_not_selected_for_active_publication": 27,
+      "ready_not_selected_for_active_publication": 36,
       "run_started_at_utc": "2026-12-09T23:05:30.104Z"
     },
     "held_batches": [
@@ -15341,6 +15362,20 @@
       "source_page": "https://www.city.osaka.lg.jp/ictsenryakushitsu/page/0000688480.html",
       "last_source_url": "https://www.city.osaka.lg.jp/ictsenryakushitsu/cmsfiles/contents/0000688/688480/02_7gaiyo_jigyo.xls",
       "last_registration_id": "osaka-department-financial-statements-b45a930c4d7aabf5e093"
+    },
+    "niigata-monthly-archive": {
+      "read": 9,
+      "complete": 9,
+      "readback": 9,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 72.76,
+      "holds": [],
+      "archive_commit": "47d5585b497dfedae8c2129f99fb40312dacaa77",
+      "evidence_path": "excel-inspection/acquisition/niigata-monthly-archive-2026-12-10-703.json",
+      "source_page": "https://www.pref.niigata.lg.jp/sec/tokei/1356780229634.html",
+      "last_source_url": "https://www.pref.niigata.lg.jp/uploaded/attachment/7837.xlsx",
+      "last_registration_id": "niigata-monthly-archive-4e3f46bad9176a7aa3bc"
     }
   },
   "source_scope_holds": [
