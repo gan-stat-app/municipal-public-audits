@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T09:14:00.187Z",
-  "archive_parent_commit": "403e012cc36878bf1619654632cc19124170aa64",
+  "checked_at_utc": "2026-12-09T09:14:07.241Z",
+  "archive_parent_commit": "136775e64a91124b30394d1410db7b6e04403724",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "703b14136ba99283dc7ac1661920404b2c965b9f",
     "last_processed_scheduled_slot_jst": "2026-12-09T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
-    "ready_registration_count": 221,
+    "ready_registration_count": 229,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -605,6 +605,26 @@
         "evidence_path": "excel-inspection/acquisition/nagoya-2026-12-09-041.json",
         "archive_commit": "403e012cc36878bf1619654632cc19124170aa64",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "04",
+        "first_ready_at_utc": "2026-12-09T09:14:06.557Z",
+        "count": 8,
+        "registration_ids": [
+          "kesennuma-population-fdfc0dcb1b5dffe84e64",
+          "kesennuma-population-dd481d1d50a0f1d30164",
+          "kesennuma-population-f494ff8b690f720346a6",
+          "kesennuma-population-0389979dfc8d3af36a32",
+          "kesennuma-population-8ab71df4c0b8ea28c901",
+          "kesennuma-population-d7211dbe84a26da75620",
+          "kesennuma-population-7b83d6104712f09bea83",
+          "kesennuma-population-17eecce8124b6247d2e5"
+        ],
+        "batch_sha256": "23c83113ff4e1d9507cad44cab0e3a41d29b23c5360d968daa41501c67af7e4e",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/kesennuma-population-2026-12-09-001.json",
+        "archive_commit": "136775e64a91124b30394d1410db7b6e04403724",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -617,9 +637,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T09:13:59.477Z",
+      "checked_at_utc": "2026-12-09T09:14:06.557Z",
       "active_publication_pr": null,
-      "ready_registrations": 221,
+      "ready_registrations": 229,
       "status": "awaiting_publication_window",
       "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
       "held_registrations": 75,
@@ -2356,6 +2376,20 @@
       "source_page": "https://www.pref.niigata.lg.jp/sec/tokei/nenkanr2syou15.html",
       "last_source_url": "https://www.pref.niigata.lg.jp/uploaded/attachment/263563.xlsx",
       "last_registration_id": "niigata-nenkan-2020-263563"
+    },
+    "kesennuma-population": {
+      "read": 8,
+      "complete": 8,
+      "readback": 8,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 60.16,
+      "holds": [],
+      "archive_commit": "136775e64a91124b30394d1410db7b6e04403724",
+      "evidence_path": "excel-inspection/acquisition/kesennuma-population-2026-12-09-001.json",
+      "source_page": "https://www.kesennuma.miyagi.jp/sec/s021/010/020/130/20200218174617.html",
+      "last_source_url": "https://www.kesennuma.miyagi.jp/sec/s021/010/020/130/004/20220331_chiku_nenrei_jinkou.xlsx",
+      "last_registration_id": "kesennuma-population-17eecce8124b6247d2e5"
     }
   },
   "source_scope_holds": [
