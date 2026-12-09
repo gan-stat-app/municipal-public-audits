@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T23:32:08.327Z",
-  "archive_parent_commit": "d34af2c566618209c7150be769ada57ef7a89ec0",
+  "checked_at_utc": "2026-12-09T23:32:26.847Z",
+  "archive_parent_commit": "4ec207f4aa32b6e3d92d8a80aebf40db94830dff",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "72bdcdac1d0fa984179707da1e2535c83e256040",
     "last_processed_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
-    "ready_registration_count": 654,
+    "ready_registration_count": 663,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -1794,6 +1794,27 @@
         "evidence_path": "excel-inspection/acquisition/osaka-department-financial-statements-2026-12-10-192.json",
         "archive_commit": "d34af2c566618209c7150be769ada57ef7a89ec0",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "40",
+        "first_ready_at_utc": "2026-12-09T23:32:26.847Z",
+        "count": 9,
+        "registration_ids": [
+          "d91c32c5-dfdd-4354-8310-422b7fc2503c",
+          "e9b82cf9-1f79-4259-9cfa-fab1d26d0ea5",
+          "ae878988-3f52-4648-9945-23e8a7ae84de",
+          "a505fa2e-90dc-4c78-abff-ff5de733f88f",
+          "526f7459-8a71-425f-bd66-baee9cd4e00a",
+          "69f1174b-7ad9-4545-94f5-a61c87389efc",
+          "59715338-c65a-4424-a574-d186e7e04d94",
+          "17f7f34d-78c7-4710-a50b-5b028ed28e1a",
+          "18385264-de5f-40e9-8ab5-f0a04ac4f236"
+        ],
+        "batch_sha256": "c1953610e4f0fec587581497f0ff15074580961d9eb47f8fb4ce4ef15b956bbf",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/fukuoka-bodik-census-2015-later-2026-12-10-016.json",
+        "archive_commit": "4ec207f4aa32b6e3d92d8a80aebf40db94830dff",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1824,9 +1845,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T23:32:08.327Z",
+      "checked_at_utc": "2026-12-09T23:32:26.847Z",
       "active_publication_pr": 1190,
-      "ready_registrations": 654,
+      "ready_registrations": 663,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
       "held_registrations": 108,
@@ -1846,13 +1867,13 @@
         "15": 159,
         "22": 199,
         "27": 199,
-        "40": 73
+        "40": 82
       },
       "ready_reconciled_main_commit": "72bdcdac1d0fa984179707da1e2535c83e256040",
       "held_source_page_count": 112,
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 508,
-      "ready_not_selected_for_active_publication": 146,
+      "ready_not_selected_for_active_publication": 155,
       "run_started_at_utc": "2026-12-09T23:05:30.104Z"
     },
     "held_batches": [
@@ -16137,18 +16158,18 @@
       "last_registration_id": "kawasaki-long-term-population-ef72e185b3ef53315cde"
     },
     "fukuoka-bodik-census-2015-later": {
-      "read": 15,
-      "complete": 15,
-      "readback": 15,
+      "read": 24,
+      "complete": 24,
+      "readback": 24,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 120.188,
+      "acquisition_and_scan_seconds": 194.803,
       "holds": [],
-      "archive_commit": "f877b014684127ed6e2e82e7b827cf9df3bb196c",
-      "evidence_path": "excel-inspection/acquisition/fukuoka-bodik-census-2015-later-2026-12-10-008.json",
+      "archive_commit": "4ec207f4aa32b6e3d92d8a80aebf40db94830dff",
+      "evidence_path": "excel-inspection/acquisition/fukuoka-bodik-census-2015-later-2026-12-10-016.json",
       "source_page": "https://data.bodik.jp/dataset/401307_census27-1-2",
-      "last_source_url": "https://data.bodik.jp/dataset/c6e7377c-39ff-4305-8797-ba3fa24c09b6/resource/59f68397-f149-45bb-a220-3c9c51ada328/download/0043_01_01.xlsx",
-      "last_registration_id": "59f68397-f149-45bb-a220-3c9c51ada328"
+      "last_source_url": "https://data.bodik.jp/dataset/c6e7377c-39ff-4305-8797-ba3fa24c09b6/resource/18385264-de5f-40e9-8ab5-f0a04ac4f236/download/0052_01_02.xlsx",
+      "last_registration_id": "18385264-de5f-40e9-8ab5-f0a04ac4f236"
     }
   },
   "source_scope_holds": [
