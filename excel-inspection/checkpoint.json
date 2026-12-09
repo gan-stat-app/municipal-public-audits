@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T09:56:45.789Z",
-  "archive_parent_commit": "4135a10a6319ef6caf37f618a3fabad604f2c9ac",
+  "checked_at_utc": "2026-12-09T09:56:55.982Z",
+  "archive_parent_commit": "61a1ff305db30b6adce69e13aca351d2cecf9444",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -1675,6 +1675,22 @@
           }
         ],
         "passed": true
+      },
+      "main_ci": {
+        "event": "push",
+        "sha": "959f505b3bc5d2438b8e5c8c84fab891c05b1d2b",
+        "run": 48275988384,
+        "status": "in_progress",
+        "conclusion": null,
+        "jobs": [
+          {
+            "name": "scope",
+            "status": "in_progress",
+            "conclusion": null,
+            "step": "Run actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1"
+          }
+        ],
+        "passed": false
       }
     },
     "checked_prs_url": "https://github.com/gan-stat-app/municipal-smr-site/pulls",
@@ -1693,7 +1709,7 @@
       "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
       "held_registrations": 75,
       "site_publication_increment": 509,
-      "ci_run": 48274455400,
+      "ci_run": 48275988384,
       "workers_deployment": null,
       "scope_match": "Targeted checks passed before and after merge. Production HTML (excluding only the injected analytics beacon), 16-item CSV and JSON, and the nationwide catalogue matched.",
       "workers_build_id": "4d7e3944-f685-4bfd-b30a-82dd4bd6b799",
@@ -1706,7 +1722,7 @@
       },
       "ready_reconciled_main_commit": "2ef02aec51b928f667e73e54a0123246557c060d",
       "held_source_page_count": 8,
-      "next_operation": "Carry forward the verified later inspection records to the next eligible publication window."
+      "next_operation": "Verify the exact main commit limited checks, Workers delivery and production HTML, CSV, JSON, and catalogue."
     },
     "held_batches": [
       {
