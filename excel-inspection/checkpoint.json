@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T11:29:03.396Z",
-  "archive_parent_commit": "d8f0dff7ea551e39b7943c89d43174d55fd5855a",
+  "checked_at_utc": "2026-12-09T11:29:22.889Z",
+  "archive_parent_commit": "83f43ed3f4c9bcd755c337a418d6e0b123cbcb33",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "cb772a11600c8a9880bf5a0a96c6cb217c14dd26",
     "last_processed_scheduled_slot_jst": "2026-12-09T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
-    "ready_registration_count": 619,
+    "ready_registration_count": 627,
     "ready_batches": [
       {
         "prefecture_code": "14",
@@ -1805,6 +1805,26 @@
         "evidence_path": "excel-inspection/acquisition/kyoto-resident-age-older-2026-12-09-088.json",
         "archive_commit": "d8f0dff7ea551e39b7943c89d43174d55fd5855a",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "27",
+        "first_ready_at_utc": "2026-12-09T11:29:22.889Z",
+        "count": 8,
+        "registration_ids": [
+          "osaka-yearbook-d9050a5cdae521af9be4",
+          "osaka-yearbook-3873e46cd47e86d94c94",
+          "osaka-yearbook-3807a011191d4628f828",
+          "osaka-yearbook-697be459ef6c14632a8d",
+          "osaka-yearbook-30038568e1a1b37670af",
+          "osaka-yearbook-707c8ae1447a87e00a79",
+          "osaka-yearbook-9afaa8a434fcb89b2efb",
+          "osaka-yearbook-66d3e4e6f7525617f084"
+        ],
+        "batch_sha256": "9c4800883a4ff137105d7c08a213eeb06296618e55deb40c1025c294213411ab",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/osaka-yearbook-2026-12-09-001.json",
+        "archive_commit": "83f43ed3f4c9bcd755c337a418d6e0b123cbcb33",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1835,9 +1855,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T11:29:03.395Z",
+      "checked_at_utc": "2026-12-09T11:29:22.889Z",
       "active_publication_pr": 1171,
-      "ready_registrations": 619,
+      "ready_registrations": 627,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
       "held_registrations": 75,
@@ -6552,6 +6572,20 @@
       "source_page": "https://www.pref.niigata.lg.jp/sec/tokei/1269298877355.html",
       "last_source_url": "https://www.pref.niigata.lg.jp/uploaded/attachment/6083.xls",
       "last_registration_id": "niigata-nenkan-2009-6083"
+    },
+    "osaka-yearbook": {
+      "read": 8,
+      "complete": 8,
+      "readback": 8,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 60.595,
+      "holds": [],
+      "archive_commit": "83f43ed3f4c9bcd755c337a418d6e0b123cbcb33",
+      "evidence_path": "excel-inspection/acquisition/osaka-yearbook-2026-12-09-001.json",
+      "source_page": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000675866.html",
+      "last_source_url": "https://www.city.osaka.lg.jp/toshikeikaku/cmsfiles/contents/0000675/675866/2025_008_HP.xlsx",
+      "last_registration_id": "osaka-yearbook-66d3e4e6f7525617f084"
     }
   },
   "source_scope_holds": [
