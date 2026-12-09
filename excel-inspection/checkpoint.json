@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T10:01:56.357Z",
-  "archive_parent_commit": "fd79a921c0309718eb001ea776d830b625ba7cd4",
+  "checked_at_utc": "2026-12-09T10:04:29.742Z",
+  "archive_parent_commit": "3444e330a7967b0f10eaa946fd315f5225fc612c",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "959f505b3bc5d2438b8e5c8c84fab891c05b1d2b",
     "last_processed_scheduled_slot_jst": "2026-12-09T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
-    "ready_registration_count": 577,
+    "ready_registration_count": 585,
     "ready_batches": [
       {
         "prefecture_code": "23",
@@ -1635,6 +1635,26 @@
         "evidence_path": "excel-inspection/acquisition/nagoya-2026-12-09-326.json",
         "archive_commit": "bfca05e261afa29d0d41cb2d610bc10d0350c0da",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "23",
+        "first_ready_at_utc": "2026-12-09T10:04:29.742Z",
+        "count": 8,
+        "registration_ids": [
+          "nagoya-0649666014bec9224191",
+          "nagoya-f7edf5a4edb367bbc718",
+          "nagoya-4facde86ac3189893a02",
+          "nagoya-e01f7e26d1266a30b263",
+          "nagoya-e616338087ed7c7e146e",
+          "nagoya-9da9a32ddc07a525c2bf",
+          "nagoya-8792ecfc2f2012192a5a",
+          "nagoya-4461dad6b1e542687051"
+        ],
+        "batch_sha256": "01f88cf93b56ef62666f4a3e039b1f3687ae9ec03b31d6f4a5841249f5809502",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/nagoya-2026-12-09-333.json",
+        "archive_commit": "3444e330a7967b0f10eaa946fd315f5225fc612c",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1709,9 +1729,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T09:52:10.108Z",
+      "checked_at_utc": "2026-12-09T10:04:29.742Z",
       "active_publication_pr": 1168,
-      "ready_registrations": 577,
+      "ready_registrations": 585,
       "status": "main_ci_and_workers_pending",
       "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
       "held_registrations": 75,
@@ -4247,7 +4267,22 @@
       "position": "公式176リンクから既往158候補の対応を確認。照合後に未処理の範囲を確定"
     }
   ],
-  "current_inspection": {},
+  "current_inspection": {
+    "nagoya": {
+      "read": 8,
+      "complete": 8,
+      "readback": 8,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 63.711,
+      "holds": [],
+      "archive_commit": "3444e330a7967b0f10eaa946fd315f5225fc612c",
+      "evidence_path": "excel-inspection/acquisition/nagoya-2026-12-09-333.json",
+      "source_page": "https://www.city.nagoya.jp/shisei/toukei/1003703/1004106/1034294.html",
+      "last_source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/034/294/15-25-r07.xlsx",
+      "last_registration_id": "nagoya-4461dad6b1e542687051"
+    }
+  },
   "source_scope_holds": [
     {
       "prefecture_code": "15",
