@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T12:33:38.394Z",
-  "archive_parent_commit": "ed8546f0b1f4afdb83f922b03fe6deceb9912679",
+  "checked_at_utc": "2026-12-09T12:34:07.322Z",
+  "archive_parent_commit": "3d5f506b49a3b38246fc15326f123a90ef62014a",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "bd2ce272ce10f8970b8e45e2d97ccb30bfbe50c8",
     "last_processed_scheduled_slot_jst": "2026-12-09T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
-    "ready_registration_count": 826,
+    "ready_registration_count": 833,
     "ready_batches": [
       {
         "prefecture_code": "26",
@@ -2389,6 +2389,25 @@
         "evidence_path": "excel-inspection/acquisition/kyoto-resident-age-older-2026-12-09-445.json",
         "archive_commit": "ed8546f0b1f4afdb83f922b03fe6deceb9912679",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "27",
+        "first_ready_at_utc": "2026-12-09T12:34:07.322Z",
+        "count": 7,
+        "registration_ids": [
+          "osaka-ward-overview-0224ee789db845046e5a",
+          "osaka-ward-overview-5a2b8e275094b17bb7c6",
+          "osaka-ward-overview-ed533d80ce03ed227718",
+          "osaka-ward-overview-b1529b9d497dc0d86263",
+          "osaka-ward-overview-b68adede462a8e9296ba",
+          "osaka-ward-overview-a7fd311f7163e76b9730",
+          "osaka-ward-overview-f371d72b6931f4c31015"
+        ],
+        "batch_sha256": "ad5cc8ec9ca86983dc8403ef1a2b07c51efddee4783a30fcd278faa9cf10baaa",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/osaka-ward-overview-2026-12-09-001.json",
+        "archive_commit": "3d5f506b49a3b38246fc15326f123a90ef62014a",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2450,9 +2469,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T12:33:38.394Z",
+      "checked_at_utc": "2026-12-09T12:34:07.322Z",
       "active_publication_pr": 1174,
-      "ready_registrations": 826,
+      "ready_registrations": 833,
       "status": "main_ci_pending",
       "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
       "held_registrations": 75,
@@ -8499,6 +8518,20 @@
       "source_page": "https://www.city.nagoya.jp/shisei/toukei/1003703/1003773/1003809/1034259/1003859.html",
       "last_source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/003/859/chushutsushosai-6.xls",
       "last_registration_id": "nagoya-census-2005-657a20f43272a96c35ec"
+    },
+    "osaka-ward-overview": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 62.05,
+      "holds": [],
+      "archive_commit": "3d5f506b49a3b38246fc15326f123a90ef62014a",
+      "evidence_path": "excel-inspection/acquisition/osaka-ward-overview-2026-12-09-001.json",
+      "source_page": "https://www.city.osaka.lg.jp/shimin/page/0000686304.html",
+      "last_source_url": "https://www.city.osaka.lg.jp/shimin/cmsfiles/contents/0000686/686304/03-03-03huzokusetubiriyouryoukinsiyouryou.xlsx",
+      "last_registration_id": "osaka-ward-overview-f371d72b6931f4c31015"
     }
   },
   "source_scope_holds": [
