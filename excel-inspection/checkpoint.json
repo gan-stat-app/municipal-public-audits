@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T20:42:26.946Z",
-  "archive_parent_commit": "17b9ac886e3b904a9811567847a8345e19d77e71",
+  "checked_at_utc": "2026-12-09T20:42:45.710Z",
+  "archive_parent_commit": "3bed66faad91a2a61a848066893a090d0f1ed4b2",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "d035e24358efe3ed75a6d6932b1d9d55715e80aa",
     "last_processed_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
-    "ready_registration_count": 470,
+    "ready_registration_count": 478,
     "ready_batches": [
       {
         "prefecture_code": "27",
@@ -1118,6 +1118,26 @@
         "evidence_path": "excel-inspection/acquisition/osaka-statistical-time-series-2026-12-10-001.json",
         "archive_commit": "17b9ac886e3b904a9811567847a8345e19d77e71",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "14",
+        "first_ready_at_utc": "2026-12-09T20:42:45.710Z",
+        "count": 8,
+        "registration_ids": [
+          "kawasaki-monthly-households-d1d073f9a3edf455098a",
+          "kawasaki-monthly-households-30daf71e66c37b70c4a9",
+          "kawasaki-monthly-households-794485d61b78d83eec05",
+          "kawasaki-monthly-households-98b9f150129e448d1d5f",
+          "kawasaki-monthly-households-23c6db59990c50d145ab",
+          "kawasaki-monthly-households-d9d9b8adf9ceb9341fd0",
+          "kawasaki-monthly-households-bbc78d12607d3f9e2a17",
+          "kawasaki-monthly-households-d1bb7e6a16adda484367"
+        ],
+        "batch_sha256": "4af033d01a0cd2c15a62576a405d250bea362394f5474216b0878779caa4f97e",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/kawasaki-monthly-households-2026-12-10-059.json",
+        "archive_commit": "3bed66faad91a2a61a848066893a090d0f1ed4b2",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -1130,9 +1150,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T20:42:26.946Z",
+      "checked_at_utc": "2026-12-09T20:42:45.710Z",
       "active_publication_pr": null,
-      "ready_registrations": 470,
+      "ready_registrations": 478,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
       "held_registrations": 108,
@@ -1148,7 +1168,7 @@
       "workers_build_id": "f76786b6-4558-42c8-9d91-0d71926c8009",
       "most_recent_published_pr": 1185,
       "ready_registrations_by_prefecture": {
-        "14": 208,
+        "14": 216,
         "15": 128,
         "27": 134
       },
@@ -1156,7 +1176,7 @@
       "held_source_page_count": 14,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 470,
+      "ready_not_selected_for_active_publication": 478,
       "run_started_at_utc": "2026-12-09T20:06:43.312Z"
     },
     "held_batches": [
@@ -13665,18 +13685,18 @@
       "last_registration_id": "kawasaki-population-2008-2012-e002b650a18c68cf6952"
     },
     "kawasaki-monthly-households": {
-      "read": 58,
-      "complete": 58,
-      "readback": 58,
+      "read": 66,
+      "complete": 66,
+      "readback": 66,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 466.393,
+      "acquisition_and_scan_seconds": 532.88,
       "holds": [],
-      "archive_commit": "080974d44e5e490ad3a83ea79397569820c60235",
-      "evidence_path": "excel-inspection/acquisition/kawasaki-monthly-households-2026-12-10-047.json",
-      "source_page": "https://www.city.kawasaki.jp/170/page/0000144988.html",
-      "last_source_url": "https://www.city.kawasaki.jp/170/cmsfiles/contents/0000144/144988/2211(no694).xls",
-      "last_registration_id": "kawasaki-monthly-households-e7df8aed774a590153d5"
+      "archive_commit": "3bed66faad91a2a61a848066893a090d0f1ed4b2",
+      "evidence_path": "excel-inspection/acquisition/kawasaki-monthly-households-2026-12-10-059.json",
+      "source_page": "https://www.city.kawasaki.jp/170/page/0000130610.html",
+      "last_source_url": "https://www.city.kawasaki.jp/170/cmsfiles/contents/0000130/130610/2107(no678).xls",
+      "last_registration_id": "kawasaki-monthly-households-d1bb7e6a16adda484367"
     },
     "osaka-statistical-time-series": {
       "read": 15,
