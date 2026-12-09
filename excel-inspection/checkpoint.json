@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T09:52:11.067Z",
-  "archive_parent_commit": "bfca05e261afa29d0d41cb2d610bc10d0350c0da",
+  "checked_at_utc": "2026-12-09T09:52:18.241Z",
+  "archive_parent_commit": "8a9ea4128c6b88f1b29baf7ccd2f9ff1ff146b8f",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -1678,11 +1678,13 @@
       "workers_build_id": "4d7e3944-f685-4bfd-b30a-82dd4bd6b799",
       "most_recent_published_pr": 1167,
       "ready_registrations_by_prefecture": {
-        "15": 86,
-        "22": 38
+        "12": 155,
+        "15": 69,
+        "23": 192,
+        "09": 161
       },
       "ready_reconciled_main_commit": "2ef02aec51b928f667e73e54a0123246557c060d",
-      "held_source_page_count": 4,
+      "held_source_page_count": 8,
       "next_operation": "Carry forward the verified later inspection records to the next eligible publication window."
     },
     "held_batches": [
@@ -3799,7 +3801,7 @@
     "new_bytes": 113645,
     "duplicate_bytes_avoided": 0
   },
-  "next": "新潟県統計年鑑 2021の未処理範囲から再開。",
+  "next": "確認済みの再開位置から 名古屋市統計年鑑の検査を継続。",
   "last_verified_bundle": {
     "parent_commit": "86dd8bb9ec2959173ca07c6de0e646ebe544e8ad",
     "commit": "1c92c1204cf30b67945b560d6523686ec2591590",
@@ -4008,39 +4010,190 @@
     "next_chapter_page": null
   },
   "last_inspection_summary": {
-    "first_valid_retrieval": "2026-12-09T17:06:04+09:00",
-    "last_valid_retrieval": "2026-12-09T17:51:54+09:00",
-    "retrieval_span_seconds": 2750,
-    "original_workbooks_read": 368,
-    "duplicate_workbooks_excluded": 0,
-    "duplicate_bytes_excluded_from_records": 0,
-    "complete_16_item_records": 368,
-    "inspection_records_readback_verified": 368,
+    "first_valid_retrieval": "2026-12-09T18:04:23+09:00",
+    "last_valid_retrieval": "2026-12-09T18:52:01+09:00",
+    "retrieval_span_seconds": 2858,
+    "original_workbooks_read": 965,
+    "duplicate_workbooks_excluded": 3,
+    "duplicate_bytes_excluded_from_records": 323955,
+    "complete_16_item_records": 962,
+    "inspection_records_readback_verified": 962,
     "new_originals_archived": 0,
     "new_original_archive_bytes": 0,
-    "acquisition_and_scan_seconds": 3195.345,
+    "acquisition_and_scan_seconds": 7573.229,
     "official_zip_workbooks_read": 0,
     "official_zip_requests": 0,
-    "direct_workbooks_read": 368,
+    "direct_workbooks_read": 965,
     "prefecture_record_counts": {
-      "15": 178,
-      "22": 190
+      "12": 243,
+      "15": 145,
+      "23": 331,
+      "04": 34,
+      "09": 209
     },
-    "published_registrations": 506,
-    "previous_ready_registrations": 262,
-    "new_ready_registrations": 368,
-    "ready_after_publication": 124,
-    "partial_or_failed_attempts": []
+    "published_registrations": 509,
+    "previous_ready_registrations": 124,
+    "new_ready_registrations": 962,
+    "ready_after_publication": 577,
+    "partial_or_failed_attempts": [
+      {
+        "registration_id": "nagoya-34258455c06b85687be4",
+        "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/034/290/11-04-r07.xlsx",
+        "source_page": "https://www.city.nagoya.jp/shisei/toukei/1003703/1004106/1034290.html",
+        "outcome": "parse_error"
+      }
+    ],
+    "source_results": [
+      {
+        "source": "新潟県統計年鑑 2021",
+        "publisher": "新潟県",
+        "prefecture_code": "15",
+        "original_workbooks_read": 8,
+        "complete_16_item_records": 8,
+        "inspection_records_readback": 8,
+        "last_registration_id": "niigata-nenkan-2021-309782",
+        "evidence_path": "excel-inspection/acquisition/niigata-yearbook-2021-2026-12-09-027.json",
+        "archive_commit": "2bc9b9021acf27d0c9e13db0f70e851b03adf70c",
+        "stop_status": ""
+      },
+      {
+        "source": "名古屋市統計年鑑",
+        "publisher": "名古屋市",
+        "prefecture_code": "23",
+        "original_workbooks_read": 331,
+        "complete_16_item_records": 331,
+        "inspection_records_readback": 331,
+        "last_registration_id": "nagoya-51c4191740dcf3b5556c",
+        "evidence_path": "excel-inspection/acquisition/nagoya-2026-12-09-326.json",
+        "archive_commit": "bfca05e261afa29d0d41cb2d610bc10d0350c0da",
+        "stop_status": "checkpoint_cutoff"
+      },
+      {
+        "source": "気仙沼市統計書",
+        "publisher": "気仙沼市",
+        "prefecture_code": "04",
+        "original_workbooks_read": 19,
+        "complete_16_item_records": 19,
+        "inspection_records_readback": 19,
+        "last_registration_id": "kesennuma-da78d578eeeca55e465f",
+        "evidence_path": "excel-inspection/acquisition/kesennuma-2026-12-09-017.json",
+        "archive_commit": "2ee24c3791d849b9cbdb92f28fab848a7a77f6a8",
+        "stop_status": ""
+      },
+      {
+        "source": "新潟県統計年鑑 2020",
+        "publisher": "新潟県",
+        "prefecture_code": "15",
+        "original_workbooks_read": 34,
+        "complete_16_item_records": 33,
+        "inspection_records_readback": 33,
+        "last_registration_id": "niigata-nenkan-2020-258448",
+        "evidence_path": "excel-inspection/acquisition/niigata-yearbook-2020-2026-12-09-032.json",
+        "archive_commit": "6ce4adc51709e6da9ad3287f9f9e6c69f9b35edd",
+        "stop_status": ""
+      },
+      {
+        "source": "気仙沼市の人口統計",
+        "publisher": "気仙沼市",
+        "prefecture_code": "04",
+        "original_workbooks_read": 15,
+        "complete_16_item_records": 15,
+        "inspection_records_readback": 15,
+        "last_registration_id": "kesennuma-population-4c5a6a8a903280beb02f",
+        "evidence_path": "excel-inspection/acquisition/kesennuma-population-2026-12-09-009.json",
+        "archive_commit": "cee222b259983f9731062957cd02b360687dcbeb",
+        "stop_status": ""
+      },
+      {
+        "source": "千葉市統計書",
+        "publisher": "千葉市",
+        "prefecture_code": "12",
+        "original_workbooks_read": 34,
+        "complete_16_item_records": 34,
+        "inspection_records_readback": 34,
+        "last_registration_id": "chiba-city-39c246416f3633ccc81d",
+        "evidence_path": "excel-inspection/acquisition/chiba-city-2026-12-09-032.json",
+        "archive_commit": "5a3de603896d548297347392e70d8afb4a99c766",
+        "stop_status": ""
+      },
+      {
+        "source": "新潟県統計年鑑 2019",
+        "publisher": "新潟県",
+        "prefecture_code": "15",
+        "original_workbooks_read": 35,
+        "complete_16_item_records": 35,
+        "inspection_records_readback": 35,
+        "last_registration_id": "niigata-nenkan-2019-209787",
+        "evidence_path": "excel-inspection/acquisition/niigata-yearbook-2019-2026-12-09-031.json",
+        "archive_commit": "d66051ca628be5d2069b66d6a6d78fdfdc311b92",
+        "stop_status": ""
+      },
+      {
+        "source": "千葉市統計書の旧年度版",
+        "publisher": "千葉市",
+        "prefecture_code": "12",
+        "original_workbooks_read": 211,
+        "complete_16_item_records": 209,
+        "inspection_records_readback": 209,
+        "last_registration_id": "chiba-archive-c3bebcda1f1c7e8262c0",
+        "evidence_path": "excel-inspection/acquisition/chiba-archive-2026-12-09-205.json",
+        "archive_commit": "f5dbe00096527384607fdaa6674a742face3d170",
+        "stop_status": ""
+      },
+      {
+        "source": "宇都宮市の総合統計",
+        "publisher": "宇都宮市",
+        "prefecture_code": "09",
+        "original_workbooks_read": 209,
+        "complete_16_item_records": 209,
+        "inspection_records_readback": 209,
+        "last_registration_id": "utsunomiya-25fb0a3452239a00c1e4",
+        "evidence_path": "excel-inspection/acquisition/utsunomiya-2026-12-09-205.json",
+        "archive_commit": "1fed1e96696965d545c14ef7158a37dd8daa2eb2",
+        "stop_status": ""
+      },
+      {
+        "source": "新潟県統計年鑑 2018",
+        "publisher": "新潟県",
+        "prefecture_code": "15",
+        "original_workbooks_read": 34,
+        "complete_16_item_records": 34,
+        "inspection_records_readback": 34,
+        "last_registration_id": "niigata-nenkan-2018-146262",
+        "evidence_path": "excel-inspection/acquisition/niigata-yearbook-2018-2026-12-09-032.json",
+        "archive_commit": "4ec5b1c10bda7d1200055c4dcc18c1068101f901",
+        "stop_status": ""
+      },
+      {
+        "source": "新潟県統計年鑑 2017",
+        "publisher": "新潟県",
+        "prefecture_code": "15",
+        "original_workbooks_read": 35,
+        "complete_16_item_records": 35,
+        "inspection_records_readback": 35,
+        "last_registration_id": "niigata-nenkan-2017-100791",
+        "evidence_path": "excel-inspection/acquisition/niigata-yearbook-2017-2026-12-09-032.json",
+        "archive_commit": "268148305e6621bda67644981f99df28ff57d04c",
+        "stop_status": ""
+      }
+    ],
+    "metadata_only_checks": [
+      {
+        "source_page": "https://www.city.niigata.lg.jp/shisei/seisaku/it/open-data/opendata-toukei/index.html",
+        "scope": "社会事象情報の公開カタログ",
+        "status": "確認した配下でExcel配布リンクなし"
+      }
+    ]
   },
   "next_sources": [
     {
-      "prefecture_code": "15",
-      "publisher": "新潟県",
-      "source": "新潟県統計年鑑 2021",
-      "source_page": "https://www.pref.niigata.lg.jp/sec/tokei/nenkanr3syou18.html",
-      "next_source_url": "https://www.pref.niigata.lg.jp/uploaded/attachment/309796.xlsx",
-      "previous_completed_registration_id": "niigata-nenkan-2021-310544",
-      "position": "保存済みURLを除外し、この位置から再開"
+      "prefecture_code": "23",
+      "publisher": "名古屋市",
+      "source": "名古屋市統計年鑑",
+      "source_page": "https://www.city.nagoya.jp/shisei/toukei/1003703/1004106/1034294.html",
+      "next_source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/034/294/15-19-r07.xlsx",
+      "previous_completed_registration_id": "nagoya-51c4191740dcf3b5556c",
+      "position": "記録済みの配布URLとSHAを除外し、この位置から再開"
     },
     {
       "prefecture_code": "29",
@@ -4245,6 +4398,38 @@
       "source_page": "https://www.city.shizuoka.lg.jp/s2934/s013134.html",
       "stage": "source_scope",
       "reason": "版固有の利用条件の確認待ち",
+      "workbook_fetch_attempted": false
+    },
+    {
+      "prefecture_code": "15",
+      "publisher": "新潟県",
+      "source_page": "https://www.pref.niigata.lg.jp/sec/tokei/1356914101109.html",
+      "stage": "source_scope",
+      "reason": "資料固有の利用条件を追加照合",
+      "workbook_fetch_attempted": false
+    },
+    {
+      "prefecture_code": "12",
+      "publisher": "千葉市",
+      "source_page": "https://www.city.chiba.jp/sogoseisaku/sogoseisaku/kikaku/tokei/24toukeisyo.html",
+      "stage": "source_scope",
+      "reason": "資料固有の利用条件を追加照合",
+      "workbook_fetch_attempted": false
+    },
+    {
+      "prefecture_code": "12",
+      "publisher": "千葉市",
+      "source_page": "https://www.city.chiba.jp/sogoseisaku/sogoseisaku/kikaku/tokei/23toukeisyo.html",
+      "stage": "source_scope",
+      "reason": "資料固有の利用条件を追加照合",
+      "workbook_fetch_attempted": false
+    },
+    {
+      "prefecture_code": "12",
+      "publisher": "千葉市",
+      "source_page": "https://www.city.chiba.jp/sogoseisaku/sogoseisaku/kikaku/tokei/22toukeisyo.html",
+      "stage": "source_scope",
+      "reason": "資料固有の利用条件を追加照合",
       "workbook_fetch_attempted": false
     }
   ]
