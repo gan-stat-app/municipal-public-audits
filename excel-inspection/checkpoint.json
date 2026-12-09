@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T20:22:43.822Z",
-  "archive_parent_commit": "e63200f1fc5c1ff09180d6a2a951197136800618",
+  "checked_at_utc": "2026-12-09T20:22:50.375Z",
+  "archive_parent_commit": "a55e9d1eb0ebb5cb3f168aeba7386c6056969aea",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "d0ae9485b05a3a7d458a4fcc1c73de07fbaafbb1",
     "last_processed_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
-    "ready_registration_count": 557,
+    "ready_registration_count": 564,
     "ready_batches": [
       {
         "prefecture_code": "27",
@@ -1505,6 +1505,25 @@
         "evidence_path": "excel-inspection/acquisition/yokohama-foreign-population-2026-12-10-154.json",
         "archive_commit": "e63200f1fc5c1ff09180d6a2a951197136800618",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "14",
+        "first_ready_at_utc": "2026-12-09T20:22:50.374Z",
+        "count": 7,
+        "registration_ids": [
+          "kawasaki-population-2008-2012-3a388bd18cd98016580c",
+          "kawasaki-population-2008-2012-924313d63b4378915385",
+          "kawasaki-population-2008-2012-a100313da46e3cd0421e",
+          "kawasaki-population-2008-2012-0d5ce071cf78cd9ea1d4",
+          "kawasaki-population-2008-2012-39a434ecfca94a3986c9",
+          "kawasaki-population-2008-2012-7aec66d71656690b31bf",
+          "kawasaki-population-2008-2012-e002b650a18c68cf6952"
+        ],
+        "batch_sha256": "6db904f1d8702b3b8a87d8d6a3ed989db9be179ed0e7084379b75afff46c502a",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/kawasaki-population-2008-2012-2026-12-10-010.json",
+        "archive_commit": "a55e9d1eb0ebb5cb3f168aeba7386c6056969aea",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1534,9 +1553,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T20:22:43.822Z",
+      "checked_at_utc": "2026-12-09T20:22:50.374Z",
       "active_publication_pr": 1185,
-      "ready_registrations": 557,
+      "ready_registrations": 564,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
       "held_registrations": 108,
@@ -1552,7 +1571,7 @@
       "workers_build_id": "27e17f6b-f0ce-4dc2-96f3-cb03bb05510b",
       "most_recent_published_pr": 1184,
       "ready_registrations_by_prefecture": {
-        "14": 164,
+        "14": 171,
         "15": 137,
         "27": 144,
         "40": 112
@@ -1561,7 +1580,7 @@
       "held_source_page_count": 14,
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 512,
-      "ready_not_selected_for_active_publication": 45,
+      "ready_not_selected_for_active_publication": 52,
       "run_started_at_utc": "2026-12-09T20:06:43.312Z"
     },
     "held_batches": [
@@ -13485,18 +13504,18 @@
       "last_registration_id": "yokohama-foreign-population-67f8ec6cd6c1c0bad6ed"
     },
     "kawasaki-population-2008-2012": {
-      "read": 7,
-      "complete": 0,
-      "readback": 0,
-      "duplicate_count": 7,
-      "duplicate_bytes": 680960,
-      "acquisition_and_scan_seconds": 56.502,
+      "read": 16,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 9,
+      "duplicate_bytes": 875520,
+      "acquisition_and_scan_seconds": 135.493,
       "holds": [],
-      "archive_commit": "f7cdb8db7bed50dae35a5795bcdd32345ab2ec7b",
-      "evidence_path": "excel-inspection/acquisition/kawasaki-population-2008-2012-2026-12-10-003.json",
-      "source_page": "https://www.city.kawasaki.jp/170/page/0000015895.html",
-      "last_source_url": "https://www.city.kawasaki.jp/170/cmsfiles/contents/0000015/15895/chouchou.xls",
-      "last_registration_id": "kawasaki-population-2008-2012-0531ad6006023a522f54"
+      "archive_commit": "a55e9d1eb0ebb5cb3f168aeba7386c6056969aea",
+      "evidence_path": "excel-inspection/acquisition/kawasaki-population-2008-2012-2026-12-10-010.json",
+      "source_page": "https://www.city.kawasaki.jp/170/page/0000015682.html",
+      "last_source_url": "https://www.city.kawasaki.jp/170/cmsfiles/contents/0000015/15682/0809city.xls",
+      "last_registration_id": "kawasaki-population-2008-2012-e002b650a18c68cf6952"
     }
   },
   "source_scope_holds": [
