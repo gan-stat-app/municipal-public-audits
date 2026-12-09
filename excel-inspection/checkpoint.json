@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T06:35:33.344Z",
-  "archive_parent_commit": "2f06e45b259ae85cffe66cf92ecf676210d6d790",
+  "checked_at_utc": "2026-12-09T06:36:30.222Z",
+  "archive_parent_commit": "6f605ac6a6ae2946b265dc666708d1aff13d1f8b",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "c824b248e18c60ea1882025cae03192c3cca097c",
     "last_processed_scheduled_slot_jst": "2026-12-09T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
-    "ready_registration_count": 304,
+    "ready_registration_count": 312,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -748,6 +748,26 @@
         "evidence_path": "excel-inspection/acquisition/susono-2018-records-001.json",
         "archive_commit": "2f06e45b259ae85cffe66cf92ecf676210d6d790",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "15",
+        "first_ready_at_utc": "2026-12-09T06:36:30.222Z",
+        "count": 8,
+        "registration_ids": [
+          "niigata-population-2026-486472",
+          "niigata-population-2026-515689",
+          "niigata-population-2026-515690",
+          "niigata-population-2026-515691",
+          "niigata-population-2026-486478",
+          "niigata-population-2026-479916",
+          "niigata-population-2026-515655",
+          "niigata-population-2026-515656"
+        ],
+        "batch_sha256": "71d565d7fcb60af92e711368f29f035e356546c1c1b5a70aecb66ddb68aa1181",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/niigata-population-2026-records-053.json",
+        "archive_commit": "6f605ac6a6ae2946b265dc666708d1aff13d1f8b",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -760,9 +780,9 @@
       "susono_source_present": false
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T06:35:33.344Z",
+      "checked_at_utc": "2026-12-09T06:36:30.222Z",
       "active_publication_pr": null,
-      "ready_registrations": 304,
+      "ready_registrations": 312,
       "status": "awaiting_publication_window",
       "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00"
     }
@@ -918,22 +938,22 @@
   "niigata_monthly_record_run": {
     "source": "https://www.pref.niigata.lg.jp/site/opendata/list1442-3890.html",
     "started_at_utc": "2026-12-09T06:25:18.042Z",
-    "original_downloads": 52,
-    "complete_inspections": 52,
-    "records_readback": 52,
+    "original_downloads": 60,
+    "complete_inspections": 60,
+    "records_readback": 60,
     "duplicate_bytes_avoided": 0,
     "new_original_preservations": 0,
-    "http_seconds": 531.164,
+    "http_seconds": 611.172,
     "publication_increment": 0,
-    "checked_at_utc": "2026-12-09T06:33:08.609Z",
-    "untouched_count": 0,
-    "last_evidence_path": "excel-inspection/acquisition/niigata-population-2026-records-045.json",
-    "last_evidence_commit": "962163ad366df7c3ef3817f2724cc2dca700bb06",
-    "last_evidence_parent": "918b16a0cc0087eedaf7ff8c28b9c7322749c22d",
-    "next_registration_id": null,
-    "next_chapter_page": null,
-    "chapter_pages_read": 8,
-    "chapter_pages_linked": 8
+    "checked_at_utc": "2026-12-09T06:36:30.222Z",
+    "untouched_count": 2,
+    "last_evidence_path": "excel-inspection/acquisition/niigata-population-2026-records-053.json",
+    "last_evidence_commit": "6f605ac6a6ae2946b265dc666708d1aff13d1f8b",
+    "last_evidence_parent": "b1ff29280d5deca8a21cfc73e5844b867d4e28ac",
+    "next_registration_id": "niigata-population-2026-479921",
+    "next_chapter_page": "https://www.pref.niigata.lg.jp/site/tokei/0794348.html",
+    "chapter_pages_read": 10,
+    "chapter_pages_linked": 11
   },
   "susono_2018_record_run": {
     "source": "https://www.city.susono.shizuoka.jp/shisei/12/4/13342.html",
