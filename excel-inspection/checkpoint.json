@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T17:02:12.753Z",
-  "archive_parent_commit": "a88e5cc6308a700009b12412b9fac2465bb58d40",
+  "checked_at_utc": "2026-12-09T17:02:21.232Z",
+  "archive_parent_commit": "2052f4fd28175108a88424f42005e731965589db",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "b1ed9ccd8c45dd79d394b3c9e453874e0b74600c",
     "last_processed_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
-    "ready_registration_count": 425,
+    "ready_registration_count": 435,
     "ready_batches": [
       {
         "prefecture_code": "27",
@@ -881,6 +881,28 @@
         "evidence_path": "excel-inspection/acquisition/sakai-city-ward-zip-2026-12-10-043.json",
         "archive_commit": "a88e5cc6308a700009b12412b9fac2465bb58d40",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "05",
+        "first_ready_at_utc": "2026-12-09T17:02:21.232Z",
+        "count": 10,
+        "registration_ids": [
+          "akita-city-statistics-fa7d388482edff5bb370",
+          "akita-city-statistics-f155e64c73b59e321a3b",
+          "akita-city-statistics-5b4fe79ebf2908df4af0",
+          "akita-city-statistics-d24c7e5f7048597075b0",
+          "akita-city-statistics-d5f32c432d5b551cbf13",
+          "akita-city-statistics-8b09f9763523702592d1",
+          "akita-city-statistics-62734cef89c9f852ab85",
+          "akita-city-statistics-3f29d735b7dfe4a75f18",
+          "akita-city-statistics-5a638b39d6339feb38af",
+          "akita-city-statistics-7f2ff527986cefb65dbd"
+        ],
+        "batch_sha256": "e7470ed5d59f39e9cd892a951d9a79afa3917c71bd6f6c400b9e9281091803f5",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/akita-city-statistics-2026-12-10-001.json",
+        "archive_commit": "2052f4fd28175108a88424f42005e731965589db",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -893,9 +915,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T17:02:12.753Z",
+      "checked_at_utc": "2026-12-09T17:02:21.232Z",
       "active_publication_pr": null,
-      "ready_registrations": 425,
+      "ready_registrations": 435,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
       "held_registrations": 75,
@@ -912,13 +934,14 @@
       "most_recent_published_pr": 1180,
       "ready_registrations_by_prefecture": {
         "15": 73,
-        "27": 352
+        "27": 352,
+        "05": 10
       },
       "ready_reconciled_main_commit": "b1ed9ccd8c45dd79d394b3c9e453874e0b74600c",
       "held_source_page_count": 14,
       "next_operation": "PR #1180の統合コミットの限定CI・Workers・本番照合を続ける。照合後に対象693登録を公開待ちから外す。",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 425,
+      "ready_not_selected_for_active_publication": 435,
       "run_started_at_utc": "2026-12-09T16:58:47.488Z"
     },
     "held_batches": [
@@ -10683,6 +10706,20 @@
       "source_page": "https://www.city.sakai.lg.jp/shisei/tokei/nenreibetsu/zensikunenrei.html",
       "last_source_url": "https://www.city.sakai.lg.jp/shisei/tokei/nenreibetsu/zensikunenrei.files/R07.09_ZSKBNBJ.zip",
       "last_registration_id": "sakai-resident-zip-2d5566ad2265f2cb19d4-03"
+    },
+    "akita-city-statistics": {
+      "read": 10,
+      "complete": 10,
+      "readback": 10,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 90.717,
+      "holds": [],
+      "archive_commit": "2052f4fd28175108a88424f42005e731965589db",
+      "evidence_path": "excel-inspection/acquisition/akita-city-statistics-2026-12-10-001.json",
+      "source_page": "https://www.city.akita.lg.jp/shisei/tokei/1003666/1003568.html",
+      "last_source_url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/003/568/h29.1-12.xls",
+      "last_registration_id": "akita-city-statistics-7f2ff527986cefb65dbd"
     }
   },
   "source_scope_holds": [
