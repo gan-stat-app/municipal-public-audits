@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T23:43:36.331Z",
-  "archive_parent_commit": "b179f61bd1284e4f274883c4ffe70e9b5ff3ad4f",
+  "checked_at_utc": "2026-12-09T23:43:43.634Z",
+  "archive_parent_commit": "32616b473ac07ed003d1c695a389c590b4585f05",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "277dd6bb146f46c86e93ebbe39b22b5c266c37ab",
     "last_processed_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
-    "ready_registration_count": 929,
+    "ready_registration_count": 935,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -2489,6 +2489,24 @@
         "evidence_path": "excel-inspection/acquisition/niigata-monthly-archive-2026-12-10-923.json",
         "archive_commit": "b179f61bd1284e4f274883c4ffe70e9b5ff3ad4f",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "40",
+        "first_ready_at_utc": "2026-12-09T23:43:43.634Z",
+        "count": 6,
+        "registration_ids": [
+          "43aaa738-25c6-4eac-81d7-be04073d562e",
+          "9f8e2411-55f5-487b-a9d9-74a2c10ffe30",
+          "e6cb6c17-ef2d-4559-8fe5-675100318481",
+          "1535ac8f-5269-436f-ba08-28fe6aa41ffe",
+          "a071f2b2-6400-4082-a0f5-daf3b76507a5",
+          "724a4aca-d761-4543-b8f2-ba6919efcb49"
+        ],
+        "batch_sha256": "3df9e9272f2362c21b8b993f20c70ab941a452badab227b3e266267814aff21c",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/fukuoka-bodik-aggregate-tables-2026-12-10-018.json",
+        "archive_commit": "32616b473ac07ed003d1c695a389c590b4585f05",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2550,9 +2568,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T23:43:36.331Z",
+      "checked_at_utc": "2026-12-09T23:43:43.634Z",
       "active_publication_pr": 1190,
-      "ready_registrations": 929,
+      "ready_registrations": 935,
       "status": "main_ci_pending",
       "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
       "held_registrations": 108,
@@ -2572,13 +2590,13 @@
         "15": 227,
         "22": 285,
         "27": 267,
-        "40": 126
+        "40": 132
       },
       "ready_reconciled_main_commit": "72bdcdac1d0fa984179707da1e2535c83e256040",
       "held_source_page_count": 112,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 508,
-      "ready_not_selected_for_active_publication": 421,
+      "ready_not_selected_for_active_publication": 427,
       "run_started_at_utc": "2026-12-09T23:05:30.104Z"
     },
     "held_batches": [
@@ -16877,12 +16895,12 @@
       "last_registration_id": "4dadf739-81c3-4c1a-99b4-c3d7bf8471c6"
     },
     "fukuoka-bodik-aggregate-tables": {
-      "read": 16,
-      "complete": 16,
-      "readback": 16,
+      "read": 22,
+      "complete": 22,
+      "readback": 22,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 136.042,
+      "acquisition_and_scan_seconds": 184.857,
       "holds": [
         {
           "registration_id": "6e176e77-e2b7-4d75-a9ce-30da1f9f5a51",
@@ -16892,11 +16910,11 @@
           "http_status": 404
         }
       ],
-      "archive_commit": "cd1c86b8268785d9c6d7c98858c0ae0de90607d6",
-      "evidence_path": "excel-inspection/acquisition/fukuoka-bodik-aggregate-tables-2026-12-10-010.json",
-      "source_page": "https://data.bodik.jp/dataset/401307_r6shiseianke-to",
-      "last_source_url": "https://data.bodik.jp/dataset/c70bb310-2336-4b3e-a99e-e8a7ee34f13c/resource/e20b7ee5-1f8b-4e4d-9b84-99b221cc9406/download/r606.xlsx",
-      "last_registration_id": "e20b7ee5-1f8b-4e4d-9b84-99b221cc9406"
+      "archive_commit": "32616b473ac07ed003d1c695a389c590b4585f05",
+      "evidence_path": "excel-inspection/acquisition/fukuoka-bodik-aggregate-tables-2026-12-10-018.json",
+      "source_page": "https://data.bodik.jp/dataset/401307_r1shiseianke-to",
+      "last_source_url": "https://data.bodik.jp/dataset/46e869b6-3651-4f0f-b11c-43742802cca3/resource/724a4aca-d761-4543-b8f2-ba6919efcb49/download/r106.xlsx",
+      "last_registration_id": "724a4aca-d761-4543-b8f2-ba6919efcb49"
     }
   },
   "source_scope_holds": [
