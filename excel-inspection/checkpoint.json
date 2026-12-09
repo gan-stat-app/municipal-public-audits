@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T23:29:47.778Z",
-  "archive_parent_commit": "1261b02e7abae1bc35806f0445a7fb1545dcf7e6",
+  "checked_at_utc": "2026-12-09T23:30:16.012Z",
+  "archive_parent_commit": "4831bb0d69a5e75a0066f8a6857d2f6baf77be65",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "72bdcdac1d0fa984179707da1e2535c83e256040",
     "last_processed_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
-    "ready_registration_count": 592,
+    "ready_registration_count": 599,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -1636,6 +1636,25 @@
         "evidence_path": "excel-inspection/acquisition/osaka-department-financial-statements-2026-12-10-171.json",
         "archive_commit": "1261b02e7abae1bc35806f0445a7fb1545dcf7e6",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "40",
+        "first_ready_at_utc": "2026-12-09T23:30:16.012Z",
+        "count": 7,
+        "registration_ids": [
+          "75d60bfb-3119-4074-ae82-75ba5d561a44",
+          "37e980ab-4c32-4c8d-9500-50a1c6b1ced5",
+          "d8fecd20-b677-485a-ba64-e43e7eac7a67",
+          "c4c15b92-3632-40ec-a4e6-311f18bdfa44",
+          "2d253929-9787-404b-996c-052c51674802",
+          "5010d4e5-00ae-4695-8776-c784f7ee805a",
+          "a833e2a5-6cc9-4fdf-a03f-76c4eda6f8ab"
+        ],
+        "batch_sha256": "163558bcfb58ebd2ec5f5c26f4681700fc01937a4c1cc079f28a5295d26c5432",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/fukuoka-bodik-census-2015-later-2026-12-10-001.json",
+        "archive_commit": "4831bb0d69a5e75a0066f8a6857d2f6baf77be65",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1666,9 +1685,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T23:29:47.778Z",
+      "checked_at_utc": "2026-12-09T23:30:16.012Z",
       "active_publication_pr": 1190,
-      "ready_registrations": 592,
+      "ready_registrations": 599,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
       "held_registrations": 108,
@@ -1688,13 +1707,13 @@
         "15": 143,
         "22": 183,
         "27": 184,
-        "40": 58
+        "40": 65
       },
       "ready_reconciled_main_commit": "72bdcdac1d0fa984179707da1e2535c83e256040",
       "held_source_page_count": 112,
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 508,
-      "ready_not_selected_for_active_publication": 84,
+      "ready_not_selected_for_active_publication": 91,
       "run_started_at_utc": "2026-12-09T23:05:30.104Z"
     },
     "held_batches": [
@@ -15977,6 +15996,20 @@
       "source_page": "https://www.city.kawasaki.jp/170/page/0000010875.html",
       "last_source_url": "https://www.city.kawasaki.jp/170/cmsfiles/contents/0000010/10875/jyutaku.xls",
       "last_registration_id": "kawasaki-long-term-population-ef72e185b3ef53315cde"
+    },
+    "fukuoka-bodik-census-2015-later": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 57.061,
+      "holds": [],
+      "archive_commit": "4831bb0d69a5e75a0066f8a6857d2f6baf77be65",
+      "evidence_path": "excel-inspection/acquisition/fukuoka-bodik-census-2015-later-2026-12-10-001.json",
+      "source_page": "https://data.bodik.jp/dataset/401307_census27-1-2",
+      "last_source_url": "https://data.bodik.jp/dataset/c6e7377c-39ff-4305-8797-ba3fa24c09b6/resource/a833e2a5-6cc9-4fdf-a03f-76c4eda6f8ab/download/0032_01_01.xlsx",
+      "last_registration_id": "a833e2a5-6cc9-4fdf-a03f-76c4eda6f8ab"
     }
   },
   "source_scope_holds": [
