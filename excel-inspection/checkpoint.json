@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T19:11:58.077Z",
-  "archive_parent_commit": "ae9bea655a5f75a66608bc4735f081cddfb28d7c",
+  "checked_at_utc": "2026-12-09T19:12:04.833Z",
+  "archive_parent_commit": "e15298446f1eb5def4185060e4bd8b9b1da5bcf1",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "69d5e4fdafcf8fafc722259eea8ba389473ac32c",
     "last_processed_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
-    "ready_registration_count": 183,
+    "ready_registration_count": 187,
     "ready_batches": [
       {
         "prefecture_code": "27",
@@ -435,6 +435,22 @@
         "evidence_path": "excel-inspection/acquisition/niigata-monthly-archive-2026-12-10-033.json",
         "archive_commit": "ae9bea655a5f75a66608bc4735f081cddfb28d7c",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "14",
+        "first_ready_at_utc": "2026-12-09T19:12:04.833Z",
+        "count": 4,
+        "registration_ids": [
+          "kawasaki-population-2013-2017-29ba5206742eb67ff4e7",
+          "kawasaki-population-2013-2017-de788f0621d6c2f08dc1",
+          "kawasaki-population-2013-2017-8f2e2dc2a312f925df25",
+          "kawasaki-population-2013-2017-762a37836a10a2c2c4dc"
+        ],
+        "batch_sha256": "8a093fb92c8797023aa762e747101d11a23ecc1985fc22c9e4855c5ada6c99e0",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/kawasaki-population-2013-2017-2026-12-10-016.json",
+        "archive_commit": "e15298446f1eb5def4185060e4bd8b9b1da5bcf1",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -447,9 +463,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T19:11:58.077Z",
+      "checked_at_utc": "2026-12-09T19:12:04.833Z",
       "active_publication_pr": null,
-      "ready_registrations": 183,
+      "ready_registrations": 187,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
       "held_registrations": 108,
@@ -465,7 +481,7 @@
       "workers_build_id": "137c2d71-f5e0-4c60-8ee6-00b54b2c3dd4",
       "most_recent_published_pr": 1183,
       "ready_registrations_by_prefecture": {
-        "14": 73,
+        "14": 77,
         "15": 45,
         "27": 65
       },
@@ -473,7 +489,7 @@
       "held_source_page_count": 14,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 183,
+      "ready_not_selected_for_active_publication": 187,
       "run_started_at_utc": "2026-12-09T19:01:38.831Z"
     },
     "held_batches": [
@@ -11822,18 +11838,18 @@
       "last_registration_id": "niigata-monthly-archive-c437f5fd899540ed731d"
     },
     "kawasaki-population-2013-2017": {
-      "read": 15,
-      "complete": 12,
-      "readback": 12,
-      "duplicate_count": 3,
-      "duplicate_bytes": 301056,
-      "acquisition_and_scan_seconds": 137.233,
+      "read": 20,
+      "complete": 16,
+      "readback": 16,
+      "duplicate_count": 4,
+      "duplicate_bytes": 394752,
+      "acquisition_and_scan_seconds": 180.174,
       "holds": [],
-      "archive_commit": "f1881dbc9150c2be262c587bd9aed4b8c56a9dd8",
-      "evidence_path": "excel-inspection/acquisition/kawasaki-population-2013-2017-2026-12-10-009.json",
-      "source_page": "https://www.city.kawasaki.jp/170/page/0000059585.html",
-      "last_source_url": "https://www.city.kawasaki.jp/170/cmsfiles/contents/0000059/59585/chouchou.xls",
-      "last_registration_id": "kawasaki-population-2013-2017-ae4659342d8c1622cc54"
+      "archive_commit": "e15298446f1eb5def4185060e4bd8b9b1da5bcf1",
+      "evidence_path": "excel-inspection/acquisition/kawasaki-population-2013-2017-2026-12-10-016.json",
+      "source_page": "https://www.city.kawasaki.jp/170/page/0000047486.html",
+      "last_source_url": "https://www.city.kawasaki.jp/170/cmsfiles/contents/0000047/47486/chouchou.xls",
+      "last_registration_id": "kawasaki-population-2013-2017-013a81e700362eeed04f"
     }
   },
   "source_scope_holds": [
