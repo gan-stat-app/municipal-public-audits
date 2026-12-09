@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T05:01:41Z",
-  "archive_parent_commit": "eb01c0c269b8c49de506c3406eceee34480a3b5d",
+  "checked_at_utc": "2026-12-09T05:05:04Z",
+  "archive_parent_commit": "091fabb0acc7ca27cb429a43bf268be55abe6132",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,16 +11,44 @@
     "main_commit": "a2cc1ac377e23f36b441e22b7ed9a896b5c2ebd8",
     "last_processed_scheduled_slot_jst": "2026-12-09T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
-    "ready_registration_count": 0,
-    "ready_batches": [],
+    "ready_registration_count": 1,
+    "ready_batches": [
+      {
+        "prefecture_code": "22",
+        "first_ready_at_utc": "2026-12-09T05:05:04Z",
+        "count": 1,
+        "registration_ids": [
+          "susono-2017-council-08"
+        ],
+        "batch_sha256": "07f05a37b949a713aff5d8831315169b548fec8b4d66e63919a9b147ae6d9e28",
+        "batch_digest_basis": "one original workbook",
+        "evidence_path": "excel-inspection/manifests/susono-2017-council-08.json",
+        "archive_commit": "091fabb0acc7ca27cb429a43bf268be55abe6132",
+        "status": "awaiting_publication_window"
+      }
+    ],
     "active_pr": null,
     "checked_prs_url": "https://github.com/gan-stat-app/municipal-smr-site/pulls",
     "issue_url": "https://github.com/gan-stat-app/municipal-smr-site/issues/671"
   },
   "original_storage": {
-    "saved_and_readback_verified": 0,
-    "new_bytes": 0,
+    "saved_and_readback_verified": 1,
+    "new_bytes": 14756,
     "duplicate_bytes_avoided": 0
   },
-  "next": "Confirm redistributable, previously unprocessed official workbooks and verify the committed original bytes before counting them as saved."
+  "next": "裾野市統計書・平成29年版の未試行分を、公開条件と公開済み索引に照合して順次処理。",
+  "last_verified_bundle": {
+    "parent_commit": "732649b446a57259c0fa974d847436db4639533f",
+    "commit": "091fabb0acc7ca27cb429a43bf268be55abe6132",
+    "registration_ids": [
+      "susono-2017-council-08"
+    ],
+    "manifest_paths": [
+      "excel-inspection/manifests/susono-2017-council-08.json"
+    ],
+    "original_sha256": [
+      "07f05a37b949a713aff5d8831315169b548fec8b4d66e63919a9b147ae6d9e28"
+    ],
+    "verified_at_utc": "2026-12-09T05:05:04Z"
+  }
 }
