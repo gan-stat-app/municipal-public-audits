@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T06:48:11.836Z",
-  "archive_parent_commit": "e553fadc3950193b995c5e77547c5df121dfc788",
+  "checked_at_utc": "2026-12-09T06:49:01.505Z",
+  "archive_parent_commit": "fb783a52bc4dfdf209674b34d641049bc5710c68",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -924,12 +924,16 @@
       "susono_source_present": false
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T06:48:11.836Z",
+      "checked_at_utc": "2026-12-09T06:49:01.505Z",
       "active_publication_pr": null,
       "ready_registrations": 348,
       "status": "awaiting_publication_window",
       "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
-      "held_registrations": 75
+      "held_registrations": 75,
+      "site_publication_increment": 0,
+      "ci_run": null,
+      "workers_deployment": null,
+      "scope_match": "production inspected source pages and current repository records checked; exact import deduplication remains at site publication"
     },
     "held_batches": [
       {
@@ -1105,6 +1109,28 @@
         "reason": "既往の配布経路保留（robots.txt HTTP 404）を継承。検査記録の読戻しは確認済み。",
         "evidence_url": "https://github.com/gan-stat-app/municipal-smr-site/issues/671#issuecomment-7195616010"
       }
+    ],
+    "production_readback": [
+      {
+        "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
+        "prefectures": 47,
+        "sha256": "17ed465da0af5ae1910f3e2cc6f03b3d272a6c91c48b430815c0727b753aaa81"
+      },
+      {
+        "url": "https://municipal-smr.jp/analysis/document-inspection/15/",
+        "registrations": 5,
+        "new_scope_present": false
+      },
+      {
+        "url": "https://municipal-smr.jp/analysis/document-inspection/22/",
+        "registrations": 436,
+        "new_scope_present": false
+      },
+      {
+        "url": "https://municipal-smr.jp/analysis/document-inspection/29/",
+        "registrations": 560,
+        "new_scope_present": false
+      }
     ]
   },
   "original_storage": {
@@ -1112,7 +1138,7 @@
     "new_bytes": 113645,
     "duplicate_bytes_avoided": 0
   },
-  "next": "裾野市統計書平成29年版の公式リンク列挙分は処理済み。既取得13件の結果証跡を照合し、他の許可済み未着手資料群へ移る。",
+  "next": "裾野市統計書令和元年版と新潟県建築統計月報令和8年7月分の未処理Excelから再開。奈良市は候補URLの照合を継続。",
   "last_verified_bundle": {
     "parent_commit": "86dd8bb9ec2959173ca07c6de0e646ebe544e8ad",
     "commit": "1c92c1204cf30b67945b560d6523686ec2591590",
@@ -1319,5 +1345,53 @@
     "chapter_pages_read": 3,
     "chapter_pages_linked": 3,
     "next_chapter_page": null
-  }
+  },
+  "last_inspection_summary": {
+    "first_valid_retrieval": "2026-12-09T15:03:56+09:00",
+    "last_valid_retrieval": "2026-12-09T15:47:20+09:00",
+    "retrieval_span_seconds": 2604,
+    "original_workbooks_read": 418,
+    "duplicate_workbooks_excluded": 3,
+    "duplicate_bytes_excluded_from_records": 38923,
+    "complete_16_item_records": 415,
+    "inspection_records_readback_verified": 415,
+    "new_originals_archived": 0,
+    "new_original_archive_bytes": 0,
+    "new_ready_registrations": 340,
+    "previous_ready_registrations": 8,
+    "held_after_readback": 75,
+    "published_registrations": 0,
+    "official_zip_workbooks_read": 75,
+    "official_zip_requests": 1,
+    "official_zip_elapsed_seconds": 10.128,
+    "direct_workbooks_read": 343,
+    "prefecture_record_counts": {
+      "15": 142,
+      "22": 273
+    },
+    "closure_status": "verified_source_groups_completed_and_checkpointed"
+  },
+  "next_sources": [
+    {
+      "prefecture_code": "22",
+      "publisher": "裾野市",
+      "source": "統計書 令和元年版",
+      "source_page": "https://www.city.susono.shizuoka.jp/soshiki/3/1/10/2/15327.html",
+      "position": "01 土地・気象の最初の未処理Excelから出典と既往を照合"
+    },
+    {
+      "prefecture_code": "15",
+      "publisher": "新潟県",
+      "source": "建築統計月報 令和8年7月",
+      "source_page": "https://www.pref.niigata.lg.jp/site/jutaku/chakkoutoukei2607.html",
+      "position": "最初の未処理Excel。令和8年8〜10月は照合済み"
+    },
+    {
+      "prefecture_code": "29",
+      "publisher": "奈良市",
+      "source": "統計書 平成28年版 除外13章",
+      "source_page": "https://www.city.nara.lg.jp/soshiki/7/4793.html",
+      "position": "公式176リンクから既往158候補の対応を確認。照合後に未処理の範囲を確定"
+    }
+  ]
 }
