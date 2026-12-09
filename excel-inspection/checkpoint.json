@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T10:53:18.693Z",
-  "archive_parent_commit": "b3c11fe479c4cc936abca6673407a52566363890",
+  "checked_at_utc": "2026-12-09T10:53:46.679Z",
+  "archive_parent_commit": "3855c2dff12a95b9a8bfbcf140fdc344739ed2e3",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -1827,7 +1827,28 @@
       },
       "status": "ci_pending",
       "production_verified": false,
-      "ci_run": 48284804071
+      "ci_run": 48284804071,
+      "pr_ci": {
+        "event": "pull_request",
+        "sha": "6af81c8bb3182b24cd0a00e247ac868319cf96dd",
+        "run": 48284804071,
+        "status": "in_progress",
+        "conclusion": null,
+        "jobs": [
+          {
+            "name": "scope",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "feature-review (national-inspection-table)",
+            "status": "in_progress",
+            "conclusion": null,
+            "step": "Check publication boundary without rebuilding unrelated data"
+          }
+        ],
+        "passed": false
+      }
     },
     "checked_prs_url": "https://github.com/gan-stat-app/municipal-smr-site/pulls",
     "issue_url": "https://github.com/gan-stat-app/municipal-smr-site/issues/671",
@@ -5774,7 +5795,8 @@
       "source_page": "https://www.city.yokohama.lg.jp/city-info/yokohamashi/tokei-chosa/portal/tokeisho/16.html",
       "next_source_url": "https://www.city.yokohama.lg.jp/city-info/yokohamashi/tokei-chosa/portal/tokeisho/16.files/t162005.xlsx",
       "previous_completed_registration_id": "yokohama-93053dd93da681da69f9",
-      "position": "保存済み配布URLとSHAを除外し、指定したページと配布URLから再開"
+      "position": "保存済み配布URLとSHAを除外し、指定したページと配布URLから再開",
+      "unattempted_links_on_resume_page": 8
     },
     {
       "prefecture_code": "15",
@@ -5783,7 +5805,8 @@
       "source_page": "https://www.pref.niigata.lg.jp/sec/tokei/1331240425220.html",
       "next_source_url": "https://www.pref.niigata.lg.jp/uploaded/attachment/4783.xls",
       "previous_completed_registration_id": "niigata-nenkan-2011-4782",
-      "position": "保存済み配布URLとSHAを除外し、指定したページと配布URLから再開"
+      "position": "保存済み配布URLとSHAを除外し、指定したページと配布URLから再開",
+      "unattempted_links_on_resume_page": 2
     },
     {
       "prefecture_code": "26",
@@ -5792,7 +5815,8 @@
       "source_page": "https://data.city.kyoto.lg.jp/dataset/00683/",
       "next_source_url": "https://www2.city.kyoto.lg.jp/sogo/toukei/Population/Data/Resident/Data/202601/Age/10_202601_chobetunenrei.xlsx",
       "previous_completed_registration_id": "kyoto-resident-age-8cf30db164fb2afbad8e",
-      "position": "保存済み配布URLとSHAを除外し、指定したページと配布URLから再開"
+      "position": "保存済み配布URLとSHAを除外し、指定したページと配布URLから再開",
+      "unattempted_links_on_resume_page": 1
     },
     {
       "prefecture_code": "23",
@@ -5801,7 +5825,8 @@
       "source_page": "https://www.city.nagoya.jp/shisei/toukei/1003703/1003773/1003776/1003777.html",
       "next_source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/003/777/ca0280d.xlsx",
       "previous_completed_registration_id": "nagoya-population-survey-5e8690ec4ee6812d9d71",
-      "position": "保存済み配布URLとSHAを除外し、指定したページと配布URLから再開"
+      "position": "保存済み配布URLとSHAを除外し、指定したページと配布URLから再開",
+      "unattempted_links_on_resume_page": 10
     },
     {
       "prefecture_code": "29",
