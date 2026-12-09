@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T11:41:00.591Z",
-  "archive_parent_commit": "d809d291841afa41449e0e061d28208ab1e03b93",
+  "checked_at_utc": "2026-12-09T11:41:18.011Z",
+  "archive_parent_commit": "1e5773de05e14f583d766b87c3d9932c1bcb0990",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "004199da9f09c1bdd77e6aa23eebaaf028096c2c",
     "last_processed_scheduled_slot_jst": "2026-12-09T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
-    "ready_registration_count": 846,
+    "ready_registration_count": 854,
     "ready_batches": [
       {
         "prefecture_code": "14",
@@ -2404,6 +2404,26 @@
         "evidence_path": "excel-inspection/acquisition/osaka-yearbook-archive-2026-12-09-017.json",
         "archive_commit": "d809d291841afa41449e0e061d28208ab1e03b93",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "26",
+        "first_ready_at_utc": "2026-12-09T11:41:18.011Z",
+        "count": 8,
+        "registration_ids": [
+          "kyoto-resident-age-older-8801bdf8e80f3147b142",
+          "kyoto-resident-age-older-977fd0d3929c7ad26316",
+          "kyoto-resident-age-older-5e858e25df47a8ca1bdd",
+          "kyoto-resident-age-older-f970b6cdf8278a692067",
+          "kyoto-resident-age-older-b0f15620d5412cc8ee6d",
+          "kyoto-resident-age-older-97dd9e3118d2f826211d",
+          "kyoto-resident-age-older-ea418780e8e84a3b0b6c",
+          "kyoto-resident-age-older-deae5dec50654d024e7b"
+        ],
+        "batch_sha256": "6ebcdc1bcae53121e89534caa1c64dede946f2d36c0dbdda032cfeb2839247f4",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/kyoto-resident-age-older-2026-12-09-167.json",
+        "archive_commit": "1e5773de05e14f583d766b87c3d9932c1bcb0990",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2465,9 +2485,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T11:41:00.590Z",
+      "checked_at_utc": "2026-12-09T11:41:18.011Z",
       "active_publication_pr": 1171,
-      "ready_registrations": 846,
+      "ready_registrations": 854,
       "status": "main_ci_pending",
       "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
       "held_registrations": 75,
@@ -7128,18 +7148,18 @@
       "last_registration_id": "niigata-nenkan-2010-4751"
     },
     "kyoto-resident-age-older": {
-      "read": 166,
-      "complete": 166,
-      "readback": 166,
+      "read": 174,
+      "complete": 174,
+      "readback": 174,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 1525.606,
+      "acquisition_and_scan_seconds": 1615.329,
       "holds": [],
-      "archive_commit": "0b4bee4985844faa074670162c03d9d4254ad36c",
-      "evidence_path": "excel-inspection/acquisition/kyoto-resident-age-older-2026-12-09-160.json",
+      "archive_commit": "1e5773de05e14f583d766b87c3d9932c1bcb0990",
+      "evidence_path": "excel-inspection/acquisition/kyoto-resident-age-older-2026-12-09-167.json",
       "source_page": "https://data.city.kyoto.lg.jp/dataset/00630/?page=2",
-      "last_source_url": "https://www2.city.kyoto.lg.jp/sogo/toukei/Population/Data/Resident/Data/202401/Age/12_202401_chobetunenrei.xlsx",
-      "last_registration_id": "kyoto-resident-age-older-e6feceffcc6cea96f45e"
+      "last_source_url": "https://www2.city.kyoto.lg.jp/sogo/toukei/Population/Data/Resident/Data/202401/Age/28_202401_chobetunenrei.xlsx",
+      "last_registration_id": "kyoto-resident-age-older-deae5dec50654d024e7b"
     },
     "nagoya-census-2020": {
       "read": 78,
