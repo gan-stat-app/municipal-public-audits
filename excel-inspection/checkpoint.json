@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T23:21:37.176Z",
-  "archive_parent_commit": "613429591da8c6c1933840ac294b355c5991ede8",
+  "checked_at_utc": "2026-12-09T23:21:44.162Z",
+  "archive_parent_commit": "3edb997955b1a00dae055aa13b5a6cb1bc1dfefa",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "72bdcdac1d0fa984179707da1e2535c83e256040",
     "last_processed_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
-    "ready_registration_count": 389,
+    "ready_registration_count": 397,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -989,6 +989,26 @@
         "evidence_path": "excel-inspection/acquisition/osaka-department-financial-statements-2026-12-10-116.json",
         "archive_commit": "613429591da8c6c1933840ac294b355c5991ede8",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "14",
+        "first_ready_at_utc": "2026-12-09T23:21:44.162Z",
+        "count": 8,
+        "registration_ids": [
+          "kawasaki-long-term-population-71a81e14b082451ca415",
+          "kawasaki-long-term-population-570476d7834ff072386b",
+          "kawasaki-long-term-population-e8f0db08812242220b82",
+          "kawasaki-long-term-population-86c1634910dd5856bafa",
+          "kawasaki-long-term-population-93d55bb67b4fc134e5c1",
+          "kawasaki-long-term-population-5d0f0ba092615ef17ca2",
+          "kawasaki-long-term-population-d16cb3bc985daa0caa3d",
+          "kawasaki-long-term-population-0d7d33cd0a9dc44f613e"
+        ],
+        "batch_sha256": "83639afbedd2b3e513563c8454a37df1537f80137912f0ee2847537b1daf05c6",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/kawasaki-long-term-population-2026-12-10-001.json",
+        "archive_commit": "3edb997955b1a00dae055aa13b5a6cb1bc1dfefa",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -1001,9 +1021,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T23:21:37.176Z",
+      "checked_at_utc": "2026-12-09T23:21:44.162Z",
       "active_publication_pr": null,
-      "ready_registrations": 389,
+      "ready_registrations": 397,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
       "held_registrations": 108,
@@ -1019,6 +1039,7 @@
       "workers_build_id": "8e9c001e-d76f-490e-a135-9f303df06117",
       "most_recent_published_pr": 1189,
       "ready_registrations_by_prefecture": {
+        "14": 8,
         "15": 91,
         "22": 118,
         "27": 122,
@@ -1028,7 +1049,7 @@
       "held_source_page_count": 112,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 389,
+      "ready_not_selected_for_active_publication": 397,
       "run_started_at_utc": "2026-12-09T23:05:30.104Z"
     },
     "held_batches": [
@@ -15297,6 +15318,20 @@
       "source_page": "https://www.pref.niigata.lg.jp/sec/tokei/1356040901796.html",
       "last_source_url": "https://www.pref.niigata.lg.jp/uploaded/attachment/7810.xls",
       "last_registration_id": "niigata-monthly-archive-45685e573849f122dda9"
+    },
+    "kawasaki-long-term-population": {
+      "read": 8,
+      "complete": 8,
+      "readback": 8,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 66.058,
+      "holds": [],
+      "archive_commit": "3edb997955b1a00dae055aa13b5a6cb1bc1dfefa",
+      "evidence_path": "excel-inspection/acquisition/kawasaki-long-term-population-2026-12-10-001.json",
+      "source_page": "https://www.city.kawasaki.jp/170/page/0000010875.html",
+      "last_source_url": "https://www.city.kawasaki.jp/170/cmsfiles/contents/0000010/10875/math22.xls",
+      "last_registration_id": "kawasaki-long-term-population-0d7d33cd0a9dc44f613e"
     }
   },
   "source_scope_holds": [
