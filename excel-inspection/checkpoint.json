@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T15:52:56.251Z",
-  "archive_parent_commit": "28907c715a5f6aed25461e2af561bc6e14e1637f",
+  "checked_at_utc": "2026-12-09T15:53:22.673Z",
+  "archive_parent_commit": "965f3545f118745cda4eae9c1992c99be5fa3872",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11413,6 +11413,14 @@
         "position": "記録済み配布URLとSHAを照合し、指定位置から再開"
       },
       {
+        "prefecture_code": "27",
+        "publisher": "堺市",
+        "source": "全市・区域別年齢別人口（公式ZIP）",
+        "route": "sakai-city-ward-zip",
+        "source_page": "https://www.city.sakai.lg.jp/shisei/tokei/nenreibetsu/zensikunenrei.html",
+        "position": "公式掲載ページで対象・配布URLを確認し、町丁別に検査済みのURLと原本SHAに照合して最初の未処理ZIPから開始。"
+      },
+      {
         "prefecture_code": "33",
         "publisher": "倉敷市",
         "source": "町名別人口と統計書の人口章",
@@ -11431,6 +11439,10 @@
         "source_page": "https://www.city.nara.lg.jp/soshiki/7/4793.html",
         "position": "公式176リンクと既往158候補を配布URLで照合し、未処理範囲を確定。原本の再配布条件と構造集計の公開可否は個別に確認。"
       }
+    ],
+    "recovered_previous_attempts": [
+      "niigata-nenkan-2002-6108",
+      "osaka-resident-register-f064f733ce650394b96f"
     ]
   },
   "next_sources": [
@@ -11455,6 +11467,14 @@
       "previous_completed_registration_id": "niigata-migration-yearbooks-7b44e291b2fa232d6eb0",
       "last_attempt_registration_id": "niigata-migration-yearbooks-7b44e291b2fa232d6eb0",
       "position": "記録済み配布URLとSHAを照合し、指定位置から再開"
+    },
+    {
+      "prefecture_code": "27",
+      "publisher": "堺市",
+      "source": "全市・区域別年齢別人口（公式ZIP）",
+      "route": "sakai-city-ward-zip",
+      "source_page": "https://www.city.sakai.lg.jp/shisei/tokei/nenreibetsu/zensikunenrei.html",
+      "position": "公式掲載ページで対象・配布URLを確認し、町丁別に検査済みのURLと原本SHAに照合して最初の未処理ZIPから開始。"
     },
     {
       "prefecture_code": "33",
