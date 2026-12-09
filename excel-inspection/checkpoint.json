@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T12:01:43.154Z",
-  "archive_parent_commit": "034c17824b5413203a11d4b335d78ac0ae0a9451",
+  "checked_at_utc": "2026-12-09T12:01:49.840Z",
+  "archive_parent_commit": "dd6b3973196dc400f79ab8493e5a7cfa436717ab",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "34c8b21282d4258e02681b73729e54acc2a79264",
     "last_processed_scheduled_slot_jst": "2026-12-09T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
-    "ready_registration_count": 636,
+    "ready_registration_count": 643,
     "ready_batches": [
       {
         "prefecture_code": "26",
@@ -1899,6 +1899,25 @@
         "evidence_path": "excel-inspection/acquisition/nagoya-census-2015-2026-12-09-101.json",
         "archive_commit": "034c17824b5413203a11d4b335d78ac0ae0a9451",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "27",
+        "first_ready_at_utc": "2026-12-09T12:01:49.840Z",
+        "count": 7,
+        "registration_ids": [
+          "osaka-yearbook-archive-4df4b33fad80e0739216",
+          "osaka-yearbook-archive-20ebed85e7c8eb06dfbb",
+          "osaka-yearbook-archive-55b8909dfcf4c5ef6372",
+          "osaka-yearbook-archive-3059d90198a68550c4f8",
+          "osaka-yearbook-archive-0188bfc847c765e97e47",
+          "osaka-yearbook-archive-0b168045aab446113fa7",
+          "osaka-yearbook-archive-d90970ed17be17c5627b"
+        ],
+        "batch_sha256": "30dfb97a0e2c7fc757ac50c669386b77b0df8aa484fcab34b982e8babf1e4bb1",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/osaka-yearbook-archive-2026-12-09-101.json",
+        "archive_commit": "dd6b3973196dc400f79ab8493e5a7cfa436717ab",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1960,9 +1979,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T12:01:43.153Z",
+      "checked_at_utc": "2026-12-09T12:01:49.840Z",
       "active_publication_pr": 1172,
-      "ready_registrations": 636,
+      "ready_registrations": 643,
       "status": "main_ci_pending",
       "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
       "held_registrations": 75,
@@ -7205,6 +7224,20 @@
       "source_page": "https://www.city.nagoya.jp/shisei/toukei/1003703/1003773/1003809/1034255/1003834.html",
       "last_source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/003/834/01_h27chikusa.xls",
       "last_registration_id": "nagoya-census-2015-d85f0dbd6da3955d7fa7"
+    },
+    "osaka-yearbook-archive": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 57.291,
+      "holds": [],
+      "archive_commit": "dd6b3973196dc400f79ab8493e5a7cfa436717ab",
+      "evidence_path": "excel-inspection/acquisition/osaka-yearbook-archive-2026-12-09-101.json",
+      "source_page": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000164512.html",
+      "last_source_url": "https://www.city.osaka.lg.jp/toshikeikaku/cmsfiles/contents/0000164/164512/10-8.xls",
+      "last_registration_id": "osaka-yearbook-archive-d90970ed17be17c5627b"
     }
   },
   "source_scope_holds": [
