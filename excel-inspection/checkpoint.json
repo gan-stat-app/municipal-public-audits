@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T08:47:14.719Z",
-  "archive_parent_commit": "85f0b6bab15280de8a874fffb19bad2269776076",
+  "checked_at_utc": "2026-12-09T08:47:40.180Z",
+  "archive_parent_commit": "ee1c41059c2e513ceb7bec4a2f2e3b371cca760a",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -1784,7 +1784,7 @@
         "15": 287,
         "22": 219
       },
-      "status": "main_ci_pending",
+      "status": "production_content_verified_main_ci_pending",
       "production_verified": false,
       "ci_run": 48261482913,
       "merge_commit": "703b14136ba99283dc7ac1661920404b2c965b9f",
@@ -1818,17 +1818,78 @@
         "jobs": [
           {
             "name": "scope",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "feature-review (national-inspection-table)",
             "status": "in_progress",
             "conclusion": null,
-            "step": "Run python source/scripts/ci-scope.py"
+            "step": "Verify changed feature and source mirrors"
           }
         ]
       },
       "workers_build": {
         "id": "34736d30-e8bf-4333-ab59-8f62473e1a15",
-        "status": "in_progress",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "commit": "703b14136ba99283dc7ac1661920404b2c965b9f"
+      },
+      "production_readback": {
+        "checked_at_utc": "2026-12-09T08:47:39.609Z",
+        "pages": [
+          {
+            "url": "https://municipal-smr.jp/analysis/document-inspection/",
+            "status": 200,
+            "exact": true,
+            "raw_exact": false,
+            "cloudflare_beacon_excluded": true,
+            "expected_sha256": "48d5a69cd2a6d5e51d45c9d87f7edf37f025ac19874925a236d31d15f4751576",
+            "live_sha256": "d5ce2c2d5cade53ce7a58c719296d493f44d2832d1bb806f985344bb14e5290b",
+            "comparable_sha256": "48d5a69cd2a6d5e51d45c9d87f7edf37f025ac19874925a236d31d15f4751576"
+          },
+          {
+            "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
+            "status": 200,
+            "exact": true,
+            "raw_exact": true,
+            "cloudflare_beacon_excluded": false,
+            "expected_sha256": "638a1912261547e68a32048bbb4bc7c724a0a75f4a491f9126fc0ac0267462b2",
+            "live_sha256": "638a1912261547e68a32048bbb4bc7c724a0a75f4a491f9126fc0ac0267462b2",
+            "comparable_sha256": "638a1912261547e68a32048bbb4bc7c724a0a75f4a491f9126fc0ac0267462b2",
+            "prefectures": 47
+          },
+          {
+            "url": "https://municipal-smr.jp/analysis/document-inspection/15/",
+            "status": 200,
+            "exact": true,
+            "raw_exact": false,
+            "cloudflare_beacon_excluded": true,
+            "expected_sha256": "37356971de2f8b17cb4633cf751fd1dd24e9d4deb0b52bc723acd8833e74b64e",
+            "live_sha256": "21c1a750cfdf26d380781db3e95e763c6baa4d64176b2065d685877dfbf14a3f",
+            "comparable_sha256": "37356971de2f8b17cb4633cf751fd1dd24e9d4deb0b52bc723acd8833e74b64e",
+            "registrations": 525,
+            "expected_registrations": 525,
+            "json_matches": true,
+            "csv_matches": true,
+            "csv_items": 16
+          },
+          {
+            "url": "https://municipal-smr.jp/analysis/document-inspection/22/",
+            "status": 200,
+            "exact": true,
+            "raw_exact": false,
+            "cloudflare_beacon_excluded": true,
+            "expected_sha256": "eab248dfd3ea5e3cfab6e6c544097cf3daf8995b6e678cfd6ec90b2d386a0951",
+            "live_sha256": "80d9c4c0e25e08127a3d0f371ef329ac87d9b9e74dfb60d4c427a71e3f4b859b",
+            "comparable_sha256": "eab248dfd3ea5e3cfab6e6c544097cf3daf8995b6e678cfd6ec90b2d386a0951",
+            "registrations": 925,
+            "expected_registrations": 925,
+            "json_matches": true,
+            "csv_matches": true,
+            "csv_items": 16
+          }
+        ]
       }
     },
     "checked_prs_url": "https://github.com/gan-stat-app/municipal-smr-site/pulls",
@@ -1843,7 +1904,7 @@
       "checked_at_utc": "2026-12-09T08:47:14.357Z",
       "active_publication_pr": 1165,
       "ready_registrations": 611,
-      "status": "main_ci_pending",
+      "status": "production_content_verified_main_ci_pending",
       "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
       "held_registrations": 75,
       "site_publication_increment": 0,
