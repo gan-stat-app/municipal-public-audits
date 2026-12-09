@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T20:30:33.260Z",
-  "archive_parent_commit": "965df5ed8d7a64b9af7c7a53e55a1ad701fa4b72",
+  "checked_at_utc": "2026-12-09T20:30:39.269Z",
+  "archive_parent_commit": "a560364a02f93be182c04439735c1f58d51e58fe",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -1976,7 +1976,17 @@
           }
         ],
         "passed": true
-      }
+      },
+      "main_ci_run": 48398281778,
+      "main_ci_status": "in_progress",
+      "main_ci_conclusion": null,
+      "workers_deployment": {
+        "id": "f76786b6-4558-42c8-9d91-0d71926c8009",
+        "commit": "d035e24358efe3ed75a6d6932b1d9d55715e80aa",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      "production_artifacts_matched": false
     },
     "checked_prs_url": "https://github.com/gan-stat-app/municipal-smr-site/pulls",
     "issue_url": "https://github.com/gan-stat-app/municipal-smr-site/issues/671",
@@ -1994,12 +2004,12 @@
       "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
       "held_registrations": 108,
       "site_publication_increment": 0,
-      "ci_run": 48393884663,
+      "ci_run": 48398281778,
       "workers_deployment": {
-        "id": "27e17f6b-f0ce-4dc2-96f3-cb03bb05510b",
-        "commit": "d0ae9485b05a3a7d458a4fcc1c73de07fbaafbb1",
-        "status": "completed",
-        "conclusion": "success"
+        "id": "f76786b6-4558-42c8-9d91-0d71926c8009",
+        "commit": "d035e24358efe3ed75a6d6932b1d9d55715e80aa",
+        "status": "in_progress",
+        "conclusion": null
       },
       "scope_match": "Targeted checks passed before and after merge. Production HTML (excluding the injected analytics beacon), embedded 16-item CSV and JSON, and nationwide catalogue matched.",
       "workers_build_id": "27e17f6b-f0ce-4dc2-96f3-cb03bb05510b",
@@ -2012,7 +2022,7 @@
       },
       "ready_reconciled_main_commit": "d0ae9485b05a3a7d458a4fcc1c73de07fbaafbb1",
       "held_source_page_count": 14,
-      "next_operation": "Verify the targeted main workflow, Workers deployment, and live data for the merged commit.",
+      "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 512,
       "ready_not_selected_for_active_publication": 225,
       "run_started_at_utc": "2026-12-09T20:06:43.312Z"
