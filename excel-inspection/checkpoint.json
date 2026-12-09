@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T17:06:29.528Z",
-  "archive_parent_commit": "e451460f14989aa8028c16f9b0996acd5ec5c3b9",
+  "checked_at_utc": "2026-12-09T17:06:36.542Z",
+  "archive_parent_commit": "b68a9b193715227ffbbe35830c2fa9446d225fe1",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -1130,12 +1130,12 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T17:06:29.528Z",
+      "checked_at_utc": "2026-12-09T17:06:36.542Z",
       "active_publication_pr": null,
       "ready_registrations": 542,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
-      "held_registrations": 93,
+      "held_registrations": 108,
       "site_publication_increment": 1153,
       "ci_run": 48341914171,
       "workers_deployment": {
@@ -1373,6 +1373,34 @@
         "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
         "evidence_path": "excel-inspection/acquisition/akita-city-statistics-2026-12-10-011.json",
         "archive_commit": "0ebe9f82265ad489952bf16f78dea173465437bc",
+        "status": "publication_held",
+        "reason": "全国共通取込の対象県コードに05がなく、秋田県は別集計経路のため、秋田市分の集計統合を保留。検査原本SHA・16項目判定・読戻しは完了。"
+      },
+      {
+        "prefecture_code": "05",
+        "first_ready_at_utc": "2026-12-09T17:06:36.542Z",
+        "count": 15,
+        "registration_ids": [
+          "akita-city-statistics-79d8a7637df4e6130d08",
+          "akita-city-statistics-13008867ce480bb297ef",
+          "akita-city-statistics-dc3cb254baeb424eabd3",
+          "akita-city-statistics-27ed5cc7c3158fd9527b",
+          "akita-city-statistics-2ee3273d4b5ceb26676f",
+          "akita-city-statistics-4b0fddeec701a9bb79d4",
+          "akita-city-statistics-502813102031e0ab2c77",
+          "akita-city-statistics-8a70672022287a83f72f",
+          "akita-city-statistics-5d54298fa2bf2b5f5108",
+          "akita-city-statistics-e3a2b030586302d8fc40",
+          "akita-city-statistics-9b104415dc10ba9048fe",
+          "akita-city-statistics-b7b9a668055e9034ff15",
+          "akita-city-statistics-10d3349b9f2b642b71f1",
+          "akita-city-statistics-d5100b7d92553c097556",
+          "akita-city-statistics-c94a5d3b2648b1c6dbb3"
+        ],
+        "batch_sha256": "2821cc82048015c304e519dce528da8b0fb04ea0b206f4bb4e6f3f4473d8457d",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/akita-city-statistics-2026-12-10-019.json",
+        "archive_commit": "b68a9b193715227ffbbe35830c2fa9446d225fe1",
         "status": "publication_held",
         "reason": "全国共通取込の対象県コードに05がなく、秋田県は別集計経路のため、秋田市分の集計統合を保留。検査原本SHA・16項目判定・読戻しは完了。"
       }
@@ -10966,19 +10994,19 @@
       "last_registration_id": "sakai-resident-zip-fc816bbf5d8b428349d0-03"
     },
     "akita-city-statistics": {
-      "read": 18,
-      "complete": 18,
-      "readback": 18,
+      "read": 33,
+      "complete": 33,
+      "readback": 33,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 174.233,
+      "acquisition_and_scan_seconds": 321.918,
       "holds": [],
-      "archive_commit": "0ebe9f82265ad489952bf16f78dea173465437bc",
-      "evidence_path": "excel-inspection/acquisition/akita-city-statistics-2026-12-10-011.json",
-      "source_page": "https://www.city.akita.lg.jp/shisei/tokei/1003666/1003568.html",
-      "last_source_url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/003/568/h21.1-12.xls",
-      "last_registration_id": "akita-city-statistics-12aa0e7c875fe8f0d266",
-      "publication_held": 18
+      "archive_commit": "b68a9b193715227ffbbe35830c2fa9446d225fe1",
+      "evidence_path": "excel-inspection/acquisition/akita-city-statistics-2026-12-10-019.json",
+      "source_page": "https://www.city.akita.lg.jp/shisei/tokei/1003666/1003592.html",
+      "last_source_url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/003/592/162syotoku-r8.xls",
+      "last_registration_id": "akita-city-statistics-c94a5d3b2648b1c6dbb3",
+      "publication_held": 33
     }
   },
   "source_scope_holds": [
