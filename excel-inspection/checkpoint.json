@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T11:52:41.174Z",
-  "archive_parent_commit": "1fffaa206df2ed580dee88b9f2d197b28ecbe389",
+  "checked_at_utc": "2026-12-09T11:53:05.557Z",
+  "archive_parent_commit": "60e3a962eb38506934dc1456e44c27ce1e4f1774",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -1899,7 +1899,28 @@
       },
       "status": "ci_pending",
       "production_verified": false,
-      "ci_run": 48295202439
+      "ci_run": 48295202439,
+      "pr_ci": {
+        "event": "pull_request",
+        "sha": "38ce5ae0e5a0b3c84e628d1256e06a1f0638c894",
+        "run": 48295202439,
+        "status": "in_progress",
+        "conclusion": null,
+        "jobs": [
+          {
+            "name": "scope",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "feature-review (national-inspection-table)",
+            "status": "in_progress",
+            "conclusion": null,
+            "step": "Run actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38"
+          }
+        ],
+        "passed": false
+      }
     },
     "checked_prs_url": "https://github.com/gan-stat-app/municipal-smr-site/pulls",
     "issue_url": "https://github.com/gan-stat-app/municipal-smr-site/issues/671",
@@ -7097,7 +7118,8 @@
       "source_page": "https://data.city.kyoto.lg.jp/dataset/00630/?page=3",
       "next_source_url": "https://www2.city.kyoto.lg.jp/sogo/toukei/Population/Data/Resident/Data/202210/Age/12_202210_chobetunenrei.xlsx",
       "previous_completed_registration_id": "kyoto-resident-age-older-df1daa72e7c6120732d8",
-      "position": "記録済み配布URLとSHAを照合し、指定位置から再開"
+      "position": "記録済み配布URLとSHAを照合し、指定位置から再開",
+      "unattempted_links_on_resume_page": 4
     },
     {
       "prefecture_code": "23",
@@ -7107,7 +7129,8 @@
       "source_page": "https://www.city.nagoya.jp/shisei/toukei/1003703/1003773/1003809/1034255/1003833.html",
       "next_source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/003/833/27kakuteichi.xls",
       "previous_completed_registration_id": "nagoya-census-2015-0841497e02c62d917f55",
-      "position": "記録済み配布URLとSHAを照合し、指定位置から再開"
+      "position": "記録済み配布URLとSHAを照合し、指定位置から再開",
+      "unattempted_links_on_resume_page": 1
     },
     {
       "prefecture_code": "27",
@@ -7117,7 +7140,8 @@
       "source_page": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000164512.html",
       "next_source_url": "https://www.city.osaka.lg.jp/toshikeikaku/cmsfiles/contents/0000164/164512/10-3.xls",
       "previous_completed_registration_id": "osaka-yearbook-archive-fcfb7fde9eaa9e2af584",
-      "position": "記録済み配布URLとSHAを照合し、指定位置から再開"
+      "position": "記録済み配布URLとSHAを照合し、指定位置から再開",
+      "unattempted_links_on_resume_page": 7
     },
     {
       "prefecture_code": "15",
@@ -7127,7 +7151,8 @@
       "source_page": "https://www.pref.niigata.lg.jp/sec/tokei/1205255754494.html",
       "next_source_url": "https://www.pref.niigata.lg.jp/uploaded/attachment/3702.xls",
       "previous_completed_registration_id": "niigata-nenkan-2007-3701",
-      "position": "記録済み配布URLとSHAを照合し、指定位置から再開"
+      "position": "記録済み配布URLとSHAを照合し、指定位置から再開",
+      "unattempted_links_on_resume_page": 1
     },
     {
       "prefecture_code": "29",
