@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T21:03:51.286Z",
-  "archive_parent_commit": "80d62f7af218b46aee0e7692436e2247d5221c93",
+  "checked_at_utc": "2026-12-09T21:06:39.246Z",
+  "archive_parent_commit": "3c4a391904161a341e6c0f5974d8bdbae3a0de7a",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "33dace526cd107d9fc4a7434f71a71c9333fd65b",
     "last_processed_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
-    "ready_registration_count": 162,
+    "ready_registration_count": 177,
     "ready_batches": [
       {
         "prefecture_code": "15",
@@ -414,6 +414,33 @@
         "evidence_path": "excel-inspection/acquisition/kawasaki-monthly-households-2026-12-10-101.json",
         "archive_commit": "3dabb6acbbaf96021745db7aa74d2f91abeaca4b",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "15",
+        "first_ready_at_utc": "2026-12-09T21:06:39.245Z",
+        "count": 15,
+        "registration_ids": [
+          "niigata-monthly-archive-e93312f38cfbf9c6b337",
+          "niigata-monthly-archive-43c869f6ffe542c28c18",
+          "niigata-monthly-archive-84c6545212da046b2694",
+          "niigata-monthly-archive-00f664a208d254cc558d",
+          "niigata-monthly-archive-e1740ed48d554ac6855e",
+          "niigata-monthly-archive-3590f5d4119f3dcb8887",
+          "niigata-monthly-archive-9f86179c2c7cd4df0ea2",
+          "niigata-monthly-archive-2e6dbd4c801c01c91969",
+          "niigata-monthly-archive-b2206e7acfb8e1b2885e",
+          "niigata-monthly-archive-9746e17012a8113b6306",
+          "niigata-monthly-archive-535aa31ad91c8efac253",
+          "niigata-monthly-archive-76a11fc5642fc70779a3",
+          "niigata-monthly-archive-21b271b78c25a7824a58",
+          "niigata-monthly-archive-eeb2bf6d6526ddc94321",
+          "niigata-monthly-archive-5a8a962b957fabdecc23"
+        ],
+        "batch_sha256": "0eef19bfadf0b93b43ca8fb3f8f0d453b997259474b5bc53fee5e3b93342a494",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/niigata-monthly-archive-2026-12-10-441.json",
+        "archive_commit": "3c4a391904161a341e6c0f5974d8bdbae3a0de7a",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -426,9 +453,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T21:03:50.795Z",
+      "checked_at_utc": "2026-12-09T21:06:39.245Z",
       "active_publication_pr": null,
-      "ready_registrations": 162,
+      "ready_registrations": 177,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
       "held_registrations": 108,
@@ -444,15 +471,15 @@
       "workers_build_id": "64d08080-689e-480c-85de-a695f8a4b11e",
       "most_recent_published_pr": 1186,
       "ready_registrations_by_prefecture": {
-        "14": 311,
-        "15": 189,
-        "27": 162
+        "14": 88,
+        "15": 69,
+        "27": 20
       },
       "ready_reconciled_main_commit": "33dace526cd107d9fc4a7434f71a71c9333fd65b",
       "held_source_page_count": 16,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
-      "active_selected_registrations": 500,
-      "ready_not_selected_for_active_publication": 162,
+      "active_selected_registrations": 0,
+      "ready_not_selected_for_active_publication": 177,
       "run_started_at_utc": "2026-12-09T21:03:32.168Z"
     },
     "held_batches": [
@@ -13421,7 +13448,22 @@
       "position": "公式176リンクと既往158候補を配布URLで照合し、未処理範囲を確定。原本の再配布条件と構造集計の公開可否は個別に確認。"
     }
   ],
-  "current_inspection": {},
+  "current_inspection": {
+    "niigata-monthly-archive": {
+      "read": 15,
+      "complete": 15,
+      "readback": 15,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 145.154,
+      "holds": [],
+      "archive_commit": "3c4a391904161a341e6c0f5974d8bdbae3a0de7a",
+      "evidence_path": "excel-inspection/acquisition/niigata-monthly-archive-2026-12-10-441.json",
+      "source_page": "https://www.pref.niigata.lg.jp/sec/tokei/1356903353899.html",
+      "last_source_url": "https://www.pref.niigata.lg.jp/uploaded/attachment/100464.xlsx",
+      "last_registration_id": "niigata-monthly-archive-5a8a962b957fabdecc23"
+    }
+  },
   "source_scope_holds": [
     {
       "prefecture_code": "15",
