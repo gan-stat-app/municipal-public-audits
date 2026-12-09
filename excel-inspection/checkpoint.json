@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T11:38:01.844Z",
-  "archive_parent_commit": "677692497a22f261cd53770b0fc48964ff6bc8ff",
+  "checked_at_utc": "2026-12-09T11:38:19.948Z",
+  "archive_parent_commit": "8615a0db80970d86bc768de9eae27753ea45f5d9",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "004199da9f09c1bdd77e6aa23eebaaf028096c2c",
     "last_processed_scheduled_slot_jst": "2026-12-09T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
-    "ready_registration_count": 777,
+    "ready_registration_count": 784,
     "ready_batches": [
       {
         "prefecture_code": "14",
@@ -2227,6 +2227,25 @@
         "evidence_path": "excel-inspection/acquisition/nagoya-census-2015-2026-12-09-001.json",
         "archive_commit": "677692497a22f261cd53770b0fc48964ff6bc8ff",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "15",
+        "first_ready_at_utc": "2026-12-09T11:38:19.947Z",
+        "count": 7,
+        "registration_ids": [
+          "niigata-nenkan-2008-6898",
+          "niigata-nenkan-2008-6518",
+          "niigata-nenkan-2008-6519",
+          "niigata-nenkan-2008-6520",
+          "niigata-nenkan-2008-6521",
+          "niigata-nenkan-2008-6775",
+          "niigata-nenkan-2008-6776"
+        ],
+        "batch_sha256": "f193a991c02946545b3060272d614b81da89111a6fb2f05dc2f53485fe8375f6",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/niigata-yearbook-2008-2026-12-09-001.json",
+        "archive_commit": "8615a0db80970d86bc768de9eae27753ea45f5d9",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2288,9 +2307,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T11:38:01.844Z",
+      "checked_at_utc": "2026-12-09T11:38:19.947Z",
       "active_publication_pr": 1171,
-      "ready_registrations": 777,
+      "ready_registrations": 784,
       "status": "main_ci_pending",
       "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
       "held_registrations": 75,
@@ -7033,6 +7052,20 @@
       "source_page": "https://www.city.nagoya.jp/shisei/toukei/1003703/1003773/1003809/1034255/1003823.html",
       "last_source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/003/823/table_111.xls",
       "last_registration_id": "nagoya-census-2015-6b511dfc940acdda896a"
+    },
+    "niigata_yearbook_2008": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 60.842,
+      "holds": [],
+      "archive_commit": "8615a0db80970d86bc768de9eae27753ea45f5d9",
+      "evidence_path": "excel-inspection/acquisition/niigata-yearbook-2008-2026-12-09-001.json",
+      "source_page": "https://www.pref.niigata.lg.jp/sec/tokei/1236888083090.html",
+      "last_source_url": "https://www.pref.niigata.lg.jp/uploaded/attachment/6776.xls",
+      "last_registration_id": "niigata-nenkan-2008-6776"
     }
   },
   "source_scope_holds": [
