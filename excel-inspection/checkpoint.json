@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T07:52:10.607Z",
-  "archive_parent_commit": "bac9e2bce7d2681ccf42035a1250a7e35bff3fb8",
+  "checked_at_utc": "2026-12-09T07:52:20.676Z",
+  "archive_parent_commit": "5005b0f542b1493410388b13c512b8c32d8c8717",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -718,7 +718,7 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T07:52:10.607Z",
+      "checked_at_utc": "2026-12-09T07:52:20.676Z",
       "active_publication_pr": null,
       "ready_registrations": 262,
       "status": "publication_verified",
@@ -729,7 +729,14 @@
       "workers_deployment": null,
       "scope_match": "Limited checks passed before and after merge; production HTML matched after removing only the injected Cloudflare analytics script, and both 16-item CSV and JSON plus nationwide catalogue matched.",
       "workers_build_id": "a40ac533-03bb-4fa2-bce1-b055fa9b54a4",
-      "most_recent_published_pr": 1164
+      "most_recent_published_pr": 1164,
+      "ready_registrations_by_prefecture": {
+        "15": 195,
+        "22": 67
+      },
+      "ready_reconciled_main_commit": "a114b02effaccb79f68cca7b5752d59df336476f",
+      "held_source_page_count": 1,
+      "next_operation": "Carry forward the verified later inspection records to the next eligible publication window."
     },
     "held_batches": [
       {
@@ -1544,7 +1551,7 @@
     "new_bytes": 113645,
     "duplicate_bytes_avoided": 0
   },
-  "next": "新潟県建築統計月報 令和7年9月以前の未処理Excelを継続。10月分は構造集計の公開条件の照合待ち。",
+  "next": "新潟県建築統計月報 2024年6月分の未処理Excelを次の再開位置とする。",
   "last_verified_bundle": {
     "parent_commit": "86dd8bb9ec2959173ca07c6de0e646ebe544e8ad",
     "commit": "1c92c1204cf30b67945b560d6523686ec2591590",
@@ -1753,37 +1760,75 @@
     "next_chapter_page": null
   },
   "last_inspection_summary": {
-    "first_valid_retrieval": "2026-12-09T15:03:56+09:00",
-    "last_valid_retrieval": "2026-12-09T15:47:20+09:00",
-    "retrieval_span_seconds": 2604,
-    "original_workbooks_read": 418,
-    "duplicate_workbooks_excluded": 3,
-    "duplicate_bytes_excluded_from_records": 38923,
-    "complete_16_item_records": 415,
-    "inspection_records_readback_verified": 415,
+    "first_valid_retrieval": "2026-12-09T15:57:52+09:00",
+    "last_valid_retrieval": "2026-12-09T16:52:06+09:00",
+    "retrieval_span_seconds": 3254,
+    "original_workbooks_read": 433,
+    "duplicate_workbooks_excluded": 16,
+    "duplicate_bytes_excluded_from_records": 201649,
+    "complete_16_item_records": 417,
+    "acquisition_and_scan_seconds": 3741.851,
+    "prefecture_record_counts": {
+      "15": 286,
+      "22": 131
+    },
+    "official_source_record_counts": {
+      "https://www.city.susono.shizuoka.jp/shisei/12/4/6899.html": 73,
+      "https://www.city.susono.shizuoka.jp/soshiki/3/1/10/2/15327.html": 58,
+      "https://www.pref.niigata.lg.jp/site/jutaku/chakkoutoukei2406.html": 9,
+      "https://www.pref.niigata.lg.jp/site/jutaku/chakkoutoukei2408.html": 12,
+      "https://www.pref.niigata.lg.jp/site/jutaku/chakkoutoukei2409.html": 12,
+      "https://www.pref.niigata.lg.jp/site/jutaku/chakkoutoukei2410.html": 12,
+      "https://www.pref.niigata.lg.jp/site/jutaku/chakkoutoukei2411.html": 12,
+      "https://www.pref.niigata.lg.jp/site/jutaku/chakkoutoukei2412.html": 12,
+      "https://www.pref.niigata.lg.jp/site/jutaku/chakkoutoukei2501.html": 12,
+      "https://www.pref.niigata.lg.jp/site/jutaku/chakkoutoukei2502.html": 12,
+      "https://www.pref.niigata.lg.jp/site/jutaku/chakkoutoukei2503.html": 12,
+      "https://www.pref.niigata.lg.jp/site/jutaku/chakkoutoukei2504.html": 12,
+      "https://www.pref.niigata.lg.jp/site/jutaku/chakkoutoukei2505.html": 12,
+      "https://www.pref.niigata.lg.jp/site/jutaku/chakkoutoukei2506.html": 12,
+      "https://www.pref.niigata.lg.jp/site/jutaku/chakkoutoukei2507.html": 12,
+      "https://www.pref.niigata.lg.jp/site/jutaku/chakkoutoukei2508.html": 12,
+      "https://www.pref.niigata.lg.jp/site/jutaku/chakkoutoukei2509.html": 12,
+      "https://www.pref.niigata.lg.jp/site/jutaku/chakkoutoukei2511.html": 13,
+      "https://www.pref.niigata.lg.jp/site/jutaku/chakkoutoukei2512.html": 12,
+      "https://www.pref.niigata.lg.jp/site/jutaku/chakkoutoukei2601.html": 12,
+      "https://www.pref.niigata.lg.jp/site/jutaku/chakkoutoukei2602.html": 12,
+      "https://www.pref.niigata.lg.jp/site/jutaku/chakkoutoukei2603.html": 12,
+      "https://www.pref.niigata.lg.jp/site/jutaku/chakkoutoukei2604.html": 12,
+      "https://www.pref.niigata.lg.jp/site/jutaku/chakkoutoukei2605.html": 12,
+      "https://www.pref.niigata.lg.jp/site/jutaku/chakkoutoukei2606.html": 12,
+      "https://www.pref.niigata.lg.jp/site/jutaku/chakkoutoukei2607.html": 12
+    },
+    "inspection_records_readback_verified": 417,
     "new_originals_archived": 0,
     "new_original_archive_bytes": 0,
-    "new_ready_registrations": 340,
-    "previous_ready_registrations": 8,
+    "official_zip_workbooks_read": 0,
+    "official_zip_requests": 0,
+    "direct_workbooks_read": 433,
+    "new_ready_registrations": 417,
+    "previous_ready_registrations": 348,
+    "published_registrations": 503,
+    "ready_after_publication": 262,
     "held_after_readback": 75,
-    "published_registrations": 0,
-    "official_zip_workbooks_read": 75,
-    "official_zip_requests": 1,
-    "official_zip_elapsed_seconds": 10.128,
-    "direct_workbooks_read": 343,
-    "prefecture_record_counts": {
-      "15": 142,
-      "22": 273
+    "latest_completed": {
+      "source_page": "https://www.pref.niigata.lg.jp/site/jutaku/chakkoutoukei2406.html",
+      "source_url": "https://www.pref.niigata.lg.jp/uploaded/attachment/414518.xls",
+      "registration_id": "niigata-building-2026-414518"
     },
-    "closure_status": "verified_source_groups_completed_and_checkpointed"
+    "partial_or_failed_attempts": [],
+    "closure_status": "verified_with_exact_source_resume"
   },
   "next_sources": [
     {
       "prefecture_code": "15",
       "publisher": "新潟県",
-      "source": "建築統計月報 令和7年9月以前",
-      "source_page": "https://www.pref.niigata.lg.jp/sec/jutaku/1356901197649.html",
-      "position": "令和7年9月分から掲載ページのオープンデータ表示を確認し、未処理の配布URLへ進む"
+      "source": "新潟県建築統計月報 2024年6月分",
+      "source_page": "https://www.pref.niigata.lg.jp/site/jutaku/chakkoutoukei2406.html",
+      "next_source_url": "https://www.pref.niigata.lg.jp/uploaded/attachment/414519.xls",
+      "position": "記録済みURLとSHAを除外し、この配布URLから再開",
+      "previous_completed_registration_id": "niigata-building-2026-414518",
+      "previous_completed_source_url": "https://www.pref.niigata.lg.jp/uploaded/attachment/414518.xls"
     },
     {
       "prefecture_code": "29",
