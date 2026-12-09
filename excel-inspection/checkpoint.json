@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T12:03:02.222Z",
-  "archive_parent_commit": "04e6339dad46ff87385832871ed315b6bf12afd4",
+  "checked_at_utc": "2026-12-09T12:03:19.591Z",
+  "archive_parent_commit": "0fa79205b6a454eb495b66532f7f74c44a6a0e6a",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "34c8b21282d4258e02681b73729e54acc2a79264",
     "last_processed_scheduled_slot_jst": "2026-12-09T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
-    "ready_registration_count": 672,
+    "ready_registration_count": 680,
     "ready_batches": [
       {
         "prefecture_code": "26",
@@ -1995,6 +1995,26 @@
         "evidence_path": "excel-inspection/acquisition/osaka-yearbook-archive-2026-12-09-108.json",
         "archive_commit": "04e6339dad46ff87385832871ed315b6bf12afd4",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "26",
+        "first_ready_at_utc": "2026-12-09T12:03:19.591Z",
+        "count": 8,
+        "registration_ids": [
+          "kyoto-resident-age-older-a82f8fd1b0e32f4375d1",
+          "kyoto-resident-age-older-1a57e6a80624a6733d0f",
+          "kyoto-resident-age-older-4b5902f5b9c91df94460",
+          "kyoto-resident-age-older-32db42e5c1d4057d7ccb",
+          "kyoto-resident-age-older-59880198f5556b25d633",
+          "kyoto-resident-age-older-62292b32629dde1ee0c3",
+          "kyoto-resident-age-older-5218055dce9b58c70e59",
+          "kyoto-resident-age-older-94053c3bf0a8f8ea75ae"
+        ],
+        "batch_sha256": "2d734af3b027ca39a32961ba6ed8eb1ea3b46af832421054da335dd28d930134",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/kyoto-resident-age-older-2026-12-09-255.json",
+        "archive_commit": "0fa79205b6a454eb495b66532f7f74c44a6a0e6a",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2056,9 +2076,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T12:03:02.222Z",
+      "checked_at_utc": "2026-12-09T12:03:19.591Z",
       "active_publication_pr": 1172,
-      "ready_registrations": 672,
+      "ready_registrations": 680,
       "status": "main_ci_pending",
       "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
       "held_registrations": 75,
@@ -7317,12 +7337,12 @@
       "last_registration_id": "osaka-yearbook-archive-7416de415e12ea1c94d0"
     },
     "kyoto-resident-age-older": {
-      "read": 7,
-      "complete": 7,
-      "readback": 7,
+      "read": 15,
+      "complete": 15,
+      "readback": 15,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 73.56,
+      "acquisition_and_scan_seconds": 148.989,
       "holds": [
         {
           "registration_id": "kyoto-resident-age-older-044897e8dcbd47e8f2e7",
@@ -7332,11 +7352,11 @@
           "http_status": 404
         }
       ],
-      "archive_commit": "4dcde011e8590336b457d4f354884abd59bef367",
-      "evidence_path": "excel-inspection/acquisition/kyoto-resident-age-older-2026-12-09-247.json",
-      "source_page": "https://data.city.kyoto.lg.jp/dataset/00630/?page=4",
-      "last_source_url": "https://www2.city.kyoto.lg.jp/sogo/toukei/Population/Data/Resident/Data/2022010/Age/28_202210_chobetunenrei.xlsx",
-      "last_registration_id": "kyoto-resident-age-older-044897e8dcbd47e8f2e7"
+      "archive_commit": "0fa79205b6a454eb495b66532f7f74c44a6a0e6a",
+      "evidence_path": "excel-inspection/acquisition/kyoto-resident-age-older-2026-12-09-255.json",
+      "source_page": "https://data.city.kyoto.lg.jp/dataset/00121/?page=2",
+      "last_source_url": "https://www2.city.kyoto.lg.jp/sogo/toukei/Population/Data/Resident/Data/202110/Age/14_202110_chobetunenrei.xlsx",
+      "last_registration_id": "kyoto-resident-age-older-94053c3bf0a8f8ea75ae"
     },
     "niigata_yearbook_2007": {
       "read": 7,
