@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T14:25:17.303Z",
-  "archive_parent_commit": "6be78a94e07b8585e7a91cba95d9ec2e0b645740",
+  "checked_at_utc": "2026-12-09T14:25:35.224Z",
+  "archive_parent_commit": "1bdd1fe9f4aa81cf36705db8ab6e2cea5a5a5502",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "0f9a024901fabe1affde4407e0db23c099332cd8",
     "last_processed_scheduled_slot_jst": "2026-12-09T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
-    "ready_registration_count": 624,
+    "ready_registration_count": 629,
     "ready_batches": [
       {
         "prefecture_code": "26",
@@ -1938,6 +1938,23 @@
         "evidence_path": "excel-inspection/acquisition/kyoto-resident-age-earliest-2026-12-09-009.json",
         "archive_commit": "6be78a94e07b8585e7a91cba95d9ec2e0b645740",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "23",
+        "first_ready_at_utc": "2026-12-09T14:25:35.224Z",
+        "count": 5,
+        "registration_ids": [
+          "nagoya-population-followup-38e9f64e0d973a9c9031",
+          "nagoya-population-followup-d4973df96dcd4fff0528",
+          "nagoya-population-followup-64d2608ef3a69b919f55",
+          "nagoya-population-followup-134f734e1fd1c08934bf",
+          "nagoya-population-followup-cf4b2aee8b5ea0d7354f"
+        ],
+        "batch_sha256": "4ff6e27edb9ae1856068a88db383e9af1a625565a274bc211d91fbfdc873a6ff",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/nagoya-population-followup-2026-12-09-064.json",
+        "archive_commit": "1bdd1fe9f4aa81cf36705db8ab6e2cea5a5a5502",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1968,9 +1985,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T14:25:17.303Z",
+      "checked_at_utc": "2026-12-09T14:25:35.224Z",
       "active_publication_pr": 1177,
-      "ready_registrations": 624,
+      "ready_registrations": 629,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
       "held_registrations": 75,
@@ -1987,7 +2004,7 @@
       "most_recent_published_pr": 1175,
       "ready_registrations_by_prefecture": {
         "15": 142,
-        "23": 148,
+        "23": 153,
         "26": 198,
         "27": 82,
         "29": 54
@@ -1996,7 +2013,7 @@
       "held_source_page_count": 9,
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 506,
-      "ready_not_selected_for_active_publication": 118,
+      "ready_not_selected_for_active_publication": 123,
       "run_started_at_utc": "2026-12-09T14:00:21.591Z"
     },
     "held_batches": [
@@ -9384,18 +9401,18 @@
       "last_registration_id": "nagoya-census-timeline-b95c1cbfb7a107932fe2"
     },
     "nagoya-population-followup": {
-      "read": 63,
-      "complete": 63,
-      "readback": 63,
+      "read": 68,
+      "complete": 68,
+      "readback": 68,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 624.781,
+      "acquisition_and_scan_seconds": 672.925,
       "holds": [],
-      "archive_commit": "19f6cd2a1c40ccc3817147be6de67954946ee110",
-      "evidence_path": "excel-inspection/acquisition/nagoya-population-followup-2026-12-09-056.json",
-      "source_page": "https://www.city.nagoya.jp/shisei/toukei/1003703/1003706/1003718.html",
-      "last_source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/003/718/11chiikinennrei.xls",
-      "last_registration_id": "nagoya-population-followup-fa723f4dabc917b4abc0"
+      "archive_commit": "1bdd1fe9f4aa81cf36705db8ab6e2cea5a5a5502",
+      "evidence_path": "excel-inspection/acquisition/nagoya-population-followup-2026-12-09-064.json",
+      "source_page": "https://www.city.nagoya.jp/shisei/toukei/1003703/1003706/1003720.html",
+      "last_source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/003/720/r7kihonndaityouidoutyoukisuii_allnationalities_.xls",
+      "last_registration_id": "nagoya-population-followup-cf4b2aee8b5ea0d7354f"
     },
     "niigata_yearbook_2000": {
       "read": 24,
