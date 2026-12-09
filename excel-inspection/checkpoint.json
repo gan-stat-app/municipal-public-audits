@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-09T14:04:38.303Z",
-  "archive_parent_commit": "53d4979305b5a3c93939a010d18d7e4259a98387",
+  "checked_at_utc": "2026-12-09T14:04:44.711Z",
+  "archive_parent_commit": "632c0bd7f9a5eb728c084e980ca81441d55076d1",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "0f9a024901fabe1affde4407e0db23c099332cd8",
     "last_processed_scheduled_slot_jst": "2026-12-09T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
-    "ready_registration_count": 285,
+    "ready_registration_count": 287,
     "ready_batches": [
       {
         "prefecture_code": "26",
@@ -789,6 +789,20 @@
         "evidence_path": "excel-inspection/acquisition/kyoto-resident-age-older-2026-12-09-595.json",
         "archive_commit": "efd3fd4e673c8439ba63bdab4fde5d2522368f5b",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "23",
+        "first_ready_at_utc": "2026-12-09T14:04:44.711Z",
+        "count": 2,
+        "registration_ids": [
+          "nagoya-census-2000-a689333ea26d574897e4",
+          "nagoya-census-2000-afe8fac134fbf01b5b3c"
+        ],
+        "batch_sha256": "31b4b50b4e151a37a12076c32839cc3564cbf39001db6cbd107d65310ed8901d",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/nagoya-census-2000-2026-12-09-015.json",
+        "archive_commit": "632c0bd7f9a5eb728c084e980ca81441d55076d1",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -801,9 +815,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-09T14:04:38.303Z",
+      "checked_at_utc": "2026-12-09T14:04:44.711Z",
       "active_publication_pr": null,
-      "ready_registrations": 285,
+      "ready_registrations": 287,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
       "held_registrations": 75,
@@ -8027,18 +8041,26 @@
       "last_registration_id": "osaka-population-series-61c40bb433e2ac848a54"
     },
     "nagoya-census-2000": {
-      "read": 7,
-      "complete": 7,
-      "readback": 7,
+      "read": 9,
+      "complete": 9,
+      "readback": 9,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 77.099,
-      "holds": [],
-      "archive_commit": "89c229f36adc9a3c8af51d1d4b1bd92daab4dde9",
-      "evidence_path": "excel-inspection/acquisition/nagoya-census-2000-2026-12-09-008.json",
-      "source_page": "https://www.city.nagoya.jp/shisei/toukei/1003703/1003773/1003809/1034261/1003885.html",
-      "last_source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/003/885/cb0703e.xls",
-      "last_registration_id": "nagoya-census-2000-d1bdbb6f51b630eaad7f"
+      "acquisition_and_scan_seconds": 120.65,
+      "holds": [
+        {
+          "registration_id": "nagoya-census-2000-1a4ea7ef590dce561cd5",
+          "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/003/888/cb0103e.xls",
+          "source_page": "https://www.city.nagoya.jp/shisei/toukei/1003703/1003773/1003809/1034261/1003888.html",
+          "outcome": "transport_error",
+          "error_type": "URLError"
+        }
+      ],
+      "archive_commit": "632c0bd7f9a5eb728c084e980ca81441d55076d1",
+      "evidence_path": "excel-inspection/acquisition/nagoya-census-2000-2026-12-09-015.json",
+      "source_page": "https://www.city.nagoya.jp/shisei/toukei/1003703/1003773/1003809/1034261/1003888.html",
+      "last_source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/003/888/cb0103e.xls",
+      "last_registration_id": "nagoya-census-2000-1a4ea7ef590dce561cd5"
     }
   },
   "source_scope_holds": [
