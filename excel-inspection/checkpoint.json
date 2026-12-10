@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T16:31:53.109Z",
-  "archive_parent_commit": "a19853c2390df00c4791ee3491b1c3a2804173cf",
+  "checked_at_utc": "2026-12-10T16:32:00.767Z",
+  "archive_parent_commit": "a0702988c13cc45b9ab8381c3b8e00e2b86ed7c5",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "a852a79d287ef231dd0ab2e74129f2d14338e044",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 534,
+    "ready_registration_count": 541,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -1794,6 +1794,25 @@
         "evidence_path": "excel-inspection/acquisition/numazu-yearbook-2025-recovery-20261210T163150-56.json",
         "archive_commit": "a19853c2390df00c4791ee3491b1c3a2804173cf",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "31",
+        "first_ready_at_utc": "2026-12-10T16:32:00.767Z",
+        "count": 7,
+        "registration_ids": [
+          "tottori-city-population-7d24354b755b7133abd8",
+          "tottori-city-population-97f3dca9c6113c667c3e",
+          "tottori-city-population-8e04632cf6687fcbf7d6",
+          "tottori-city-population-f5fac8af078edeafcc35",
+          "tottori-city-population-c52c75c4b018824bd9f0",
+          "tottori-city-population-7f90a4cc938045c968df",
+          "tottori-city-population-f3872c21b27a1a82def3"
+        ],
+        "batch_sha256": "edaaacb17291f427bc49d5f28a7391fae4fa34a5edfaf817bae1815c63331a36",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/tottori-city-population-recovery-20261210T163158-0.json",
+        "archive_commit": "a0702988c13cc45b9ab8381c3b8e00e2b86ed7c5",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1833,9 +1852,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T16:31:53.109Z",
+      "checked_at_utc": "2026-12-10T16:32:00.767Z",
       "active_publication_pr": 1222,
-      "ready_registrations": 534,
+      "ready_registrations": 541,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -1855,13 +1874,13 @@
         "13": 21,
         "22": 303,
         "28": 82,
-        "31": 128
+        "31": 135
       },
       "ready_reconciled_main_commit": "a852a79d287ef231dd0ab2e74129f2d14338e044",
       "held_source_page_count": 145,
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 509,
-      "ready_not_selected_for_active_publication": 25,
+      "ready_not_selected_for_active_publication": 32,
       "run_started_at_utc": "2026-12-10T16:00:59.702Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -32506,6 +32525,20 @@
       "source_page": "https://www.toukei.metro.tokyo.lg.jp/tnenkan/2024/tn24q3i002.htm",
       "last_source_url": "https://www.toukei.metro.tokyo.lg.jp/tnenkan/2024/tn24qa020701.xlsx",
       "last_registration_id": "tokyo-statistical-yearbook-2024-e12406827060b8371b56"
+    },
+    "tottori-city-population": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 67.608,
+      "holds": [],
+      "archive_commit": "a0702988c13cc45b9ab8381c3b8e00e2b86ed7c5",
+      "evidence_path": "excel-inspection/acquisition/tottori-city-population-recovery-20261210T163158-0.json",
+      "source_page": "https://www.city.tottori.lg.jp/page/1012.html",
+      "last_source_url": "https://www.city.tottori.lg.jp/uploaded/attachment/48634.xlsx",
+      "last_registration_id": "tottori-city-population-f3872c21b27a1a82def3"
     }
   },
   "source_scope_holds": [
