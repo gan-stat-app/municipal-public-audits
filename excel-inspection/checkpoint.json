@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T23:09:53.883Z",
-  "archive_parent_commit": "af8511330d9470b28c207148171d2ee1e3bdb90b",
+  "checked_at_utc": "2026-12-10T23:10:12.792Z",
+  "archive_parent_commit": "15dc981a04e8630da0e0f40aff247d32ff5780f6",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "52ce11797477f2ed12b2289b92237e93981c1299",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 620,
+    "ready_registration_count": 623,
     "ready_batches": [
       {
         "prefecture_code": "31",
@@ -1991,6 +1991,21 @@
         "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2025-recovery-20261210T230951-28.json",
         "archive_commit": "af8511330d9470b28c207148171d2ee1e3bdb90b",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "31",
+        "first_ready_at_utc": "2026-12-10T23:10:12.792Z",
+        "count": 3,
+        "registration_ids": [
+          "tottori-yearbook-2008-47f05ab96b2ca14b36ce",
+          "tottori-yearbook-2008-6cff5bf88dc28a3b3e0e",
+          "tottori-yearbook-2008-8e07f56e58a640eec753"
+        ],
+        "batch_sha256": "54013e23a4b20b447c8f0c651d43a5cffb1a2dbeb3a6ccf7a7130659692fb5b4",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2008-recovery-20261210T231009-89.json",
+        "archive_commit": "15dc981a04e8630da0e0f40aff247d32ff5780f6",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2064,9 +2079,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T23:09:53.883Z",
+      "checked_at_utc": "2026-12-10T23:10:12.792Z",
       "active_publication_pr": 1236,
-      "ready_registrations": 620,
+      "ready_registrations": 623,
       "status": "workers_delivery_pending",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -2086,14 +2101,14 @@
         "12": 15,
         "18": 111,
         "28": 251,
-        "31": 208,
+        "31": 211,
         "44": 35
       },
       "ready_reconciled_main_commit": "c210f4ae446d2a0bd16a1660f9789cf73f21fc85",
       "held_source_page_count": 150,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 502,
-      "ready_not_selected_for_active_publication": 118,
+      "ready_not_selected_for_active_publication": 121,
       "run_started_at_utc": "2026-12-10T23:02:32.398Z",
       "ci_head": "9e1b146e4a60782b72cce271b239abc3b32462af",
       "ci_status": "completed",
@@ -42697,12 +42712,12 @@
   ],
   "current_inspection": {
     "tottori-yearbook-2008": {
-      "read": 21,
-      "complete": 21,
-      "readback": 21,
+      "read": 24,
+      "complete": 24,
+      "readback": 24,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 210.502,
+      "acquisition_and_scan_seconds": 234.57,
       "holds": [
         {
           "registration_id": "tottori-yearbook-2008-fa981fc15891ef0ac17e",
@@ -42712,11 +42727,11 @@
           "error_type": "TimeoutError"
         }
       ],
-      "archive_commit": "d3e9749406c944ac5887477eb866571abba931a1",
-      "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2008-recovery-20261210T230941-85.json",
+      "archive_commit": "15dc981a04e8630da0e0f40aff247d32ff5780f6",
+      "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2008-recovery-20261210T231009-89.json",
       "source_page": "https://www.pref.tottori.lg.jp/95969.htm",
-      "last_source_url": "https://www.pref.tottori.lg.jp/secure/308008/00000120081094.xls",
-      "last_registration_id": "tottori-yearbook-2008-d49ccd73057ef8dcd4af"
+      "last_source_url": "https://www.pref.tottori.lg.jp/secure/308008/00000120081097.xls",
+      "last_registration_id": "tottori-yearbook-2008-8e07f56e58a640eec753"
     },
     "kakogawa-yearbook-2020": {
       "read": 35,
