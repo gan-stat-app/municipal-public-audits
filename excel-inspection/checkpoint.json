@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T18:34:07.216Z",
-  "archive_parent_commit": "ad0195dca70ac0ba01c9e8d742eb18d1bacbe81e",
+  "checked_at_utc": "2026-12-10T18:34:15.805Z",
+  "archive_parent_commit": "443b719ef82e704fc2eb78ac4c7aaa5326f128a4",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "5a612c236fd070e71872d8052e78ed6cdec23a20",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 657,
+    "ready_registration_count": 664,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -2085,6 +2085,25 @@
         "evidence_path": "excel-inspection/acquisition/nishinomiya-yearbook-2020-recovery-20261210T183404-7.json",
         "archive_commit": "ad0195dca70ac0ba01c9e8d742eb18d1bacbe81e",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "28",
+        "first_ready_at_utc": "2026-12-10T18:34:15.805Z",
+        "count": 7,
+        "registration_ids": [
+          "kakogawa-yearbook-2025-7c13145d40f2e390ed5f",
+          "kakogawa-yearbook-2025-1ce0b2f5df793eb3b2f8",
+          "kakogawa-yearbook-2025-752c87ad0bf3e580fe29",
+          "kakogawa-yearbook-2025-abc66955e281e196c740",
+          "kakogawa-yearbook-2025-67b2534e7feeaf67c987",
+          "kakogawa-yearbook-2025-ec89560ef51f81698268",
+          "kakogawa-yearbook-2025-2f0d730837d9835abf2e"
+        ],
+        "batch_sha256": "95a86f0ba44af50451ea84be15b5747f21eae01a8e2c4acae912b137aa76934d",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/kakogawa-yearbook-2025-recovery-20261210T183413-0.json",
+        "archive_commit": "443b719ef82e704fc2eb78ac4c7aaa5326f128a4",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2123,9 +2142,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T18:34:07.216Z",
+      "checked_at_utc": "2026-12-10T18:34:15.805Z",
       "active_publication_pr": 1226,
-      "ready_registrations": 657,
+      "ready_registrations": 664,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -2143,14 +2162,14 @@
       "most_recent_published_pr": 1225,
       "ready_registrations_by_prefecture": {
         "22": 273,
-        "28": 275,
+        "28": 282,
         "31": 109
       },
       "ready_reconciled_main_commit": "5a612c236fd070e71872d8052e78ed6cdec23a20",
       "held_source_page_count": 145,
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 504,
-      "ready_not_selected_for_active_publication": 153,
+      "ready_not_selected_for_active_publication": 160,
       "run_started_at_utc": "2026-12-10T17:57:37.031Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -35667,6 +35686,20 @@
       "source_page": "https://www.nishi.or.jp/shisei/tokei/tokeikankobutsu/tokeisho_kako/toukeisyo_r2.html",
       "last_source_url": "https://www.nishi.or.jp/shisei/tokei/tokeikankobutsu/tokeisho_kako/toukeisyo_r2.files/R02-13-gyouseisenkyo.xls",
       "last_registration_id": "nishinomiya-yearbook-2020-09b9af9e6f53c240824d"
+    },
+    "kakogawa-yearbook-2025": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 59.937,
+      "holds": [],
+      "archive_commit": "443b719ef82e704fc2eb78ac4c7aaa5326f128a4",
+      "evidence_path": "excel-inspection/acquisition/kakogawa-yearbook-2025-recovery-20261210T183413-0.json",
+      "source_page": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/somubu/somuka/kakogawashitokeijoho/kakogawashitokeisho/r7toukeisyo/49722.html",
+      "last_source_url": "https://www.city.kakogawa.lg.jp/material/files/group/11/R7-01-07.xlsx",
+      "last_registration_id": "kakogawa-yearbook-2025-2f0d730837d9835abf2e"
     }
   },
   "source_scope_holds": [
