@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T01:04:11.900Z",
-  "archive_parent_commit": "62fe2b4fc24a79b11990aea6db4290497ade491e",
+  "checked_at_utc": "2026-12-10T01:04:17.150Z",
+  "archive_parent_commit": "55e0b8ef6acdf09fa4a7e02e06d79f74de28ae92",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "718d981f7f75d9f1705e52c551d0414b834b21e5",
     "last_processed_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
-    "ready_registration_count": 439,
+    "ready_registration_count": 442,
     "ready_batches": [
       {
         "prefecture_code": "15",
@@ -1147,6 +1147,21 @@
         "evidence_path": "excel-inspection/acquisition/fukuoka-bodik-employment-tables-2026-12-10-060.json",
         "archive_commit": "62fe2b4fc24a79b11990aea6db4290497ade491e",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "15",
+        "first_ready_at_utc": "2026-12-10T01:04:17.150Z",
+        "count": 3,
+        "registration_ids": [
+          "niigata-economic-indicators-2022-6b6e6f6b4afbc5069da3",
+          "niigata-economic-indicators-2022-28b3ff6bea980e31945d",
+          "niigata-economic-indicators-2022-7853326f57dc9bb30145"
+        ],
+        "batch_sha256": "dfa1c8ae5fe68ab4fd78f82237593e2209e5aaea71fa60f31da69615efd0ee83",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/niigata-economic-indicators-2022-2026-12-10-010.json",
+        "archive_commit": "55e0b8ef6acdf09fa4a7e02e06d79f74de28ae92",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -1159,9 +1174,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T01:04:11.900Z",
+      "checked_at_utc": "2026-12-10T01:04:17.150Z",
       "active_publication_pr": null,
-      "ready_registrations": 439,
+      "ready_registrations": 442,
       "status": "awaiting_publication_window",
       "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
       "held_registrations": 108,
@@ -1175,7 +1190,7 @@
       },
       "most_recent_published_pr": 1193,
       "ready_registrations_by_prefecture": {
-        "15": 61,
+        "15": 64,
         "22": 162,
         "27": 96,
         "40": 120
@@ -1184,7 +1199,7 @@
       "held_source_page_count": 142,
       "next_operation": "Resume the recorded source positions and publish at the applicable threshold.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 439,
+      "ready_not_selected_for_active_publication": 442,
       "run_started_at_utc": "2026-12-10T01:02:13.167Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -17309,6 +17324,20 @@
       "source_page": "https://data.bodik.jp/dataset/401307_nihonnjinndannjobetsujinnkousetaisuu2",
       "last_source_url": "https://www.city.fukuoka.lg.jp/soki/tokeichosa/shisei/toukei/jinkou/tourokujinkou/documents/koukubetuitiran1981-1989.xls",
       "last_registration_id": "913faab5-1cfb-47f4-bb55-17cf0f9dc351"
+    },
+    "niigata-economic-indicators-2022": {
+      "read": 3,
+      "complete": 3,
+      "readback": 3,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 30.37,
+      "holds": [],
+      "archive_commit": "55e0b8ef6acdf09fa4a7e02e06d79f74de28ae92",
+      "evidence_path": "excel-inspection/acquisition/niigata-economic-indicators-2022-2026-12-10-010.json",
+      "source_page": "https://www.pref.niigata.lg.jp/site/tokei/keizaishihyou2204.html",
+      "last_source_url": "https://www.pref.niigata.lg.jp/uploaded/attachment/317537.xlsx",
+      "last_registration_id": "niigata-economic-indicators-2022-7853326f57dc9bb30145"
     }
   },
   "source_scope_holds": [
