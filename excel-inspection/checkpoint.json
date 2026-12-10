@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T17:36:02.403Z",
-  "archive_parent_commit": "f2503acbb333978f31c5ddddd7196706f7d1d58c",
+  "checked_at_utc": "2026-12-10T17:36:09.170Z",
+  "archive_parent_commit": "78001d0753eea86cc9484fe88e472d1631fea905",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "22be8eaaa253091bddd3f36731cc547475487e35",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 531,
+    "ready_registration_count": 538,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -1734,6 +1734,25 @@
         "evidence_path": "excel-inspection/acquisition/fuji-population-age-town-recovery-20261210T173559-105.json",
         "archive_commit": "f2503acbb333978f31c5ddddd7196706f7d1d58c",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "31",
+        "first_ready_at_utc": "2026-12-10T17:36:09.170Z",
+        "count": 7,
+        "registration_ids": [
+          "tottori-yearbook-2015-9af406fc33a08fc5e2ff",
+          "tottori-yearbook-2015-98d03b49e72c0fb73f4c",
+          "tottori-yearbook-2015-aede06d8e4273351a453",
+          "tottori-yearbook-2015-229ea45ab38d112ff380",
+          "tottori-yearbook-2015-33f06a92303a84235246",
+          "tottori-yearbook-2015-367e23ea8a2d40840e2f",
+          "tottori-yearbook-2015-c2f792267e7f264c07b7"
+        ],
+        "batch_sha256": "b80b04d018bc4d5ebe6440ca3fba814b568c2fa4dea7bacc965f0754e6f61cbb",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2015-recovery-20261210T173606-70.json",
+        "archive_commit": "78001d0753eea86cc9484fe88e472d1631fea905",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1772,9 +1791,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T17:36:02.402Z",
+      "checked_at_utc": "2026-12-10T17:36:09.170Z",
       "active_publication_pr": 1224,
-      "ready_registrations": 531,
+      "ready_registrations": 538,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -1793,13 +1812,13 @@
       "ready_registrations_by_prefecture": {
         "22": 282,
         "28": 98,
-        "31": 151
+        "31": 158
       },
       "ready_reconciled_main_commit": "22be8eaaa253091bddd3f36731cc547475487e35",
       "held_source_page_count": 145,
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 510,
-      "ready_not_selected_for_active_publication": 21,
+      "ready_not_selected_for_active_publication": 28,
       "run_started_at_utc": "2026-12-10T17:08:06Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -33845,18 +33864,18 @@
       "last_registration_id": "hyogo-yearbook-2000-chapters-a09bdddea3b117a92fc6"
     },
     "tottori-yearbook-2015": {
-      "read": 70,
-      "complete": 68,
-      "readback": 68,
+      "read": 77,
+      "complete": 75,
+      "readback": 75,
       "duplicate_count": 2,
       "duplicate_bytes": 112128,
-      "acquisition_and_scan_seconds": 610.328,
+      "acquisition_and_scan_seconds": 668.91,
       "holds": [],
-      "archive_commit": "12ba511c6d1c5d2625f4ae7242feab17247a78f9",
-      "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2015-recovery-20261210T173410-63.json",
+      "archive_commit": "78001d0753eea86cc9484fe88e472d1631fea905",
+      "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2015-recovery-20261210T173606-70.json",
       "source_page": "https://www.pref.tottori.lg.jp/254752.htm",
-      "last_source_url": "https://www.pref.tottori.lg.jp/secure/1014368/sy_2015_076.xls",
-      "last_registration_id": "tottori-yearbook-2015-08b01ae2f7915f28b23d"
+      "last_source_url": "https://www.pref.tottori.lg.jp/secure/1014378/sy_2015_083.xls",
+      "last_registration_id": "tottori-yearbook-2015-c2f792267e7f264c07b7"
     },
     "hyogo-yearbook-1999-chapters": {
       "read": 22,
