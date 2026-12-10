@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T07:01:52.272Z",
-  "archive_parent_commit": "5c4f5cc9bde769cbc13dd4bb093ddcac8b203fbf",
+  "checked_at_utc": "2026-12-10T07:02:11.192Z",
+  "archive_parent_commit": "3dd3f9bed39341d30d228900308238b88941b85a",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "30bd3f7caa73c189bd80e120e0a46c9b46d983b0",
     "last_processed_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
-    "ready_registration_count": 63,
+    "ready_registration_count": 65,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -159,6 +159,20 @@
         "evidence_path": "excel-inspection/acquisition/tokyo-population-movement-2011-2013-2026-12-10-089.json",
         "archive_commit": "9be62f8e6c1d31d9c2921f5ad81b609864fe2a2a",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "13",
+        "first_ready_at_utc": "2026-12-10T07:02:11.191Z",
+        "count": 2,
+        "registration_ids": [
+          "tokyo-population-movement-2011-2013-807a5a6623f946a5e808",
+          "tokyo-population-movement-2011-2013-2ee82fc7a5755168acc7"
+        ],
+        "batch_sha256": "235f5a26f008f68b9eb0f52d431e9745c5e451bf3aac97d307f25682f9e398f1",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/tokyo-population-movement-2011-2013-2026-12-10-091.json",
+        "archive_commit": "3dd3f9bed39341d30d228900308238b88941b85a",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -171,9 +185,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T07:01:51.916Z",
+      "checked_at_utc": "2026-12-10T07:02:11.191Z",
       "active_publication_pr": null,
-      "ready_registrations": 63,
+      "ready_registrations": 65,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
       "held_registrations": 108,
@@ -187,16 +201,16 @@
       },
       "most_recent_published_pr": 1203,
       "ready_registrations_by_prefecture": {
-        "13": 142,
-        "22": 151,
-        "31": 145,
-        "40": 129
+        "13": 20,
+        "22": 14,
+        "31": 14,
+        "40": 17
       },
       "ready_reconciled_main_commit": "30bd3f7caa73c189bd80e120e0a46c9b46d983b0",
       "held_source_page_count": 144,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
-      "active_selected_registrations": 504,
-      "ready_not_selected_for_active_publication": 63,
+      "active_selected_registrations": 0,
+      "ready_not_selected_for_active_publication": 65,
       "run_started_at_utc": "2026-12-10T07:01:16.765Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -21791,7 +21805,22 @@
       "position": "公式176リンクと既往158候補を配布URLで照合し、未処理範囲を確定。原本の再配布条件と構造集計の公開可否は個別に確認。"
     }
   ],
-  "current_inspection": {},
+  "current_inspection": {
+    "tokyo-population-movement-2011-2013": {
+      "read": 2,
+      "complete": 2,
+      "readback": 2,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 16.663,
+      "holds": [],
+      "archive_commit": "3dd3f9bed39341d30d228900308238b88941b85a",
+      "evidence_path": "excel-inspection/acquisition/tokyo-population-movement-2011-2013-2026-12-10-091.json",
+      "source_page": "https://www.toukei.metro.tokyo.lg.jp/jugoki/2013/ju13q10000.htm",
+      "last_source_url": "https://www.toukei.metro.tokyo.lg.jp/jugoki/2013/ju13qc0900.xls",
+      "last_registration_id": "tokyo-population-movement-2011-2013-2ee82fc7a5755168acc7"
+    }
+  },
   "source_scope_holds": [
     {
       "prefecture_code": "15",
