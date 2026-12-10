@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T22:11:30.680Z",
-  "archive_parent_commit": "a1307025f7997c0368f0e3118249575ecfba6761",
+  "checked_at_utc": "2026-12-10T22:12:09.524Z",
+  "archive_parent_commit": "36d96f8bcf1019c8f8967b50ca0ea9da627c54e8",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "1b2416c948259e181f62661aea7a8f332e61fa8b",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 304,
+    "ready_registration_count": 310,
     "ready_batches": [
       {
         "prefecture_code": "28",
@@ -844,6 +844,24 @@
         "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2009-recovery-20261210T221127-35.json",
         "archive_commit": "a1307025f7997c0368f0e3118249575ecfba6761",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "28",
+        "first_ready_at_utc": "2026-12-10T22:12:09.524Z",
+        "count": 6,
+        "registration_ids": [
+          "hyogo-pref-fiscal-2015-9adfaabc406ee39da695",
+          "hyogo-pref-fiscal-2015-00d4bf9f1b1e344497f9",
+          "hyogo-pref-fiscal-2015-b3e0cc3cb83cc10be6f7",
+          "hyogo-pref-fiscal-2015-f95730e0f2027d20580f",
+          "hyogo-pref-fiscal-2015-f5f99e90991d466f6d2c",
+          "hyogo-pref-fiscal-2015-9dd974bfd82d7fcd8b79"
+        ],
+        "batch_sha256": "05d02f9ab86e2567b311efd02f72c7ce39b5dd7772538fe3184f73b4ba24aeff",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/hyogo-pref-fiscal-2015-recovery-20261210T221206-28.json",
+        "archive_commit": "36d96f8bcf1019c8f8967b50ca0ea9da627c54e8",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -856,9 +874,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T22:11:30.679Z",
+      "checked_at_utc": "2026-12-10T22:12:09.524Z",
       "active_publication_pr": null,
-      "ready_registrations": 304,
+      "ready_registrations": 310,
       "status": "awaiting_publication_window",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -875,14 +893,14 @@
       },
       "most_recent_published_pr": 1234,
       "ready_registrations_by_prefecture": {
-        "28": 187,
+        "28": 193,
         "31": 117
       },
       "ready_reconciled_main_commit": "1b2416c948259e181f62661aea7a8f332e61fa8b",
       "held_source_page_count": 148,
       "next_operation": "Resume the recorded source positions and publish at the applicable threshold.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 304,
+      "ready_not_selected_for_active_publication": 310,
       "run_started_at_utc": "2026-12-10T22:03:48.277Z",
       "ci_head": "8dc6831dac32ede154bc6960960bcd598553b09e",
       "ci_status": "completed",
@@ -39644,18 +39662,26 @@
       "last_registration_id": "hyogo-pref-fiscal-2016-23c15897c30722ea722c"
     },
     "hyogo-pref-fiscal-2015": {
-      "read": 28,
-      "complete": 28,
-      "readback": 28,
+      "read": 34,
+      "complete": 34,
+      "readback": 34,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 275.331,
-      "holds": [],
-      "archive_commit": "d71b450fddfdfc4960998828a9b4f76a5fc25f80",
-      "evidence_path": "excel-inspection/acquisition/hyogo-pref-fiscal-2015-recovery-20261210T221100-21.json",
+      "acquisition_and_scan_seconds": 343.403,
+      "holds": [
+        {
+          "registration_id": "hyogo-pref-fiscal-2015-22edf2e471df2299888b",
+          "source_url": "https://web.pref.hyogo.lg.jp/kk25/documents/inami_zaisei.xlsx",
+          "source_page": "https://web.pref.hyogo.lg.jp/kk25/27zaiseizyoukyousiryousyuu.html",
+          "outcome": "http_error",
+          "http_status": 302
+        }
+      ],
+      "archive_commit": "36d96f8bcf1019c8f8967b50ca0ea9da627c54e8",
+      "evidence_path": "excel-inspection/acquisition/hyogo-pref-fiscal-2015-recovery-20261210T221206-28.json",
       "source_page": "https://web.pref.hyogo.lg.jp/kk25/27zaiseizyoukyousiryousyuu.html",
-      "last_source_url": "https://web.pref.hyogo.lg.jp/kk25/documents/sisou_zaisei.xlsx",
-      "last_registration_id": "hyogo-pref-fiscal-2015-368994c0383aad105236"
+      "last_source_url": "https://web.pref.hyogo.lg.jp/kk25/documents/itikawa_zaisei.xlsx",
+      "last_registration_id": "hyogo-pref-fiscal-2015-9dd974bfd82d7fcd8b79"
     },
     "kakogawa-yearbook-2021": {
       "read": 7,
