@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T20:50:01.811Z",
-  "archive_parent_commit": "43532b3253835d920f552594b2d76219425c7430",
+  "checked_at_utc": "2026-12-10T20:50:09.523Z",
+  "archive_parent_commit": "05ccf52d10a2a5e37a4c6f62da357699f779b2a9",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "6a21e09f56b98e3622a0c33a638a50c377eca6ed",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 837,
+    "ready_registration_count": 839,
     "ready_batches": [
       {
         "prefecture_code": "31",
@@ -2649,6 +2649,20 @@
         "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2011-recovery-20261210T204959-168.json",
         "archive_commit": "43532b3253835d920f552594b2d76219425c7430",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "22",
+        "first_ready_at_utc": "2026-12-10T20:50:09.523Z",
+        "count": 2,
+        "registration_ids": [
+          "shizuoka-pref-yearbook-long-series-fac5085ed7e9a97a1cea",
+          "shizuoka-pref-yearbook-long-series-e93f614257a98dcb9945"
+        ],
+        "batch_sha256": "eef836647c203cc60eed5f8a8e4a30f659cca41d2701e745f5b17d3010dedd79",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/shizuoka-pref-yearbook-long-series-recovery-20261210T205007-133.json",
+        "archive_commit": "05ccf52d10a2a5e37a4c6f62da357699f779b2a9",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2709,9 +2723,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T20:50:01.811Z",
+      "checked_at_utc": "2026-12-10T20:50:09.523Z",
       "active_publication_pr": 1231,
-      "ready_registrations": 837,
+      "ready_registrations": 839,
       "status": "main_ci_pending",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -2728,7 +2742,7 @@
       },
       "most_recent_published_pr": 1230,
       "ready_registrations_by_prefecture": {
-        "22": 132,
+        "22": 134,
         "28": 474,
         "31": 231
       },
@@ -2736,7 +2750,7 @@
       "held_source_page_count": 148,
       "next_operation": "Verify the targeted main workflow, Workers deployment, and live data for the merged commit.",
       "active_selected_registrations": 500,
-      "ready_not_selected_for_active_publication": 337,
+      "ready_not_selected_for_active_publication": 339,
       "run_started_at_utc": "2026-12-10T19:59:57.628Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -40147,12 +40161,12 @@
       "last_registration_id": "himeji-ward-age-population-2020-2022-646ad61b8e664c7027f7"
     },
     "shizuoka-pref-yearbook-long-series": {
-      "read": 133,
-      "complete": 132,
-      "readback": 133,
+      "read": 135,
+      "complete": 134,
+      "readback": 135,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 1133.828,
+      "acquisition_and_scan_seconds": 1151.894,
       "holds": [
         {
           "registration_id": "shizuoka-pref-yearbook-long-series-4f0b2fad0df73e4a6445",
@@ -40161,11 +40175,11 @@
           "outcome": "incomplete"
         }
       ],
-      "archive_commit": "9db06d3130087be5ba0ec81d7935312263cc1a5c",
-      "evidence_path": "excel-inspection/acquisition/shizuoka-pref-yearbook-long-series-recovery-20261210T204923-126.json",
+      "archive_commit": "05ccf52d10a2a5e37a4c6f62da357699f779b2a9",
+      "evidence_path": "excel-inspection/acquisition/shizuoka-pref-yearbook-long-series-recovery-20261210T205007-133.json",
       "source_page": "https://toukei.pref.shizuoka.jp/toukeikikakuhan/page/nenkan/tyouki_nenkan20190402.html",
-      "last_source_url": "https://toukei.pref.shizuoka.jp/toukeikikakuhan/page/nenkan/documents/15_11tyouki_15_11.xls",
-      "last_registration_id": "shizuoka-pref-yearbook-long-series-1e1db7bd4d2bf77c6b24"
+      "last_source_url": "https://toukei.pref.shizuoka.jp/toukeikikakuhan/page/nenkan/documents/16_01tyouki_16_1.xls",
+      "last_registration_id": "shizuoka-pref-yearbook-long-series-e93f614257a98dcb9945"
     },
     "hyogo-pref-fiscal-2022": {
       "read": 56,
