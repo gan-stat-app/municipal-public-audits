@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T18:30:02.910Z",
-  "archive_parent_commit": "9c2988908a282b6a88c9e5e772e3793f2f294e37",
+  "checked_at_utc": "2026-12-10T18:30:10.727Z",
+  "archive_parent_commit": "a624720304cabe70584b8961f7f7194eb5ced23d",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "5a612c236fd070e71872d8052e78ed6cdec23a20",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 537,
+    "ready_registration_count": 544,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -1749,6 +1749,25 @@
         "evidence_path": "excel-inspection/acquisition/himeji-yearbook-2020-recovery-20261210T182959-14.json",
         "archive_commit": "9c2988908a282b6a88c9e5e772e3793f2f294e37",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "28",
+        "first_ready_at_utc": "2026-12-10T18:30:10.727Z",
+        "count": 7,
+        "registration_ids": [
+          "nishinomiya-yearbook-2022-09adf08b18e48ae639b3",
+          "nishinomiya-yearbook-2022-0edfb6f71e23c1c40b8a",
+          "nishinomiya-yearbook-2022-156fa08ec4d757b344f7",
+          "nishinomiya-yearbook-2022-2e3f1f5ac35de8ae811f",
+          "nishinomiya-yearbook-2022-3709e32a2397b1ec37ab",
+          "nishinomiya-yearbook-2022-de31003f8ea6b2e79bad",
+          "nishinomiya-yearbook-2022-a4379caf83fe037a86c0"
+        ],
+        "batch_sha256": "2594afe64d835bf898e9868c1573cb09068f5ee780e9ee6eabb0e1b92b2899a6",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/nishinomiya-yearbook-2022-recovery-20261210T183008-0.json",
+        "archive_commit": "a624720304cabe70584b8961f7f7194eb5ced23d",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1787,9 +1806,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T18:30:02.910Z",
+      "checked_at_utc": "2026-12-10T18:30:10.727Z",
       "active_publication_pr": 1226,
-      "ready_registrations": 537,
+      "ready_registrations": 544,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -1807,14 +1826,14 @@
       "most_recent_published_pr": 1225,
       "ready_registrations_by_prefecture": {
         "22": 245,
-        "28": 218,
+        "28": 225,
         "31": 74
       },
       "ready_reconciled_main_commit": "5a612c236fd070e71872d8052e78ed6cdec23a20",
       "held_source_page_count": 145,
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 504,
-      "ready_not_selected_for_active_publication": 33,
+      "ready_not_selected_for_active_publication": 40,
       "run_started_at_utc": "2026-12-10T17:57:37.031Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -35275,6 +35294,20 @@
       "source_page": "https://www.city.himeji.lg.jp/shisei/0000017204.html",
       "last_source_url": "https://www.city.himeji.lg.jp/shisei/cmsfiles/contents/0000017/17204/h012019.xlsx",
       "last_registration_id": "himeji-yearbook-2020-cc95bce9582dbf4e33de"
+    },
+    "nishinomiya-yearbook-2022": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 63.412,
+      "holds": [],
+      "archive_commit": "a624720304cabe70584b8961f7f7194eb5ced23d",
+      "evidence_path": "excel-inspection/acquisition/nishinomiya-yearbook-2022-recovery-20261210T183008-0.json",
+      "source_page": "https://www.nishi.or.jp/shisei/tokei/tokeikankobutsu/tokeisho_kako/toukeisyo_r4.html",
+      "last_source_url": "https://www.nishi.or.jp/shisei/tokei/tokeikankobutsu/tokeisho_kako/toukeisyo_r4.files/R04-07-bukkashouhi.xlsx",
+      "last_registration_id": "nishinomiya-yearbook-2022-a4379caf83fe037a86c0"
     }
   },
   "source_scope_holds": [
