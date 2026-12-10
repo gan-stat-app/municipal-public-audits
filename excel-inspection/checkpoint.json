@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T21:27:45.227Z",
-  "archive_parent_commit": "660b318aee412504b853191942fa78251870bd4d",
+  "checked_at_utc": "2026-12-10T21:28:03.752Z",
+  "archive_parent_commit": "9faf90195fecf1d858ee43525b9a98a28ff95d7e",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "1fcfdfdf8fa48d4e960d1aadf9cb076238372597",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 823,
+    "ready_registration_count": 830,
     "ready_batches": [
       {
         "prefecture_code": "28",
@@ -2554,6 +2554,25 @@
         "evidence_path": "excel-inspection/acquisition/kakogawa-yearbook-2022-recovery-20261210T212741-105.json",
         "archive_commit": "660b318aee412504b853191942fa78251870bd4d",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "31",
+        "first_ready_at_utc": "2026-12-10T21:28:03.752Z",
+        "count": 7,
+        "registration_ids": [
+          "tottori-yearbook-2010-9b8cd54d09f77780e7b6",
+          "tottori-yearbook-2010-4e92fdfd9e4424b0912a",
+          "tottori-yearbook-2010-5c092603d91b4e8d6c13",
+          "tottori-yearbook-2010-a200c691107adef1d397",
+          "tottori-yearbook-2010-b487fe3707c47296f7d8",
+          "tottori-yearbook-2010-92bf1c26fb5f5a74227e",
+          "tottori-yearbook-2010-64cb8c69435699dcb821"
+        ],
+        "batch_sha256": "fbfa0e222658b45a08d5a208cfbb91654e5bdd5f04b01a6b04377c472bec1341",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2010-recovery-20261210T212800-77.json",
+        "archive_commit": "9faf90195fecf1d858ee43525b9a98a28ff95d7e",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2627,9 +2646,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T21:27:45.227Z",
+      "checked_at_utc": "2026-12-10T21:28:03.752Z",
       "active_publication_pr": 1233,
-      "ready_registrations": 823,
+      "ready_registrations": 830,
       "status": "workers_delivery_pending",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -2648,13 +2667,13 @@
       "ready_registrations_by_prefecture": {
         "22": 191,
         "28": 409,
-        "31": 223
+        "31": 230
       },
       "ready_reconciled_main_commit": "6a21e09f56b98e3622a0c33a638a50c377eca6ed",
       "held_source_page_count": 148,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 505,
-      "ready_not_selected_for_active_publication": 318,
+      "ready_not_selected_for_active_publication": 325,
       "run_started_at_utc": "2026-12-10T21:03:38.505Z",
       "ci_head": "1e027bc9a6898f997e3c45862a971053ead2e2ad",
       "ci_status": "completed",
@@ -40738,18 +40757,18 @@
       "last_registration_id": "kakogawa-yearbook-2022-9cd29e8aba3b1ed2d5d1"
     },
     "tottori-yearbook-2010": {
-      "read": 77,
-      "complete": 77,
-      "readback": 77,
+      "read": 84,
+      "complete": 84,
+      "readback": 84,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 692.014,
+      "acquisition_and_scan_seconds": 758.041,
       "holds": [],
-      "archive_commit": "a04afbdbe107decf3f36205f02995e9fdde7d7ca",
-      "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2010-recovery-20261210T212645-70.json",
+      "archive_commit": "9faf90195fecf1d858ee43525b9a98a28ff95d7e",
+      "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2010-recovery-20261210T212800-77.json",
       "source_page": "https://www.pref.tottori.lg.jp/153411.htm",
-      "last_source_url": "https://www.pref.tottori.lg.jp/secure/552097/00000120101084.xls",
-      "last_registration_id": "tottori-yearbook-2010-0a30583679ea346147da"
+      "last_source_url": "https://www.pref.tottori.lg.jp/secure/552096/00000120101091.xls",
+      "last_registration_id": "tottori-yearbook-2010-64cb8c69435699dcb821"
     },
     "hyogo-pref-fiscal-2020": {
       "read": 41,
