@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T18:26:45.764Z",
-  "archive_parent_commit": "d0238aea236ff2b549e9e3794fabceac14b87fcc",
+  "checked_at_utc": "2026-12-10T18:26:53.390Z",
+  "archive_parent_commit": "ef9b8b0df8fa055c5ca2ae6376e590b307ece4b2",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "5a612c236fd070e71872d8052e78ed6cdec23a20",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 483,
+    "ready_registration_count": 490,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -1371,6 +1371,25 @@
         "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2014-recovery-20261210T182642-53.json",
         "archive_commit": "d0238aea236ff2b549e9e3794fabceac14b87fcc",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "28",
+        "first_ready_at_utc": "2026-12-10T18:26:53.390Z",
+        "count": 7,
+        "registration_ids": [
+          "himeji-yearbook-2020-6da3e19480aab759a572",
+          "himeji-yearbook-2020-443e1be1114439d2c3f9",
+          "himeji-yearbook-2020-ad266b4b0ecfe28740cd",
+          "himeji-yearbook-2020-cc62fad77d6ef4213cde",
+          "himeji-yearbook-2020-9043c2edbb10f715ce78",
+          "himeji-yearbook-2020-057dac2119605cd1f7ab",
+          "himeji-yearbook-2020-75d78c4ae648e1835245"
+        ],
+        "batch_sha256": "3f66ab86ff06261fadb81cb8e392abcb4a66a4091c3e891b9fccb5361abdd220",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/himeji-yearbook-2020-recovery-20261210T182650-0.json",
+        "archive_commit": "ef9b8b0df8fa055c5ca2ae6376e590b307ece4b2",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -1383,9 +1402,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T18:26:45.764Z",
+      "checked_at_utc": "2026-12-10T18:26:53.390Z",
       "active_publication_pr": null,
-      "ready_registrations": 483,
+      "ready_registrations": 490,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -1403,14 +1422,14 @@
       "most_recent_published_pr": 1225,
       "ready_registrations_by_prefecture": {
         "22": 224,
-        "28": 199,
+        "28": 206,
         "31": 60
       },
       "ready_reconciled_main_commit": "5a612c236fd070e71872d8052e78ed6cdec23a20",
       "held_source_page_count": 145,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 483,
+      "ready_not_selected_for_active_publication": 490,
       "run_started_at_utc": "2026-12-10T17:57:37.031Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -34857,6 +34876,20 @@
       "source_page": "https://www.nishi.or.jp/shisei/tokei/tokeikankobutsu/tokeisho_kako/toukeisyo_r5.html",
       "last_source_url": "https://www.nishi.or.jp/shisei/tokei/tokeikankobutsu/tokeisho_kako/toukeisyo_r5.files/R05-13-gyouseisenkyo.xlsx",
       "last_registration_id": "nishinomiya-yearbook-2023-395b40b76ae24f54ddcc"
+    },
+    "himeji-yearbook-2020": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 59.959,
+      "holds": [],
+      "archive_commit": "ef9b8b0df8fa055c5ca2ae6376e590b307ece4b2",
+      "evidence_path": "excel-inspection/acquisition/himeji-yearbook-2020-recovery-20261210T182650-0.json",
+      "source_page": "https://www.city.himeji.lg.jp/shisei/0000017204.html",
+      "last_source_url": "https://www.city.himeji.lg.jp/shisei/cmsfiles/contents/0000017/17204/h012007.xlsx",
+      "last_registration_id": "himeji-yearbook-2020-75d78c4ae648e1835245"
     }
   },
   "source_scope_holds": [
