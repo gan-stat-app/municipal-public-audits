@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T07:03:40.348Z",
-  "archive_parent_commit": "88033f837b4b5d7da51f2824648a6c54b755e2a4",
+  "checked_at_utc": "2026-12-10T07:03:57.437Z",
+  "archive_parent_commit": "5a2d3b574ac3104428e34999a9eb02df7d66ebd8",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "30bd3f7caa73c189bd80e120e0a46c9b46d983b0",
     "last_processed_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
-    "ready_registration_count": 103,
+    "ready_registration_count": 111,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -271,6 +271,26 @@
         "evidence_path": "excel-inspection/acquisition/tokyo-population-movement-2008-2010-2026-12-10-001.json",
         "archive_commit": "88033f837b4b5d7da51f2824648a6c54b755e2a4",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "31",
+        "first_ready_at_utc": "2026-12-10T07:03:57.437Z",
+        "count": 8,
+        "registration_ids": [
+          "tottori-yearbook-2023-b1eea1eef6ec63bae66f",
+          "tottori-yearbook-2023-99c1d0942c93b1b583f8",
+          "tottori-yearbook-2023-45cbcce92ab2afade08f",
+          "tottori-yearbook-2023-632158f72d24c51cec51",
+          "tottori-yearbook-2023-9beaeb2aac29ae37c8b8",
+          "tottori-yearbook-2023-7d20ecd49c19fe39fedf",
+          "tottori-yearbook-2023-5b8df3130da9458abc5f",
+          "tottori-yearbook-2023-5ca415ca6e2fde62369d"
+        ],
+        "batch_sha256": "6676129f307d33f4649ef32cf8a90809b6900c0cdb7a3b57eca4905853375bb8",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2023-2026-12-10-201.json",
+        "archive_commit": "5a2d3b574ac3104428e34999a9eb02df7d66ebd8",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -283,9 +303,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T07:03:40.348Z",
+      "checked_at_utc": "2026-12-10T07:03:57.437Z",
       "active_publication_pr": null,
-      "ready_registrations": 103,
+      "ready_registrations": 111,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
       "held_registrations": 108,
@@ -301,14 +321,14 @@
       "ready_registrations_by_prefecture": {
         "13": 28,
         "22": 28,
-        "31": 22,
+        "31": 30,
         "40": 25
       },
       "ready_reconciled_main_commit": "30bd3f7caa73c189bd80e120e0a46c9b46d983b0",
       "held_source_page_count": 144,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 103,
+      "ready_not_selected_for_active_publication": 111,
       "run_started_at_utc": "2026-12-10T07:01:16.765Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -21933,18 +21953,18 @@
       "last_registration_id": "shizuoka-city-yearbook-archive-e52c833c8bbd7f37c041"
     },
     "tottori-yearbook-2023": {
-      "read": 8,
-      "complete": 8,
-      "readback": 8,
+      "read": 16,
+      "complete": 16,
+      "readback": 16,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 72.344,
+      "acquisition_and_scan_seconds": 145.42,
       "holds": [],
-      "archive_commit": "aa613feb3fa5141bd9f6f4b8c6003fc9805cf05c",
-      "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2023-2026-12-10-193.json",
+      "archive_commit": "5a2d3b574ac3104428e34999a9eb02df7d66ebd8",
+      "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2023-2026-12-10-201.json",
       "source_page": "https://www.pref.tottori.lg.jp/316864.htm",
-      "last_source_url": "https://www.pref.tottori.lg.jp/secure/1353552/000001202312508.xlsx",
-      "last_registration_id": "tottori-yearbook-2023-292576f93b20c922c98e"
+      "last_source_url": "https://www.pref.tottori.lg.jp/secure/1353569/000001202312602.xlsx",
+      "last_registration_id": "tottori-yearbook-2023-5ca415ca6e2fde62369d"
     },
     "kitakyushu-bodik-population": {
       "read": 8,
