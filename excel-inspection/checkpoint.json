@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T19:20:18.083Z",
-  "archive_parent_commit": "2342effb41aebf99774896d5de12efb2fbf5244e",
+  "checked_at_utc": "2026-12-10T19:20:28.378Z",
+  "archive_parent_commit": "0f39f7cea7c983efa59a6094035c75a4806b3fa4",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "a86cd57f2ec8bb0efb5a4fe8bc93d1c2a857eba5",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 478,
+    "ready_registration_count": 482,
     "ready_batches": [
       {
         "prefecture_code": "28",
@@ -1354,6 +1354,22 @@
         "evidence_path": "excel-inspection/acquisition/kakogawa-yearbook-2025-recovery-20261210T192015-223.json",
         "archive_commit": "2342effb41aebf99774896d5de12efb2fbf5244e",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "22",
+        "first_ready_at_utc": "2026-12-10T19:20:28.378Z",
+        "count": 4,
+        "registration_ids": [
+          "kakegawa-yearbook-2020-3ee3d511a9cf4ee1d830",
+          "kakegawa-yearbook-2020-12033666b4d682bff169",
+          "kakegawa-yearbook-2020-b258c10940b70a3990ea",
+          "kakegawa-yearbook-2020-7086844b485dd4949de0"
+        ],
+        "batch_sha256": "6771d8027f2e80a6f4714697de66f999410df781606966b3235a69fd8326a39b",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/kakegawa-yearbook-2020-recovery-20261210T192025-14.json",
+        "archive_commit": "0f39f7cea7c983efa59a6094035c75a4806b3fa4",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -1366,9 +1382,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T19:20:18.083Z",
+      "checked_at_utc": "2026-12-10T19:20:28.378Z",
       "active_publication_pr": null,
-      "ready_registrations": 478,
+      "ready_registrations": 482,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -1385,7 +1401,7 @@
       },
       "most_recent_published_pr": 1227,
       "ready_registrations_by_prefecture": {
-        "22": 221,
+        "22": 225,
         "28": 126,
         "31": 131
       },
@@ -1393,7 +1409,7 @@
       "held_source_page_count": 146,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 478,
+      "ready_not_selected_for_active_publication": 482,
       "run_started_at_utc": "2026-12-10T19:00:00.280Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -36390,18 +36406,18 @@
       "last_registration_id": "shizuoka-pref-fiscal-2020-9603facc1ac87726c830"
     },
     "kakegawa-yearbook-2020": {
-      "read": 14,
-      "complete": 13,
-      "readback": 13,
+      "read": 18,
+      "complete": 17,
+      "readback": 17,
       "duplicate_count": 1,
       "duplicate_bytes": 1908553,
-      "acquisition_and_scan_seconds": 121.546,
+      "acquisition_and_scan_seconds": 160.348,
       "holds": [],
-      "archive_commit": "bceae61688fb78a681fb33ae70f1ee0137e4fa5b",
-      "evidence_path": "excel-inspection/acquisition/kakegawa-yearbook-2020-recovery-20261210T191958-7.json",
+      "archive_commit": "0f39f7cea7c983efa59a6094035c75a4806b3fa4",
+      "evidence_path": "excel-inspection/acquisition/kakegawa-yearbook-2020-recovery-20261210T192025-14.json",
       "source_page": "https://www.city.kakegawa.shizuoka.jp/gyosei/docs/49397.html",
-      "last_source_url": "https://www.city.kakegawa.shizuoka.jp/fs/2/9/2/0/4/0/_/N.xlsx",
-      "last_registration_id": "kakegawa-yearbook-2020-fe490b330802ff79ac25"
+      "last_source_url": "https://www.city.kakegawa.shizuoka.jp/fs/2/9/2/0/4/7/_/R.xlsx",
+      "last_registration_id": "kakegawa-yearbook-2020-7086844b485dd4949de0"
     }
   },
   "source_scope_holds": [
