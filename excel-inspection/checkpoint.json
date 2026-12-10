@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T08:04:48.669Z",
-  "archive_parent_commit": "a7ece640d0f14a3aa3ad1bf773283f088058c125",
+  "checked_at_utc": "2026-12-10T08:04:56.103Z",
+  "archive_parent_commit": "92e182d509ae082f6286dcf1e847c635dd244a51",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "d34e0d77e02c625b474a3a265b1622d97219a644",
     "last_processed_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
-    "ready_registration_count": 193,
+    "ready_registration_count": 202,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -481,6 +481,27 @@
         "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2022-2026-12-10-173.json",
         "archive_commit": "a7ece640d0f14a3aa3ad1bf773283f088058c125",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "28",
+        "first_ready_at_utc": "2026-12-10T08:04:56.103Z",
+        "count": 9,
+        "registration_ids": [
+          "kobe-large-city-statistics-fa8416da3c91ae29c40e",
+          "kobe-large-city-statistics-d17663242f1dfbc4dc57",
+          "kobe-large-city-statistics-fdf80db1d7d0c19d8595",
+          "kobe-large-city-statistics-dcd3f47c211f62776f61",
+          "kobe-large-city-statistics-626db273f05045cf8d86",
+          "kobe-large-city-statistics-b0aae388757be874aaf0",
+          "kobe-large-city-statistics-3f1c44356250a62b7b4d",
+          "kobe-large-city-statistics-256e8876fd2b31d8ccfd",
+          "kobe-large-city-statistics-a4dc4c02ee8972cfe192"
+        ],
+        "batch_sha256": "5588636f090f328248a213eab4649797c7b5bb53985d35247b38e5c3b9b3dc5a",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/kobe-large-city-statistics-2026-12-10-093.json",
+        "archive_commit": "92e182d509ae082f6286dcf1e847c635dd244a51",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -493,9 +514,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T08:04:48.669Z",
+      "checked_at_utc": "2026-12-10T08:04:56.103Z",
       "active_publication_pr": null,
-      "ready_registrations": 193,
+      "ready_registrations": 202,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
       "held_registrations": 108,
@@ -514,14 +535,14 @@
       "ready_registrations_by_prefecture": {
         "13": 43,
         "22": 52,
-        "28": 45,
+        "28": 54,
         "31": 53
       },
       "ready_reconciled_main_commit": "d34e0d77e02c625b474a3a265b1622d97219a644",
       "held_source_page_count": 144,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 193,
+      "ready_not_selected_for_active_publication": 202,
       "run_started_at_utc": "2026-12-10T08:03:21.130Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -23500,6 +23521,20 @@
       "source_page": "https://www.pref.tottori.lg.jp/309369.htm",
       "last_source_url": "https://www.pref.tottori.lg.jp/secure/1313511/000001202212405.xlsx",
       "last_registration_id": "tottori-yearbook-2022-3ecb2b67f191a95ef59c"
+    },
+    "kobe-large-city-statistics": {
+      "read": 9,
+      "complete": 9,
+      "readback": 9,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 84.084,
+      "holds": [],
+      "archive_commit": "92e182d509ae082f6286dcf1e847c635dd244a51",
+      "evidence_path": "excel-inspection/acquisition/kobe-large-city-statistics-2026-12-10-093.json",
+      "source_page": "https://www.city.kobe.lg.jp/a47946/shise/toke/toukei/hikaku/r2hikaku.html",
+      "last_source_url": "https://www.city.kobe.lg.jp/documents/53473/r2_08kinyu_2.xlsx",
+      "last_registration_id": "kobe-large-city-statistics-a4dc4c02ee8972cfe192"
     }
   },
   "source_scope_holds": [
