@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T19:49:27.141Z",
-  "archive_parent_commit": "541ab6f9f41c56bc095af3659b5b2b671df06412",
+  "checked_at_utc": "2026-12-10T19:49:40.747Z",
+  "archive_parent_commit": "a816536b80cbe1b7657a132731bd0d5c6829ebdf",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "d551d20d2bac637747683af2408cb8ed332882f1",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 633,
+    "ready_registration_count": 640,
     "ready_batches": [
       {
         "prefecture_code": "28",
@@ -2070,6 +2070,25 @@
         "evidence_path": "excel-inspection/acquisition/shizuoka-pref-fiscal-2015-recovery-20261210T194924-14.json",
         "archive_commit": "541ab6f9f41c56bc095af3659b5b2b671df06412",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "22",
+        "first_ready_at_utc": "2026-12-10T19:49:40.747Z",
+        "count": 7,
+        "registration_ids": [
+          "hamamatsu-age-population-34db46b2cdab31993ddc",
+          "hamamatsu-age-population-936461b08c541e7330be",
+          "hamamatsu-age-population-c54ebd036476be94bf2b",
+          "hamamatsu-age-population-feafeb2d7262c7423727",
+          "hamamatsu-age-population-9959a174ecc3eb0e6a34",
+          "hamamatsu-age-population-a1911d34833cbe8dea02",
+          "hamamatsu-age-population-382ae12001ab22dfa850"
+        ],
+        "batch_sha256": "521ba148925a4f29eb5005212f4c3ed77fe6ec90d441f59fa580fce99e551df6",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/hamamatsu-age-population-recovery-20261210T194938-0.json",
+        "archive_commit": "a816536b80cbe1b7657a132731bd0d5c6829ebdf",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2108,9 +2127,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T19:49:27.141Z",
+      "checked_at_utc": "2026-12-10T19:49:40.747Z",
       "active_publication_pr": 1229,
-      "ready_registrations": 633,
+      "ready_registrations": 640,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -2127,7 +2146,7 @@
       },
       "most_recent_published_pr": 1228,
       "ready_registrations_by_prefecture": {
-        "22": 283,
+        "22": 290,
         "28": 225,
         "31": 125
       },
@@ -2135,7 +2154,7 @@
       "held_source_page_count": 146,
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 503,
-      "ready_not_selected_for_active_publication": 130,
+      "ready_not_selected_for_active_publication": 137,
       "run_started_at_utc": "2026-12-10T19:00:00.280Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -38059,6 +38078,20 @@
       "source_page": "https://www.pref.shizuoka.jp/kensei/zaiseisuito/zaisei/1044537/1046000/1012177.html",
       "last_source_url": "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/012/177/222241aza_2015.xlsx",
       "last_registration_id": "shizuoka-pref-fiscal-2015-b94952d88c73aedcccc0"
+    },
+    "hamamatsu-age-population": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 58.711,
+      "holds": [],
+      "archive_commit": "a816536b80cbe1b7657a132731bd0d5c6829ebdf",
+      "evidence_path": "excel-inspection/acquisition/hamamatsu-age-population-recovery-20261210T194938-0.json",
+      "source_page": "https://www.city.hamamatsu.shizuoka.jp/gyousei/library/1_jinkou-setai/007_nenreibetsu.html",
+      "last_source_url": "https://www.city.hamamatsu.shizuoka.jp/documents/3764/jinkousu_areaage_r08-04-01_tenryuku.xlsx",
+      "last_registration_id": "hamamatsu-age-population-382ae12001ab22dfa850"
     }
   },
   "source_scope_holds": [
