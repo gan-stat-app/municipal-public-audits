@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T16:01:53.667Z",
-  "archive_parent_commit": "368ef6408b542ef2c2b5ac6dfc9754165f0d54ca",
+  "checked_at_utc": "2026-12-10T16:02:56.808Z",
+  "archive_parent_commit": "69d8d644aa0bf7ead4de97c01543c05e705ba18e",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "a852a79d287ef231dd0ab2e74129f2d14338e044",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 561,
+    "ready_registration_count": 568,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -1839,6 +1839,25 @@
         "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2017-recovery-20261210T155226-247.json",
         "archive_commit": "91c591d2e4dac2dd4c79e5d645bd962ac4d7ccfc",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "31",
+        "first_ready_at_utc": "2026-12-10T16:02:56.808Z",
+        "count": 7,
+        "registration_ids": [
+          "tottori-yearbook-2017-e9076f982d1c8227e083",
+          "tottori-yearbook-2017-819472e466f725d31535",
+          "tottori-yearbook-2017-4a406c381c1d6f3c35f5",
+          "tottori-yearbook-2017-e4e50d94561719a1c224",
+          "tottori-yearbook-2017-3565e844db7bce02e1af",
+          "tottori-yearbook-2017-24715eb984e2f3205cc9",
+          "tottori-yearbook-2017-cddaae3ffd751a936fc4"
+        ],
+        "batch_sha256": "fd8a2dfcc4b4a95b9ba4dbb4959e23015b1166d55271e6b10bec5f40771edb3d",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2017-recovery-20261210T160253-252.json",
+        "archive_commit": "69d8d644aa0bf7ead4de97c01543c05e705ba18e",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1919,9 +1938,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T16:00:59.702Z",
+      "checked_at_utc": "2026-12-10T16:02:56.808Z",
       "active_publication_pr": 1221,
-      "ready_registrations": 561,
+      "ready_registrations": 568,
       "status": "main_ci_pending",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -1941,13 +1960,13 @@
         "13": 150,
         "22": 31,
         "28": 222,
-        "31": 158
+        "31": 165
       },
       "ready_reconciled_main_commit": "884760b6abd64388ac15f7fa902f0821a05877e0",
       "held_source_page_count": 145,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 516,
-      "ready_not_selected_for_active_publication": 45,
+      "ready_not_selected_for_active_publication": 52,
       "run_started_at_utc": "2026-12-10T16:00:59.702Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -31651,7 +31670,22 @@
       "position": "前の公式資料群の保存済み結果を照合し、この掲載ページから未処理のExcelを再開"
     }
   ],
-  "current_inspection": {},
+  "current_inspection": {
+    "tottori-yearbook-2017": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 91.82,
+      "holds": [],
+      "archive_commit": "69d8d644aa0bf7ead4de97c01543c05e705ba18e",
+      "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2017-recovery-20261210T160253-252.json",
+      "source_page": "https://www.pref.tottori.lg.jp/272139.htm",
+      "last_source_url": "https://www.pref.tottori.lg.jp/secure/1105626/000001201712907.xlsx",
+      "last_registration_id": "tottori-yearbook-2017-cddaae3ffd751a936fc4"
+    }
+  },
   "source_scope_holds": [
     {
       "prefecture_code": "15",
