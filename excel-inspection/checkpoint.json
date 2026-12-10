@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T16:09:39.823Z",
-  "archive_parent_commit": "2b1f6417000a2e5b974262c909f4e2cc2eb80f12",
+  "checked_at_utc": "2026-12-10T16:09:47.982Z",
+  "archive_parent_commit": "f7b0489454a51f720f8cb79d8900026e8c6d19c6",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "a852a79d287ef231dd0ab2e74129f2d14338e044",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 131,
+    "ready_registration_count": 135,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -407,6 +407,22 @@
         "evidence_path": "excel-inspection/acquisition/tokyo-resident-register-time-series-recovery-20261210T160937-0.json",
         "archive_commit": "2b1f6417000a2e5b974262c909f4e2cc2eb80f12",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "13",
+        "first_ready_at_utc": "2026-12-10T16:09:47.982Z",
+        "count": 4,
+        "registration_ids": [
+          "tokyo-resident-register-time-series-eb458418cb395125cd23",
+          "tokyo-resident-register-time-series-2818303abed396d9300b",
+          "tokyo-resident-register-time-series-85da96f8839b87b91f4a",
+          "tokyo-resident-register-time-series-3dbe8070ea4d31c1a301"
+        ],
+        "batch_sha256": "e246b718ce47c52c46645e91ccd5869c7fcfba07d4b0de5445983688c55b16b7",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/tokyo-resident-register-time-series-recovery-20261210T160944-7.json",
+        "archive_commit": "f7b0489454a51f720f8cb79d8900026e8c6d19c6",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -419,9 +435,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T16:09:39.823Z",
+      "checked_at_utc": "2026-12-10T16:09:47.982Z",
       "active_publication_pr": null,
-      "ready_registrations": 131,
+      "ready_registrations": 135,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -438,7 +454,7 @@
       },
       "most_recent_published_pr": 1221,
       "ready_registrations_by_prefecture": {
-        "13": 17,
+        "13": 21,
         "22": 50,
         "28": 7,
         "31": 57
@@ -447,7 +463,7 @@
       "held_source_page_count": 145,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 131,
+      "ready_not_selected_for_active_publication": 135,
       "run_started_at_utc": "2026-12-10T16:00:59.702Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -30946,18 +30962,18 @@
       "last_registration_id": "tottori-yearbook-2019-a457b1d7b5b787ab5fc1"
     },
     "tokyo-resident-register-time-series": {
-      "read": 7,
-      "complete": 7,
-      "readback": 7,
+      "read": 11,
+      "complete": 11,
+      "readback": 11,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 78.085,
+      "acquisition_and_scan_seconds": 121.419,
       "holds": [],
-      "archive_commit": "2b1f6417000a2e5b974262c909f4e2cc2eb80f12",
-      "evidence_path": "excel-inspection/acquisition/tokyo-resident-register-time-series-recovery-20261210T160937-0.json",
+      "archive_commit": "f7b0489454a51f720f8cb79d8900026e8c6d19c6",
+      "evidence_path": "excel-inspection/acquisition/tokyo-resident-register-time-series-recovery-20261210T160944-7.json",
       "source_page": "https://www.toukei.metro.tokyo.lg.jp/juukiy/jy-index.htm",
-      "last_source_url": "https://www.toukei.metro.tokyo.lg.jp/juukiy/jy26rd0700.xlsx",
-      "last_registration_id": "tokyo-resident-register-time-series-0b9cf2342eb5abba2af7"
+      "last_source_url": "https://www.toukei.metro.tokyo.lg.jp/juukiy/jy26rd1000.xlsx",
+      "last_registration_id": "tokyo-resident-register-time-series-3dbe8070ea4d31c1a301"
     }
   },
   "source_scope_holds": [
