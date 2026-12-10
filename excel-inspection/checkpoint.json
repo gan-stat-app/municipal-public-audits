@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T16:28:27.847Z",
-  "archive_parent_commit": "dad052e8d3149a0a057e7a4238f99f3644deb60a",
+  "checked_at_utc": "2026-12-10T16:28:35.039Z",
+  "archive_parent_commit": "9ad959e73e980b9ed7b7eb587db5535ecb8561ff",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "a852a79d287ef231dd0ab2e74129f2d14338e044",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 488,
+    "ready_registration_count": 495,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -1424,6 +1424,25 @@
         "evidence_path": "excel-inspection/acquisition/fuji-yearbook-recent-recovery-20261210T162825-21.json",
         "archive_commit": "dad052e8d3149a0a057e7a4238f99f3644deb60a",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "28",
+        "first_ready_at_utc": "2026-12-10T16:28:35.039Z",
+        "count": 7,
+        "registration_ids": [
+          "hyogo-yearbook-2007-chapters-f56890120e6b191c9f73",
+          "hyogo-yearbook-2007-chapters-a20a366ad980ae92d343",
+          "hyogo-yearbook-2007-chapters-1663585237d49582c2b6",
+          "hyogo-yearbook-2007-chapters-194f17ec3243c5b71680",
+          "hyogo-yearbook-2007-chapters-898403e235677c858e60",
+          "hyogo-yearbook-2007-chapters-892f723a0c1a0a79ec02",
+          "hyogo-yearbook-2007-chapters-4c63cb6ba5259a8b6839"
+        ],
+        "batch_sha256": "11dd5dc10b696b8934c06eb03f4f192937ea1668c3e7d2fdb22ae369b7f4095b",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/hyogo-yearbook-2007-chapters-recovery-20261210T162832-0.json",
+        "archive_commit": "9ad959e73e980b9ed7b7eb587db5535ecb8561ff",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -1436,9 +1455,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T16:28:27.847Z",
+      "checked_at_utc": "2026-12-10T16:28:35.039Z",
       "active_publication_pr": null,
-      "ready_registrations": 488,
+      "ready_registrations": 495,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -1457,14 +1476,14 @@
       "ready_registrations_by_prefecture": {
         "13": 21,
         "22": 282,
-        "28": 57,
+        "28": 64,
         "31": 128
       },
       "ready_reconciled_main_commit": "a852a79d287ef231dd0ab2e74129f2d14338e044",
       "held_source_page_count": 145,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 488,
+      "ready_not_selected_for_active_publication": 495,
       "run_started_at_utc": "2026-12-10T16:00:59.702Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -32081,6 +32100,20 @@
       "source_page": "https://www.city.fuji.shizuoka.jp/1005200000/p007766.html",
       "last_source_url": "https://www.city.fuji.shizuoka.jp/documents/14151/17shiminseikatsu.xls",
       "last_registration_id": "fuji-yearbook-recent-c7838f375025cf0989c9"
+    },
+    "hyogo-yearbook-2007-chapters": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 66.204,
+      "holds": [],
+      "archive_commit": "9ad959e73e980b9ed7b7eb587db5535ecb8561ff",
+      "evidence_path": "excel-inspection/acquisition/hyogo-yearbook-2007-chapters-recovery-20261210T162832-0.json",
+      "source_page": "https://web.pref.hyogo.lg.jp/kk11/ac08_1_000000398.html",
+      "last_source_url": "https://web.pref.hyogo.lg.jp/kk11/documents/000124144.xls",
+      "last_registration_id": "hyogo-yearbook-2007-chapters-4c63cb6ba5259a8b6839"
     }
   },
   "source_scope_holds": [
