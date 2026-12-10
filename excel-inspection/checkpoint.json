@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T19:00:00.723Z",
-  "archive_parent_commit": "2c6844a48467f895f803d845cd36e37d7d58e2a8",
+  "checked_at_utc": "2026-12-10T19:00:46.092Z",
+  "archive_parent_commit": "fd45b1901b5070fbd3905eb781ce67b25e8db616",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "d6fd026db4700c50ccbd416cd028a3b96f2bceb7",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 492,
+    "ready_registration_count": 494,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -1404,6 +1404,20 @@
         "evidence_path": "excel-inspection/acquisition/shizuoka-pref-fiscal-2024-recovery-20261210T184942-14.json",
         "archive_commit": "6116ce9b864b0edf4b8ddc1d625903f1ef5c3e8a",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "31",
+        "first_ready_at_utc": "2026-12-10T19:00:46.092Z",
+        "count": 2,
+        "registration_ids": [
+          "tottori-yearbook-2014-43bf9aada613925d9043",
+          "tottori-yearbook-2014-d854b6b310b5429b108d"
+        ],
+        "batch_sha256": "ea1502924fd8d83d20dcbcefac55c1b81894628300db6f9255eacdf871414330",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2014-recovery-20261210T190043-215.json",
+        "archive_commit": "fd45b1901b5070fbd3905eb781ce67b25e8db616",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -1416,9 +1430,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T19:00:00.280Z",
+      "checked_at_utc": "2026-12-10T19:00:46.092Z",
       "active_publication_pr": null,
-      "ready_registrations": 492,
+      "ready_registrations": 494,
       "status": "awaiting_publication_window",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -1437,13 +1451,13 @@
       "ready_registrations_by_prefecture": {
         "22": 119,
         "28": 225,
-        "31": 148
+        "31": 150
       },
       "ready_reconciled_main_commit": "d6fd026db4700c50ccbd416cd028a3b96f2bceb7",
       "held_source_page_count": 146,
       "next_operation": "Resume the recorded source positions and publish at the applicable threshold.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 492,
+      "ready_not_selected_for_active_publication": 494,
       "run_started_at_utc": "2026-12-10T19:00:00.280Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -35544,7 +35558,22 @@
       "position": "公式176リンクと既往158候補を配布URLで照合し、未処理範囲を確定。原本の再配布条件と構造集計の公開可否は個別に確認。"
     }
   ],
-  "current_inspection": {},
+  "current_inspection": {
+    "tottori-yearbook-2014": {
+      "read": 2,
+      "complete": 2,
+      "readback": 2,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 19.948,
+      "holds": [],
+      "archive_commit": "fd45b1901b5070fbd3905eb781ce67b25e8db616",
+      "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2014-recovery-20261210T190043-215.json",
+      "source_page": "https://www.pref.tottori.lg.jp/243144.htm",
+      "last_source_url": "https://www.pref.tottori.lg.jp/secure/948948/sy_2014_s060.xls",
+      "last_registration_id": "tottori-yearbook-2014-d854b6b310b5429b108d"
+    }
+  },
   "source_scope_holds": [
     {
       "prefecture_code": "15",
