@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T02:25:27.510Z",
-  "archive_parent_commit": "848ec7981163640ab117b7d7cb9f5c591c10efea",
+  "checked_at_utc": "2026-12-10T02:25:44.114Z",
+  "archive_parent_commit": "2f76796a0f6a2b600984f0a5dc57358401c32483",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "95b4f5402dc5395da3b69b734bbf42993a30f249",
     "last_processed_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
-    "ready_registration_count": 393,
+    "ready_registration_count": 400,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -1041,6 +1041,25 @@
         "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2025-2026-12-10-045.json",
         "archive_commit": "848ec7981163640ab117b7d7cb9f5c591c10efea",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "15",
+        "first_ready_at_utc": "2026-12-10T02:25:44.114Z",
+        "count": 7,
+        "registration_ids": [
+          "niigata-economic-indicators-2007-759cfec19b1fb0147f8b",
+          "niigata-economic-indicators-2007-04e10e9a2018252040e7",
+          "niigata-economic-indicators-2007-02dbd73539a3ecc3acfd",
+          "niigata-economic-indicators-2007-28c5a7e2dd306b8df8ba",
+          "niigata-economic-indicators-2007-bda14de2f19f550eeb41",
+          "niigata-economic-indicators-2007-76d3b1628670e72f5401",
+          "niigata-economic-indicators-2007-765c78f67e336a26b70e"
+        ],
+        "batch_sha256": "84a81d18d93c347376f2fd5c659f6d344322c4ee4dad71b1ae6bd46cce96f49a",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/niigata-economic-indicators-2007-2026-12-10-001.json",
+        "archive_commit": "2f76796a0f6a2b600984f0a5dc57358401c32483",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -1053,9 +1072,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T02:25:27.510Z",
+      "checked_at_utc": "2026-12-10T02:25:44.114Z",
       "active_publication_pr": null,
-      "ready_registrations": 393,
+      "ready_registrations": 400,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
       "held_registrations": 108,
@@ -1070,7 +1089,7 @@
       "most_recent_published_pr": 1197,
       "ready_registrations_by_prefecture": {
         "12": 29,
-        "15": 53,
+        "15": 60,
         "22": 134,
         "31": 51,
         "40": 126
@@ -1079,7 +1098,7 @@
       "held_source_page_count": 144,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 393,
+      "ready_not_selected_for_active_publication": 400,
       "run_started_at_utc": "2026-12-10T02:04:59.314Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -19396,6 +19415,20 @@
       "source_page": "https://www.pref.niigata.lg.jp/sec/tokei/1207674050659.html",
       "last_source_url": "https://www.pref.niigata.lg.jp/uploaded/attachment/7404.xls",
       "last_registration_id": "niigata-economic-indicators-2008-5ca826050257782ecc39"
+    },
+    "niigata-economic-indicators-2007": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 66.692,
+      "holds": [],
+      "archive_commit": "2f76796a0f6a2b600984f0a5dc57358401c32483",
+      "evidence_path": "excel-inspection/acquisition/niigata-economic-indicators-2007-2026-12-10-001.json",
+      "source_page": "https://www.pref.niigata.lg.jp/sec/tokei/1192551343202.html",
+      "last_source_url": "https://www.pref.niigata.lg.jp/uploaded/attachment/5935.xls",
+      "last_registration_id": "niigata-economic-indicators-2007-765c78f67e336a26b70e"
     }
   },
   "source_scope_holds": [
