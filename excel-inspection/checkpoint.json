@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T20:20:02.901Z",
-  "archive_parent_commit": "b7cb93090766e8a74241972a54ce646c55598c84",
+  "checked_at_utc": "2026-12-10T20:20:11.065Z",
+  "archive_parent_commit": "29aaf944988191d7509e2c14fc9daab997f2ce90",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "288e7cbe0f1bae39d3fcb8c8ca955d7f8a4a2ba6",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 564,
+    "ready_registration_count": 566,
     "ready_batches": [
       {
         "prefecture_code": "28",
@@ -1824,6 +1824,20 @@
         "evidence_path": "excel-inspection/acquisition/himeji-ward-age-population-recovery-20261210T202000-56.json",
         "archive_commit": "b7cb93090766e8a74241972a54ce646c55598c84",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "28",
+        "first_ready_at_utc": "2026-12-10T20:20:11.065Z",
+        "count": 2,
+        "registration_ids": [
+          "hyogo-pref-fiscal-2024-497d2d92e041846e3a8c",
+          "hyogo-pref-fiscal-2024-86c5411558584d6c7bb1"
+        ],
+        "batch_sha256": "12f226a742fc6959bdac4c3494bdfe43d67d648d5846ea5ca0b65e1f268cda08",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/hyogo-pref-fiscal-2024-recovery-20261210T202008-0.json",
+        "archive_commit": "29aaf944988191d7509e2c14fc9daab997f2ce90",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1862,9 +1876,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T20:20:02.901Z",
+      "checked_at_utc": "2026-12-10T20:20:11.065Z",
       "active_publication_pr": 1230,
-      "ready_registrations": 564,
+      "ready_registrations": 566,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -1882,14 +1896,14 @@
       "most_recent_published_pr": 1229,
       "ready_registrations_by_prefecture": {
         "22": 176,
-        "28": 216,
+        "28": 218,
         "31": 172
       },
       "ready_reconciled_main_commit": "288e7cbe0f1bae39d3fcb8c8ca955d7f8a4a2ba6",
       "held_source_page_count": 148,
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 501,
-      "ready_not_selected_for_active_publication": 63,
+      "ready_not_selected_for_active_publication": 65,
       "run_started_at_utc": "2026-12-10T19:59:57.628Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -38544,6 +38558,20 @@
       "source_page": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/somubu/somuka/kakogawashitokeijoho/kakogawashitokeisho/r5toukeisyo/42211.html",
       "last_source_url": "https://www.city.kakogawa.lg.jp/material/files/group/11/R5-02-16-11.xls",
       "last_registration_id": "kakogawa-yearbook-2023-605d8302cb491447e71e"
+    },
+    "hyogo-pref-fiscal-2024": {
+      "read": 3,
+      "complete": 2,
+      "readback": 2,
+      "duplicate_count": 1,
+      "duplicate_bytes": 818428,
+      "acquisition_and_scan_seconds": 26.551,
+      "holds": [],
+      "archive_commit": "29aaf944988191d7509e2c14fc9daab997f2ce90",
+      "evidence_path": "excel-inspection/acquisition/hyogo-pref-fiscal-2024-recovery-20261210T202008-0.json",
+      "source_page": "https://web.pref.hyogo.lg.jp/kk25/zaiseijoukyoushiryou06.html",
+      "last_source_url": "https://web.pref.hyogo.lg.jp/kk25/documents/2024_03amagasaki2.xlsx",
+      "last_registration_id": "hyogo-pref-fiscal-2024-86c5411558584d6c7bb1"
     }
   },
   "source_scope_holds": [
