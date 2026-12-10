@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T00:44:27.254Z",
-  "archive_parent_commit": "4e5076190ae5d442a2adbe3dffc466ba6440a9a5",
+  "checked_at_utc": "2026-12-10T00:44:33.117Z",
+  "archive_parent_commit": "367c92aa8784a656b8ca365f32c8f186d33c4f44",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "c85aaf51c4b227ba92c70976bc1db571919c773a",
     "last_processed_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
-    "ready_registration_count": 948,
+    "ready_registration_count": 949,
     "ready_batches": [
       {
         "prefecture_code": "15",
@@ -2517,6 +2517,19 @@
         "evidence_path": "excel-inspection/acquisition/shizuoka-city-yearbook-archive-2026-12-10-920.json",
         "archive_commit": "4e5076190ae5d442a2adbe3dffc466ba6440a9a5",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "27",
+        "first_ready_at_utc": "2026-12-10T00:44:33.117Z",
+        "count": 1,
+        "registration_ids": [
+          "osaka-department-financial-statements-fce72c67c06c5a1bc57a"
+        ],
+        "batch_sha256": "5656a7e176be5f2bedc941201b44f079688a2d087bc28c48f43ae3daa07ee287",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/osaka-department-financial-statements-2026-12-10-542.json",
+        "archive_commit": "367c92aa8784a656b8ca365f32c8f186d33c4f44",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2578,9 +2591,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T00:44:27.254Z",
+      "checked_at_utc": "2026-12-10T00:44:33.117Z",
       "active_publication_pr": 1193,
-      "ready_registrations": 948,
+      "ready_registrations": 949,
       "status": "main_ci_pending",
       "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
       "held_registrations": 108,
@@ -2596,14 +2609,14 @@
       "ready_registrations_by_prefecture": {
         "15": 189,
         "22": 297,
-        "27": 252,
+        "27": 253,
         "40": 210
       },
       "ready_reconciled_main_commit": "b4bd7271742b4005eda984d702ef47645c0c5461",
       "held_source_page_count": 142,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 619,
-      "ready_not_selected_for_active_publication": 329,
+      "ready_not_selected_for_active_publication": 330,
       "run_started_at_utc": "2026-12-10T00:05:17.174Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -18056,18 +18069,18 @@
       "last_registration_id": "shizuoka-city-yearbook-archive-740df1755142b4fb63b2"
     },
     "osaka-department-financial-statements": {
-      "read": 235,
-      "complete": 235,
-      "readback": 235,
+      "read": 236,
+      "complete": 236,
+      "readback": 236,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 1901.475,
+      "acquisition_and_scan_seconds": 1909.688,
       "holds": [],
-      "archive_commit": "b786e3918ac1ebf19ddc6ddf2314f9f67983f99a",
-      "evidence_path": "excel-inspection/acquisition/osaka-department-financial-statements-2026-12-10-534.json",
+      "archive_commit": "367c92aa8784a656b8ca365f32c8f186d33c4f44",
+      "evidence_path": "excel-inspection/acquisition/osaka-department-financial-statements-2026-12-10-542.json",
       "source_page": "https://www.city.osaka.lg.jp/gyouseiiinkai/page/0000662884.html",
-      "last_source_url": "https://www.city.osaka.lg.jp/gyouseiiinkai/cmsfiles/contents/0000662/662884/04_R6_jinjiiinnkaijigyou.xls",
-      "last_registration_id": "osaka-department-financial-statements-c953f0cecb58ecb0ab05"
+      "last_source_url": "https://www.city.osaka.lg.jp/gyouseiiinkai/cmsfiles/contents/0000662/662884/00_R6_gyouseiiinnkaijimukyoku.xls",
+      "last_registration_id": "osaka-department-financial-statements-fce72c67c06c5a1bc57a"
     },
     "fukuoka-bodik-economic-census": {
       "read": 102,
