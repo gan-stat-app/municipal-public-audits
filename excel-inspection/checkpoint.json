@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T23:06:45.318Z",
-  "archive_parent_commit": "6fd90b2dd46a5948d750e4a66c795bb3d646c991",
+  "checked_at_utc": "2026-12-10T23:07:04.573Z",
+  "archive_parent_commit": "45765e5b674c9e4104ca0900c714ac011c6d6b77",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "52ce11797477f2ed12b2289b92237e93981c1299",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 563,
+    "ready_registration_count": 570,
     "ready_batches": [
       {
         "prefecture_code": "31",
@@ -1790,6 +1790,25 @@
         "evidence_path": "excel-inspection/acquisition/chiba-city-register-population-recovery-20261210T230633-7.json",
         "archive_commit": "58315307166c14a68221671f1cb5bc190eafdc5d",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "28",
+        "first_ready_at_utc": "2026-12-10T23:07:04.573Z",
+        "count": 7,
+        "registration_ids": [
+          "kakogawa-yearbook-2020-cc5eca3a5d69dea67063",
+          "kakogawa-yearbook-2020-cfa16152808cbc20600c",
+          "kakogawa-yearbook-2020-e97b010f0a36ed4eadf9",
+          "kakogawa-yearbook-2020-8889feae341592d900d7",
+          "kakogawa-yearbook-2020-baa198982f91725eb47b",
+          "kakogawa-yearbook-2020-d8cfce19a10597614404",
+          "kakogawa-yearbook-2020-fed14fe89140ee2547bf"
+        ],
+        "batch_sha256": "7185da97b3f924bf522ae844b87bd2d2faed52e81cb55acfa3da6acbdbf8c6f1",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/kakogawa-yearbook-2020-recovery-20261210T230701-14.json",
+        "archive_commit": "45765e5b674c9e4104ca0900c714ac011c6d6b77",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1863,9 +1882,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T23:06:36.193Z",
+      "checked_at_utc": "2026-12-10T23:07:04.573Z",
       "active_publication_pr": 1236,
-      "ready_registrations": 563,
+      "ready_registrations": 570,
       "status": "workers_delivery_pending",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -1884,7 +1903,7 @@
       "ready_registrations_by_prefecture": {
         "12": 14,
         "18": 111,
-        "28": 230,
+        "28": 237,
         "31": 194,
         "44": 14
       },
@@ -1892,7 +1911,7 @@
       "held_source_page_count": 150,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 502,
-      "ready_not_selected_for_active_publication": 61,
+      "ready_not_selected_for_active_publication": 68,
       "run_started_at_utc": "2026-12-10T23:02:32.398Z",
       "ci_head": "9e1b146e4a60782b72cce271b239abc3b32462af",
       "ci_status": "completed",
@@ -42518,12 +42537,12 @@
       "last_registration_id": "tottori-yearbook-2008-fa981fc15891ef0ac17e"
     },
     "kakogawa-yearbook-2020": {
-      "read": 14,
-      "complete": 12,
-      "readback": 13,
+      "read": 21,
+      "complete": 19,
+      "readback": 20,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 132.446,
+      "acquisition_and_scan_seconds": 191.845,
       "holds": [
         {
           "registration_id": "kakogawa-yearbook-2020-1d6200c29666e161b8ed",
@@ -42539,11 +42558,11 @@
           "error_type": "AssertionError"
         }
       ],
-      "archive_commit": "cfba536c3033640b33697fd489bbc4f98e9e8bd8",
-      "evidence_path": "excel-inspection/acquisition/kakogawa-yearbook-2020-recovery-20261210T230606-7.json",
+      "archive_commit": "45765e5b674c9e4104ca0900c714ac011c6d6b77",
+      "evidence_path": "excel-inspection/acquisition/kakogawa-yearbook-2020-recovery-20261210T230701-14.json",
       "source_page": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/somubu/somuka/kakogawashitokeijoho/kakogawashitokeisho/r1toukeisho_2/30528.html",
-      "last_source_url": "https://www.city.kakogawa.lg.jp/material/files/group/11/r2_02_05.xls",
-      "last_registration_id": "kakogawa-yearbook-2020-547031f695b8dd603eff"
+      "last_source_url": "https://www.city.kakogawa.lg.jp/material/files/group/11/r2_02_12.xls",
+      "last_registration_id": "kakogawa-yearbook-2020-fed14fe89140ee2547bf"
     },
     "chiba-city-register-population": {
       "read": 14,
