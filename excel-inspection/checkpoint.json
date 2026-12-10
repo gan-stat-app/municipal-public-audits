@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T18:41:35.634Z",
-  "archive_parent_commit": "883a937cc37f43c0aeb851fdcdb2699f8fc8f269",
+  "checked_at_utc": "2026-12-10T18:41:43.541Z",
+  "archive_parent_commit": "61e9005078ab676ea1f0881b6b9c0f049c5bc664",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "d6fd026db4700c50ccbd416cd028a3b96f2bceb7",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 830,
+    "ready_registration_count": 837,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -2570,6 +2570,25 @@
         "evidence_path": "excel-inspection/acquisition/nishinomiya-yearbook-2017-recovery-20261210T184133-7.json",
         "archive_commit": "883a937cc37f43c0aeb851fdcdb2699f8fc8f269",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "22",
+        "first_ready_at_utc": "2026-12-10T18:41:43.540Z",
+        "count": 7,
+        "registration_ids": [
+          "iwata-yearbook-2025-d4269182c41184a43f0e",
+          "iwata-yearbook-2025-fedfbc529fb7b50db2d6",
+          "iwata-yearbook-2025-8f3dc41a3c85809eebfe",
+          "iwata-yearbook-2025-2fc10d6bbad2afe5ada8",
+          "iwata-yearbook-2025-0d620039999be58b4fa2",
+          "iwata-yearbook-2025-55c455fba11a7f8b116a",
+          "iwata-yearbook-2025-1d58ca38e22c65aeedca"
+        ],
+        "batch_sha256": "7173e15a180298900b9d6756dff98562466e40f453c666fa8bc06668360587c9",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/iwata-yearbook-2025-recovery-20261210T184140-7.json",
+        "archive_commit": "61e9005078ab676ea1f0881b6b9c0f049c5bc664",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2643,9 +2662,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T18:41:35.634Z",
+      "checked_at_utc": "2026-12-10T18:41:43.540Z",
       "active_publication_pr": 1226,
-      "ready_registrations": 830,
+      "ready_registrations": 837,
       "status": "main_ci_pending",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -2662,7 +2681,7 @@
       },
       "most_recent_published_pr": 1225,
       "ready_registrations_by_prefecture": {
-        "22": 302,
+        "22": 309,
         "28": 370,
         "31": 158
       },
@@ -2670,7 +2689,7 @@
       "held_source_page_count": 145,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 504,
-      "ready_not_selected_for_active_publication": 326,
+      "ready_not_selected_for_active_publication": 333,
       "run_started_at_utc": "2026-12-10T17:57:37.031Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -36245,18 +36264,18 @@
       "last_registration_id": "nishinomiya-yearbook-2017-3cce8da0e6474991aa1a"
     },
     "iwata-yearbook-2025": {
-      "read": 7,
-      "complete": 7,
-      "readback": 7,
+      "read": 14,
+      "complete": 14,
+      "readback": 14,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 60.623,
+      "acquisition_and_scan_seconds": 121.855,
       "holds": [],
-      "archive_commit": "95e92188997080ee5015c2721be135f8b2585cd1",
-      "evidence_path": "excel-inspection/acquisition/iwata-yearbook-2025-recovery-20261210T184100-0.json",
+      "archive_commit": "61e9005078ab676ea1f0881b6b9c0f049c5bc664",
+      "evidence_path": "excel-inspection/acquisition/iwata-yearbook-2025-recovery-20261210T184140-7.json",
       "source_page": "https://www.city.iwata.shizuoka.jp/shiseijouhou/profile/toukei/1014742/1016203.html",
-      "last_source_url": "https://www.city.iwata.shizuoka.jp/_res/projects/default_project/_page_/001/016/203/r0707-kinyuu.xlsx",
-      "last_registration_id": "iwata-yearbook-2025-c732f66724c23ab3678e"
+      "last_source_url": "https://www.city.iwata.shizuoka.jp/_res/projects/default_project/_page_/001/016/203/r0714-kyoiku.xlsx",
+      "last_registration_id": "iwata-yearbook-2025-1d58ca38e22c65aeedca"
     }
   },
   "source_scope_holds": [
