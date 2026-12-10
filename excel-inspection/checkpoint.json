@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T21:15:48.142Z",
-  "archive_parent_commit": "826c091448dd1c11f229da5792969279a1c587c5",
+  "checked_at_utc": "2026-12-10T21:15:57.765Z",
+  "archive_parent_commit": "e3f38094f974b8fb219ba998e8f4f7b86db0cbb0",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "6a21e09f56b98e3622a0c33a638a50c377eca6ed",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 565,
+    "ready_registration_count": 571,
     "ready_batches": [
       {
         "prefecture_code": "28",
@@ -1840,6 +1840,24 @@
         "evidence_path": "excel-inspection/acquisition/shizuoka-pref-yearbook-long-series-recovery-20261210T211545-198.json",
         "archive_commit": "826c091448dd1c11f229da5792969279a1c587c5",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "28",
+        "first_ready_at_utc": "2026-12-10T21:15:57.765Z",
+        "count": 6,
+        "registration_ids": [
+          "hyogo-pref-fiscal-2021-04bb1b672aa17a00c14a",
+          "hyogo-pref-fiscal-2021-6c5ecfd52267c099e997",
+          "hyogo-pref-fiscal-2021-f591939c9938c0cbb933",
+          "hyogo-pref-fiscal-2021-b28fd571520fec3e8864",
+          "hyogo-pref-fiscal-2021-24874356021b1a0db266",
+          "hyogo-pref-fiscal-2021-8eaf3f4e13e526233bf7"
+        ],
+        "batch_sha256": "a8391e6ce73ee5613daadc2ed74b6546fad410a701b89f6a82e3782f2ccb300d",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/hyogo-pref-fiscal-2021-recovery-20261210T211554-35.json",
+        "archive_commit": "e3f38094f974b8fb219ba998e8f4f7b86db0cbb0",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1878,9 +1896,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T21:15:48.142Z",
+      "checked_at_utc": "2026-12-10T21:15:57.765Z",
       "active_publication_pr": 1233,
-      "ready_registrations": 565,
+      "ready_registrations": 571,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -1898,14 +1916,14 @@
       "most_recent_published_pr": 1231,
       "ready_registrations_by_prefecture": {
         "22": 162,
-        "28": 257,
+        "28": 263,
         "31": 146
       },
       "ready_reconciled_main_commit": "6a21e09f56b98e3622a0c33a638a50c377eca6ed",
       "held_source_page_count": 148,
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 505,
-      "ready_not_selected_for_active_publication": 60,
+      "ready_not_selected_for_active_publication": 66,
       "run_started_at_utc": "2026-12-10T21:03:38.505Z",
       "ci_head": "1e027bc9a6898f997e3c45862a971053ead2e2ad",
       "ci_status": "completed",
@@ -39947,18 +39965,18 @@
       "last_registration_id": "kakogawa-yearbook-2023-e6600f7b1792cac6443e"
     },
     "hyogo-pref-fiscal-2021": {
-      "read": 35,
-      "complete": 35,
-      "readback": 35,
+      "read": 41,
+      "complete": 41,
+      "readback": 41,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 315.503,
+      "acquisition_and_scan_seconds": 363.057,
       "holds": [],
-      "archive_commit": "bf99282b0a720e882f441393e194b00b1c55c549",
-      "evidence_path": "excel-inspection/acquisition/hyogo-pref-fiscal-2021-recovery-20261210T211517-28.json",
+      "archive_commit": "e3f38094f974b8fb219ba998e8f4f7b86db0cbb0",
+      "evidence_path": "excel-inspection/acquisition/hyogo-pref-fiscal-2021-recovery-20261210T211554-35.json",
       "source_page": "https://web.pref.hyogo.lg.jp/kk25/zaiseijoukyoushiryou03.html",
-      "last_source_url": "https://web.pref.hyogo.lg.jp/kk25/documents/2021_35fukusaki-2.xlsx",
-      "last_registration_id": "hyogo-pref-fiscal-2021-d1be7dbd82ca3bdd0951"
+      "last_source_url": "https://web.pref.hyogo.lg.jp/kk25/documents/2021_41shinnonnsenn-2.xlsx",
+      "last_registration_id": "hyogo-pref-fiscal-2021-8eaf3f4e13e526233bf7"
     },
     "kakogawa-yearbook-2022": {
       "read": 35,
