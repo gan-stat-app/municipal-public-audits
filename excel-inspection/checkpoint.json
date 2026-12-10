@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T09:48:38.109Z",
-  "archive_parent_commit": "3fb1eebb5c5cdbae0c3e5180cb703d2b928561cc",
+  "checked_at_utc": "2026-12-10T09:48:55.265Z",
+  "archive_parent_commit": "d07037848c63826e80df69ecf2067e67fb697d14",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "000757b5a4b49392c2a527b97750541682238619",
     "last_processed_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
-    "ready_registration_count": 722,
+    "ready_registration_count": 729,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -1886,6 +1886,25 @@
         "evidence_path": "excel-inspection/acquisition/shizuoka-yearbook-first-five-recovery-20261210T094835-70.json",
         "archive_commit": "3fb1eebb5c5cdbae0c3e5180cb703d2b928561cc",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "31",
+        "first_ready_at_utc": "2026-12-10T09:48:55.265Z",
+        "count": 7,
+        "registration_ids": [
+          "tottori-yearbook-2020-3f01e5a7f51d07a75ec0",
+          "tottori-yearbook-2020-05cded6e9ffb556377f7",
+          "tottori-yearbook-2020-5de86e942a97dca3a275",
+          "tottori-yearbook-2020-19f1b533d920f1ec99e6",
+          "tottori-yearbook-2020-f72f01226e133d341843",
+          "tottori-yearbook-2020-9b3a203dbbe75b635f01",
+          "tottori-yearbook-2020-803407121fad58bae3f1"
+        ],
+        "batch_sha256": "de5994d50ca7562abca1a65217c75e59472fc0fd1bf6679b2c61e54c1a3d7252",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2020-recovery-20261210T094852-91.json",
+        "archive_commit": "d07037848c63826e80df69ecf2067e67fb697d14",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -1898,9 +1917,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T09:48:38.109Z",
+      "checked_at_utc": "2026-12-10T09:48:55.265Z",
       "active_publication_pr": null,
-      "ready_registrations": 722,
+      "ready_registrations": 729,
       "status": "publication_generation_recovery",
       "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
       "held_registrations": 108,
@@ -1919,14 +1938,14 @@
       "ready_registrations_by_prefecture": {
         "13": 166,
         "22": 201,
-        "31": 187,
+        "31": 194,
         "01": 168
       },
       "ready_reconciled_main_commit": "000757b5a4b49392c2a527b97750541682238619",
       "held_source_page_count": 144,
       "next_operation": "Recover the exact main inspection inputs, apply the commit-pinned records, and run the scope and national table checks.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 722,
+      "ready_not_selected_for_active_publication": 729,
       "run_started_at_utc": "2026-12-10T09:01:32.556Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -26914,18 +26933,18 @@
       "last_registration_id": "sapporo-yearbook-2025-812df11d8e302f3d1b78"
     },
     "tottori-yearbook-2020": {
-      "read": 91,
-      "complete": 91,
-      "readback": 91,
+      "read": 98,
+      "complete": 98,
+      "readback": 98,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 852.605,
+      "acquisition_and_scan_seconds": 917.954,
       "holds": [],
-      "archive_commit": "0686cbb838473b42973bd0d87765d6f948372f3c",
-      "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2020-recovery-20261210T094826-84.json",
+      "archive_commit": "d07037848c63826e80df69ecf2067e67fb697d14",
+      "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2020-recovery-20261210T094852-91.json",
       "source_page": "https://www.pref.tottori.lg.jp/296290.htm",
-      "last_source_url": "https://www.pref.tottori.lg.jp/secure/1238588/000001202011203.xlsx",
-      "last_registration_id": "tottori-yearbook-2020-dcabc0096946eef97eb7"
+      "last_source_url": "https://www.pref.tottori.lg.jp/secure/1238607/000001202011302.xlsx",
+      "last_registration_id": "tottori-yearbook-2020-803407121fad58bae3f1"
     },
     "shizuoka-yearbook-first-five": {
       "read": 77,
