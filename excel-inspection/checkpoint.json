@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T00:13:06.092Z",
-  "archive_parent_commit": "30f3715afb18686980ba0de94d62ee3dad10c82d",
+  "checked_at_utc": "2026-12-10T00:13:12.284Z",
+  "archive_parent_commit": "b2be0795ef073102feb6388a51b0f544e98e1bcc",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "3127d92822342e613756065b255eeaa94d674607",
     "last_processed_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
-    "ready_registration_count": 723,
+    "ready_registration_count": 731,
     "ready_batches": [
       {
         "prefecture_code": "15",
@@ -1935,6 +1935,26 @@
         "evidence_path": "excel-inspection/acquisition/niigata-monthly-archive-2026-12-10-1002.json",
         "archive_commit": "30f3715afb18686980ba0de94d62ee3dad10c82d",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "22",
+        "first_ready_at_utc": "2026-12-10T00:13:12.284Z",
+        "count": 8,
+        "registration_ids": [
+          "shizuoka-city-yearbook-archive-2c7716ec17b0fdbd7a70",
+          "shizuoka-city-yearbook-archive-b45f506160a5e9f8d16e",
+          "shizuoka-city-yearbook-archive-7bfa0bd3c1eb687a4cde",
+          "shizuoka-city-yearbook-archive-7e4e90ab5e11e18a3c20",
+          "shizuoka-city-yearbook-archive-48220d3b5be5b6952e58",
+          "shizuoka-city-yearbook-archive-2b4e323b1561874e08e0",
+          "shizuoka-city-yearbook-archive-28b3650754098be3c1f1",
+          "shizuoka-city-yearbook-archive-67c953c31f5df806ea87"
+        ],
+        "batch_sha256": "3d56ba14448f856b8e4154dd9dc13067fd8c1e51d4c640983c004224561dd5d2",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/shizuoka-city-yearbook-archive-2026-12-10-687.json",
+        "archive_commit": "b2be0795ef073102feb6388a51b0f544e98e1bcc",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1993,9 +2013,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T00:13:06.092Z",
+      "checked_at_utc": "2026-12-10T00:13:12.284Z",
       "active_publication_pr": 1191,
-      "ready_registrations": 723,
+      "ready_registrations": 731,
       "status": "main_ci_pending",
       "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
       "held_registrations": 108,
@@ -2005,7 +2025,7 @@
       "most_recent_published_pr": 1190,
       "ready_registrations_by_prefecture": {
         "15": 186,
-        "22": 228,
+        "22": 236,
         "27": 201,
         "40": 108
       },
@@ -2013,7 +2033,7 @@
       "held_source_page_count": 142,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 502,
-      "ready_not_selected_for_active_publication": 221,
+      "ready_not_selected_for_active_publication": 229,
       "run_started_at_utc": "2026-12-10T00:05:17.174Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -16883,18 +16903,18 @@
       "last_registration_id": "niigata-monthly-archive-6ed4f56cafbe95387d61"
     },
     "shizuoka-city-yearbook-archive": {
-      "read": 52,
-      "complete": 51,
-      "readback": 51,
+      "read": 60,
+      "complete": 59,
+      "readback": 59,
       "duplicate_count": 1,
       "duplicate_bytes": 39936,
-      "acquisition_and_scan_seconds": 405.477,
+      "acquisition_and_scan_seconds": 465.473,
       "holds": [],
-      "archive_commit": "c624c0c3a686a6bff00b2c84d24ec81af45c5968",
-      "evidence_path": "excel-inspection/acquisition/shizuoka-city-yearbook-archive-2026-12-10-676.json",
+      "archive_commit": "b2be0795ef073102feb6388a51b0f544e98e1bcc",
+      "evidence_path": "excel-inspection/acquisition/shizuoka-city-yearbook-archive-2026-12-10-687.json",
       "source_page": "https://www.city.shizuoka.lg.jp/s2934/s005783.html",
-      "last_source_url": "https://www.city.shizuoka.lg.jp/documents/49953/16_122_koutougakkou_123_tyuugakkou.xls",
-      "last_registration_id": "shizuoka-city-yearbook-archive-25b88cf702aa556f1aca"
+      "last_source_url": "https://www.city.shizuoka.lg.jp/documents/49953/16_132_tyuugakusotugyougo.xls",
+      "last_registration_id": "shizuoka-city-yearbook-archive-67c953c31f5df806ea87"
     },
     "osaka-department-financial-statements": {
       "read": 49,
