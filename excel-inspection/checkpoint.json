@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T16:40:38.884Z",
-  "archive_parent_commit": "0cc2eb996198df973fc07296ed80dc99da96ba2a",
+  "checked_at_utc": "2026-12-10T16:40:57.846Z",
+  "archive_parent_commit": "032676063333f197fe3d0494d1c3b34b00f62aac",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "a852a79d287ef231dd0ab2e74129f2d14338e044",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 734,
+    "ready_registration_count": 738,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -2342,6 +2342,22 @@
         "evidence_path": "excel-inspection/acquisition/fuji-population-districts-recovery-20261210T164036-7.json",
         "archive_commit": "0cc2eb996198df973fc07296ed80dc99da96ba2a",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "28",
+        "first_ready_at_utc": "2026-12-10T16:40:57.846Z",
+        "count": 4,
+        "registration_ids": [
+          "hyogo-yearbook-2005-chapters-e227693973b2a1f0fe3b",
+          "hyogo-yearbook-2005-chapters-edab12b9a9705304c651",
+          "hyogo-yearbook-2005-chapters-42d77ab05264583cfad5",
+          "hyogo-yearbook-2005-chapters-88d72dbf3d4e0f50519a"
+        ],
+        "batch_sha256": "f95757c4170ba8515fda409f521c5f5ece161a69d56fb8a4cae884c8be1b8d27",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/hyogo-yearbook-2005-chapters-recovery-20261210T164055-21.json",
+        "archive_commit": "032676063333f197fe3d0494d1c3b34b00f62aac",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2381,9 +2397,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T16:40:38.884Z",
+      "checked_at_utc": "2026-12-10T16:40:57.846Z",
       "active_publication_pr": 1222,
-      "ready_registrations": 734,
+      "ready_registrations": 738,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -2402,14 +2418,14 @@
       "ready_registrations_by_prefecture": {
         "13": 21,
         "22": 366,
-        "28": 124,
+        "28": 128,
         "31": 223
       },
       "ready_reconciled_main_commit": "a852a79d287ef231dd0ab2e74129f2d14338e044",
       "held_source_page_count": 145,
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 509,
-      "ready_not_selected_for_active_publication": 225,
+      "ready_not_selected_for_active_publication": 229,
       "run_started_at_utc": "2026-12-10T16:00:59.702Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -33098,18 +33114,18 @@
       "last_registration_id": "hyogo-yearbook-2006-chapters-b5e03e0bf1c81c3b4706"
     },
     "hyogo-yearbook-2005-chapters": {
-      "read": 21,
-      "complete": 21,
-      "readback": 21,
+      "read": 25,
+      "complete": 25,
+      "readback": 25,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 195.942,
+      "acquisition_and_scan_seconds": 231.52,
       "holds": [],
-      "archive_commit": "2ecf5f99940a287e75de19c2221d9ed178d666f0",
-      "evidence_path": "excel-inspection/acquisition/hyogo-yearbook-2005-chapters-recovery-20261210T164028-14.json",
-      "source_page": "https://web.pref.hyogo.lg.jp/kk11/ac08_1_000000317.html",
-      "last_source_url": "https://web.pref.hyogo.lg.jp/kk11/documents/000066639.xls",
-      "last_registration_id": "hyogo-yearbook-2005-chapters-f8ae242ad85b5beef69a"
+      "archive_commit": "032676063333f197fe3d0494d1c3b34b00f62aac",
+      "evidence_path": "excel-inspection/acquisition/hyogo-yearbook-2005-chapters-recovery-20261210T164055-21.json",
+      "source_page": "https://web.pref.hyogo.lg.jp/kk11/ac08_1_000000318.html",
+      "last_source_url": "https://web.pref.hyogo.lg.jp/kk11/documents/000066644.xls",
+      "last_registration_id": "hyogo-yearbook-2005-chapters-88d72dbf3d4e0f50519a"
     },
     "fuji-population-districts": {
       "read": 14,
