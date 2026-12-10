@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T23:42:34.548Z",
-  "archive_parent_commit": "88304e78ca32f9271590c5789589bffd25c91572",
+  "checked_at_utc": "2026-12-10T23:42:42.122Z",
+  "archive_parent_commit": "7f6796212048acd5815ae8f23eb3b9337b344fa8",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "a28dafdd3b20805546f850094b7738d660a99c35",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 944,
+    "ready_registration_count": 951,
     "ready_batches": [
       {
         "prefecture_code": "28",
@@ -3170,6 +3170,25 @@
         "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2007-recovery-20261210T234232-56.json",
         "archive_commit": "88304e78ca32f9271590c5789589bffd25c91572",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "44",
+        "first_ready_at_utc": "2026-12-10T23:42:42.121Z",
+        "count": 7,
+        "registration_ids": [
+          "oita-city-yearbook-2024-62335aa870af57ea9237",
+          "oita-city-yearbook-2024-67482038833fc05325ad",
+          "oita-city-yearbook-2024-05746fa3c7424ac265cc",
+          "oita-city-yearbook-2024-a233dc01a2895ad38b4e",
+          "oita-city-yearbook-2024-7c50fcb719da5bc76e7f",
+          "oita-city-yearbook-2024-14b4191845413401a510",
+          "oita-city-yearbook-2024-19bbdfb6a4ba7971dc31"
+        ],
+        "batch_sha256": "473d32fe4a415498a4c054dd3e20356784528b53969edf27585bbfffa8b67afd",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2024-recovery-20261210T234239-56.json",
+        "archive_commit": "7f6796212048acd5815ae8f23eb3b9337b344fa8",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -3245,9 +3264,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T23:42:34.548Z",
+      "checked_at_utc": "2026-12-10T23:42:42.121Z",
       "active_publication_pr": 1239,
-      "ready_registrations": 944,
+      "ready_registrations": 951,
       "status": "workers_delivery_pending",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -3268,13 +3287,13 @@
         "26": 238,
         "28": 249,
         "31": 220,
-        "44": 222
+        "44": 229
       },
       "ready_reconciled_main_commit": "9f408a77120031e9d8d667fda9d8a549940e38d0",
       "held_source_page_count": 150,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 561,
-      "ready_not_selected_for_active_publication": 383,
+      "ready_not_selected_for_active_publication": 390,
       "run_started_at_utc": "2026-12-10T23:02:32.398Z",
       "ci_head": "f881c40450a7f2ed0849a57d99d1f00715cdca51",
       "ci_status": "completed",
@@ -44658,18 +44677,18 @@
       "last_registration_id": "tottori-yearbook-2007-f8de81bb30089f8ee844"
     },
     "oita-city-yearbook-2024": {
-      "read": 56,
-      "complete": 52,
-      "readback": 52,
+      "read": 63,
+      "complete": 59,
+      "readback": 59,
       "duplicate_count": 4,
       "duplicate_bytes": 64365,
-      "acquisition_and_scan_seconds": 508.385,
+      "acquisition_and_scan_seconds": 571.564,
       "holds": [],
-      "archive_commit": "fe2dd94f2da1d3bb2d394f29ca0b1282db67db87",
-      "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2024-recovery-20261210T234152-49.json",
+      "archive_commit": "7f6796212048acd5815ae8f23eb3b9337b344fa8",
+      "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2024-recovery-20261210T234239-56.json",
       "source_page": "https://www.city.oita.oita.jp/o001/r6toukeinenkan.html",
-      "last_source_url": "https://www.city.oita.oita.jp/o001/documents/065.xlsx",
-      "last_registration_id": "oita-city-yearbook-2024-9e90ff07db583dcab2c2"
+      "last_source_url": "https://www.city.oita.oita.jp/o001/documents/071.xlsx",
+      "last_registration_id": "oita-city-yearbook-2024-19bbdfb6a4ba7971dc31"
     }
   },
   "source_scope_holds": [
