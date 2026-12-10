@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T02:43:10.342Z",
-  "archive_parent_commit": "26e1cc19559ef2b4b3e06c2e903adb139c799b80",
+  "checked_at_utc": "2026-12-10T02:45:29.769Z",
+  "archive_parent_commit": "045cf335b074a1e0a76ca1311df399004862e536",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -2288,7 +2288,7 @@
     ],
     "active_pr": {
       "number": 1198,
-      "head": "151fbafc90d8e065d38de2bff17bea84441c3b45",
+      "head": "910cf6370dee6f2e049cd2a536a86e237cf14bd3",
       "base": "95b4f5402dc5395da3b69b734bbf42993a30f249",
       "branch": "codex/excel-inspection-20261210-e1c6c22825d676a2",
       "url": "https://github.com/gan-stat-app/municipal-smr-site/pull/1198",
@@ -2303,7 +2303,17 @@
         "40": 161
       },
       "status": "ci_pending",
-      "production_verified": false
+      "production_verified": false,
+      "validation_history": [
+        {
+          "head": "151fbafc90d8e065d38de2bff17bea84441c3b45",
+          "run": 48457511325,
+          "conclusion": "failure",
+          "reason": "鳥取県の公開件数を旧値の1に固定したテストが失敗。公開集計JSONとの一致確認に修正。",
+          "corrected_test": "source/machine-readability/test_national_portal_connections.py",
+          "evidence_url": "https://github.com/gan-stat-app/municipal-smr-site/actions/runs/48457511325/job/148850318929"
+        }
+      ]
     },
     "checked_prs_url": "https://github.com/gan-stat-app/municipal-smr-site/pulls",
     "issue_url": "https://github.com/gan-stat-app/municipal-smr-site/issues/671",
@@ -2314,7 +2324,7 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T02:43:10.342Z",
+      "checked_at_utc": "2026-12-10T02:45:29.404Z",
       "active_publication_pr": 1198,
       "ready_registrations": 814,
       "status": "ci_pending",
@@ -2339,7 +2349,7 @@
       },
       "ready_reconciled_main_commit": "95b4f5402dc5395da3b69b734bbf42993a30f249",
       "held_source_page_count": 144,
-      "next_operation": "Follow the fixed PR head through targeted CI.",
+      "next_operation": "Verify the single test correction with targeted CI on the revised fixed head. The 514 inspection registrations are unchanged.",
       "active_selected_registrations": 514,
       "ready_not_selected_for_active_publication": 300,
       "run_started_at_utc": "2026-12-10T02:04:59.314Z",
