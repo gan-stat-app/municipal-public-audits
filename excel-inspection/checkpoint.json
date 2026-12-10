@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T14:35:19.703Z",
-  "archive_parent_commit": "af6afe830337f51d6ffa882d0993d9bac4627a11",
+  "checked_at_utc": "2026-12-10T14:35:29.201Z",
+  "archive_parent_commit": "0171199581503c728208b79de480560dd1085942",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "92ab63cd8839aafc176597b7cbac7b036e9152ae",
     "last_processed_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
-    "ready_registration_count": 721,
+    "ready_registration_count": 726,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -2281,6 +2281,23 @@
         "evidence_path": "excel-inspection/acquisition/tokyo-resident-register-2020-2023-recovery-20261210T143516-450.json",
         "archive_commit": "af6afe830337f51d6ffa882d0993d9bac4627a11",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "31",
+        "first_ready_at_utc": "2026-12-10T14:35:29.201Z",
+        "count": 5,
+        "registration_ids": [
+          "tottori-yearbook-2019-cca740824bb13d769d3c",
+          "tottori-yearbook-2019-4a1c8f1ffa1618ffb287",
+          "tottori-yearbook-2019-1136dc806e331a4ce9ae",
+          "tottori-yearbook-2019-e4a9af245dd56afb564a",
+          "tottori-yearbook-2019-dde020b851271f6b2e64"
+        ],
+        "batch_sha256": "afd8a819967ff0e2995203ab1fa81cdd563304baae9445ba254846acdedc1c58",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2019-recovery-20261210T143525-202.json",
+        "archive_commit": "0171199581503c728208b79de480560dd1085942",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2343,9 +2360,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T14:35:19.703Z",
+      "checked_at_utc": "2026-12-10T14:35:29.201Z",
       "active_publication_pr": 1218,
-      "ready_registrations": 721,
+      "ready_registrations": 726,
       "status": "main_ci_pending",
       "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
       "held_registrations": 108,
@@ -2365,14 +2382,14 @@
         "13": 191,
         "22": 198,
         "28": 117,
-        "31": 194,
+        "31": 199,
         "01": 21
       },
       "ready_reconciled_main_commit": "25e93b4aee087fd38ff8599fa63917c19187e518",
       "held_source_page_count": 144,
       "next_operation": "Verify the targeted main workflow, Workers deployment, and live data for the merged commit.",
       "active_selected_registrations": 505,
-      "ready_not_selected_for_active_publication": 216,
+      "ready_not_selected_for_active_publication": 221,
       "run_started_at_utc": "2026-12-10T14:04:10.127Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -29787,12 +29804,12 @@
       "last_registration_id": "shizuoka-city-yearbook-archive-5fed60cc174f8daf468f"
     },
     "tottori-yearbook-2019": {
-      "read": 171,
-      "complete": 171,
-      "readback": 171,
+      "read": 176,
+      "complete": 176,
+      "readback": 176,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 1696.06,
+      "acquisition_and_scan_seconds": 1751.952,
       "holds": [
         {
           "registration_id": "tottori-yearbook-2019-4c2547858a27f8d1220a",
@@ -29802,11 +29819,11 @@
           "error_type": "URLError"
         }
       ],
-      "archive_commit": "228aae6cc9501fb311e955ef19b6871a01aaa3e1",
-      "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2019-recovery-20261210T143418-199.json",
+      "archive_commit": "0171199581503c728208b79de480560dd1085942",
+      "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2019-recovery-20261210T143525-202.json",
       "source_page": "https://www.pref.tottori.lg.jp/290762.htm",
-      "last_source_url": "https://www.pref.tottori.lg.jp/secure/1200825/000001201912504.xlsx",
-      "last_registration_id": "tottori-yearbook-2019-4fc5b97830dea7879195"
+      "last_source_url": "https://www.pref.tottori.lg.jp/secure/1200825/000001201912509.xlsx",
+      "last_registration_id": "tottori-yearbook-2019-dde020b851271f6b2e64"
     },
     "tokyo-resident-register-2020-2023": {
       "read": 175,
