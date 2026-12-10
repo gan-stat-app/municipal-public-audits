@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T12:09:28.490Z",
-  "archive_parent_commit": "52cc2392baacf79b12a7c8fa7a1c85d9f3a114f9",
+  "checked_at_utc": "2026-12-10T12:09:36.415Z",
+  "archive_parent_commit": "149938bd8e987417d61c357fbeb8f99f91ef6a09",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "030e94b0a3d8fc53518b30a5d578294361da1402",
     "last_processed_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
-    "ready_registration_count": 69,
+    "ready_registration_count": 76,
     "ready_batches": [
       {
         "prefecture_code": "31",
@@ -237,6 +237,25 @@
         "evidence_path": "excel-inspection/acquisition/kobe-resident-register-recovery-20261210T120925-43.json",
         "archive_commit": "52cc2392baacf79b12a7c8fa7a1c85d9f3a114f9",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "01",
+        "first_ready_at_utc": "2026-12-10T12:09:36.415Z",
+        "count": 7,
+        "registration_ids": [
+          "sapporo-yearbook-2024-3a61cdf9c6c55a628337",
+          "sapporo-yearbook-2024-b7304768e2a6b4fffc61",
+          "sapporo-yearbook-2024-d2a9f38f1719f25e1695",
+          "sapporo-yearbook-2024-7506d24ec1186efe7953",
+          "sapporo-yearbook-2024-2854b8d2e34012a72924",
+          "sapporo-yearbook-2024-5acf9de0c3926e2c9e83",
+          "sapporo-yearbook-2024-31da32c949ffb381f89b"
+        ],
+        "batch_sha256": "4d8360c03811a7ad3b43d9cedbfd95d50ef393b739ec962e47478dd731705ae7",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/sapporo-yearbook-2024-recovery-20261210T120933-9.json",
+        "archive_commit": "149938bd8e987417d61c357fbeb8f99f91ef6a09",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -249,9 +268,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T12:09:28.490Z",
+      "checked_at_utc": "2026-12-10T12:09:36.415Z",
       "active_publication_pr": null,
-      "ready_registrations": 69,
+      "ready_registrations": 76,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
       "held_registrations": 108,
@@ -271,13 +290,13 @@
         "22": 20,
         "28": 20,
         "31": 23,
-        "01": 6
+        "01": 13
       },
       "ready_reconciled_main_commit": "030e94b0a3d8fc53518b30a5d578294361da1402",
       "held_source_page_count": 144,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 69,
+      "ready_not_selected_for_active_publication": 76,
       "run_started_at_utc": "2026-12-10T12:06:23.074Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -25980,6 +25999,20 @@
       "source_page": "https://www.city.kobe.lg.jp/a47946/shise/toke/toukei/jinkou/juukijinkou.html",
       "last_source_url": "https://www.city.kobe.lg.jp/documents/11527/zensi2708.xlsx",
       "last_registration_id": "kobe-resident-register-a4343c0a2547e363bc99"
+    },
+    "sapporo-yearbook-2024": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 55.974,
+      "holds": [],
+      "archive_commit": "149938bd8e987417d61c357fbeb8f99f91ef6a09",
+      "evidence_path": "excel-inspection/acquisition/sapporo-yearbook-2024-recovery-20261210T120933-9.json",
+      "source_page": "https://www.city.sapporo.jp/s370/202593.html",
+      "last_source_url": "https://www.city.sapporo.jp/documents/202593/02-10_r6_1.xls",
+      "last_registration_id": "sapporo-yearbook-2024-31da32c949ffb381f89b"
     }
   },
   "source_scope_holds": [
