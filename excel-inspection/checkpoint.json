@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T09:03:02.226Z",
-  "archive_parent_commit": "721bf389086281a99dd3c06de38c821b86190de4",
+  "checked_at_utc": "2026-12-10T09:03:19.983Z",
+  "archive_parent_commit": "0fef1f24f18a3da520a105410dc1b2bcc39b9cb4",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "948983357f6b5c4a5aad927eca0f6de982a4f53b",
     "last_processed_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
-    "ready_registration_count": 322,
+    "ready_registration_count": 330,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -826,6 +826,26 @@
         "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2021-2026-12-10-121.json",
         "archive_commit": "721bf389086281a99dd3c06de38c821b86190de4",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "01",
+        "first_ready_at_utc": "2026-12-10T09:03:19.982Z",
+        "count": 8,
+        "registration_ids": [
+          "sapporo-yearbook-2025-05a22012a0fb14895465",
+          "sapporo-yearbook-2025-9b0403802173f3125ce9",
+          "sapporo-yearbook-2025-4fb82039359e77420405",
+          "sapporo-yearbook-2025-af9be0d97f3b733e1807",
+          "sapporo-yearbook-2025-44496a60171b306db367",
+          "sapporo-yearbook-2025-55d770169424d408f39e",
+          "sapporo-yearbook-2025-de31b6a129c548bf6734",
+          "sapporo-yearbook-2025-e8c760a97c7117bae41d"
+        ],
+        "batch_sha256": "3eb3b8e2e6a70115b06c9612475a6bd0c67ca7cbd552fb0d1c0a78b1462fff9b",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/sapporo-yearbook-2025-2026-12-10-094.json",
+        "archive_commit": "0fef1f24f18a3da520a105410dc1b2bcc39b9cb4",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -838,9 +858,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T09:03:02.226Z",
+      "checked_at_utc": "2026-12-10T09:03:19.982Z",
       "active_publication_pr": null,
-      "ready_registrations": 322,
+      "ready_registrations": 330,
       "status": "awaiting_publication_window",
       "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
       "held_registrations": 108,
@@ -861,13 +881,13 @@
         "22": 87,
         "28": 75,
         "31": 45,
-        "01": 30
+        "01": 38
       },
       "ready_reconciled_main_commit": "948983357f6b5c4a5aad927eca0f6de982a4f53b",
       "held_source_page_count": 144,
       "next_operation": "Resume the recorded official sources and publish at the applicable threshold.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 322,
+      "ready_not_selected_for_active_publication": 330,
       "run_started_at_utc": "2026-12-10T09:01:32.556Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -25136,6 +25156,20 @@
       "source_page": "https://www.pref.tottori.lg.jp/item/1276720.htm",
       "last_source_url": "https://www.pref.tottori.lg.jp/secure/1276722/000001202111702.xlsx",
       "last_registration_id": "tottori-yearbook-2021-8fe69fc2434ff99c98f9"
+    },
+    "sapporo-yearbook-2025": {
+      "read": 8,
+      "complete": 8,
+      "readback": 8,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 68.993,
+      "holds": [],
+      "archive_commit": "0fef1f24f18a3da520a105410dc1b2bcc39b9cb4",
+      "evidence_path": "excel-inspection/acquisition/sapporo-yearbook-2025-2026-12-10-094.json",
+      "source_page": "https://www.city.sapporo.jp/s370/216903.html",
+      "last_source_url": "https://www.city.sapporo.jp/documents/216903/08-03_r7.xls",
+      "last_registration_id": "sapporo-yearbook-2025-e8c760a97c7117bae41d"
     }
   },
   "source_scope_holds": [
