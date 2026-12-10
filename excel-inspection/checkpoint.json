@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T14:19:22.633Z",
-  "archive_parent_commit": "0c4ffa4343e4e2283eada78a146198e12bc6f1a4",
+  "checked_at_utc": "2026-12-10T14:19:41.965Z",
+  "archive_parent_commit": "28022cc2acd5b3f2757fa2379449673db67b5d43",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "25e93b4aee087fd38ff8599fa63917c19187e518",
     "last_processed_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
-    "ready_registration_count": 383,
+    "ready_registration_count": 390,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -1091,6 +1091,25 @@
         "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2019-recovery-20261210T141919-114.json",
         "archive_commit": "0c4ffa4343e4e2283eada78a146198e12bc6f1a4",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "13",
+        "first_ready_at_utc": "2026-12-10T14:19:41.965Z",
+        "count": 7,
+        "registration_ids": [
+          "tokyo-resident-register-2020-2023-9443ee8bd7664ddce426",
+          "tokyo-resident-register-2020-2023-0d30be43cad31d94889f",
+          "tokyo-resident-register-2020-2023-922ca006961c6d103324",
+          "tokyo-resident-register-2020-2023-2113b1aa30c78782be63",
+          "tokyo-resident-register-2020-2023-be7397230ae27a941552",
+          "tokyo-resident-register-2020-2023-5a788017b034555198b1",
+          "tokyo-resident-register-2020-2023-97267b5bf1f23c23f760"
+        ],
+        "batch_sha256": "888de6855dca96fb7a4ad81d983af4dae42cf579449caefb3e79e05996c12d51",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/tokyo-resident-register-2020-2023-recovery-20261210T141938-359.json",
+        "archive_commit": "28022cc2acd5b3f2757fa2379449673db67b5d43",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -1103,9 +1122,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T14:19:22.633Z",
+      "checked_at_utc": "2026-12-10T14:19:41.965Z",
       "active_publication_pr": null,
-      "ready_registrations": 383,
+      "ready_registrations": 390,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
       "held_registrations": 108,
@@ -1122,7 +1141,7 @@
       },
       "most_recent_published_pr": 1215,
       "ready_registrations_by_prefecture": {
-        "13": 93,
+        "13": 100,
         "22": 107,
         "28": 48,
         "31": 114,
@@ -1132,7 +1151,7 @@
       "held_source_page_count": 144,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 383,
+      "ready_not_selected_for_active_publication": 390,
       "run_started_at_utc": "2026-12-10T14:04:10.127Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -28561,18 +28580,18 @@
       "last_registration_id": "tottori-yearbook-2019-2f5a2f0a30d2e5f57271"
     },
     "tokyo-resident-register-2020-2023": {
-      "read": 77,
-      "complete": 77,
-      "readback": 77,
+      "read": 84,
+      "complete": 84,
+      "readback": 84,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 715.44,
+      "acquisition_and_scan_seconds": 778.401,
       "holds": [],
-      "archive_commit": "5a71e25483d43864f0c9f57c0752c7c19dde77c1",
-      "evidence_path": "excel-inspection/acquisition/tokyo-resident-register-2020-2023-recovery-20261210T141828-352.json",
+      "archive_commit": "28022cc2acd5b3f2757fa2379449673db67b5d43",
+      "evidence_path": "excel-inspection/acquisition/tokyo-resident-register-2020-2023-recovery-20261210T141938-359.json",
       "source_page": "https://www.toukei.metro.tokyo.lg.jp/juukiy/2021/jy21q10701.htm",
-      "last_source_url": "https://www.toukei.metro.tokyo.lg.jp/juukiy/2021/jy21qa0711.xls",
-      "last_registration_id": "tokyo-resident-register-2020-2023-d228840c07fef99da8d7"
+      "last_source_url": "https://www.toukei.metro.tokyo.lg.jp/juukiy/2021/jy21qa0718.xls",
+      "last_registration_id": "tokyo-resident-register-2020-2023-97267b5bf1f23c23f760"
     },
     "hyogo-yearbook-2023": {
       "read": 24,
