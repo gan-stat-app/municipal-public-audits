@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T20:55:29.592Z",
-  "archive_parent_commit": "da8b30f4a1af1d0f43b149cf9d8a8348cfb2a834",
+  "checked_at_utc": "2026-12-10T20:55:50.569Z",
+  "archive_parent_commit": "072c345a0bd370236b7daac113c15a976ca716a5",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -988,13 +988,13 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T20:55:29.201Z",
+      "checked_at_utc": "2026-12-10T20:55:50.181Z",
       "active_publication_pr": null,
       "ready_registrations": 340,
-      "status": "publication_verified",
+      "status": "awaiting_publication_window",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
-      "site_publication_increment": 1004,
+      "site_publication_increment": 1504,
       "ci_run": 48644415079,
       "workers_deployment": {
         "id": "eff4e490-612b-4d94-9238-9fdb9c4b4482",
@@ -1007,14 +1007,14 @@
       },
       "most_recent_published_pr": 1231,
       "ready_registrations_by_prefecture": {
-        "22": 134,
-        "28": 475,
-        "31": 231
+        "22": 92,
+        "28": 155,
+        "31": 93
       },
       "ready_reconciled_main_commit": "6a21e09f56b98e3622a0c33a638a50c377eca6ed",
       "held_source_page_count": 148,
-      "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
-      "active_selected_registrations": 500,
+      "next_operation": "Resume the recorded source positions and publish at the applicable threshold.",
+      "active_selected_registrations": 0,
       "ready_not_selected_for_active_publication": 340,
       "run_started_at_utc": "2026-12-10T19:59:57.628Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
@@ -37882,8 +37882,8 @@
   },
   "last_inspection_summary": {
     "run_started_at_utc": "2026-12-10T19:59:57.628Z",
-    "run_finished_at_utc": "2026-12-10T20:50:49.984Z",
-    "wall_duration_seconds": 3052,
+    "run_finished_at_utc": "2026-12-10T20:55:50.181Z",
+    "wall_duration_seconds": 3353,
     "first_valid_retrieval": "2026-12-11T05:00:22+09:00",
     "last_valid_retrieval": "2026-12-11T05:49:04+09:00",
     "retrieval_span_seconds": 2922,
@@ -37912,7 +37912,7 @@
       "28": 610,
       "31": 343
     },
-    "published_registrations": 1004,
+    "published_registrations": 1504,
     "site_publications": [
       {
         "number": 1229,
@@ -37943,12 +37943,27 @@
           "31": 3342
         },
         "merge": "bfce59128ea9ac20b14480e675b516814db2eb62"
+      },
+      {
+        "number": 1231,
+        "count": 500,
+        "counts": {
+          "22": 42,
+          "28": 320,
+          "31": 138
+        },
+        "totals": {
+          "22": 6702,
+          "28": 2711,
+          "31": 3480
+        },
+        "merge": "6a21e09f56b98e3622a0c33a638a50c377eca6ed"
       }
     ],
     "previous_ready_registrations": 641,
     "new_ready_registrations": 1203,
     "complete_records_with_publication_held": 0,
-    "ready_after_publication": 840,
+    "ready_after_publication": 340,
     "ready_not_selected_for_active_publication": 340,
     "partial_or_failed_attempts": [
       {
@@ -42127,7 +42142,7 @@
       "duplicate_workbooks_excluded": 0,
       "last_record_commit": "f4bc1834cddbdae61188e33de77430f443dcfcd0",
       "last_evidence_path": "excel-inspection/acquisition/tottori-yearbook-2012-recovery-20261210T202436-216.json",
-      "verified_at_utc": "2026-12-10T20:50:49.984Z",
+      "verified_at_utc": "2026-12-10T20:55:50.181Z",
       "scope": "確認した公式掲載範囲のExcel配布URL"
     },
     "shizuoka-pref-fiscal-2015": {
@@ -42136,7 +42151,7 @@
       "duplicate_workbooks_excluded": 0,
       "last_record_commit": "02ff7174c41444c64b6a8eedfe49049b37dc92a6",
       "last_evidence_path": "excel-inspection/acquisition/shizuoka-pref-fiscal-2015-recovery-20261210T200229-26.json",
-      "verified_at_utc": "2026-12-10T20:50:49.984Z",
+      "verified_at_utc": "2026-12-10T20:55:50.181Z",
       "scope": "確認した公式掲載範囲のExcel配布URL"
     },
     "fujinomiya-yearbook-2025": {
@@ -42145,7 +42160,7 @@
       "duplicate_workbooks_excluded": 0,
       "last_record_commit": "3228ae684916ff10bddb8597a745c7d7ccc5f242",
       "last_evidence_path": "excel-inspection/acquisition/fujinomiya-yearbook-2025-recovery-20261210T200341-14.json",
-      "verified_at_utc": "2026-12-10T20:50:49.984Z",
+      "verified_at_utc": "2026-12-10T20:55:50.181Z",
       "scope": "確認した公式掲載範囲のExcel配布URL"
     },
     "fujinomiya-census-2020": {
@@ -42154,7 +42169,7 @@
       "duplicate_workbooks_excluded": 0,
       "last_record_commit": "1fa92dc8f5e43e4db3ad45372b4f05821aefd26c",
       "last_evidence_path": "excel-inspection/acquisition/fujinomiya-census-2020-recovery-20261210T200750-14.json",
-      "verified_at_utc": "2026-12-10T20:50:49.984Z",
+      "verified_at_utc": "2026-12-10T20:55:50.181Z",
       "scope": "確認した公式掲載範囲のExcel配布URL"
     },
     "shizuoka-pref-fiscal-2013": {
@@ -42163,7 +42178,7 @@
       "duplicate_workbooks_excluded": 0,
       "last_record_commit": "aff12bfe764aa184158eade8f1579fb38dc77441",
       "last_evidence_path": "excel-inspection/acquisition/shizuoka-pref-fiscal-2013-recovery-20261210T201243-28.json",
-      "verified_at_utc": "2026-12-10T20:50:49.984Z",
+      "verified_at_utc": "2026-12-10T20:55:50.181Z",
       "scope": "確認した公式掲載範囲のExcel配布URL"
     },
     "himeji-ward-age-population": {
@@ -42172,7 +42187,7 @@
       "duplicate_workbooks_excluded": 0,
       "last_record_commit": "58e02c0bd981e3beaf55257c3ea2e114e6df059d",
       "last_evidence_path": "excel-inspection/acquisition/himeji-ward-age-population-recovery-20261210T202115-70.json",
-      "verified_at_utc": "2026-12-10T20:50:49.984Z",
+      "verified_at_utc": "2026-12-10T20:55:50.181Z",
       "scope": "確認した公式掲載範囲のExcel配布URL"
     },
     "hyogo-pref-fiscal-2024": {
@@ -42181,7 +42196,7 @@
       "duplicate_workbooks_excluded": 1,
       "last_record_commit": "60d1783c157f7d79530c3cb072d555f215276410",
       "last_evidence_path": "excel-inspection/acquisition/hyogo-pref-fiscal-2024-recovery-20261210T202537-39.json",
-      "verified_at_utc": "2026-12-10T20:50:49.984Z",
+      "verified_at_utc": "2026-12-10T20:55:50.181Z",
       "scope": "確認した公式掲載範囲のExcel配布URL"
     },
     "himeji-ward-age-population-2020-2022": {
@@ -42190,7 +42205,7 @@
       "duplicate_workbooks_excluded": 0,
       "last_record_commit": "36910d7f7fa82b54e098d876ebf095496e7647d3",
       "last_evidence_path": "excel-inspection/acquisition/himeji-ward-age-population-2020-2022-recovery-20261210T202942-42.json",
-      "verified_at_utc": "2026-12-10T20:50:49.984Z",
+      "verified_at_utc": "2026-12-10T20:55:50.181Z",
       "scope": "確認した公式掲載範囲のExcel配布URL"
     }
   },
