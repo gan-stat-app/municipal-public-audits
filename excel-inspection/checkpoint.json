@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T01:32:22.340Z",
-  "archive_parent_commit": "5110a1bec0ff5611243120b8d0cbbbf323864e9f",
+  "checked_at_utc": "2026-12-10T01:32:48.229Z",
+  "archive_parent_commit": "a3dd89adf8c15e1cdfe9b021cf412217ec77817e",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "027d7017468e4ceb0a38cbafe32bb3ae17c0c30a",
     "last_processed_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
-    "ready_registration_count": 958,
+    "ready_registration_count": 963,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -2302,6 +2302,23 @@
         "evidence_path": "excel-inspection/acquisition/chiba-resident-history-2026-12-10-058.json",
         "archive_commit": "5110a1bec0ff5611243120b8d0cbbbf323864e9f",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "40",
+        "first_ready_at_utc": "2026-12-10T01:32:48.228Z",
+        "count": 5,
+        "registration_ids": [
+          "67245d22-cc54-488f-a213-0299ef192e3f",
+          "dd954c77-1576-4fae-a7ae-d5a1de74fbcd",
+          "4c601ebd-7083-45a1-a2ed-2ba167fce838",
+          "7c18c783-65e8-41d9-aed2-748e19d5f2eb",
+          "e1b61e87-8040-4610-8dee-20abd3aaad97"
+        ],
+        "batch_sha256": "bd811ca008e8c774c0dfdfabfe51ffd1354355fd3819c62e456b102db5817a89",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/fukuoka-bodik-school-meals-2026-12-10-146.json",
+        "archive_commit": "a3dd89adf8c15e1cdfe9b021cf412217ec77817e",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2331,9 +2348,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T01:32:22.340Z",
+      "checked_at_utc": "2026-12-10T01:32:48.228Z",
       "active_publication_pr": 1196,
-      "ready_registrations": 958,
+      "ready_registrations": 963,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
       "held_registrations": 108,
@@ -2351,13 +2368,13 @@
         "15": 67,
         "22": 196,
         "27": 491,
-        "40": 145
+        "40": 150
       },
       "ready_reconciled_main_commit": "027d7017468e4ceb0a38cbafe32bb3ae17c0c30a",
       "held_source_page_count": 142,
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 779,
-      "ready_not_selected_for_active_publication": 179,
+      "ready_not_selected_for_active_publication": 184,
       "run_started_at_utc": "2026-12-10T01:02:13.167Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -19169,18 +19186,18 @@
       "last_registration_id": "niigata-economic-indicators-2020-c3eabb6df6fd3f6cfa55"
     },
     "fukuoka-bodik-school-meals": {
-      "read": 145,
-      "complete": 145,
-      "readback": 145,
-      "duplicate_count": 0,
-      "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 1315.397,
+      "read": 152,
+      "complete": 150,
+      "readback": 150,
+      "duplicate_count": 2,
+      "duplicate_bytes": 181248,
+      "acquisition_and_scan_seconds": 1378.691,
       "holds": [],
-      "archive_commit": "3d885f7293f0aabdb8ead749395e424633c0a301",
-      "evidence_path": "excel-inspection/acquisition/fukuoka-bodik-school-meals-2026-12-10-138.json",
+      "archive_commit": "a3dd89adf8c15e1cdfe9b021cf412217ec77817e",
+      "evidence_path": "excel-inspection/acquisition/fukuoka-bodik-school-meals-2026-12-10-146.json",
       "source_page": "https://data.bodik.jp/dataset/401307_syousaikonndate",
-      "last_source_url": "https://data.bodik.jp/dataset/cffbbfdf-360f-4427-a02c-6a5c09f90973/resource/f5d85101-1f16-475b-a241-8afd059fff54/download/20261.xls",
-      "last_registration_id": "f5d85101-1f16-475b-a241-8afd059fff54"
+      "last_source_url": "https://data.bodik.jp/dataset/cffbbfdf-360f-4427-a02c-6a5c09f90973/resource/e1b61e87-8040-4610-8dee-20abd3aaad97/download/2026.xls",
+      "last_registration_id": "e1b61e87-8040-4610-8dee-20abd3aaad97"
     },
     "sakai-resident-zip-2006-2007": {
       "read": 168,
