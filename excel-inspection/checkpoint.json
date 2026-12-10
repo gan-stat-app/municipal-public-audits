@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T03:32:55.214Z",
-  "archive_parent_commit": "9868d8b218d5c73a081c35c76e23d58c409b342e",
+  "checked_at_utc": "2026-12-10T03:33:02.056Z",
+  "archive_parent_commit": "95ba95e55ba218400e02015a9a605f0907161b3e",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "6f1d95037ed7cb8583d2c5bb9b8c97169ce186a9",
     "last_processed_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
-    "ready_registration_count": 769,
+    "ready_registration_count": 778,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -2098,6 +2098,27 @@
         "evidence_path": "excel-inspection/acquisition/shizuoka-city-yearbook-archive-2026-12-10-1793.json",
         "archive_commit": "9868d8b218d5c73a081c35c76e23d58c409b342e",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "13",
+        "first_ready_at_utc": "2026-12-10T03:33:02.056Z",
+        "count": 9,
+        "registration_ids": [
+          "tokyo-population-movement-2017-2019-5394a3eaa4dcf3f293d7",
+          "tokyo-population-movement-2017-2019-68c326207b5649dacd1e",
+          "tokyo-population-movement-2017-2019-af7058204018df0cdb72",
+          "tokyo-population-movement-2017-2019-ee9284b98382a1fc11d8",
+          "tokyo-population-movement-2017-2019-c6d8fe898e08ec47813d",
+          "tokyo-population-movement-2017-2019-95ad0dd4a5cc934f75cc",
+          "tokyo-population-movement-2017-2019-70f0a4d9e4ade2f37066",
+          "tokyo-population-movement-2017-2019-92373ae5436879683175",
+          "tokyo-population-movement-2017-2019-5c36b624970fe4fa1ee9"
+        ],
+        "batch_sha256": "c21d6c2985cad53e3d6804764479fa5c504fc5e47bb2958976c37df7c7d3ebfe",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/tokyo-population-movement-2017-2019-2026-12-10-033.json",
+        "archive_commit": "95ba95e55ba218400e02015a9a605f0907161b3e",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2149,9 +2170,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T03:32:55.213Z",
+      "checked_at_utc": "2026-12-10T03:33:02.056Z",
       "active_publication_pr": 1200,
-      "ready_registrations": 769,
+      "ready_registrations": 778,
       "status": "main_ci_pending",
       "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
       "held_registrations": 108,
@@ -2165,7 +2186,7 @@
       },
       "most_recent_published_pr": 1199,
       "ready_registrations_by_prefecture": {
-        "13": 190,
+        "13": 199,
         "22": 206,
         "31": 200,
         "40": 173
@@ -2174,7 +2195,7 @@
       "held_source_page_count": 144,
       "next_operation": "Verify the targeted main workflow, Workers deployment, and live data for the merged commit.",
       "active_selected_registrations": 512,
-      "ready_not_selected_for_active_publication": 257,
+      "ready_not_selected_for_active_publication": 266,
       "run_started_at_utc": "2026-12-10T03:01:36.802Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -21499,18 +21520,18 @@
       "last_registration_id": "tottori-yearbook-2024-2803be88e6c160f853fd"
     },
     "tokyo-population-movement-2017-2019": {
-      "read": 32,
-      "complete": 32,
-      "readback": 32,
+      "read": 41,
+      "complete": 41,
+      "readback": 41,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 278.966,
+      "acquisition_and_scan_seconds": 354.262,
       "holds": [],
-      "archive_commit": "cf753c5de8881f14d50ff61281a3c8dd34a53083",
-      "evidence_path": "excel-inspection/acquisition/tokyo-population-movement-2017-2019-2026-12-10-025.json",
+      "archive_commit": "95ba95e55ba218400e02015a9a605f0907161b3e",
+      "evidence_path": "excel-inspection/acquisition/tokyo-population-movement-2017-2019-2026-12-10-033.json",
       "source_page": "https://www.toukei.metro.tokyo.lg.jp/jugoki/2017/ju17q10000.htm",
-      "last_source_url": "https://www.toukei.metro.tokyo.lg.jp/jugoki/2017/ju17qa1520.xls",
-      "last_registration_id": "tokyo-population-movement-2017-2019-1a9171a90c4c0f2aa63a"
+      "last_source_url": "https://www.toukei.metro.tokyo.lg.jp/jugoki/2017/ju17qc0200.xls",
+      "last_registration_id": "tokyo-population-movement-2017-2019-5c36b624970fe4fa1ee9"
     }
   },
   "source_scope_holds": [
