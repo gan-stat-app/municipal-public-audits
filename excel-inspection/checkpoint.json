@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T22:50:43.732Z",
-  "archive_parent_commit": "c8ecb4a8c7ecbb04472855f10c236d14f42e1498",
+  "checked_at_utc": "2026-12-10T22:57:38.207Z",
+  "archive_parent_commit": "b0b3a143839c210451be30c68cf0af7d44f8be17",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -1697,7 +1697,7 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T22:50:43.353Z",
+      "checked_at_utc": "2026-12-10T22:57:37.863Z",
       "active_publication_pr": 1236,
       "ready_registrations": 516,
       "status": "ci_pending",
@@ -40647,8 +40647,8 @@
   },
   "last_inspection_summary": {
     "run_started_at_utc": "2026-12-10T22:03:48.277Z",
-    "run_finished_at_utc": "2026-12-10T22:50:43.352Z",
-    "wall_duration_seconds": 2815,
+    "run_finished_at_utc": "2026-12-10T22:57:37.863Z",
+    "wall_duration_seconds": 3230,
     "first_valid_retrieval": "2026-12-11T07:04:38+09:00",
     "last_valid_retrieval": "2026-12-11T07:49:00+09:00",
     "retrieval_span_seconds": 2662,
@@ -42097,16 +42097,6 @@
     "finish_reason": "次の枠への保存と読戻しのため取得を締め、検査記録と公開状態を照合。",
     "resumption_candidates": [
       {
-        "prefecture_code": "18",
-        "publisher": "福井市",
-        "source": "福井市統計書 令和6年度版の公式Excel",
-        "route": "fukui-city-yearbook-2024",
-        "source_page": "https://www.city.fukui.lg.jp/sisei/tokei/fukuisi/toukeisyo06.html",
-        "previous_completed_registration_id": null,
-        "http_status": 404,
-        "position": "通信保留と再試行期限を照合し、指定ページから再開"
-      },
-      {
         "prefecture_code": "31",
         "publisher": "鳥取県",
         "source": "鳥取県統計年鑑 平成20年刊の公式Excel表",
@@ -42117,6 +42107,24 @@
         "last_attempt_registration_id": "tottori-yearbook-2008-2e9c5de493d94435fba2",
         "last_confirmed_distribution_url": "https://www.pref.tottori.lg.jp/secure/308010/00000120081073.xls",
         "position": "記録済み配布URLとSHAを照合し、指定位置から再開"
+      },
+      {
+        "prefecture_code": "28",
+        "publisher": "加古川市",
+        "source": "加古川市統計書 令和2年度版の公式Excel",
+        "route": "kakogawa-yearbook-2020",
+        "source_page": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/somubu/somuka/kakogawashitokeijoho/kakogawashitokeisho/r1toukeisho_2/index.html",
+        "position": "公式目次の先頭。令和3年度版の確認済み記録を引き継ぎ、既存の配布URL・原本SHAと照合した未処理分から開始。"
+      },
+      {
+        "prefecture_code": "18",
+        "publisher": "福井市",
+        "source": "福井市統計書 令和6年度版の公式Excel",
+        "route": "fukui-city-yearbook-2024",
+        "source_page": "https://www.city.fukui.lg.jp/sisei/tokei/fukuisi/toukeisyo06.html",
+        "previous_completed_registration_id": null,
+        "http_status": 404,
+        "position": "通信保留と再試行期限を照合し、指定ページから再開"
       },
       {
         "prefecture_code": "28",
@@ -42205,16 +42213,6 @@
   },
   "next_sources": [
     {
-      "prefecture_code": "18",
-      "publisher": "福井市",
-      "source": "福井市統計書 令和6年度版の公式Excel",
-      "route": "fukui-city-yearbook-2024",
-      "source_page": "https://www.city.fukui.lg.jp/sisei/tokei/fukuisi/toukeisyo06.html",
-      "previous_completed_registration_id": null,
-      "http_status": 404,
-      "position": "通信保留と再試行期限を照合し、指定ページから再開"
-    },
-    {
       "prefecture_code": "31",
       "publisher": "鳥取県",
       "source": "鳥取県統計年鑑 平成20年刊の公式Excel表",
@@ -42225,6 +42223,24 @@
       "last_attempt_registration_id": "tottori-yearbook-2008-2e9c5de493d94435fba2",
       "last_confirmed_distribution_url": "https://www.pref.tottori.lg.jp/secure/308010/00000120081073.xls",
       "position": "記録済み配布URLとSHAを照合し、指定位置から再開"
+    },
+    {
+      "prefecture_code": "28",
+      "publisher": "加古川市",
+      "source": "加古川市統計書 令和2年度版の公式Excel",
+      "route": "kakogawa-yearbook-2020",
+      "source_page": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/somubu/somuka/kakogawashitokeijoho/kakogawashitokeisho/r1toukeisho_2/index.html",
+      "position": "公式目次の先頭。令和3年度版の確認済み記録を引き継ぎ、既存の配布URL・原本SHAと照合した未処理分から開始。"
+    },
+    {
+      "prefecture_code": "18",
+      "publisher": "福井市",
+      "source": "福井市統計書 令和6年度版の公式Excel",
+      "route": "fukui-city-yearbook-2024",
+      "source_page": "https://www.city.fukui.lg.jp/sisei/tokei/fukuisi/toukeisyo06.html",
+      "previous_completed_registration_id": null,
+      "http_status": 404,
+      "position": "通信保留と再試行期限を照合し、指定ページから再開"
     },
     {
       "prefecture_code": "28",
@@ -46516,7 +46532,7 @@
       "duplicate_workbooks_excluded": 0,
       "last_record_commit": "f1464694083ec45c03fac06c4249bf3505c87b80",
       "last_evidence_path": "excel-inspection/acquisition/tottori-yearbook-2009-recovery-20261210T223812-217.json",
-      "verified_at_utc": "2026-12-10T22:50:43.352Z",
+      "verified_at_utc": "2026-12-10T22:57:37.863Z",
       "scope": "確認した公式掲載範囲のExcel配布URL"
     },
     "hyogo-pref-fiscal-2016": {
@@ -46525,7 +46541,7 @@
       "duplicate_workbooks_excluded": 0,
       "last_record_commit": "b952c4f04cc0776f950c6f3c9847c3585a385c1f",
       "last_evidence_path": "excel-inspection/acquisition/hyogo-pref-fiscal-2016-recovery-20261210T220607-34.json",
-      "verified_at_utc": "2026-12-10T22:50:43.352Z",
+      "verified_at_utc": "2026-12-10T22:57:37.863Z",
       "scope": "確認した公式掲載範囲のExcel配布URL"
     },
     "kakogawa-yearbook-2021": {
@@ -46534,7 +46550,7 @@
       "duplicate_workbooks_excluded": 0,
       "last_record_commit": "c84dd54b714b9550cba13d64a853c506686f204f",
       "last_evidence_path": "excel-inspection/acquisition/kakogawa-yearbook-2021-recovery-20261210T225015-238.json",
-      "verified_at_utc": "2026-12-10T22:50:43.352Z",
+      "verified_at_utc": "2026-12-10T22:57:37.863Z",
       "scope": "確認した公式掲載範囲のExcel配布URL"
     },
     "fukui-city-yearbook-2025": {
@@ -46543,7 +46559,7 @@
       "duplicate_workbooks_excluded": 0,
       "last_record_commit": "6167631c8cde8775a306d51fa27b82605d93cb7d",
       "last_evidence_path": "excel-inspection/acquisition/fukui-city-yearbook-2025-recovery-20261210T221913-14.json",
-      "verified_at_utc": "2026-12-10T22:50:43.352Z",
+      "verified_at_utc": "2026-12-10T22:57:37.863Z",
       "scope": "確認した公式掲載範囲のExcel配布URL"
     },
     "fukui-city-population": {
@@ -46552,7 +46568,7 @@
       "duplicate_workbooks_excluded": 0,
       "last_record_commit": "a9cd6014baf58a1ab0f84af0f70a481c27030881",
       "last_evidence_path": "excel-inspection/acquisition/fukui-city-population-recovery-20261210T223845-133.json",
-      "verified_at_utc": "2026-12-10T22:50:43.352Z",
+      "verified_at_utc": "2026-12-10T22:57:37.863Z",
       "scope": "確認した公式掲載範囲のExcel配布URL"
     }
   },
