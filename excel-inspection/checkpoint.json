@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T08:22:00.714Z",
-  "archive_parent_commit": "925c73a77846cd0f6797b8456f477b47fff6ddbc",
+  "checked_at_utc": "2026-12-10T08:22:07.721Z",
+  "archive_parent_commit": "78fbd9b95bf1a160dfb818e2b1abfd413d31841e",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "d34e0d77e02c625b474a3a265b1622d97219a644",
     "last_processed_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
-    "ready_registration_count": 640,
+    "ready_registration_count": 648,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -1747,6 +1747,26 @@
         "evidence_path": "excel-inspection/acquisition/tokyo-resident-register-2024-2026-2026-12-10-199.json",
         "archive_commit": "925c73a77846cd0f6797b8456f477b47fff6ddbc",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "31",
+        "first_ready_at_utc": "2026-12-10T08:22:07.721Z",
+        "count": 8,
+        "registration_ids": [
+          "tottori-yearbook-2021-022ccb3ddf8af840407c",
+          "tottori-yearbook-2021-1e7af7e48d10334cdcae",
+          "tottori-yearbook-2021-98259ca00ec6d3df7238",
+          "tottori-yearbook-2021-a470106b63f46a4758bf",
+          "tottori-yearbook-2021-ecefa08d2f07a4bd8613",
+          "tottori-yearbook-2021-0442c9d211110a8bb007",
+          "tottori-yearbook-2021-0f720d2084bce4bb4d66",
+          "tottori-yearbook-2021-735ace4cbd9658b4d9d8"
+        ],
+        "batch_sha256": "25a9cacc4fef2364a5ef053da9128ff67016ed78b2d6a76302d48282a5174397",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2021-2026-12-10-001.json",
+        "archive_commit": "78fbd9b95bf1a160dfb818e2b1abfd413d31841e",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1786,9 +1806,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T08:22:00.714Z",
+      "checked_at_utc": "2026-12-10T08:22:07.721Z",
       "active_publication_pr": 1207,
-      "ready_registrations": 640,
+      "ready_registrations": 648,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
       "held_registrations": 108,
@@ -1808,13 +1828,13 @@
         "13": 164,
         "22": 161,
         "28": 161,
-        "31": 154
+        "31": 162
       },
       "ready_reconciled_main_commit": "d34e0d77e02c625b474a3a265b1622d97219a644",
       "held_source_page_count": 144,
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 502,
-      "ready_not_selected_for_active_publication": 138,
+      "ready_not_selected_for_active_publication": 146,
       "run_started_at_utc": "2026-12-10T08:03:21.130Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -24821,6 +24841,20 @@
       "source_page": "https://www.toukei.metro.tokyo.lg.jp/juukiy/2024/jy24q10701.htm",
       "last_source_url": "https://www.toukei.metro.tokyo.lg.jp/juukiy/2024/jy24qa0757.xls",
       "last_registration_id": "tokyo-resident-register-2024-2026-11606e7407e9eed4461a"
+    },
+    "tottori-yearbook-2021": {
+      "read": 8,
+      "complete": 8,
+      "readback": 8,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 63.78,
+      "holds": [],
+      "archive_commit": "78fbd9b95bf1a160dfb818e2b1abfd413d31841e",
+      "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2021-2026-12-10-001.json",
+      "source_page": "https://www.pref.tottori.lg.jp/item/1276720.htm",
+      "last_source_url": "https://www.pref.tottori.lg.jp/secure/1276727/000001202110203.xlsx",
+      "last_registration_id": "tottori-yearbook-2021-735ace4cbd9658b4d9d8"
     }
   },
   "source_scope_holds": [
