@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T19:42:38.025Z",
-  "archive_parent_commit": "dba0dfb4e56f510c3c64234a649822b252328d88",
+  "checked_at_utc": "2026-12-10T19:42:44.759Z",
+  "archive_parent_commit": "494fb9a2f68efd786c5985217036e68e3142ca53",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "d551d20d2bac637747683af2408cb8ed332882f1",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 475,
+    "ready_registration_count": 482,
     "ready_batches": [
       {
         "prefecture_code": "28",
@@ -1387,6 +1387,25 @@
         "evidence_path": "excel-inspection/acquisition/kakogawa-yearbook-2024-recovery-20261210T194235-112.json",
         "archive_commit": "dba0dfb4e56f510c3c64234a649822b252328d88",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "22",
+        "first_ready_at_utc": "2026-12-10T19:42:44.759Z",
+        "count": 7,
+        "registration_ids": [
+          "shizuoka-pref-fiscal-2016-4c57291ac86b27d242d8",
+          "shizuoka-pref-fiscal-2016-2110bff687ab9fb17fe6",
+          "shizuoka-pref-fiscal-2016-4e129c413586437a7079",
+          "shizuoka-pref-fiscal-2016-f4f95728f44ea21041f7",
+          "shizuoka-pref-fiscal-2016-266fdc4d1fc415851f4c",
+          "shizuoka-pref-fiscal-2016-bcb1ef377acefe66e219",
+          "shizuoka-pref-fiscal-2016-c12723bcee3f617feb87"
+        ],
+        "batch_sha256": "f61f5d132c236540dd9d23356af0f7552f89e2984cc40ed60332ea7f28590e18",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/shizuoka-pref-fiscal-2016-recovery-20261210T194242-7.json",
+        "archive_commit": "494fb9a2f68efd786c5985217036e68e3142ca53",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -1399,9 +1418,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T19:42:38.025Z",
+      "checked_at_utc": "2026-12-10T19:42:44.759Z",
       "active_publication_pr": null,
-      "ready_registrations": 475,
+      "ready_registrations": 482,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -1418,7 +1437,7 @@
       },
       "most_recent_published_pr": 1228,
       "ready_registrations_by_prefecture": {
-        "22": 210,
+        "22": 217,
         "28": 179,
         "31": 86
       },
@@ -1426,7 +1445,7 @@
       "held_source_page_count": 146,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 475,
+      "ready_not_selected_for_active_publication": 482,
       "run_started_at_utc": "2026-12-10T19:00:00.280Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -37324,18 +37343,18 @@
       "last_registration_id": "hyogo-city-indicators-2022-0042c156b53c46bab865"
     },
     "shizuoka-pref-fiscal-2016": {
-      "read": 7,
-      "complete": 7,
-      "readback": 7,
+      "read": 14,
+      "complete": 14,
+      "readback": 14,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 59.356,
+      "acquisition_and_scan_seconds": 115.59,
       "holds": [],
-      "archive_commit": "50cc33539d4395a8e983236d97c205d81ecc30de",
-      "evidence_path": "excel-inspection/acquisition/shizuoka-pref-fiscal-2016-recovery-20261210T194148-0.json",
+      "archive_commit": "494fb9a2f68efd786c5985217036e68e3142ca53",
+      "evidence_path": "excel-inspection/acquisition/shizuoka-pref-fiscal-2016-recovery-20261210T194242-7.json",
       "source_page": "https://www.pref.shizuoka.jp/kensei/zaiseisuito/zaisei/1044537/1046000/1012188.html",
-      "last_source_url": "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/012/188/222101aza_2016.xlsx",
-      "last_registration_id": "shizuoka-pref-fiscal-2016-0016a67309e5ff17e158"
+      "last_source_url": "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/012/188/222194aza_2016.xlsx",
+      "last_registration_id": "shizuoka-pref-fiscal-2016-c12723bcee3f617feb87"
     }
   },
   "source_scope_holds": [
