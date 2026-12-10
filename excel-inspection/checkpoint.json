@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T15:25:35.017Z",
-  "archive_parent_commit": "be9163c7d6b0574227e41689c4bbf7296043daf1",
+  "checked_at_utc": "2026-12-10T15:25:57.450Z",
+  "archive_parent_commit": "4f18f010459af9468c3fd5f7b934169771f60637",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "6b9950757b122f584c850177ecda85f62e663143",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 512,
+    "ready_registration_count": 518,
     "ready_batches": [
       {
         "prefecture_code": "31",
@@ -1664,6 +1664,24 @@
         "pr": 1220,
         "pr_head": "fca36fdda56f9c2c5622d0fcf8a762b12ad424b9",
         "target_commit": "fca36fdda56f9c2c5622d0fcf8a762b12ad424b9"
+      },
+      {
+        "prefecture_code": "22",
+        "first_ready_at_utc": "2026-12-10T15:25:57.450Z",
+        "count": 6,
+        "registration_ids": [
+          "shizuoka-city-yearbook-archive-8149beb018068fe13ebe",
+          "shizuoka-city-yearbook-archive-c8a1f92d66b1fbc9b769",
+          "shizuoka-city-yearbook-archive-35a38597b9230fc3285f",
+          "shizuoka-city-yearbook-archive-0cfbc578e30d0dad9bf5",
+          "shizuoka-city-yearbook-archive-08fd2ea66dd72b1a9c9c",
+          "shizuoka-city-yearbook-archive-bdbad57f33520421b1a8"
+        ],
+        "batch_sha256": "caa035eed5cddc84bf3c59bfc59844ce1211b57f80df29feff4cea059501ca86",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/shizuoka-yearbook-first-five-recovery-20261210T152554-775.json",
+        "archive_commit": "4f18f010459af9468c3fd5f7b934169771f60637",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1703,9 +1721,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T15:24:11.312Z",
+      "checked_at_utc": "2026-12-10T15:25:57.450Z",
       "active_publication_pr": 1220,
-      "ready_registrations": 512,
+      "ready_registrations": 518,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -1723,15 +1741,15 @@
       "most_recent_published_pr": 1219,
       "ready_registrations_by_prefecture": {
         "13": 126,
-        "22": 140,
+        "22": 146,
         "28": 174,
         "31": 72
       },
       "ready_reconciled_main_commit": "6b9950757b122f584c850177ecda85f62e663143",
       "held_source_page_count": 145,
       "next_operation": "Follow the fixed PR head through targeted CI.",
-      "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 512,
+      "active_selected_registrations": 512,
+      "ready_not_selected_for_active_publication": 6,
       "run_started_at_utc": "2026-12-10T15:00:01.007Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -30706,18 +30724,18 @@
       "last_registration_id": "hyogo-yearbook-2017-1dea32c5f153015aa2f0"
     },
     "shizuoka-yearbook-first-five": {
-      "read": 140,
-      "complete": 140,
-      "readback": 140,
-      "duplicate_count": 0,
-      "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 1354.289,
+      "read": 147,
+      "complete": 146,
+      "readback": 146,
+      "duplicate_count": 1,
+      "duplicate_bytes": 20480,
+      "acquisition_and_scan_seconds": 1420.149,
       "holds": [],
-      "archive_commit": "66a358fcb0bbbebe2cf6cdc97077ea68f1b954bc",
-      "evidence_path": "excel-inspection/acquisition/shizuoka-yearbook-first-five-recovery-20261210T152401-768.json",
+      "archive_commit": "4f18f010459af9468c3fd5f7b934169771f60637",
+      "evidence_path": "excel-inspection/acquisition/shizuoka-yearbook-first-five-recovery-20261210T152554-775.json",
       "source_page": "https://www.city.shizuoka.lg.jp/s2934/s005758.html",
-      "last_source_url": "https://www.city.shizuoka.lg.jp/documents/5637/000010138_1.xls",
-      "last_registration_id": "shizuoka-city-yearbook-archive-c2812ba6281ded02f30b"
+      "last_source_url": "https://www.city.shizuoka.lg.jp/documents/5637/000010145_1.xls",
+      "last_registration_id": "shizuoka-city-yearbook-archive-bdbad57f33520421b1a8"
     },
     "tokyo-resident-register-2020-2023": {
       "read": 126,
