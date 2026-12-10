@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T14:26:49.130Z",
-  "archive_parent_commit": "d25e2c0f1b781176d68137950570500dd9a5f1ee",
+  "checked_at_utc": "2026-12-10T14:26:58.688Z",
+  "archive_parent_commit": "50c3b094dad0c87f3422892049afda4819ef0bd4",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "25e93b4aee087fd38ff8599fa63917c19187e518",
     "last_processed_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
-    "ready_registration_count": 540,
+    "ready_registration_count": 547,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -1752,6 +1752,25 @@
         "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2019-recovery-20261210T142646-156.json",
         "archive_commit": "d25e2c0f1b781176d68137950570500dd9a5f1ee",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "28",
+        "first_ready_at_utc": "2026-12-10T14:26:58.688Z",
+        "count": 7,
+        "registration_ids": [
+          "hyogo-yearbook-2021-92a0c0a80b934360b2a2",
+          "hyogo-yearbook-2021-c04cfd13c0d619f0c9d7",
+          "hyogo-yearbook-2021-f3c975d2d9c9507a50ac",
+          "hyogo-yearbook-2021-36fa15f6c752c6b0d521",
+          "hyogo-yearbook-2021-90dbb90ee0cf9d7fbafe",
+          "hyogo-yearbook-2021-e04456f70817d762ed3f",
+          "hyogo-yearbook-2021-f141bfe3bacedb2158b5"
+        ],
+        "batch_sha256": "5f090ce3a9a11b566d469da8e212fbbee0010fd0bd8a6d1cfd6f42b3ae118358",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/hyogo-yearbook-2021-recovery-20261210T142655-0.json",
+        "archive_commit": "50c3b094dad0c87f3422892049afda4819ef0bd4",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1792,9 +1811,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T14:26:49.130Z",
+      "checked_at_utc": "2026-12-10T14:26:58.688Z",
       "active_publication_pr": 1218,
-      "ready_registrations": 540,
+      "ready_registrations": 547,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
       "held_registrations": 108,
@@ -1813,7 +1832,7 @@
       "ready_registrations_by_prefecture": {
         "13": 142,
         "22": 149,
-        "28": 72,
+        "28": 79,
         "31": 156,
         "01": 21
       },
@@ -1821,7 +1840,7 @@
       "held_source_page_count": 144,
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 505,
-      "ready_not_selected_for_active_publication": 35,
+      "ready_not_selected_for_active_publication": 42,
       "run_started_at_utc": "2026-12-10T14:04:10.127Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -29304,6 +29323,20 @@
       "source_page": "https://web.pref.hyogo.lg.jp/kk11/oshirase-sougoude-ta/toukeisho04.html",
       "last_source_url": "https://web.pref.hyogo.lg.jp/kk11/oshirase-sougoude-ta/documents/r4-24-furoku.xlsx",
       "last_registration_id": "hyogo-yearbook-2022-53e2c5a590862cbb45cb"
+    },
+    "hyogo-yearbook-2021": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 62.789,
+      "holds": [],
+      "archive_commit": "50c3b094dad0c87f3422892049afda4819ef0bd4",
+      "evidence_path": "excel-inspection/acquisition/hyogo-yearbook-2021-recovery-20261210T142655-0.json",
+      "source_page": "https://web.pref.hyogo.lg.jp/kk11/oshirase-sougoude-ta/toukeisho03.html",
+      "last_source_url": "https://web.pref.hyogo.lg.jp/kk11/oshirase-sougoude-ta/documents/r3-07-kokogyo.xlsx",
+      "last_registration_id": "hyogo-yearbook-2021-f141bfe3bacedb2158b5"
     }
   },
   "source_scope_holds": [
