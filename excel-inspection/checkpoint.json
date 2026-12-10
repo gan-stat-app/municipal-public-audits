@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T00:14:23.646Z",
-  "archive_parent_commit": "33be64bccfcb28da8755004dc897acae142b38cc",
+  "checked_at_utc": "2026-12-10T00:14:31.380Z",
+  "archive_parent_commit": "b9f1e91e24c118efb546d22a22eeb791ad06af18",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "3127d92822342e613756065b255eeaa94d674607",
     "last_processed_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
-    "ready_registration_count": 760,
+    "ready_registration_count": 768,
     "ready_batches": [
       {
         "prefecture_code": "15",
@@ -2032,6 +2032,26 @@
         "evidence_path": "excel-inspection/acquisition/niigata-monthly-archive-2026-12-10-1009.json",
         "archive_commit": "33be64bccfcb28da8755004dc897acae142b38cc",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "40",
+        "first_ready_at_utc": "2026-12-10T00:14:31.380Z",
+        "count": 8,
+        "registration_ids": [
+          "cd8dd903-003e-44c4-8cbc-7008c29344a4",
+          "be329e33-4eec-47b3-a691-191f068f5443",
+          "b41d0a83-e051-4987-854d-09d4307a0f29",
+          "a18d11d9-0c44-440c-ab49-cec92c013db3",
+          "a496728f-b656-4d24-8d54-65283a09babc",
+          "1de2ca83-8147-4586-98e7-7bd3a858c3a3",
+          "c5749d09-6d97-4ed1-beee-ed5b13cce1cb",
+          "20769cb0-0396-4928-ad27-561699a10ac0"
+        ],
+        "batch_sha256": "96b1d7f758300c025b602518e5ed09ea2abd902196cfc5382e7844af3998f1bd",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/fukuoka-bodik-economic-census-2026-12-10-042.json",
+        "archive_commit": "b9f1e91e24c118efb546d22a22eeb791ad06af18",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2095,9 +2115,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T00:14:23.646Z",
+      "checked_at_utc": "2026-12-10T00:14:31.380Z",
       "active_publication_pr": 1191,
-      "ready_registrations": 760,
+      "ready_registrations": 768,
       "status": "main_ci_pending",
       "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
       "held_registrations": 108,
@@ -2114,13 +2134,13 @@
         "15": 194,
         "22": 243,
         "27": 208,
-        "40": 115
+        "40": 123
       },
       "ready_reconciled_main_commit": "277dd6bb146f46c86e93ebbe39b22b5c266c37ab",
       "held_source_page_count": 142,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 502,
-      "ready_not_selected_for_active_publication": 258,
+      "ready_not_selected_for_active_publication": 266,
       "run_started_at_utc": "2026-12-10T00:05:17.174Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -17018,18 +17038,18 @@
       "last_registration_id": "osaka-department-financial-statements-1b8d7c6883484c0bcc8d"
     },
     "fukuoka-bodik-economic-census": {
-      "read": 41,
-      "complete": 41,
-      "readback": 41,
+      "read": 49,
+      "complete": 49,
+      "readback": 49,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 345.182,
+      "acquisition_and_scan_seconds": 412.624,
       "holds": [],
-      "archive_commit": "2e3a7c7971e5c0eeaea8d64906aa3aedff8285ce",
-      "evidence_path": "excel-inspection/acquisition/fukuoka-bodik-economic-census-2026-12-10-035.json",
+      "archive_commit": "b9f1e91e24c118efb546d22a22eeb791ad06af18",
+      "evidence_path": "excel-inspection/acquisition/fukuoka-bodik-economic-census-2026-12-10-042.json",
       "source_page": "https://data.bodik.jp/dataset/401307_e-census1-1-1",
-      "last_source_url": "https://data.bodik.jp/dataset/07234297-24ce-420b-9398-611c78dcdf5b/resource/2a40591a-f26d-48af-aeb9-5d1b9a356354/download/24_01_015.xlsx",
-      "last_registration_id": "2a40591a-f26d-48af-aeb9-5d1b9a356354"
+      "last_source_url": "https://data.bodik.jp/dataset/07234297-24ce-420b-9398-611c78dcdf5b/resource/20769cb0-0396-4928-ad27-561699a10ac0/download/037.xlsx",
+      "last_registration_id": "20769cb0-0396-4928-ad27-561699a10ac0"
     }
   },
   "source_scope_holds": [
