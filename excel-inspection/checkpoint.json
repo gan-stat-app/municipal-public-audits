@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T16:39:49.864Z",
-  "archive_parent_commit": "e3196f396c9cbeab732220fe9e23477680692e1a",
+  "checked_at_utc": "2026-12-10T16:39:57.201Z",
+  "archive_parent_commit": "5ae4e61368b070ee7d5fb92e82f5765f76f73093",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "a852a79d287ef231dd0ab2e74129f2d14338e044",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 699,
+    "ready_registration_count": 706,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -2247,6 +2247,25 @@
         "evidence_path": "excel-inspection/acquisition/hyogo-yearbook-2005-chapters-recovery-20261210T163947-7.json",
         "archive_commit": "e3196f396c9cbeab732220fe9e23477680692e1a",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "22",
+        "first_ready_at_utc": "2026-12-10T16:39:57.201Z",
+        "count": 7,
+        "registration_ids": [
+          "fuji-population-districts-68fc0864b11d39c3a05f",
+          "fuji-population-districts-9a50c054e6381cbba3af",
+          "fuji-population-districts-1d70bbce10336b6bac5c",
+          "fuji-population-districts-cdbc49c05afef70673c9",
+          "fuji-population-districts-7293b6c09b4b8a66ab40",
+          "fuji-population-districts-dfa8e5383ed5459f5073",
+          "fuji-population-districts-b1dac6c418934a121c85"
+        ],
+        "batch_sha256": "fd6a28fecef92acd18a2f192b2ae4e93a2b29aaa1b1edd697a623aaf091a9d32",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/fuji-population-districts-recovery-20261210T163954-0.json",
+        "archive_commit": "5ae4e61368b070ee7d5fb92e82f5765f76f73093",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2286,9 +2305,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T16:39:49.864Z",
+      "checked_at_utc": "2026-12-10T16:39:57.201Z",
       "active_publication_pr": 1222,
-      "ready_registrations": 699,
+      "ready_registrations": 706,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -2306,7 +2325,7 @@
       "most_recent_published_pr": 1221,
       "ready_registrations_by_prefecture": {
         "13": 21,
-        "22": 345,
+        "22": 352,
         "28": 117,
         "31": 216
       },
@@ -2314,7 +2333,7 @@
       "held_source_page_count": 145,
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 509,
-      "ready_not_selected_for_active_publication": 190,
+      "ready_not_selected_for_active_publication": 197,
       "run_started_at_utc": "2026-12-10T16:00:59.702Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -33015,6 +33034,20 @@
       "source_page": "https://web.pref.hyogo.lg.jp/kk11/ac08_1_000000316.html",
       "last_source_url": "https://web.pref.hyogo.lg.jp/kk11/documents/000104496.xls",
       "last_registration_id": "hyogo-yearbook-2005-chapters-7ae92bff53f3fbfb0201"
+    },
+    "fuji-population-districts": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 59.469,
+      "holds": [],
+      "archive_commit": "5ae4e61368b070ee7d5fb92e82f5765f76f73093",
+      "evidence_path": "excel-inspection/acquisition/fuji-population-districts-recovery-20261210T163954-0.json",
+      "source_page": "https://www.city.fuji.shizuoka.jp/1005200000/p005026.html",
+      "last_source_url": "https://www.city.fuji.shizuoka.jp/documents/4968/rn2ola000002f29y_1.xls",
+      "last_registration_id": "fuji-population-districts-b1dac6c418934a121c85"
     }
   },
   "source_scope_holds": [
