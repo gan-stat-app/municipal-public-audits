@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T22:24:06.780Z",
-  "archive_parent_commit": "270fcdc13e547b65d56c0128b46d23125bae072f",
+  "checked_at_utc": "2026-12-10T22:24:14.143Z",
+  "archive_parent_commit": "e5525ebf19c4b4d3477c7c0274039c56c39933ba",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "1b2416c948259e181f62661aea7a8f332e61fa8b",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 562,
+    "ready_registration_count": 569,
     "ready_batches": [
       {
         "prefecture_code": "28",
@@ -1783,6 +1783,25 @@
         "evidence_path": "excel-inspection/acquisition/fukui-city-population-recovery-20261210T222404-35.json",
         "archive_commit": "270fcdc13e547b65d56c0128b46d23125bae072f",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "28",
+        "first_ready_at_utc": "2026-12-10T22:24:14.143Z",
+        "count": 7,
+        "registration_ids": [
+          "hyogo-pref-fiscal-2013-d67a56aaff4dc303f2b1",
+          "hyogo-pref-fiscal-2013-c35c460c8f4adf2fc5fb",
+          "hyogo-pref-fiscal-2013-f3438bcec443644d60f8",
+          "hyogo-pref-fiscal-2013-48d4ec267c4992e6e38e",
+          "hyogo-pref-fiscal-2013-57dc3a1a149b4f604c81",
+          "hyogo-pref-fiscal-2013-91bc6adc520faef669ca",
+          "hyogo-pref-fiscal-2013-844731f147fed1e0a3d1"
+        ],
+        "batch_sha256": "37d7541d3b94189e1dea39bbaec2043c1c7e11c7e18b03dd88021c2693f5f6af",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/hyogo-pref-fiscal-2013-recovery-20261210T222411-0.json",
+        "archive_commit": "e5525ebf19c4b4d3477c7c0274039c56c39933ba",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1821,9 +1840,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T22:24:06.779Z",
+      "checked_at_utc": "2026-12-10T22:24:14.143Z",
       "active_publication_pr": 1235,
-      "ready_registrations": 562,
+      "ready_registrations": 569,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -1841,14 +1860,14 @@
       "most_recent_published_pr": 1234,
       "ready_registrations_by_prefecture": {
         "18": 62,
-        "28": 306,
+        "28": 313,
         "31": 194
       },
       "ready_reconciled_main_commit": "1b2416c948259e181f62661aea7a8f332e61fa8b",
       "held_source_page_count": 148,
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 513,
-      "ready_not_selected_for_active_publication": 49,
+      "ready_not_selected_for_active_publication": 56,
       "run_started_at_utc": "2026-12-10T22:03:48.277Z",
       "ci_head": "8dc6831dac32ede154bc6960960bcd598553b09e",
       "ci_status": "completed",
@@ -40715,6 +40734,20 @@
       "source_page": "https://www.city.fukui.lg.jp/sisei/tokei/opendata/p018979.html",
       "last_source_url": "https://www.city.fukui.lg.jp/sisei/tokei/opendata/p018979_d/fil/chocho202605.xlsx",
       "last_registration_id": "fukui-city-population-254455a87feb43716a1c"
+    },
+    "hyogo-pref-fiscal-2013": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 68.679,
+      "holds": [],
+      "archive_commit": "e5525ebf19c4b4d3477c7c0274039c56c39933ba",
+      "evidence_path": "excel-inspection/acquisition/hyogo-pref-fiscal-2013-recovery-20261210T222411-0.json",
+      "source_page": "https://web.pref.hyogo.lg.jp/kk25/zaiseijoukyoushiryou25.html",
+      "last_source_url": "https://web.pref.hyogo.lg.jp/kk25/documents/2507ashiya.xlsx",
+      "last_registration_id": "hyogo-pref-fiscal-2013-844731f147fed1e0a3d1"
     }
   },
   "source_scope_holds": [
