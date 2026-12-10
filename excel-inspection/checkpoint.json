@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T21:10:31.154Z",
-  "archive_parent_commit": "a0b6f30d0b2eb8b62348ecd988b1817a9dc22274",
+  "checked_at_utc": "2026-12-10T21:10:49.244Z",
+  "archive_parent_commit": "a14cd4c75c55930bdb8edea3e1b8149b9980b34d",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "6a21e09f56b98e3622a0c33a638a50c377eca6ed",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 451,
+    "ready_registration_count": 457,
     "ready_batches": [
       {
         "prefecture_code": "28",
@@ -1291,6 +1291,24 @@
         "evidence_path": "excel-inspection/acquisition/hyogo-pref-fiscal-2021-recovery-20261210T211028-0.json",
         "archive_commit": "a0b6f30d0b2eb8b62348ecd988b1817a9dc22274",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "28",
+        "first_ready_at_utc": "2026-12-10T21:10:49.244Z",
+        "count": 6,
+        "registration_ids": [
+          "kakogawa-yearbook-2022-35daa331e208fbcf8082",
+          "kakogawa-yearbook-2022-973b013ccd64970d6274",
+          "kakogawa-yearbook-2022-a065f7aa1939022a7e1f",
+          "kakogawa-yearbook-2022-a8c0abd6ae9c825210c6",
+          "kakogawa-yearbook-2022-7efab1e6bdf4fcd0c420",
+          "kakogawa-yearbook-2022-e13f1a80ad8b16f286b0"
+        ],
+        "batch_sha256": "e420483bcb3a624aec9f2d2735561bbdbb64583bd655d3bc654e120e8740366c",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/kakogawa-yearbook-2022-recovery-20261210T211046-0.json",
+        "archive_commit": "a14cd4c75c55930bdb8edea3e1b8149b9980b34d",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -1303,9 +1321,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T21:10:31.154Z",
+      "checked_at_utc": "2026-12-10T21:10:49.244Z",
       "active_publication_pr": null,
-      "ready_registrations": 451,
+      "ready_registrations": 457,
       "status": "awaiting_publication_window",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -1323,14 +1341,14 @@
       "most_recent_published_pr": 1231,
       "ready_registrations_by_prefecture": {
         "22": 127,
-        "28": 196,
+        "28": 202,
         "31": 128
       },
       "ready_reconciled_main_commit": "6a21e09f56b98e3622a0c33a638a50c377eca6ed",
       "held_source_page_count": 148,
       "next_operation": "Resume the recorded source positions and publish at the applicable threshold.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 451,
+      "ready_not_selected_for_active_publication": 457,
       "run_started_at_utc": "2026-12-10T21:03:38.505Z",
       "ci_head": "1e027bc9a6898f997e3c45862a971053ead2e2ad",
       "ci_status": "completed",
@@ -39384,6 +39402,27 @@
       "source_page": "https://web.pref.hyogo.lg.jp/kk25/zaiseijoukyoushiryou03.html",
       "last_source_url": "https://web.pref.hyogo.lg.jp/kk25/documents/2021_07ashiya-2.xlsx",
       "last_registration_id": "hyogo-pref-fiscal-2021-354bb8601177bd0d7485"
+    },
+    "kakogawa-yearbook-2022": {
+      "read": 7,
+      "complete": 6,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 60.134,
+      "holds": [
+        {
+          "registration_id": "kakogawa-yearbook-2022-1cd55f2f49a1f7714d50",
+          "source_url": "https://www.city.kakogawa.lg.jp/material/files/group/11/R4-01-04.xls",
+          "source_page": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/somubu/somuka/kakogawashitokeijoho/kakogawashitokeisho/r4toukeisyo/38678.html",
+          "outcome": "incomplete"
+        }
+      ],
+      "archive_commit": "a14cd4c75c55930bdb8edea3e1b8149b9980b34d",
+      "evidence_path": "excel-inspection/acquisition/kakogawa-yearbook-2022-recovery-20261210T211046-0.json",
+      "source_page": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/somubu/somuka/kakogawashitokeijoho/kakogawashitokeisho/r4toukeisyo/38678.html",
+      "last_source_url": "https://www.city.kakogawa.lg.jp/material/files/group/11/R4-01-07.xls",
+      "last_registration_id": "kakogawa-yearbook-2022-e13f1a80ad8b16f286b0"
     }
   },
   "source_scope_holds": [
