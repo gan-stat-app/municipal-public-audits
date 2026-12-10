@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T17:32:49.513Z",
-  "archive_parent_commit": "49252794902faa9a0641cfe79caa27608842994f",
+  "checked_at_utc": "2026-12-10T17:32:57.560Z",
+  "archive_parent_commit": "99f45cd7a6c8a6d7caa11663fefe9b8755d630ae",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "22be8eaaa253091bddd3f36731cc547475487e35",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 454,
+    "ready_registration_count": 461,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -1294,6 +1294,25 @@
         "evidence_path": "excel-inspection/acquisition/numazu-yearbook-2024-recovery-20261210T173246-77.json",
         "archive_commit": "49252794902faa9a0641cfe79caa27608842994f",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "22",
+        "first_ready_at_utc": "2026-12-10T17:32:57.560Z",
+        "count": 7,
+        "registration_ids": [
+          "fuji-population-age-town-4b032bbada2467d03d84",
+          "fuji-population-age-town-016bb7a74fd0c1b143c4",
+          "fuji-population-age-town-1d68e6d7d646b14e86ec",
+          "fuji-population-age-town-c6522872eab32c0a0a2c",
+          "fuji-population-age-town-89501b224e459ec5c557",
+          "fuji-population-age-town-1c53ef73d41f19e0cdc4",
+          "fuji-population-age-town-e07c23d68d2db5e3293f"
+        ],
+        "batch_sha256": "c03e5f651047c849279724457c2ce53ad4f454c64aa5c14221832363ade4a7be",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/fuji-population-age-town-recovery-20261210T173254-84.json",
+        "archive_commit": "99f45cd7a6c8a6d7caa11663fefe9b8755d630ae",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -1306,9 +1325,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T17:32:49.512Z",
+      "checked_at_utc": "2026-12-10T17:32:57.560Z",
       "active_publication_pr": null,
-      "ready_registrations": 454,
+      "ready_registrations": 461,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -1325,7 +1344,7 @@
       },
       "most_recent_published_pr": 1223,
       "ready_registrations_by_prefecture": {
-        "22": 233,
+        "22": 240,
         "28": 91,
         "31": 130
       },
@@ -1333,7 +1352,7 @@
       "held_source_page_count": 145,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 454,
+      "ready_not_selected_for_active_publication": 461,
       "run_started_at_utc": "2026-12-10T17:08:06Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -33304,12 +33323,12 @@
       "last_registration_id": "hyogo-yearbook-2002-chapters-4342419da970046f8b78"
     },
     "fuji-population-age-town": {
-      "read": 84,
-      "complete": 81,
-      "readback": 84,
+      "read": 91,
+      "complete": 88,
+      "readback": 91,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 735.216,
+      "acquisition_and_scan_seconds": 798.692,
       "holds": [
         {
           "registration_id": "fuji-population-age-town-77a3479dddbb698d6162",
@@ -33330,11 +33349,11 @@
           "outcome": "incomplete"
         }
       ],
-      "archive_commit": "f17d33e3f6b320375fa2d33d4d2614e0c9aa4c0c",
-      "evidence_path": "excel-inspection/acquisition/fuji-population-age-town-recovery-20261210T173053-77.json",
+      "archive_commit": "99f45cd7a6c8a6d7caa11663fefe9b8755d630ae",
+      "evidence_path": "excel-inspection/acquisition/fuji-population-age-town-recovery-20261210T173254-84.json",
       "source_page": "https://www.city.fuji.shizuoka.jp/1005200000/p005022.html",
-      "last_source_url": "https://www.city.fuji.shizuoka.jp/documents/4964/fmervo000000oukx_1.xls",
-      "last_registration_id": "fuji-population-age-town-c39d5a6e32f8f648f46a"
+      "last_source_url": "https://www.city.fuji.shizuoka.jp/documents/4964/fmervo000000our4_1.xls",
+      "last_registration_id": "fuji-population-age-town-e07c23d68d2db5e3293f"
     },
     "numazu-yearbook-2024": {
       "read": 84,
