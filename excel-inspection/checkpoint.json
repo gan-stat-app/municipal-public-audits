@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T21:05:28.973Z",
-  "archive_parent_commit": "4638bb51b4134b852af1a97bae5273e765495bfb",
+  "checked_at_utc": "2026-12-10T21:05:58.475Z",
+  "archive_parent_commit": "22443b4db950d9ae136f1e0379c7020923c0487e",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "6a21e09f56b98e3622a0c33a638a50c377eca6ed",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 340,
+    "ready_registration_count": 347,
     "ready_batches": [
       {
         "prefecture_code": "28",
@@ -976,6 +976,25 @@
         "evidence_path": "excel-inspection/acquisition/hyogo-pref-fiscal-2022-recovery-20261210T205014-56.json",
         "archive_commit": "d3a16bb1b41107928021c4810df04bacf058b6f6",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "28",
+        "first_ready_at_utc": "2026-12-10T21:05:58.475Z",
+        "count": 7,
+        "registration_ids": [
+          "hyogo-pref-fiscal-2022-eacca8008e8d66092468",
+          "hyogo-pref-fiscal-2022-1b34a07db38c7024f1c3",
+          "hyogo-pref-fiscal-2022-58e66495641569708c2d",
+          "hyogo-pref-fiscal-2022-db0a72d1424393014923",
+          "hyogo-pref-fiscal-2022-c495436d3e5d8f4a18a9",
+          "hyogo-pref-fiscal-2022-9536be031a2f9ebb4a6e",
+          "hyogo-pref-fiscal-2022-86c501deaf861881fdf7"
+        ],
+        "batch_sha256": "0a79e3c0853cd7ca67d34cc908cf95f9a6a72e0409dbba6fb777114540da1a42",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/hyogo-pref-fiscal-2022-recovery-20261210T210555-57.json",
+        "archive_commit": "22443b4db950d9ae136f1e0379c7020923c0487e",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -988,9 +1007,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T20:55:50.181Z",
+      "checked_at_utc": "2026-12-10T21:05:58.475Z",
       "active_publication_pr": null,
-      "ready_registrations": 340,
+      "ready_registrations": 347,
       "status": "awaiting_publication_window",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -1008,14 +1027,14 @@
       "most_recent_published_pr": 1231,
       "ready_registrations_by_prefecture": {
         "22": 92,
-        "28": 155,
+        "28": 162,
         "31": 93
       },
       "ready_reconciled_main_commit": "6a21e09f56b98e3622a0c33a638a50c377eca6ed",
       "held_source_page_count": 148,
       "next_operation": "Resume the recorded source positions and publish at the applicable threshold.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 340,
+      "ready_not_selected_for_active_publication": 347,
       "run_started_at_utc": "2026-12-10T21:03:38.505Z",
       "ci_head": "1e027bc9a6898f997e3c45862a971053ead2e2ad",
       "ci_status": "completed",
@@ -38999,7 +39018,22 @@
       "position": "公式176リンクと既往158候補を配布URLで照合し、未処理範囲を確定。原本の再配布条件と構造集計の公開可否は個別に確認。"
     }
   ],
-  "current_inspection": {},
+  "current_inspection": {
+    "hyogo-pref-fiscal-2022": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 60.264,
+      "holds": [],
+      "archive_commit": "22443b4db950d9ae136f1e0379c7020923c0487e",
+      "evidence_path": "excel-inspection/acquisition/hyogo-pref-fiscal-2022-recovery-20261210T210555-57.json",
+      "source_page": "https://web.pref.hyogo.lg.jp/kk25/zaiseijoukyoushiryou04.html",
+      "last_source_url": "https://web.pref.hyogo.lg.jp/kk25/documents/2022_32inami2.xlsx",
+      "last_registration_id": "hyogo-pref-fiscal-2022-86c501deaf861881fdf7"
+    }
+  },
   "source_scope_holds": [
     {
       "prefecture_code": "15",
