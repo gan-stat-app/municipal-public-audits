@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T07:26:39.067Z",
-  "archive_parent_commit": "3438535d3422f0e6e5dd92626ea717f2677befc9",
+  "checked_at_utc": "2026-12-10T07:26:44.950Z",
+  "archive_parent_commit": "aea7f1426a3d1e9508180f35f9fa47811a898f3c",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "30bd3f7caa73c189bd80e120e0a46c9b46d983b0",
     "last_processed_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
-    "ready_registration_count": 636,
+    "ready_registration_count": 645,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -1833,6 +1833,27 @@
         "evidence_path": "excel-inspection/acquisition/kitakyushu-bodik-population-2026-12-10-925.json",
         "archive_commit": "3438535d3422f0e6e5dd92626ea717f2677befc9",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "13",
+        "first_ready_at_utc": "2026-12-10T07:26:44.950Z",
+        "count": 9,
+        "registration_ids": [
+          "tokyo-population-movement-2003-2004-58e704959db10972783c",
+          "tokyo-population-movement-2003-2004-dd68d5f363398ed236d7",
+          "tokyo-population-movement-2003-2004-e9e109b653f0c0ae51bd",
+          "tokyo-population-movement-2003-2004-236ed143535b06572bc8",
+          "tokyo-population-movement-2003-2004-7faf4fbd49f01f581faa",
+          "tokyo-population-movement-2003-2004-377885fd653cd8b13072",
+          "tokyo-population-movement-2003-2004-e01c40605bc54323aadf",
+          "tokyo-population-movement-2003-2004-1f08bccf168104c11dc9",
+          "tokyo-population-movement-2003-2004-8e66c2acbc4ce5d99f56"
+        ],
+        "batch_sha256": "579458a470edcd2b1cef8d011653e9a136b08ab15975cc57692e5ff4d32ad4b1",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/tokyo-population-movement-2003-2004-2026-12-10-001.json",
+        "archive_commit": "aea7f1426a3d1e9508180f35f9fa47811a898f3c",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1872,9 +1893,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T07:26:39.067Z",
+      "checked_at_utc": "2026-12-10T07:26:44.950Z",
       "active_publication_pr": 1205,
-      "ready_registrations": 636,
+      "ready_registrations": 645,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
       "held_registrations": 108,
@@ -1888,7 +1909,7 @@
       },
       "most_recent_published_pr": 1203,
       "ready_registrations_by_prefecture": {
-        "13": 157,
+        "13": 166,
         "22": 172,
         "31": 147,
         "40": 160
@@ -1897,7 +1918,7 @@
       "held_source_page_count": 144,
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 502,
-      "ready_not_selected_for_active_publication": 134,
+      "ready_not_selected_for_active_publication": 143,
       "run_started_at_utc": "2026-12-10T07:01:16.765Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -23598,6 +23619,20 @@
       "source_page": "https://www.pref.tottori.lg.jp/309369.htm",
       "last_source_url": "https://www.pref.tottori.lg.jp/secure/1313419/000001202210702.xlsx",
       "last_registration_id": "tottori-yearbook-2022-45e7e0f6f59f38a62a89"
+    },
+    "tokyo-population-movement-2003-2004": {
+      "read": 9,
+      "complete": 9,
+      "readback": 9,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 87.121,
+      "holds": [],
+      "archive_commit": "aea7f1426a3d1e9508180f35f9fa47811a898f3c",
+      "evidence_path": "excel-inspection/acquisition/tokyo-population-movement-2003-2004-2026-12-10-001.json",
+      "source_page": "https://www.toukei.metro.tokyo.lg.jp/jugoki/2003/ju03q10000.htm",
+      "last_source_url": "https://www.toukei.metro.tokyo.lg.jp/jugoki/2003/ju03qa0900.xls",
+      "last_registration_id": "tokyo-population-movement-2003-2004-8e66c2acbc4ce5d99f56"
     }
   },
   "source_scope_holds": [
