@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T00:08:20.166Z",
-  "archive_parent_commit": "60820e004391725ceede2182431f2d4438b0beaa",
+  "checked_at_utc": "2026-12-10T00:08:27.178Z",
+  "archive_parent_commit": "c8a30ea2e6e5cfb0fbf9a42a8c3757fa951d96bb",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "277dd6bb146f46c86e93ebbe39b22b5c266c37ab",
     "last_processed_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
-    "ready_registration_count": 595,
+    "ready_registration_count": 602,
     "ready_batches": [
       {
         "prefecture_code": "15",
@@ -1627,6 +1627,25 @@
         "evidence_path": "excel-inspection/acquisition/shizuoka-city-yearbook-archive-2026-12-10-651.json",
         "archive_commit": "60820e004391725ceede2182431f2d4438b0beaa",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "40",
+        "first_ready_at_utc": "2026-12-10T00:08:27.178Z",
+        "count": 7,
+        "registration_ids": [
+          "d7537ef4-6320-41ea-b4ce-4334cd85489d",
+          "a754adfe-2682-4760-bddd-a3003c8708b3",
+          "1195c213-4b4f-4513-a72a-ab24335533e3",
+          "cfd675ff-3c9b-4c79-ac35-f91c5a42e73b",
+          "fa23770d-0147-483b-ab34-70041cb3d206",
+          "69cf6d1d-5273-43a7-b042-7cc622f6f296",
+          "8007f962-4bce-432c-a428-7f7999bc2a03"
+        ],
+        "batch_sha256": "9cc0e3c24964619081d0d6834686c2379e807bab9a2e090f928d7670da012e6e",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/fukuoka-bodik-economic-census-2026-12-10-001.json",
+        "archive_commit": "c8a30ea2e6e5cfb0fbf9a42a8c3757fa951d96bb",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1679,9 +1698,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T00:08:20.166Z",
+      "checked_at_utc": "2026-12-10T00:08:27.178Z",
       "active_publication_pr": 1191,
-      "ready_registrations": 595,
+      "ready_registrations": 602,
       "status": "merge_pending",
       "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
       "held_registrations": 108,
@@ -1693,13 +1712,13 @@
         "15": 154,
         "22": 199,
         "27": 168,
-        "40": 74
+        "40": 81
       },
       "ready_reconciled_main_commit": "277dd6bb146f46c86e93ebbe39b22b5c266c37ab",
       "held_source_page_count": 142,
       "next_operation": "通常新着のWorkers配信完了後に、最新mainと変更範囲を照合し、検証済みのPRを統合して本番照合する。",
       "active_selected_registrations": 502,
-      "ready_not_selected_for_active_publication": 93,
+      "ready_not_selected_for_active_publication": 100,
       "run_started_at_utc": "2026-12-10T00:05:17.174Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -16595,6 +16614,20 @@
       "source_page": "https://www.city.osaka.lg.jp/kenko/page/0000517549.html",
       "last_source_url": "https://www.city.osaka.lg.jp/kenko/cmsfiles/contents/0000517/517549/38_c_kogaihoken.xlsx",
       "last_registration_id": "osaka-department-financial-statements-5d1a53e554a9948072c6"
+    },
+    "fukuoka-bodik-economic-census": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 55.121,
+      "holds": [],
+      "archive_commit": "c8a30ea2e6e5cfb0fbf9a42a8c3757fa951d96bb",
+      "evidence_path": "excel-inspection/acquisition/fukuoka-bodik-economic-census-2026-12-10-001.json",
+      "source_page": "https://data.bodik.jp/dataset/401307_e-census_26-1-1",
+      "last_source_url": "https://data.bodik.jp/dataset/1bbc283c-e452-4a71-8ab8-4f02b045fc51/resource/8007f962-4bce-432c-a428-7f7999bc2a03/download/k-jigyousyo3-2-01.xlsx",
+      "last_registration_id": "8007f962-4bce-432c-a428-7f7999bc2a03"
     }
   },
   "source_scope_holds": [
