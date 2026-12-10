@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T18:25:41.927Z",
-  "archive_parent_commit": "9dc11b5acd5ca0a17cbc14fe0b53c6193c469a67",
+  "checked_at_utc": "2026-12-10T18:25:50.366Z",
+  "archive_parent_commit": "83923c7c54fa4beac4a7cddf55e943057723ffff",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "5a612c236fd070e71872d8052e78ed6cdec23a20",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 456,
+    "ready_registration_count": 463,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -1296,6 +1296,25 @@
         "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2014-recovery-20261210T182539-46.json",
         "archive_commit": "9dc11b5acd5ca0a17cbc14fe0b53c6193c469a67",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "28",
+        "first_ready_at_utc": "2026-12-10T18:25:50.366Z",
+        "count": 7,
+        "registration_ids": [
+          "nishinomiya-yearbook-2023-3486146a6a2a14c90abf",
+          "nishinomiya-yearbook-2023-06d7b944466f7d268eb6",
+          "nishinomiya-yearbook-2023-5f32c7b67d4c292ea237",
+          "nishinomiya-yearbook-2023-66e63abb5fc3bab32481",
+          "nishinomiya-yearbook-2023-3ea981818f0965d2c64b",
+          "nishinomiya-yearbook-2023-1a6e0b2e7b389e69bdcd",
+          "nishinomiya-yearbook-2023-44d5c9e2e1052df4ec8e"
+        ],
+        "batch_sha256": "0fc8d48c1ef0af4b33fe9e8f85e24f3d9dd123fe5af4423a67c8de47c0666210",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/nishinomiya-yearbook-2023-recovery-20261210T182546-0.json",
+        "archive_commit": "83923c7c54fa4beac4a7cddf55e943057723ffff",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -1308,9 +1327,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T18:25:41.927Z",
+      "checked_at_utc": "2026-12-10T18:25:50.366Z",
       "active_publication_pr": null,
-      "ready_registrations": 456,
+      "ready_registrations": 463,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -1328,14 +1347,14 @@
       "most_recent_published_pr": 1225,
       "ready_registrations_by_prefecture": {
         "22": 217,
-        "28": 186,
+        "28": 193,
         "31": 53
       },
       "ready_reconciled_main_commit": "5a612c236fd070e71872d8052e78ed6cdec23a20",
       "held_source_page_count": 145,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 456,
+      "ready_not_selected_for_active_publication": 463,
       "run_started_at_utc": "2026-12-10T17:57:37.031Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -34768,6 +34787,20 @@
       "source_page": "https://www.nishi.or.jp/shisei/tokei/tokeikankobutsu/tokeisho_kako/toukeisyo_r6.html",
       "last_source_url": "https://www.nishi.or.jp/shisei/tokei/tokeikankobutsu/tokeisho_kako/toukeisyo_r6.files/R06-13-gyouseisenkyo.xlsx",
       "last_registration_id": "nishinomiya-yearbook-2024-1079d8216b9fcf920618"
+    },
+    "nishinomiya-yearbook-2023": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 62.535,
+      "holds": [],
+      "archive_commit": "83923c7c54fa4beac4a7cddf55e943057723ffff",
+      "evidence_path": "excel-inspection/acquisition/nishinomiya-yearbook-2023-recovery-20261210T182546-0.json",
+      "source_page": "https://www.nishi.or.jp/shisei/tokei/tokeikankobutsu/tokeisho_kako/toukeisyo_r5.html",
+      "last_source_url": "https://www.nishi.or.jp/shisei/tokei/tokeikankobutsu/tokeisho_kako/toukeisyo_r5.files/R05-07-bukkashouhi.xlsx",
+      "last_registration_id": "nishinomiya-yearbook-2023-44d5c9e2e1052df4ec8e"
     }
   },
   "source_scope_holds": [
