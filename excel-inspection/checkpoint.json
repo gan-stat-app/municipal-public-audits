@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T18:16:04.295Z",
-  "archive_parent_commit": "2da0fd898f4acc28b08aaede475ca7d0a6b55108",
+  "checked_at_utc": "2026-12-10T18:16:14.231Z",
+  "archive_parent_commit": "3fdfc8c35e78b50f9ecf7d05011dcf7f7799da25",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "5a612c236fd070e71872d8052e78ed6cdec23a20",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 744,
+    "ready_registration_count": 751,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -2313,6 +2313,25 @@
         "evidence_path": "excel-inspection/acquisition/numazu-yearbook-2023-recovery-20261210T181601-70.json",
         "archive_commit": "2da0fd898f4acc28b08aaede475ca7d0a6b55108",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "28",
+        "first_ready_at_utc": "2026-12-10T18:16:14.231Z",
+        "count": 7,
+        "registration_ids": [
+          "amagasaki-yearbook-2023-b50f78b89ef9154ec393",
+          "amagasaki-yearbook-2023-56322dd88f58f8dd96b9",
+          "amagasaki-yearbook-2023-19def92331d1d1e7e485",
+          "amagasaki-yearbook-2023-1b215f2d4756dfe7c41c",
+          "amagasaki-yearbook-2023-193f053a7dae0abc5ba0",
+          "amagasaki-yearbook-2023-6dd9d9e2cbb547231474",
+          "amagasaki-yearbook-2023-0bd5dbd31202632ce3cd"
+        ],
+        "batch_sha256": "45cb94e679afafbf19ab157cc8030424919ac0dd4c22d07efeb3e85f40108e3a",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/amagasaki-yearbook-2023-recovery-20261210T181609-0.json",
+        "archive_commit": "3fdfc8c35e78b50f9ecf7d05011dcf7f7799da25",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2373,9 +2392,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T18:16:04.295Z",
+      "checked_at_utc": "2026-12-10T18:16:14.231Z",
       "active_publication_pr": 1225,
-      "ready_registrations": 744,
+      "ready_registrations": 751,
       "status": "main_ci_pending",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -2393,14 +2412,14 @@
       "most_recent_published_pr": 1224,
       "ready_registrations_by_prefecture": {
         "22": 411,
-        "28": 186,
+        "28": 193,
         "31": 147
       },
       "ready_reconciled_main_commit": "9630592eb122b8ef6991126b8cc41bdd7a393f57",
       "held_source_page_count": 145,
       "next_operation": "Verify the targeted main workflow, Workers deployment, and live data for the merged commit.",
       "active_selected_registrations": 503,
-      "ready_not_selected_for_active_publication": 241,
+      "ready_not_selected_for_active_publication": 248,
       "run_started_at_utc": "2026-12-10T17:57:37.031Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -35030,6 +35049,20 @@
       "source_page": "https://www.city.himeji.lg.jp/shisei/0000027146.html",
       "last_source_url": "https://www.city.himeji.lg.jp/shisei/cmsfiles/contents/0000027/27146/05.xlsx",
       "last_registration_id": "himeji-yearbook-2023-6aac4721ae49bc851f8a"
+    },
+    "amagasaki-yearbook-2023": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 65.24,
+      "holds": [],
+      "archive_commit": "3fdfc8c35e78b50f9ecf7d05011dcf7f7799da25",
+      "evidence_path": "excel-inspection/acquisition/amagasaki-yearbook-2023-recovery-20261210T181609-0.json",
+      "source_page": "https://www.city.amagasaki.hyogo.jp/shisei/sogo_annai/toukei/012toukeisho_top/1037316.html",
+      "last_source_url": "https://www.city.amagasaki.hyogo.jp/_res/projects/default_project/_page_/001/037/316/r5-06seizougyou.xlsx",
+      "last_registration_id": "amagasaki-yearbook-2023-0bd5dbd31202632ce3cd"
     }
   },
   "source_scope_holds": [
