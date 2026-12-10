@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T01:29:47.546Z",
-  "archive_parent_commit": "0b69b5c3cf744686777ebe4fe2512e46501a26c6",
+  "checked_at_utc": "2026-12-10T01:29:53.058Z",
+  "archive_parent_commit": "89c50e1b38058fa6609f50f766f9673a40b3db15",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "027d7017468e4ceb0a38cbafe32bb3ae17c0c30a",
     "last_processed_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
-    "ready_registration_count": 890,
+    "ready_registration_count": 897,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -2114,6 +2114,25 @@
         "evidence_path": "excel-inspection/acquisition/chiba-resident-history-2026-12-10-035.json",
         "archive_commit": "0b69b5c3cf744686777ebe4fe2512e46501a26c6",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "15",
+        "first_ready_at_utc": "2026-12-10T01:29:53.058Z",
+        "count": 7,
+        "registration_ids": [
+          "niigata-economic-indicators-2016-964013eb76e09ca308db",
+          "niigata-economic-indicators-2016-ccaf4d5430057629d4ce",
+          "niigata-economic-indicators-2016-4988adabc4aeeb4f18ac",
+          "niigata-economic-indicators-2016-ea85d52881786249aabf",
+          "niigata-economic-indicators-2016-d73221feefd3e6acacd1",
+          "niigata-economic-indicators-2016-c648061cc67e074ecfd5",
+          "niigata-economic-indicators-2016-ba7cc4f737eadf220129"
+        ],
+        "batch_sha256": "a7ff8b5ea18ab2b89e36c479030e0d4bbf8e6f3d3eedc651337c186d95d110e5",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/niigata-economic-indicators-2016-2026-12-10-001.json",
+        "archive_commit": "89c50e1b38058fa6609f50f766f9673a40b3db15",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2143,9 +2162,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T01:29:47.546Z",
+      "checked_at_utc": "2026-12-10T01:29:53.058Z",
       "active_publication_pr": 1196,
-      "ready_registrations": 890,
+      "ready_registrations": 897,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
       "held_registrations": 108,
@@ -2160,7 +2179,7 @@
       "most_recent_published_pr": 1195,
       "ready_registrations_by_prefecture": {
         "12": 42,
-        "15": 55,
+        "15": 62,
         "22": 172,
         "27": 491,
         "40": 130
@@ -2169,7 +2188,7 @@
       "held_source_page_count": 142,
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 779,
-      "ready_not_selected_for_active_publication": 111,
+      "ready_not_selected_for_active_publication": 118,
       "run_started_at_utc": "2026-12-10T01:02:13.167Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -19091,6 +19110,20 @@
       "source_page": "https://www.city.chiba.jp/sogoseisaku/sogoseisaku/kikaku/tokei/age-jyuki_past.html",
       "last_source_url": "https://www.city.chiba.jp/sogoseisaku/sogoseisaku/kikaku/tokei/documents/zen12.xls",
       "last_registration_id": "chiba-resident-history-8b0781750335502d8175"
+    },
+    "niigata-economic-indicators-2016": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 65.3,
+      "holds": [],
+      "archive_commit": "89c50e1b38058fa6609f50f766f9673a40b3db15",
+      "evidence_path": "excel-inspection/acquisition/niigata-economic-indicators-2016-2026-12-10-001.json",
+      "source_page": "https://www.pref.niigata.lg.jp/sec/tokei/1356851305623.html",
+      "last_source_url": "https://www.pref.niigata.lg.jp/uploaded/attachment/8105.xlsx",
+      "last_registration_id": "niigata-economic-indicators-2016-ba7cc4f737eadf220129"
     }
   },
   "source_scope_holds": [
