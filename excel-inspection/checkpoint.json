@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T00:46:33.703Z",
-  "archive_parent_commit": "54b3f942e357cf0777be12de92116452508fbaf6",
+  "checked_at_utc": "2026-12-10T00:46:39.399Z",
+  "archive_parent_commit": "3217338cbfe15f07d94d4c1e8d52d57cf7e26c5d",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "c85aaf51c4b227ba92c70976bc1db571919c773a",
     "last_processed_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
-    "ready_registration_count": 988,
+    "ready_registration_count": 996,
     "ready_batches": [
       {
         "prefecture_code": "15",
@@ -2641,6 +2641,26 @@
         "evidence_path": "excel-inspection/acquisition/shizuoka-city-yearbook-archive-2026-12-10-934.json",
         "archive_commit": "54b3f942e357cf0777be12de92116452508fbaf6",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "40",
+        "first_ready_at_utc": "2026-12-10T00:46:39.399Z",
+        "count": 8,
+        "registration_ids": [
+          "0a2fcfa9-99ea-4161-8598-7b80ff1e2917",
+          "da01ec22-c1f2-4607-b3b2-60d7b71c3af1",
+          "00abd562-0ff5-4644-ae53-94a9093968d4",
+          "a6cce53c-1d30-4441-b5ad-83117599066d",
+          "7eb99b36-f290-482f-9e37-c0b807797e2d",
+          "47b07929-1526-48e5-bf5f-8e3dcb2e184f",
+          "3f372e9c-0115-48fa-9926-4e64a5b23cb3",
+          "1aa156d1-3e8c-4ccf-95a4-0f2ed5551198"
+        ],
+        "batch_sha256": "751cc38e3f4269618920583bdfca2198b93641c13fe9a63a7a102e7a8067b32a",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/fukuoka-bodik-employment-tables-2026-12-10-035.json",
+        "archive_commit": "3217338cbfe15f07d94d4c1e8d52d57cf7e26c5d",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2702,9 +2722,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T00:46:33.703Z",
+      "checked_at_utc": "2026-12-10T00:46:39.399Z",
       "active_publication_pr": 1193,
-      "ready_registrations": 988,
+      "ready_registrations": 996,
       "status": "main_ci_pending",
       "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
       "held_registrations": 108,
@@ -2721,13 +2741,13 @@
         "15": 197,
         "22": 310,
         "27": 253,
-        "40": 228
+        "40": 236
       },
       "ready_reconciled_main_commit": "b4bd7271742b4005eda984d702ef47645c0c5461",
       "held_source_page_count": 142,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 619,
-      "ready_not_selected_for_active_publication": 369,
+      "ready_not_selected_for_active_publication": 377,
       "run_started_at_utc": "2026-12-10T00:05:17.174Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -18250,18 +18270,18 @@
       "last_registration_id": "niigata-economic-indicators-51a291b70c0153a31fa2"
     },
     "fukuoka-bodik-employment-tables": {
-      "read": 34,
-      "complete": 34,
-      "readback": 34,
+      "read": 42,
+      "complete": 42,
+      "readback": 42,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 283.775,
+      "acquisition_and_scan_seconds": 349.1,
       "holds": [],
-      "archive_commit": "a6423c085db30f633cfe9779439981fc65b6c422",
-      "evidence_path": "excel-inspection/acquisition/fukuoka-bodik-employment-tables-2026-12-10-028.json",
+      "archive_commit": "3217338cbfe15f07d94d4c1e8d52d57cf7e26c5d",
+      "evidence_path": "excel-inspection/acquisition/fukuoka-bodik-employment-tables-2026-12-10-035.json",
       "source_page": "https://data.bodik.jp/dataset/401307_h24_shugyokouzou_joutai",
-      "last_source_url": "https://data.bodik.jp/dataset/30b188cb-f46a-4044-b3ca-8432f0526bb6/resource/15b670db-265c-4345-92ea-6e031938ed1f/download/h24syugyou_35.xls",
-      "last_registration_id": "15b670db-265c-4345-92ea-6e031938ed1f"
+      "last_source_url": "https://data.bodik.jp/dataset/30b188cb-f46a-4044-b3ca-8432f0526bb6/resource/1aa156d1-3e8c-4ccf-95a4-0f2ed5551198/download/h24syugyou_43.xls",
+      "last_registration_id": "1aa156d1-3e8c-4ccf-95a4-0f2ed5551198"
     },
     "niigata-economic-indicators-2023": {
       "read": 8,
