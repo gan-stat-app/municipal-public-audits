@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T20:12:19.741Z",
-  "archive_parent_commit": "d9e5514e1aee52ce89fcadc6a97ba3f0f7b99f52",
+  "checked_at_utc": "2026-12-10T20:12:27.864Z",
+  "archive_parent_commit": "61c6734eca932ebed39527b7f0b2422cd944b6c8",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "288e7cbe0f1bae39d3fcb8c8ca955d7f8a4a2ba6",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 396,
+    "ready_registration_count": 403,
     "ready_batches": [
       {
         "prefecture_code": "28",
@@ -1128,6 +1128,25 @@
         "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2012-recovery-20261210T201217-125.json",
         "archive_commit": "d9e5514e1aee52ce89fcadc6a97ba3f0f7b99f52",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "22",
+        "first_ready_at_utc": "2026-12-10T20:12:27.863Z",
+        "count": 7,
+        "registration_ids": [
+          "shizuoka-pref-fiscal-2013-cc71860713bec488666c",
+          "shizuoka-pref-fiscal-2013-29aa7edd81bd7cf0951e",
+          "shizuoka-pref-fiscal-2013-3fa2a589135c8420e296",
+          "shizuoka-pref-fiscal-2013-2d4b8a322f1615f7ba78",
+          "shizuoka-pref-fiscal-2013-66fd9ebe4152e91e4c73",
+          "shizuoka-pref-fiscal-2013-daf28411027dc7080253",
+          "shizuoka-pref-fiscal-2013-7cb3199b19817b0cf06d"
+        ],
+        "batch_sha256": "a458d97b30bd785f0c72d6e40cda869783ff931b045b529aa1d7b9dddb784961",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/shizuoka-pref-fiscal-2013-recovery-20261210T201225-21.json",
+        "archive_commit": "61c6734eca932ebed39527b7f0b2422cd944b6c8",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -1140,9 +1159,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T20:12:19.741Z",
+      "checked_at_utc": "2026-12-10T20:12:27.863Z",
       "active_publication_pr": null,
-      "ready_registrations": 396,
+      "ready_registrations": 403,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -1159,7 +1178,7 @@
       },
       "most_recent_published_pr": 1229,
       "ready_registrations_by_prefecture": {
-        "22": 164,
+        "22": 171,
         "28": 109,
         "31": 123
       },
@@ -1167,7 +1186,7 @@
       "held_source_page_count": 148,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 396,
+      "ready_not_selected_for_active_publication": 403,
       "run_started_at_utc": "2026-12-10T19:59:57.628Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -37522,18 +37541,18 @@
       "last_registration_id": "fujinomiya-census-2020-cc026886bcb25a84ec2b"
     },
     "shizuoka-pref-fiscal-2013": {
-      "read": 21,
-      "complete": 21,
-      "readback": 21,
+      "read": 28,
+      "complete": 28,
+      "readback": 28,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 170.255,
+      "acquisition_and_scan_seconds": 238.088,
       "holds": [],
-      "archive_commit": "7e70ad82212b467b78d43a8c7323415cd337125f",
-      "evidence_path": "excel-inspection/acquisition/shizuoka-pref-fiscal-2013-recovery-20261210T201121-14.json",
+      "archive_commit": "61c6734eca932ebed39527b7f0b2422cd944b6c8",
+      "evidence_path": "excel-inspection/acquisition/shizuoka-pref-fiscal-2013-recovery-20261210T201225-21.json",
       "source_page": "https://www.pref.shizuoka.jp/kensei/zaiseisuito/zaisei/1044537/1046000/1012175.html",
-      "last_source_url": "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/012/175/222267makinohara_2013.xlsx",
-      "last_registration_id": "shizuoka-pref-fiscal-2013-67dc082dd8f8ecbd7acb"
+      "last_source_url": "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/012/175/223417shimizu_2013.xlsx",
+      "last_registration_id": "shizuoka-pref-fiscal-2013-7cb3199b19817b0cf06d"
     }
   },
   "source_scope_holds": [
