@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T23:06:28.582Z",
-  "archive_parent_commit": "bfdb75d3b813b44c7fdf8f7a0f409e799b891c5c",
+  "checked_at_utc": "2026-12-10T23:06:36.193Z",
+  "archive_parent_commit": "58315307166c14a68221671f1cb5bc190eafdc5d",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "52ce11797477f2ed12b2289b92237e93981c1299",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 556,
+    "ready_registration_count": 563,
     "ready_batches": [
       {
         "prefecture_code": "31",
@@ -1771,6 +1771,25 @@
         "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2025-recovery-20261210T230625-7.json",
         "archive_commit": "bfdb75d3b813b44c7fdf8f7a0f409e799b891c5c",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "12",
+        "first_ready_at_utc": "2026-12-10T23:06:36.193Z",
+        "count": 7,
+        "registration_ids": [
+          "chiba-city-register-population-921a95b4c4f0227afd46",
+          "chiba-city-register-population-f107f555bdd1ebfd1d4e",
+          "chiba-city-register-population-5808353259ad5264fc48",
+          "chiba-city-register-population-347bb8974da4bd444b93",
+          "chiba-city-register-population-29fee2643b7e18f82297",
+          "chiba-city-register-population-b03fbef62faf9f44fd00",
+          "chiba-city-register-population-5389d6a9775fad9dee46"
+        ],
+        "batch_sha256": "b974d64ad5c17b0c3ad98fb70b589eb0a9168bd4d93e77e85e9c648e355d4abd",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/chiba-city-register-population-recovery-20261210T230633-7.json",
+        "archive_commit": "58315307166c14a68221671f1cb5bc190eafdc5d",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1844,9 +1863,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T23:06:28.581Z",
+      "checked_at_utc": "2026-12-10T23:06:36.193Z",
       "active_publication_pr": 1236,
-      "ready_registrations": 556,
+      "ready_registrations": 563,
       "status": "main_ci_pending",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -1863,7 +1882,7 @@
       },
       "most_recent_published_pr": 1235,
       "ready_registrations_by_prefecture": {
-        "12": 7,
+        "12": 14,
         "18": 111,
         "28": 230,
         "31": 194,
@@ -1873,7 +1892,7 @@
       "held_source_page_count": 150,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 502,
-      "ready_not_selected_for_active_publication": 54,
+      "ready_not_selected_for_active_publication": 61,
       "run_started_at_utc": "2026-12-10T23:02:32.398Z",
       "ci_head": "9e1b146e4a60782b72cce271b239abc3b32462af",
       "ci_status": "completed",
@@ -42527,18 +42546,18 @@
       "last_registration_id": "kakogawa-yearbook-2020-547031f695b8dd603eff"
     },
     "chiba-city-register-population": {
-      "read": 7,
-      "complete": 7,
-      "readback": 7,
+      "read": 14,
+      "complete": 14,
+      "readback": 14,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 72.234,
+      "acquisition_and_scan_seconds": 133.422,
       "holds": [],
-      "archive_commit": "eccc2050b137cb9a65308ce13af4f0ad0d4d59bc",
-      "evidence_path": "excel-inspection/acquisition/chiba-city-register-population-recovery-20261210T230520-0.json",
+      "archive_commit": "58315307166c14a68221671f1cb5bc190eafdc5d",
+      "evidence_path": "excel-inspection/acquisition/chiba-city-register-population-recovery-20261210T230633-7.json",
       "source_page": "https://www.city.chiba.jp/sogoseisaku/sogoseisaku/kikaku/tokei/jinkou-jyuki.html",
-      "last_source_url": "https://www.city.chiba.jp/sogoseisaku/sogoseisaku/kikaku/tokei/documents/00_zen2026.xlsx",
-      "last_registration_id": "chiba-city-register-population-0d76873076edaedad804"
+      "last_source_url": "https://www.city.chiba.jp/sogoseisaku/sogoseisaku/kikaku/tokei/documents/cho_zin2026.xlsx",
+      "last_registration_id": "chiba-city-register-population-5389d6a9775fad9dee46"
     },
     "oita-city-yearbook-2025": {
       "read": 14,
