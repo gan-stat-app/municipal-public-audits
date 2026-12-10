@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T07:39:52.839Z",
-  "archive_parent_commit": "55e8ba7e5bf8fa98f58d76fdbba42baa45019571",
+  "checked_at_utc": "2026-12-10T07:40:00.409Z",
+  "archive_parent_commit": "64c725e818cfa9c09b4d18ad2a7ae70bad372fed",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "de43da2e9a484836087e6159fbbad364f4a2ea6e",
     "last_processed_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
-    "ready_registration_count": 429,
+    "ready_registration_count": 437,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -1017,6 +1017,26 @@
         "evidence_path": "excel-inspection/acquisition/shizuoka-city-yearbook-archive-2026-12-10-2366.json",
         "archive_commit": "55e8ba7e5bf8fa98f58d76fdbba42baa45019571",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "31",
+        "first_ready_at_utc": "2026-12-10T07:40:00.408Z",
+        "count": 8,
+        "registration_ids": [
+          "tottori-yearbook-2022-46e4731ac24121a4b023",
+          "tottori-yearbook-2022-efaca0069b1733959364",
+          "tottori-yearbook-2022-2f6d8d141fad514ce710",
+          "tottori-yearbook-2022-24663de97ed1dfe5cb3c",
+          "tottori-yearbook-2022-093f813150e684add76d",
+          "tottori-yearbook-2022-4c755681335d150d106e",
+          "tottori-yearbook-2022-7a8dde68503210dc2fc8",
+          "tottori-yearbook-2022-abe126effba9e61d14f6"
+        ],
+        "batch_sha256": "fe8614ed7f90fba2b98b130d6698e3ce5b33962b80b2aa4aee683544e5a46592",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2022-2026-12-10-104.json",
+        "archive_commit": "64c725e818cfa9c09b4d18ad2a7ae70bad372fed",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -1029,9 +1049,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T07:39:52.839Z",
+      "checked_at_utc": "2026-12-10T07:40:00.408Z",
       "active_publication_pr": null,
-      "ready_registrations": 429,
+      "ready_registrations": 437,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
       "held_registrations": 108,
@@ -1048,14 +1068,14 @@
         "13": 110,
         "22": 130,
         "28": 57,
-        "31": 74,
+        "31": 82,
         "40": 58
       },
       "ready_reconciled_main_commit": "de43da2e9a484836087e6159fbbad364f4a2ea6e",
       "held_source_page_count": 144,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 429,
+      "ready_not_selected_for_active_publication": 437,
       "run_started_at_utc": "2026-12-10T07:01:16.765Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -23404,12 +23424,12 @@
       "last_registration_id": "tokyo-population-movement-2005-2007-36b2feb4feebfce89c67"
     },
     "tottori-yearbook-2022": {
-      "read": 102,
-      "complete": 102,
-      "readback": 102,
+      "read": 110,
+      "complete": 110,
+      "readback": 110,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 1020.186,
+      "acquisition_and_scan_seconds": 1091.577,
       "holds": [
         {
           "registration_id": "tottori-yearbook-2022-45e7e0f6f59f38a62a89",
@@ -23419,11 +23439,11 @@
           "error_type": "TimeoutError"
         }
       ],
-      "archive_commit": "ba8d5889830278345dfadae1b72580dab37ec40c",
-      "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2022-2026-12-10-097.json",
+      "archive_commit": "64c725e818cfa9c09b4d18ad2a7ae70bad372fed",
+      "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2022-2026-12-10-104.json",
       "source_page": "https://www.pref.tottori.lg.jp/309369.htm",
-      "last_source_url": "https://www.pref.tottori.lg.jp/secure/1313427/000001202211403.xlsx",
-      "last_registration_id": "tottori-yearbook-2022-c23c18df902553d515ba"
+      "last_source_url": "https://www.pref.tottori.lg.jp/secure/1313456/000001202211601.xlsx",
+      "last_registration_id": "tottori-yearbook-2022-abe126effba9e61d14f6"
     },
     "tokyo-population-movement-2003-2004": {
       "read": 56,
