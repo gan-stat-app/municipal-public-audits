@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T01:04:17.150Z",
-  "archive_parent_commit": "55e0b8ef6acdf09fa4a7e02e06d79f74de28ae92",
+  "checked_at_utc": "2026-12-10T01:04:35.546Z",
+  "archive_parent_commit": "412e4004972ad7bb3fd11642fd688770b7c0d8bc",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "718d981f7f75d9f1705e52c551d0414b834b21e5",
     "last_processed_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
-    "ready_registration_count": 442,
+    "ready_registration_count": 449,
     "ready_batches": [
       {
         "prefecture_code": "15",
@@ -1162,6 +1162,25 @@
         "evidence_path": "excel-inspection/acquisition/niigata-economic-indicators-2022-2026-12-10-010.json",
         "archive_commit": "55e0b8ef6acdf09fa4a7e02e06d79f74de28ae92",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "27",
+        "first_ready_at_utc": "2026-12-10T01:04:35.546Z",
+        "count": 7,
+        "registration_ids": [
+          "osaka-yearbook-2022-97b7ae1311a23d83bf3b",
+          "osaka-yearbook-2022-76ec71b74823330623f6",
+          "osaka-yearbook-2022-e6ab916e93e0f5a1a796",
+          "osaka-yearbook-2022-1e2120573c283c02c316",
+          "osaka-yearbook-2022-b92116aab89d41221068",
+          "osaka-yearbook-2022-3975cebb93f05f3b8a9a",
+          "osaka-yearbook-2022-3f8508a5ab16a7df7f63"
+        ],
+        "batch_sha256": "756630d8d3040d1b33226e8dba1f889c1f4dfba37886e158fb2515ceaeb889ae",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/osaka-yearbook-2022-2026-12-10-001.json",
+        "archive_commit": "412e4004972ad7bb3fd11642fd688770b7c0d8bc",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -1174,9 +1193,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T01:04:17.150Z",
+      "checked_at_utc": "2026-12-10T01:04:35.546Z",
       "active_publication_pr": null,
-      "ready_registrations": 442,
+      "ready_registrations": 449,
       "status": "awaiting_publication_window",
       "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
       "held_registrations": 108,
@@ -1192,14 +1211,14 @@
       "ready_registrations_by_prefecture": {
         "15": 64,
         "22": 162,
-        "27": 96,
+        "27": 103,
         "40": 120
       },
       "ready_reconciled_main_commit": "718d981f7f75d9f1705e52c551d0414b834b21e5",
       "held_source_page_count": 142,
       "next_operation": "Resume the recorded source positions and publish at the applicable threshold.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 442,
+      "ready_not_selected_for_active_publication": 449,
       "run_started_at_utc": "2026-12-10T01:02:13.167Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -17338,6 +17357,20 @@
       "source_page": "https://www.pref.niigata.lg.jp/site/tokei/keizaishihyou2204.html",
       "last_source_url": "https://www.pref.niigata.lg.jp/uploaded/attachment/317537.xlsx",
       "last_registration_id": "niigata-economic-indicators-2022-7853326f57dc9bb30145"
+    },
+    "osaka-yearbook-2022": {
+      "read": 10,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 3,
+      "duplicate_bytes": 607618,
+      "acquisition_and_scan_seconds": 78.181,
+      "holds": [],
+      "archive_commit": "412e4004972ad7bb3fd11642fd688770b7c0d8bc",
+      "evidence_path": "excel-inspection/acquisition/osaka-yearbook-2022-2026-12-10-001.json",
+      "source_page": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000602255.html",
+      "last_source_url": "https://www.city.osaka.lg.jp/toshikeikaku/cmsfiles/contents/0000602/602255/2022_010.xlsx",
+      "last_registration_id": "osaka-yearbook-2022-3f8508a5ab16a7df7f63"
     }
   },
   "source_scope_holds": [
