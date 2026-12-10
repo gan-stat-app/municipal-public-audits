@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T20:01:38.874Z",
-  "archive_parent_commit": "ff2c13286149c6f6099bd6689c72dde3b89c2c43",
+  "checked_at_utc": "2026-12-10T20:01:56.676Z",
+  "archive_parent_commit": "2efd4b85b1abe21e92066b56ba9daf41c7953d6c",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "288e7cbe0f1bae39d3fcb8c8ca955d7f8a4a2ba6",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 655,
+    "ready_registration_count": 662,
     "ready_batches": [
       {
         "prefecture_code": "28",
@@ -2140,6 +2140,25 @@
         "evidence_path": "excel-inspection/acquisition/shizuoka-pref-fiscal-2015-recovery-20261210T200128-19.json",
         "archive_commit": "de33957c1be2a3e634f35e50924993ae790e9479",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "22",
+        "first_ready_at_utc": "2026-12-10T20:01:56.676Z",
+        "count": 7,
+        "registration_ids": [
+          "fujinomiya-yearbook-2025-3d77ddb2b4f0ff52cc88",
+          "fujinomiya-yearbook-2025-03b39fbc25315cadd757",
+          "fujinomiya-yearbook-2025-9b1caf3d913ec6fd2b13",
+          "fujinomiya-yearbook-2025-c70d2261bf16ba36542d",
+          "fujinomiya-yearbook-2025-0e76086a7a18f14f21d8",
+          "fujinomiya-yearbook-2025-823dd96db7e63b0cc372",
+          "fujinomiya-yearbook-2025-e961ada8c6db7609f8c8"
+        ],
+        "batch_sha256": "7cc23372c36bada86706f7f9010f7352ec535211e8c96b6f7c3c1ba5b7903522",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/fujinomiya-yearbook-2025-recovery-20261210T200154-0.json",
+        "archive_commit": "2efd4b85b1abe21e92066b56ba9daf41c7953d6c",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2213,9 +2232,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T20:01:33.060Z",
+      "checked_at_utc": "2026-12-10T20:01:56.676Z",
       "active_publication_pr": 1229,
-      "ready_registrations": 655,
+      "ready_registrations": 662,
       "status": "main_ci_pending",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -2232,7 +2251,7 @@
       },
       "most_recent_published_pr": 1228,
       "ready_registrations_by_prefecture": {
-        "22": 298,
+        "22": 305,
         "28": 225,
         "31": 132
       },
@@ -2240,7 +2259,7 @@
       "held_source_page_count": 148,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 503,
-      "ready_not_selected_for_active_publication": 152,
+      "ready_not_selected_for_active_publication": 159,
       "run_started_at_utc": "2026-12-10T19:59:57.628Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -37811,6 +37830,20 @@
       "source_page": "https://www.pref.shizuoka.jp/kensei/zaiseisuito/zaisei/1044537/1046000/1012177.html",
       "last_source_url": "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/012/177/223069aza_2015.xlsx",
       "last_registration_id": "shizuoka-pref-fiscal-2015-d8de5d086f8561b8b531"
+    },
+    "fujinomiya-yearbook-2025": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 56.665,
+      "holds": [],
+      "archive_commit": "2efd4b85b1abe21e92066b56ba9daf41c7953d6c",
+      "evidence_path": "excel-inspection/acquisition/fujinomiya-yearbook-2025-recovery-20261210T200154-0.json",
+      "source_page": "https://www.city.fujinomiya.lg.jp/1015410000/p002632.html",
+      "last_source_url": "https://www.city.fujinomiya.lg.jp/documents/2427/7.xlsx",
+      "last_registration_id": "fujinomiya-yearbook-2025-e961ada8c6db7609f8c8"
     }
   },
   "source_scope_holds": [
