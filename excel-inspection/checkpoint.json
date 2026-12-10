@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T00:28:08.974Z",
-  "archive_parent_commit": "1fa4829cc22c4d0487b0f94ca719842269e09f09",
+  "checked_at_utc": "2026-12-10T00:28:15.348Z",
+  "archive_parent_commit": "84827a0208b707ea7463bb6eb5c448bfea841aee",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "3127d92822342e613756065b255eeaa94d674607",
     "last_processed_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
-    "ready_registration_count": 1111,
+    "ready_registration_count": 1121,
     "ready_batches": [
       {
         "prefecture_code": "15",
@@ -2863,6 +2863,28 @@
         "evidence_path": "excel-inspection/acquisition/osaka-department-financial-statements-2026-12-10-431.json",
         "archive_commit": "1fa4829cc22c4d0487b0f94ca719842269e09f09",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "40",
+        "first_ready_at_utc": "2026-12-10T00:28:15.348Z",
+        "count": 10,
+        "registration_ids": [
+          "d605711f-e12a-432a-9048-974d8bcaa36a",
+          "6d7f2769-19f9-4065-902e-fd4356802dab",
+          "c36e92e9-d589-419e-b40a-6da8bb931e47",
+          "78b18faa-6939-4b95-863a-e18912a9e238",
+          "77e568c5-dea1-4c76-b229-2bef99e2a528",
+          "f7b98fce-e8ab-468b-aa8c-c3a6a698b580",
+          "d1aff6fa-fdb4-4efa-9cbe-9a13b762c575",
+          "612fc940-c198-4ab9-ae23-e943edb47ae0",
+          "e46a5db7-899f-44a9-9b8e-50a45e64817f",
+          "aaff8e24-79e2-47f0-8e0d-deb2fc3dc92c"
+        ],
+        "batch_sha256": "0c369dcfdd304de73d42c25eb8e5dff1ee2301887ecbcbbede3a640fcc1f0a56",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/fukuoka-bodik-demographic-tables-2026-12-10-026.json",
+        "archive_commit": "84827a0208b707ea7463bb6eb5c448bfea841aee",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2926,9 +2948,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T00:28:08.974Z",
+      "checked_at_utc": "2026-12-10T00:28:15.348Z",
       "active_publication_pr": 1191,
-      "ready_registrations": 1111,
+      "ready_registrations": 1121,
       "status": "main_ci_pending",
       "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
       "held_registrations": 108,
@@ -2945,13 +2967,13 @@
         "15": 274,
         "22": 344,
         "27": 292,
-        "40": 201
+        "40": 211
       },
       "ready_reconciled_main_commit": "277dd6bb146f46c86e93ebbe39b22b5c266c37ab",
       "held_source_page_count": 142,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 502,
-      "ready_not_selected_for_active_publication": 609,
+      "ready_not_selected_for_active_publication": 619,
       "run_started_at_utc": "2026-12-10T00:05:17.174Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -17863,18 +17885,18 @@
       "last_registration_id": "cf957e7f-fed2-44d6-a344-a47bc67e42f1"
     },
     "fukuoka-bodik-demographic-tables": {
-      "read": 25,
-      "complete": 25,
-      "readback": 25,
+      "read": 35,
+      "complete": 35,
+      "readback": 35,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 192.6,
+      "acquisition_and_scan_seconds": 272.369,
       "holds": [],
-      "archive_commit": "1f2d2764162e7144bafa6826f67b647a9ec3c4c9",
-      "evidence_path": "excel-inspection/acquisition/fukuoka-bodik-demographic-tables-2026-12-10-010.json",
+      "archive_commit": "84827a0208b707ea7463bb6eb5c448bfea841aee",
+      "evidence_path": "excel-inspection/acquisition/fukuoka-bodik-demographic-tables-2026-12-10-026.json",
       "source_page": "https://data.bodik.jp/dataset/401307_fukuokacityjukijinkou",
-      "last_source_url": "https://www.city.fukuoka.lg.jp/soki/tokeichosa/shisei/toukei/jinkou/tourokujinkou/documents/2012nennreibetu-gaikokujin.xls",
-      "last_registration_id": "a386705b-b160-46a6-adef-78e4a769d442"
+      "last_source_url": "https://www.city.fukuoka.lg.jp/soki/tokeichosa/shisei/toukei/jinkou/tourokujinkou/documents/2016nenreibetu-sousuu.xlsx",
+      "last_registration_id": "aaff8e24-79e2-47f0-8e0d-deb2fc3dc92c"
     }
   },
   "source_scope_holds": [
