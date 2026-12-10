@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T19:33:02.214Z",
-  "archive_parent_commit": "0927db93ff017f93ece95407fd0cc9978d99c538",
+  "checked_at_utc": "2026-12-10T19:33:19.559Z",
+  "archive_parent_commit": "47027066a639334d5f5097ff5bc3fb5b2351cf73",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "d551d20d2bac637747683af2408cb8ed332882f1",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 774,
+    "ready_registration_count": 781,
     "ready_batches": [
       {
         "prefecture_code": "28",
@@ -2442,6 +2442,25 @@
         "evidence_path": "excel-inspection/acquisition/shizuoka-pref-fiscal-2018-recovery-20261210T193259-14.json",
         "archive_commit": "0927db93ff017f93ece95407fd0cc9978d99c538",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "31",
+        "first_ready_at_utc": "2026-12-10T19:33:19.559Z",
+        "count": 7,
+        "registration_ids": [
+          "tottori-yearbook-2012-952b7bceceb1374c4199",
+          "tottori-yearbook-2012-e23474735d046069b451",
+          "tottori-yearbook-2012-df9aad3fbe97336bf67e",
+          "tottori-yearbook-2012-0e5f478c34a813ff586c",
+          "tottori-yearbook-2012-2d8e3798c5d09d18a2c8",
+          "tottori-yearbook-2012-9459cdf9258f2f2759a9",
+          "tottori-yearbook-2012-2a62d34197039fb06083"
+        ],
+        "batch_sha256": "36becfa58915546e179c966b24206364451fdc9196e4fed8f04d04935fa52d05",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2012-recovery-20261210T193317-0.json",
+        "archive_commit": "47027066a639334d5f5097ff5bc3fb5b2351cf73",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2515,9 +2534,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T19:33:02.214Z",
+      "checked_at_utc": "2026-12-10T19:33:19.559Z",
       "active_publication_pr": 1228,
-      "ready_registrations": 774,
+      "ready_registrations": 781,
       "status": "main_ci_pending",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -2536,13 +2555,13 @@
       "ready_registrations_by_prefecture": {
         "22": 334,
         "28": 224,
-        "31": 216
+        "31": 223
       },
       "ready_reconciled_main_commit": "a86cd57f2ec8bb0efb5a4fe8bc93d1c2a857eba5",
       "held_source_page_count": 146,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 503,
-      "ready_not_selected_for_active_publication": 271,
+      "ready_not_selected_for_active_publication": 278,
       "run_started_at_utc": "2026-12-10T19:00:00.280Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -37670,6 +37689,20 @@
       "source_page": "https://web.pref.hyogo.lg.jp/kk11/20250401cityou.html",
       "last_source_url": "https://web.pref.hyogo.lg.jp/kk11/documents/202.xlsx",
       "last_registration_id": "hyogo-city-indicators-2025-c94fa10b1c9398163c56"
+    },
+    "tottori-yearbook-2012": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 56.787,
+      "holds": [],
+      "archive_commit": "47027066a639334d5f5097ff5bc3fb5b2351cf73",
+      "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2012-recovery-20261210T193317-0.json",
+      "source_page": "https://www.pref.tottori.lg.jp/209756.htm",
+      "last_source_url": "https://www.pref.tottori.lg.jp/secure/780375/sy_2012_013.xls",
+      "last_registration_id": "tottori-yearbook-2012-2a62d34197039fb06083"
     }
   },
   "source_scope_holds": [
