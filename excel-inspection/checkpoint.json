@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T23:44:06.414Z",
-  "archive_parent_commit": "f7ddc80e9296df4b6359250e765ab0acf1dd4f41",
+  "checked_at_utc": "2026-12-10T23:44:25.297Z",
+  "archive_parent_commit": "d91403f47fc81a604561846767cf6ab5111904b0",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "a28dafdd3b20805546f850094b7738d660a99c35",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 985,
+    "ready_registration_count": 992,
     "ready_batches": [
       {
         "prefecture_code": "28",
@@ -3283,6 +3283,25 @@
         "evidence_path": "excel-inspection/acquisition/kyoto-city-current-yearbook-recovery-20261210T234404-245.json",
         "archive_commit": "f7ddc80e9296df4b6359250e765ab0acf1dd4f41",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "31",
+        "first_ready_at_utc": "2026-12-10T23:44:25.296Z",
+        "count": 7,
+        "registration_ids": [
+          "tottori-yearbook-2007-da8ad61d917c52c37bde",
+          "tottori-yearbook-2007-4711f4a5d409cebd7a69",
+          "tottori-yearbook-2007-bf80e210265ad482ce89",
+          "tottori-yearbook-2007-7b27b873f96dc6251ed4",
+          "tottori-yearbook-2007-22ffb109d8cb0251452b",
+          "tottori-yearbook-2007-bbb593ab24e6f7e3841a",
+          "tottori-yearbook-2007-7190e6d0d94979a0cad6"
+        ],
+        "batch_sha256": "3f19c92f41d722cd6d870e6f2230538f8e7ea4e24f71e76d856f7b0ed0631e32",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2007-recovery-20261210T234422-70.json",
+        "archive_commit": "d91403f47fc81a604561846767cf6ab5111904b0",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -3358,9 +3377,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T23:44:06.414Z",
+      "checked_at_utc": "2026-12-10T23:44:25.296Z",
       "active_publication_pr": 1239,
-      "ready_registrations": 985,
+      "ready_registrations": 992,
       "status": "workers_delivery_pending",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -3380,14 +3399,14 @@
         "12": 15,
         "26": 252,
         "28": 255,
-        "31": 227,
+        "31": 234,
         "44": 236
       },
       "ready_reconciled_main_commit": "9f408a77120031e9d8d667fda9d8a549940e38d0",
       "held_source_page_count": 150,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 561,
-      "ready_not_selected_for_active_publication": 424,
+      "ready_not_selected_for_active_publication": 431,
       "run_started_at_utc": "2026-12-10T23:02:32.398Z",
       "ci_head": "f881c40450a7f2ed0849a57d99d1f00715cdca51",
       "ci_status": "completed",
@@ -44757,18 +44776,18 @@
       "last_registration_id": "kyoto-city-current-yearbook-1477d06ff806f7e6ce3d"
     },
     "tottori-yearbook-2007": {
-      "read": 70,
-      "complete": 70,
-      "readback": 70,
+      "read": 77,
+      "complete": 77,
+      "readback": 77,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 636.599,
+      "acquisition_and_scan_seconds": 698.251,
       "holds": [],
-      "archive_commit": "73d4489706df8f723d1d095e1c9a8583266bfe26",
-      "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2007-recovery-20261210T234326-63.json",
+      "archive_commit": "d91403f47fc81a604561846767cf6ab5111904b0",
+      "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2007-recovery-20261210T234422-70.json",
       "source_page": "https://www.pref.tottori.lg.jp/72935.htm",
-      "last_source_url": "https://www.pref.tottori.lg.jp/secure/218673/00000120071076.xls",
-      "last_registration_id": "tottori-yearbook-2007-7b61d1830a0aabd5432f"
+      "last_source_url": "https://www.pref.tottori.lg.jp/secure/218672/00000120071083.xls",
+      "last_registration_id": "tottori-yearbook-2007-7190e6d0d94979a0cad6"
     },
     "oita-city-yearbook-2024": {
       "read": 70,
