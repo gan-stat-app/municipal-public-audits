@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T18:04:04.057Z",
-  "archive_parent_commit": "6b60ff6749110b23eaa698d2736b7e2ae0e22951",
+  "checked_at_utc": "2026-12-10T18:04:12.348Z",
+  "archive_parent_commit": "f004c9cfcd17b746876033f83b95e4b6c41910d7",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "9630592eb122b8ef6991126b8cc41bdd7a393f57",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 496,
+    "ready_registration_count": 503,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -1396,6 +1396,25 @@
         "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2015-recovery-20261210T180401-212.json",
         "archive_commit": "6b60ff6749110b23eaa698d2736b7e2ae0e22951",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "28",
+        "first_ready_at_utc": "2026-12-10T18:04:12.348Z",
+        "count": 7,
+        "registration_ids": [
+          "hyogo-yearbook-long-series-889acdf00c3d5d575192",
+          "hyogo-yearbook-long-series-a9f869c03af53d623524",
+          "hyogo-yearbook-long-series-f549d1eeb65aaf71afe8",
+          "hyogo-yearbook-long-series-c96192521677a07c18de",
+          "hyogo-yearbook-long-series-f41721b87a06b8da95bf",
+          "hyogo-yearbook-long-series-47426db81c5eba1cc8e0",
+          "hyogo-yearbook-long-series-37ebf62159e170bf7ed5"
+        ],
+        "batch_sha256": "96eac437bd1fcd3484d4e642e6c3b25687a195506dc86c59cf9fff295dea3bfc",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/hyogo-yearbook-long-series-recovery-20261210T180409-14.json",
+        "archive_commit": "f004c9cfcd17b746876033f83b95e4b6c41910d7",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -1408,9 +1427,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T18:04:04.057Z",
+      "checked_at_utc": "2026-12-10T18:04:12.348Z",
       "active_publication_pr": null,
-      "ready_registrations": 496,
+      "ready_registrations": 503,
       "status": "awaiting_publication_window",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -1428,14 +1447,14 @@
       "most_recent_published_pr": 1224,
       "ready_registrations_by_prefecture": {
         "22": 258,
-        "28": 91,
+        "28": 98,
         "31": 147
       },
       "ready_reconciled_main_commit": "9630592eb122b8ef6991126b8cc41bdd7a393f57",
       "held_source_page_count": 145,
       "next_operation": "Resume the recorded source positions and publish at the applicable threshold.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 496,
+      "ready_not_selected_for_active_publication": 503,
       "run_started_at_utc": "2026-12-10T17:57:37.031Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -33969,18 +33988,18 @@
       "last_registration_id": "numazu-yearbook-2024-37deb58be1d503a10305"
     },
     "hyogo-yearbook-long-series": {
-      "read": 14,
-      "complete": 14,
-      "readback": 14,
+      "read": 21,
+      "complete": 21,
+      "readback": 21,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 127.712,
+      "acquisition_and_scan_seconds": 188.528,
       "holds": [],
-      "archive_commit": "abb4ff1ead5967cef644b452d3957e625c75cb89",
-      "evidence_path": "excel-inspection/acquisition/hyogo-yearbook-long-series-recovery-20261210T180257-7.json",
+      "archive_commit": "f004c9cfcd17b746876033f83b95e4b6c41910d7",
+      "evidence_path": "excel-inspection/acquisition/hyogo-yearbook-long-series-recovery-20261210T180409-14.json",
       "source_page": "https://web.pref.hyogo.lg.jp/kk11/ac08_1_000000123.html",
-      "last_source_url": "https://web.pref.hyogo.lg.jp/kk11/documents/14ruinen-unyu-r6.xlsx",
-      "last_registration_id": "hyogo-yearbook-long-series-89ccf199c91d3d7c4bf2"
+      "last_source_url": "https://web.pref.hyogo.lg.jp/kk11/documents/21ruinen-zaisei-r6.xlsx",
+      "last_registration_id": "hyogo-yearbook-long-series-37ebf62159e170bf7ed5"
     }
   },
   "source_scope_holds": [
