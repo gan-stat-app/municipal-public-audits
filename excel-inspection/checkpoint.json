@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T05:12:21.995Z",
-  "archive_parent_commit": "9c34b38763d846cf8fdb7942a8ab7616840e01d2",
+  "checked_at_utc": "2026-12-10T05:12:48.899Z",
+  "archive_parent_commit": "8e0d6f4aa728a211d041af204e5529309f287864",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "ed32592512f0133d45a165721686cdea1ac3cd26",
     "last_processed_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
-    "ready_registration_count": 346,
+    "ready_registration_count": 353,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -898,6 +898,25 @@
         "evidence_path": "excel-inspection/acquisition/tokyo-population-movement-2014-2016-2026-12-10-042.json",
         "archive_commit": "9c34b38763d846cf8fdb7942a8ab7616840e01d2",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "31",
+        "first_ready_at_utc": "2026-12-10T05:12:48.899Z",
+        "count": 7,
+        "registration_ids": [
+          "tottori-yearbook-2023-a000efee87be7f9811de",
+          "tottori-yearbook-2023-244ab514e1bbecfdb13c",
+          "tottori-yearbook-2023-25afb31b24cd53d6ebb8",
+          "tottori-yearbook-2023-2ab13e977b1ed05360c6",
+          "tottori-yearbook-2023-95bc03f6b0163784358d",
+          "tottori-yearbook-2023-84efceb20648ce700ca4",
+          "tottori-yearbook-2023-ee5fa0d92eabb394f9b4"
+        ],
+        "batch_sha256": "af6a1661738493e6e5061dcea4d60ab822c9b7460ed15d2205c6ad0ae352c6a5",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2023-2026-12-10-001.json",
+        "archive_commit": "8e0d6f4aa728a211d041af204e5529309f287864",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -910,9 +929,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T05:12:21.994Z",
+      "checked_at_utc": "2026-12-10T05:12:48.899Z",
       "active_publication_pr": null,
-      "ready_registrations": 346,
+      "ready_registrations": 353,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
       "held_registrations": 108,
@@ -928,14 +947,14 @@
       "ready_registrations_by_prefecture": {
         "13": 92,
         "22": 81,
-        "31": 91,
+        "31": 98,
         "40": 82
       },
       "ready_reconciled_main_commit": "ed32592512f0133d45a165721686cdea1ac3cd26",
       "held_source_page_count": 144,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 346,
+      "ready_not_selected_for_active_publication": 353,
       "run_started_at_utc": "2026-12-10T05:03:54.912Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -21400,6 +21419,20 @@
       "source_page": "https://www.toukei.metro.tokyo.lg.jp/jugoki/2015/ju15q10000.htm",
       "last_source_url": "https://www.toukei.metro.tokyo.lg.jp/jugoki/2015/ju15qa0300.xls",
       "last_registration_id": "tokyo-population-movement-2014-2016-ac0ac168e4e5034a82c9"
+    },
+    "tottori-yearbook-2023": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 59.631,
+      "holds": [],
+      "archive_commit": "8e0d6f4aa728a211d041af204e5529309f287864",
+      "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2023-2026-12-10-001.json",
+      "source_page": "https://www.pref.tottori.lg.jp/316864.htm",
+      "last_source_url": "https://www.pref.tottori.lg.jp/secure/1352989/000001202310202.xlsx",
+      "last_registration_id": "tottori-yearbook-2023-ee5fa0d92eabb394f9b4"
     }
   },
   "source_scope_holds": [
