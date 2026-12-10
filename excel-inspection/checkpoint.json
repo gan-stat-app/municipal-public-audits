@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T16:05:07.223Z",
-  "archive_parent_commit": "90854b0d9919a7e39e41f7e26026cf96de107354",
+  "checked_at_utc": "2026-12-10T16:05:26.315Z",
+  "archive_parent_commit": "25fb17d03748351390f192c50e47c46f0afd5982",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "a852a79d287ef231dd0ab2e74129f2d14338e044",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 588,
+    "ready_registration_count": 594,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -1914,6 +1914,24 @@
         "evidence_path": "excel-inspection/acquisition/shizuoka-yearbook-first-five-recovery-20261210T160503-815.json",
         "archive_commit": "90854b0d9919a7e39e41f7e26026cf96de107354",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "28",
+        "first_ready_at_utc": "2026-12-10T16:05:26.315Z",
+        "count": 6,
+        "registration_ids": [
+          "takarazuka-yearbook-2b30db821460e7ab553d",
+          "takarazuka-yearbook-5b23e8383ce79d61b4df",
+          "takarazuka-yearbook-c8ab7cc3f0ac659fd32f",
+          "takarazuka-yearbook-bf5205ead8fd6cc6409b",
+          "takarazuka-yearbook-9f511c8eca3a89b6170c",
+          "takarazuka-yearbook-c85c5b1d567551da5f4f"
+        ],
+        "batch_sha256": "4abc3fc7038a844ce059ad301ad2efbf2f08a95221864ec2065b484a1eedb095",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/takarazuka-yearbook-recovery-20261210T160523-213.json",
+        "archive_commit": "25fb17d03748351390f192c50e47c46f0afd5982",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1994,9 +2012,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T16:05:07.223Z",
+      "checked_at_utc": "2026-12-10T16:05:26.315Z",
       "active_publication_pr": 1221,
-      "ready_registrations": 588,
+      "ready_registrations": 594,
       "status": "workers_delivery_pending",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -2015,14 +2033,14 @@
       "ready_registrations_by_prefecture": {
         "13": 150,
         "22": 44,
-        "28": 222,
+        "28": 228,
         "31": 172
       },
       "ready_reconciled_main_commit": "884760b6abd64388ac15f7fa902f0821a05877e0",
       "held_source_page_count": 145,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 516,
-      "ready_not_selected_for_active_publication": 72,
+      "ready_not_selected_for_active_publication": 78,
       "run_started_at_utc": "2026-12-10T16:00:59.702Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -31754,6 +31772,20 @@
       "source_page": "https://www.city.shizuoka.lg.jp/s2934/s005758.html",
       "last_source_url": "https://www.city.shizuoka.lg.jp/documents/5637/000010184_1.xls",
       "last_registration_id": "shizuoka-city-yearbook-archive-ee2be67f99c9b5a52ad0"
+    },
+    "takarazuka-yearbook": {
+      "read": 6,
+      "complete": 6,
+      "readback": 6,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 66.225,
+      "holds": [],
+      "archive_commit": "25fb17d03748351390f192c50e47c46f0afd5982",
+      "evidence_path": "excel-inspection/acquisition/takarazuka-yearbook-recovery-20261210T160523-213.json",
+      "source_page": "https://www.city.takarazuka.hyogo.jp/1060687/1060729/1009913/1018036/1018042/index.html",
+      "last_source_url": "https://www.city.takarazuka.hyogo.jp/_res/projects/default_project/_page_/001/018/042/tsh1418.xls",
+      "last_registration_id": "takarazuka-yearbook-c85c5b1d567551da5f4f"
     }
   },
   "source_scope_holds": [
