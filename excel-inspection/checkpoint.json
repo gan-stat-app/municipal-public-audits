@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T16:22:40.392Z",
-  "archive_parent_commit": "f2339edade11cd920b9f9ba82deb44af45b8875a",
+  "checked_at_utc": "2026-12-10T16:23:29.402Z",
+  "archive_parent_commit": "bceef8511012baa4433e9ba3756118694104c2cf",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "a852a79d287ef231dd0ab2e74129f2d14338e044",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 419,
+    "ready_registration_count": 426,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -1223,6 +1223,25 @@
         "evidence_path": "excel-inspection/acquisition/numazu-yearbook-2025-recovery-20261210T162237-7.json",
         "archive_commit": "f2339edade11cd920b9f9ba82deb44af45b8875a",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "22",
+        "first_ready_at_utc": "2026-12-10T16:23:29.402Z",
+        "count": 7,
+        "registration_ids": [
+          "hamamatsu-population-3b1652c5eb0aaef2e65e",
+          "hamamatsu-population-d74c611a2c0aad15d11f",
+          "hamamatsu-population-34738ba777c4224750d9",
+          "hamamatsu-population-db957b200440fdb8aefb",
+          "hamamatsu-population-68bdc6e5219a2c5810fc",
+          "hamamatsu-population-4d1b8e1501d8cc79050e",
+          "hamamatsu-population-be99034e87384b3c12d1"
+        ],
+        "batch_sha256": "beb6bb4f235005bfa48e9c2fd7f5f5d18d63c9e86cc7900df53cd69d4b5b2401",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/hamamatsu-population-recovery-20261210T162326-7.json",
+        "archive_commit": "bceef8511012baa4433e9ba3756118694104c2cf",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -1235,9 +1254,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T16:22:40.392Z",
+      "checked_at_utc": "2026-12-10T16:23:29.402Z",
       "active_publication_pr": null,
-      "ready_registrations": 419,
+      "ready_registrations": 426,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -1255,7 +1274,7 @@
       "most_recent_published_pr": 1221,
       "ready_registrations_by_prefecture": {
         "13": 21,
-        "22": 213,
+        "22": 220,
         "28": 57,
         "31": 128
       },
@@ -1263,7 +1282,7 @@
       "held_source_page_count": 145,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 419,
+      "ready_not_selected_for_active_publication": 426,
       "run_started_at_utc": "2026-12-10T16:00:59.702Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -31854,18 +31873,18 @@
       "last_registration_id": "numazu-yearbook-2025-15a43cd44a27deae1c09"
     },
     "hamamatsu-population": {
-      "read": 7,
-      "complete": 7,
-      "readback": 7,
+      "read": 14,
+      "complete": 14,
+      "readback": 14,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 62.213,
+      "acquisition_and_scan_seconds": 125.8,
       "holds": [],
-      "archive_commit": "e4f337e7cf9705d1efaf2da5e3940833d0a8d4d7",
-      "evidence_path": "excel-inspection/acquisition/hamamatsu-population-recovery-20261210T162220-0.json",
+      "archive_commit": "bceef8511012baa4433e9ba3756118694104c2cf",
+      "evidence_path": "excel-inspection/acquisition/hamamatsu-population-recovery-20261210T162326-7.json",
       "source_page": "https://www.city.hamamatsu.shizuoka.jp/gyousei/library/1_jinkou-setai/006_suikeijinkou.html",
-      "last_source_url": "https://www.city.hamamatsu.shizuoka.jp/documents/3762/suikeijinkou-jinkoudoutai_r02.xlsx",
-      "last_registration_id": "hamamatsu-population-1d603b487270f1247b06"
+      "last_source_url": "https://www.city.hamamatsu.shizuoka.jp/documents/3762/suikeijinkou-jinkoudoutai_h25.xls",
+      "last_registration_id": "hamamatsu-population-be99034e87384b3c12d1"
     }
   },
   "source_scope_holds": [
