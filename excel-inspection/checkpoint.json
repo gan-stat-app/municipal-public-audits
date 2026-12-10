@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T16:09:47.982Z",
-  "archive_parent_commit": "f7b0489454a51f720f8cb79d8900026e8c6d19c6",
+  "checked_at_utc": "2026-12-10T16:09:55.759Z",
+  "archive_parent_commit": "beb6a4b4c3f5396b531009f19e4b81ba7dad572e",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "a852a79d287ef231dd0ab2e74129f2d14338e044",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 135,
+    "ready_registration_count": 142,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -423,6 +423,25 @@
         "evidence_path": "excel-inspection/acquisition/tokyo-resident-register-time-series-recovery-20261210T160944-7.json",
         "archive_commit": "f7b0489454a51f720f8cb79d8900026e8c6d19c6",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "22",
+        "first_ready_at_utc": "2026-12-10T16:09:55.759Z",
+        "count": 7,
+        "registration_ids": [
+          "hamamatsu-yearbook-8de6a9baa93b5b14d571",
+          "hamamatsu-yearbook-98368584c1bfdc4d1b4e",
+          "hamamatsu-yearbook-e81a643c9d628de4c37a",
+          "hamamatsu-yearbook-4aaff9f6ee365b82a49d",
+          "hamamatsu-yearbook-58aaf3de7e0068e9c0e5",
+          "hamamatsu-yearbook-7a632def9b74b393593d",
+          "hamamatsu-yearbook-b11a3a97303b6e5bd096"
+        ],
+        "batch_sha256": "23cdf4092a9c6aa9ff6895b15b642e1a69e8cf278bd9a31d4108bc1227b8c1fb",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/hamamatsu-yearbook-recovery-20261210T160952-0.json",
+        "archive_commit": "beb6a4b4c3f5396b531009f19e4b81ba7dad572e",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -435,9 +454,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T16:09:47.982Z",
+      "checked_at_utc": "2026-12-10T16:09:55.759Z",
       "active_publication_pr": null,
-      "ready_registrations": 135,
+      "ready_registrations": 142,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -455,7 +474,7 @@
       "most_recent_published_pr": 1221,
       "ready_registrations_by_prefecture": {
         "13": 21,
-        "22": 50,
+        "22": 57,
         "28": 7,
         "31": 57
       },
@@ -463,7 +482,7 @@
       "held_source_page_count": 145,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 135,
+      "ready_not_selected_for_active_publication": 142,
       "run_started_at_utc": "2026-12-10T16:00:59.702Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -30974,6 +30993,20 @@
       "source_page": "https://www.toukei.metro.tokyo.lg.jp/juukiy/jy-index.htm",
       "last_source_url": "https://www.toukei.metro.tokyo.lg.jp/juukiy/jy26rd1000.xlsx",
       "last_registration_id": "tokyo-resident-register-time-series-3dbe8070ea4d31c1a301"
+    },
+    "hamamatsu-yearbook": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 86.418,
+      "holds": [],
+      "archive_commit": "beb6a4b4c3f5396b531009f19e4b81ba7dad572e",
+      "evidence_path": "excel-inspection/acquisition/hamamatsu-yearbook-recovery-20261210T160952-0.json",
+      "source_page": "https://www.city.hamamatsu.shizuoka.jp/gyousei/library/toukeisyo/004_r02-toukeisyo.html",
+      "last_source_url": "https://www.city.hamamatsu.shizuoka.jp/documents/136185/07_r02kinnyuu.xls",
+      "last_registration_id": "hamamatsu-yearbook-b11a3a97303b6e5bd096"
     }
   },
   "source_scope_holds": [
