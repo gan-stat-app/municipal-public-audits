@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T18:49:45.366Z",
-  "archive_parent_commit": "6116ce9b864b0edf4b8ddc1d625903f1ef5c3e8a",
+  "checked_at_utc": "2026-12-10T18:50:34.669Z",
+  "archive_parent_commit": "0b85956e541e39a1fe1fd8dd019f730dd7a3c72c",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -1416,13 +1416,13 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T18:49:45.366Z",
+      "checked_at_utc": "2026-12-10T18:50:34.289Z",
       "active_publication_pr": null,
       "ready_registrations": 492,
-      "status": "publication_verified",
+      "status": "awaiting_publication_window",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
-      "site_publication_increment": 1011,
+      "site_publication_increment": 1007,
       "ci_run": 48618744363,
       "workers_deployment": {
         "id": "701031e6-2e85-4ed1-a7f8-6a6de31ef2bf",
@@ -1440,8 +1440,8 @@
         "31": 148
       },
       "ready_reconciled_main_commit": "d6fd026db4700c50ccbd416cd028a3b96f2bceb7",
-      "held_source_page_count": 145,
-      "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
+      "held_source_page_count": 146,
+      "next_operation": "Resume the recorded source positions and publish at the applicable threshold.",
       "active_selected_registrations": 0,
       "ready_not_selected_for_active_publication": 492,
       "run_started_at_utc": "2026-12-10T17:57:37.031Z",
@@ -34803,266 +34803,124 @@
     "next_chapter_page": null
   },
   "last_inspection_summary": {
-    "run_started_at_utc": "2026-12-10T17:08:06Z",
-    "run_finished_at_utc": "2026-12-10T17:51:58.543Z",
-    "wall_duration_seconds": 2633,
-    "first_valid_retrieval": "2026-12-11T02:07:43+09:00",
-    "last_valid_retrieval": "2026-12-11T02:49:10+09:00",
-    "retrieval_span_seconds": 2487,
-    "original_workbooks_read": 974,
-    "complete_16_item_records": 969,
+    "run_started_at_utc": "2026-12-10T17:57:37.031Z",
+    "run_finished_at_utc": "2026-12-10T18:50:34.289Z",
+    "wall_duration_seconds": 3177,
+    "first_valid_retrieval": "2026-12-11T02:58:00+09:00",
+    "last_valid_retrieval": "2026-12-11T03:49:05+09:00",
+    "retrieval_span_seconds": 3065,
+    "original_workbooks_read": 1124,
+    "complete_16_item_records": 1105,
     "prior_inspection_records_saved_and_readback": 0,
-    "inspection_records_readback_verified": 972,
-    "duplicate_workbooks_excluded": 2,
-    "duplicate_bytes_excluded_from_records": 112128,
+    "inspection_records_readback_verified": 1105,
+    "duplicate_workbooks_excluded": 19,
+    "duplicate_bytes_excluded_from_records": 638370,
     "new_originals_archived": 0,
     "new_original_archive_bytes": 0,
-    "acquisition_and_scan_seconds": 8490.369,
+    "acquisition_and_scan_seconds": 9968.172,
     "official_zip_workbooks_read": 0,
     "official_zip_requests": 0,
     "official_zip_request_seconds": 0,
     "official_zip_member_scan_seconds": 0,
-    "direct_workbooks_read": 974,
-    "direct_acquisition_and_scan_seconds": 8490.369,
+    "direct_workbooks_read": 1124,
+    "direct_acquisition_and_scan_seconds": 9968.172,
     "prefecture_record_counts": {
-      "22": 499,
-      "28": 191,
-      "31": 279
+      "22": 398,
+      "28": 452,
+      "31": 255
     },
     "prefecture_new_16_item_counts": {
-      "22": 499,
-      "28": 191,
-      "31": 279
+      "22": 398,
+      "28": 452,
+      "31": 255
     },
-    "published_registrations": 1011,
+    "published_registrations": 1007,
     "site_publications": [
       {
-        "number": 1223,
-        "count": 501,
+        "number": 1225,
+        "count": 503,
         "counts": {
-          "22": 221,
-          "28": 107,
-          "31": 173
+          "22": 258,
+          "28": 98,
+          "31": 147
         },
         "totals": {
-          "22": 5145,
-          "28": 1271,
-          "31": 2452
+          "22": 5664,
+          "28": 1467,
+          "31": 2750
         },
-        "merge": "22be8eaaa253091bddd3f36731cc547475487e35"
+        "merge": "5a612c236fd070e71872d8052e78ed6cdec23a20"
       },
       {
-        "number": 1224,
-        "count": 510,
+        "number": 1226,
+        "count": 504,
         "counts": {
-          "22": 261,
-          "28": 98,
-          "31": 151
+          "22": 231,
+          "28": 206,
+          "31": 67
         },
         "totals": {
-          "22": 5406,
-          "28": 1369,
-          "31": 2603
+          "22": 5895,
+          "28": 1673,
+          "31": 2817
         },
-        "merge": "9630592eb122b8ef6991126b8cc41bdd7a393f57"
+        "merge": "d6fd026db4700c50ccbd416cd028a3b96f2bceb7"
       }
     ],
-    "previous_ready_registrations": 436,
-    "new_ready_registrations": 969,
+    "previous_ready_registrations": 394,
+    "new_ready_registrations": 1105,
     "complete_records_with_publication_held": 0,
-    "ready_after_publication": 394,
-    "ready_not_selected_for_active_publication": 394,
+    "ready_after_publication": 492,
+    "ready_not_selected_for_active_publication": 492,
     "partial_or_failed_attempts": [
       {
-        "registration_id": "fuji-population-age-town-77a3479dddbb698d6162",
-        "source_url": "https://www.city.fuji.shizuoka.jp/documents/4964/rn2ola000004u7ax_1.xls",
-        "source_page": "https://www.city.fuji.shizuoka.jp/1005200000/p005022.html",
-        "outcome": "incomplete",
-        "undetermined_reasons": {
-          "activex": "BIFF8のObjまたはサブストリームの構造を確認できない"
-        }
-      },
-      {
-        "registration_id": "fuji-population-age-town-abfe601d39354b0b9932",
-        "source_url": "https://www.city.fuji.shizuoka.jp/documents/4964/rn2ola000004oabj_1.xls",
-        "source_page": "https://www.city.fuji.shizuoka.jp/1005200000/p005022.html",
-        "outcome": "incomplete",
-        "undetermined_reasons": {
-          "activex": "BIFF8のObjまたはサブストリームの構造を確認できない"
-        }
-      },
-      {
-        "registration_id": "fuji-population-age-town-7f0fe2a795de76fc005a",
-        "source_url": "https://www.city.fuji.shizuoka.jp/documents/4964/rn2ola000004gynj_1.xls",
-        "source_page": "https://www.city.fuji.shizuoka.jp/1005200000/p005022.html",
-        "outcome": "incomplete",
-        "undetermined_reasons": {
-          "activex": "BIFF8のObjまたはサブストリームの構造を確認できない"
-        }
+        "registration_id": "mishima-yearbook-2026-9983a219d85b57f8f269",
+        "source_url": "https://www.city.mishima.shizuoka.jp/uploaded/attachment/13629.xlsx",
+        "source_page": "https://www.city.mishima.shizuoka.jp/page/29644.html",
+        "outcome": "http_deferred",
+        "retry_after": "2026-12-12T03:18:08.352008+09:00",
+        "reason": "公式robots.txtがこの配布パスの自動取得を許可していないため保留",
+        "rules_url": "https://www.city.mishima.shizuoka.jp/robots.txt"
       }
     ],
     "unresolved_attempts": [
       {
-        "registration_id": "fuji-population-age-town-77a3479dddbb698d6162",
-        "source_url": "https://www.city.fuji.shizuoka.jp/documents/4964/rn2ola000004u7ax_1.xls",
-        "source_page": "https://www.city.fuji.shizuoka.jp/1005200000/p005022.html",
-        "outcome": "incomplete",
-        "undetermined_reasons": {
-          "activex": "BIFF8のObjまたはサブストリームの構造を確認できない"
-        }
-      },
-      {
-        "registration_id": "fuji-population-age-town-abfe601d39354b0b9932",
-        "source_url": "https://www.city.fuji.shizuoka.jp/documents/4964/rn2ola000004oabj_1.xls",
-        "source_page": "https://www.city.fuji.shizuoka.jp/1005200000/p005022.html",
-        "outcome": "incomplete",
-        "undetermined_reasons": {
-          "activex": "BIFF8のObjまたはサブストリームの構造を確認できない"
-        }
-      },
-      {
-        "registration_id": "fuji-population-age-town-7f0fe2a795de76fc005a",
-        "source_url": "https://www.city.fuji.shizuoka.jp/documents/4964/rn2ola000004gynj_1.xls",
-        "source_page": "https://www.city.fuji.shizuoka.jp/1005200000/p005022.html",
-        "outcome": "incomplete",
-        "undetermined_reasons": {
-          "activex": "BIFF8のObjまたはサブストリームの構造を確認できない"
-        }
+        "registration_id": "mishima-yearbook-2026-9983a219d85b57f8f269",
+        "source_url": "https://www.city.mishima.shizuoka.jp/uploaded/attachment/13629.xlsx",
+        "source_page": "https://www.city.mishima.shizuoka.jp/page/29644.html",
+        "outcome": "http_deferred",
+        "retry_after": "2026-12-12T03:18:08.352008+09:00",
+        "reason": "公式robots.txtがこの配布パスの自動取得を許可していないため保留",
+        "rules_url": "https://www.city.mishima.shizuoka.jp/robots.txt"
       }
     ],
     "resolved_attempts": [],
-    "recovered_prior_acquisition": [
-      {
-        "registration_id": "tottori-yearbook-2016-dcd6b6dcb079c691e43a",
-        "source_url": "https://www.pref.tottori.lg.jp/secure/1056148/00000120161120.xls",
-        "source_page": "https://www.pref.tottori.lg.jp/262391.htm",
-        "outcome": "transport_error",
-        "error_type": "URLError"
-      }
-    ],
+    "recovered_prior_acquisition": [],
     "source_results": [
-      {
-        "source": "沼津市統計書 令和7年版の公式Excel",
-        "publisher": "沼津市",
-        "prefecture_code": "22",
-        "original_workbooks_read": 40,
-        "complete_16_item_records": 40,
-        "inspection_records_readback": 40,
-        "last_registration_id": "numazu-yearbook-2025-a81bf7b68d87899bb8cc",
-        "evidence_path": "excel-inspection/acquisition/numazu-yearbook-2025-recovery-20261210T171728-204.json",
-        "archive_commit": "e1b9522b9860f15057104b5c4c273e0ba3fb1017",
-        "stop_status": "",
-        "source_pages_with_scope_holds": 0,
-        "stream_complete": true
-      },
-      {
-        "source": "鳥取県統計年鑑 平成28年刊の公式Excel表",
-        "publisher": "鳥取県",
-        "prefecture_code": "31",
-        "original_workbooks_read": 104,
-        "complete_16_item_records": 104,
-        "inspection_records_readback": 104,
-        "last_registration_id": "tottori-yearbook-2016-ee46dbbbbc35895bf472",
-        "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2016-recovery-20261210T172316-212.json",
-        "archive_commit": "ec3c10d81c8e2fcadfb7ba31095703d1491ce6a1",
-        "stop_status": "",
-        "source_pages_with_scope_holds": 0,
-        "stream_complete": true
-      },
-      {
-        "source": "富士市の地区別・年齢別人口の公式Excel",
-        "publisher": "富士市",
-        "prefecture_code": "22",
-        "original_workbooks_read": 56,
-        "complete_16_item_records": 56,
-        "inspection_records_readback": 56,
-        "last_registration_id": "fuji-population-districts-c212841b183b56c9a235",
-        "evidence_path": "excel-inspection/acquisition/fuji-population-districts-recovery-20261210T171758-122.json",
-        "archive_commit": "0232ab08c7b30d53c1157754bbe1e78c35c7074b",
-        "stop_status": "",
-        "source_pages_with_scope_holds": 0,
-        "stream_complete": true
-      },
-      {
-        "source": "兵庫県統計書 平成15年版の章別公式Excel",
-        "publisher": "兵庫県",
-        "prefecture_code": "28",
-        "original_workbooks_read": 16,
-        "complete_16_item_records": 16,
-        "inspection_records_readback": 16,
-        "last_registration_id": "hyogo-yearbook-2003-chapters-f2a324e1cbee9a17159c",
-        "evidence_path": "excel-inspection/acquisition/hyogo-yearbook-2003-chapters-recovery-20261210T171138-23.json",
-        "archive_commit": "8ce4aff111f6e993c12c654696f3e84d82a7b522",
-        "stop_status": "",
-        "source_pages_with_scope_holds": 0,
-        "stream_complete": true
-      },
-      {
-        "source": "兵庫県統計書 平成14年版の章別公式Excel",
-        "publisher": "兵庫県",
-        "prefecture_code": "28",
-        "original_workbooks_read": 25,
-        "complete_16_item_records": 25,
-        "inspection_records_readback": 25,
-        "last_registration_id": "hyogo-yearbook-2002-chapters-4342419da970046f8b78",
-        "evidence_path": "excel-inspection/acquisition/hyogo-yearbook-2002-chapters-recovery-20261210T171813-21.json",
-        "archive_commit": "564d98133f883836dcfecc33ad5be1358e8ce081",
-        "stop_status": "",
-        "source_pages_with_scope_holds": 0,
-        "stream_complete": true
-      },
       {
         "source": "沼津市統計書 令和6年版の公式Excel",
         "publisher": "沼津市",
         "prefecture_code": "22",
-        "original_workbooks_read": 196,
-        "complete_16_item_records": 196,
-        "inspection_records_readback": 196,
-        "last_registration_id": "numazu-yearbook-2024-1b2098764aa5340c45bc",
-        "evidence_path": "excel-inspection/acquisition/numazu-yearbook-2024-recovery-20261210T174910-189.json",
-        "archive_commit": "4828a46bccb50bb83b0b4734536d8ca3e1b4c02b",
-        "stop_status": "checkpoint_cutoff",
+        "original_workbooks_read": 13,
+        "complete_16_item_records": 13,
+        "inspection_records_readback": 13,
+        "last_registration_id": "numazu-yearbook-2024-37deb58be1d503a10305",
+        "evidence_path": "excel-inspection/acquisition/numazu-yearbook-2024-recovery-20261210T180230-203.json",
+        "archive_commit": "428f177c7af910293432373df7ff435eb8db018c",
+        "stop_status": "",
         "source_pages_with_scope_holds": 0,
-        "stream_complete": false
+        "stream_complete": true
       },
       {
         "source": "富士市の年齢別・大字別・町内会別人口の公式Excel",
         "publisher": "富士市",
         "prefecture_code": "22",
-        "original_workbooks_read": 210,
-        "complete_16_item_records": 207,
-        "inspection_records_readback": 210,
-        "last_registration_id": "fuji-population-age-town-95f697dedf5af8ef8cc1",
-        "evidence_path": "excel-inspection/acquisition/fuji-population-age-town-recovery-20261210T174918-203.json",
-        "archive_commit": "87d0bd9ac6043e8923d6676ea7948dd30af6a75d",
-        "stop_status": "checkpoint_cutoff",
-        "source_pages_with_scope_holds": 0,
-        "stream_complete": false
-      },
-      {
-        "source": "兵庫県統計書 平成13年版の章別公式Excel",
-        "publisher": "兵庫県",
-        "prefecture_code": "28",
-        "original_workbooks_read": 22,
-        "complete_16_item_records": 22,
-        "inspection_records_readback": 22,
-        "last_registration_id": "hyogo-yearbook-2001-chapters-70b9be9c885726ddeb8e",
-        "evidence_path": "excel-inspection/acquisition/hyogo-yearbook-2001-chapters-recovery-20261210T172257-21.json",
-        "archive_commit": "dc3ca00e36ea13c623ded5510c6e70074dbcb661",
-        "stop_status": "",
-        "source_pages_with_scope_holds": 0,
-        "stream_complete": true
-      },
-      {
-        "source": "兵庫県統計書 平成12年版の章別公式Excel",
-        "publisher": "兵庫県",
-        "prefecture_code": "28",
-        "original_workbooks_read": 22,
-        "complete_16_item_records": 22,
-        "inspection_records_readback": 22,
-        "last_registration_id": "hyogo-yearbook-2000-chapters-a09bdddea3b117a92fc6",
-        "evidence_path": "excel-inspection/acquisition/hyogo-yearbook-2000-chapters-recovery-20261210T172727-21.json",
-        "archive_commit": "786feb2b7cb59cc353b489a684eb23ad9f472026",
+        "original_workbooks_read": 111,
+        "complete_16_item_records": 111,
+        "inspection_records_readback": 111,
+        "last_registration_id": "fuji-population-age-town-b45ff5be8aa4a0d9d72e",
+        "evidence_path": "excel-inspection/acquisition/fuji-population-age-town-recovery-20261210T181459-315.json",
+        "archive_commit": "56f88f4dd70661998be643d9e5451c682a5de413",
         "stop_status": "",
         "source_pages_with_scope_holds": 0,
         "stream_complete": true
@@ -35071,132 +34929,497 @@
         "source": "鳥取県統計年鑑 平成27年刊の公式Excel表",
         "publisher": "鳥取県",
         "prefecture_code": "31",
-        "original_workbooks_read": 177,
-        "complete_16_item_records": 175,
-        "inspection_records_readback": 175,
-        "last_registration_id": "tottori-yearbook-2015-c4127d088636bb4a72c3",
-        "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2015-recovery-20261210T174926-175.json",
-        "archive_commit": "ae8023fb4ba878daae089158f68b991dd5f4f194",
+        "original_workbooks_read": 40,
+        "complete_16_item_records": 40,
+        "inspection_records_readback": 40,
+        "last_registration_id": "tottori-yearbook-2015-c9b1ed228791776b7509",
+        "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2015-recovery-20261210T180401-212.json",
+        "archive_commit": "6b60ff6749110b23eaa698d2736b7e2ae0e22951",
+        "stop_status": "",
+        "source_pages_with_scope_holds": 0,
+        "stream_complete": true
+      },
+      {
+        "source": "兵庫県統計書累年データの公式Excel",
+        "publisher": "兵庫県",
+        "prefecture_code": "28",
+        "original_workbooks_read": 22,
+        "complete_16_item_records": 22,
+        "inspection_records_readback": 22,
+        "last_registration_id": "hyogo-yearbook-long-series-e9f9661c2591aae8cff5",
+        "evidence_path": "excel-inspection/acquisition/hyogo-yearbook-long-series-recovery-20261210T180623-21.json",
+        "archive_commit": "263988ed3d857d25b109fd3ac6964a35962d18ed",
+        "stop_status": "",
+        "source_pages_with_scope_holds": 0,
+        "stream_complete": true
+      },
+      {
+        "source": "沼津市統計書 令和5年版の公式Excel",
+        "publisher": "沼津市",
+        "prefecture_code": "22",
+        "original_workbooks_read": 211,
+        "complete_16_item_records": 211,
+        "inspection_records_readback": 211,
+        "last_registration_id": "numazu-yearbook-2023-4d83ee3a32aeca22d2fd",
+        "evidence_path": "excel-inspection/acquisition/numazu-yearbook-2023-recovery-20261210T183704-210.json",
+        "archive_commit": "45b446687c4953bd5a63509ef8a5fd9d7abcf428",
+        "stop_status": "",
+        "source_pages_with_scope_holds": 0,
+        "stream_complete": true
+      },
+      {
+        "source": "鳥取県統計年鑑 平成26年刊の公式Excel表",
+        "publisher": "鳥取県",
+        "prefecture_code": "31",
+        "original_workbooks_read": 215,
+        "complete_16_item_records": 215,
+        "inspection_records_readback": 215,
+        "last_registration_id": "tottori-yearbook-2014-b3c73426f6430831826f",
+        "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2014-recovery-20261210T184907-214.json",
+        "archive_commit": "2509a60a1f74adcd393e95f70e1fa5456e52ab7e",
         "stop_status": "checkpoint_cutoff",
         "source_pages_with_scope_holds": 0,
         "stream_complete": false
       },
       {
-        "source": "兵庫県統計書 平成11年版の章別公式Excel",
-        "publisher": "兵庫県",
-        "prefecture_code": "28",
-        "original_workbooks_read": 22,
-        "complete_16_item_records": 22,
-        "inspection_records_readback": 22,
-        "last_registration_id": "hyogo-yearbook-1999-chapters-0252c87afc147439257e",
-        "evidence_path": "excel-inspection/acquisition/hyogo-yearbook-1999-chapters-recovery-20261210T173144-21.json",
-        "archive_commit": "2c15a575b69a3fecb5d7c171b8d566ed2dfb43ed",
-        "stop_status": "",
-        "source_pages_with_scope_holds": 0,
-        "stream_complete": true
-      },
-      {
-        "source": "兵庫県統計書 平成10年版の章別公式Excel",
-        "publisher": "兵庫県",
-        "prefecture_code": "28",
-        "original_workbooks_read": 22,
-        "complete_16_item_records": 22,
-        "inspection_records_readback": 22,
-        "last_registration_id": "hyogo-yearbook-1998-chapters-91a778d3fa88e848428c",
-        "evidence_path": "excel-inspection/acquisition/hyogo-yearbook-1998-chapters-recovery-20261210T173701-21.json",
-        "archive_commit": "0e5f49dcac8bbef06db328faeac47dc6fb052f20",
-        "stop_status": "",
-        "source_pages_with_scope_holds": 0,
-        "stream_complete": true
-      },
-      {
-        "source": "兵庫県統計書 平成9年版の章別公式Excel",
-        "publisher": "兵庫県",
-        "prefecture_code": "28",
-        "original_workbooks_read": 22,
-        "complete_16_item_records": 22,
-        "inspection_records_readback": 22,
-        "last_registration_id": "hyogo-yearbook-1997-chapters-89a802e1a89d88a38eef",
-        "evidence_path": "excel-inspection/acquisition/hyogo-yearbook-1997-chapters-recovery-20261210T174116-21.json",
-        "archive_commit": "eb155a077181e870d8a01b62a68fec0d8ed27e14",
-        "stop_status": "",
-        "source_pages_with_scope_holds": 0,
-        "stream_complete": true
-      },
-      {
-        "source": "兵庫県統計書 平成8年版の章別公式Excel",
-        "publisher": "兵庫県",
+        "source": "尼崎市統計書 令和7年版の公式Excel",
+        "publisher": "尼崎市",
         "prefecture_code": "28",
         "original_workbooks_read": 21,
         "complete_16_item_records": 21,
         "inspection_records_readback": 21,
-        "last_registration_id": "hyogo-yearbook-1996-chapters-38c46506cf1bca7d681d",
-        "evidence_path": "excel-inspection/acquisition/hyogo-yearbook-1996-chapters-recovery-20261210T174525-14.json",
-        "archive_commit": "665a436cedfded5cabee4025b8e6368085365a44",
+        "last_registration_id": "amagasaki-yearbook-2025-c03529672292fa345631",
+        "evidence_path": "excel-inspection/acquisition/amagasaki-yearbook-2025-recovery-20261210T180826-14.json",
+        "archive_commit": "3c545c89e0cefb4f87ceeb10d7436232a00e9b3b",
         "stop_status": "",
         "source_pages_with_scope_holds": 0,
         "stream_complete": true
       },
       {
-        "source": "兵庫県統計書 平成7年版の章別公式Excel",
-        "publisher": "兵庫県",
+        "source": "姫路市統計要覧 令和7年版の公式Excel",
+        "publisher": "姫路市",
         "prefecture_code": "28",
         "original_workbooks_read": 19,
         "complete_16_item_records": 19,
         "inspection_records_readback": 19,
-        "last_registration_id": "hyogo-yearbook-1995-chapters-527c83f456c14ff8ec9f",
-        "evidence_path": "excel-inspection/acquisition/hyogo-yearbook-1995-chapters-recovery-20261210T174934-14.json",
-        "archive_commit": "cf308ba113b3a13234c190363c452d025e734658",
+        "last_registration_id": "himeji-yearbook-2025-7005da4a1ed839af9bd6",
+        "evidence_path": "excel-inspection/acquisition/himeji-yearbook-2025-recovery-20261210T180807-14.json",
+        "archive_commit": "611e1f2a510b92ebc111364b8728d188b6c43d05",
         "stop_status": "",
         "source_pages_with_scope_holds": 0,
         "stream_complete": true
+      },
+      {
+        "source": "尼崎市統計書 令和6年版の公式Excel",
+        "publisher": "尼崎市",
+        "prefecture_code": "28",
+        "original_workbooks_read": 21,
+        "complete_16_item_records": 21,
+        "inspection_records_readback": 21,
+        "last_registration_id": "amagasaki-yearbook-2024-5c4a43b86837593f84eb",
+        "evidence_path": "excel-inspection/acquisition/amagasaki-yearbook-2024-recovery-20261210T181422-14.json",
+        "archive_commit": "c0b4502d085eb5eebad82cee5ebf863864a8e86a",
+        "stop_status": "",
+        "source_pages_with_scope_holds": 0,
+        "stream_complete": true
+      },
+      {
+        "source": "姫路市統計要覧 令和6年版の公式Excel",
+        "publisher": "姫路市",
+        "prefecture_code": "28",
+        "original_workbooks_read": 20,
+        "complete_16_item_records": 19,
+        "inspection_records_readback": 19,
+        "last_registration_id": "himeji-yearbook-2024-0e6b7d8c6dba7cf2f09a",
+        "evidence_path": "excel-inspection/acquisition/himeji-yearbook-2024-recovery-20261210T181354-14.json",
+        "archive_commit": "1cc930d4c24f09a5a9a9603353be6b030a64edb4",
+        "stop_status": "",
+        "source_pages_with_scope_holds": 0,
+        "stream_complete": true
+      },
+      {
+        "source": "姫路市統計要覧 令和5年版の公式Excel",
+        "publisher": "姫路市",
+        "prefecture_code": "28",
+        "original_workbooks_read": 21,
+        "complete_16_item_records": 21,
+        "inspection_records_readback": 21,
+        "last_registration_id": "himeji-yearbook-2023-8e00ba3acdc178cb9873",
+        "evidence_path": "excel-inspection/acquisition/himeji-yearbook-2023-recovery-20261210T181736-14.json",
+        "archive_commit": "7219a2d975385229b6e5feab5f5451d93d4523df",
+        "stop_status": "",
+        "source_pages_with_scope_holds": 0,
+        "stream_complete": true
+      },
+      {
+        "source": "尼崎市統計書 令和5年版の公式Excel",
+        "publisher": "尼崎市",
+        "prefecture_code": "28",
+        "original_workbooks_read": 21,
+        "complete_16_item_records": 21,
+        "inspection_records_readback": 21,
+        "last_registration_id": "amagasaki-yearbook-2023-f5996bc5342183837cab",
+        "evidence_path": "excel-inspection/acquisition/amagasaki-yearbook-2023-recovery-20261210T181819-14.json",
+        "archive_commit": "92a41f775b84607ae6187bf5de2cd597a1126b9b",
+        "stop_status": "",
+        "source_pages_with_scope_holds": 0,
+        "stream_complete": true
+      },
+      {
+        "source": "富士市の月別人口推移の公式Excel",
+        "publisher": "富士市",
+        "prefecture_code": "22",
+        "original_workbooks_read": 8,
+        "complete_16_item_records": 8,
+        "inspection_records_readback": 8,
+        "last_registration_id": "fuji-population-monthly-f924972a6b9379d8179f",
+        "evidence_path": "excel-inspection/acquisition/fuji-population-monthly-recovery-20261210T181744-7.json",
+        "archive_commit": "aa5f1df8b7a3111cca337014a3573bd798a594c0",
+        "stop_status": "",
+        "source_pages_with_scope_holds": 0,
+        "stream_complete": true
+      },
+      {
+        "source": "姫路市統計要覧 令和4年版の公式Excel",
+        "publisher": "姫路市",
+        "prefecture_code": "28",
+        "original_workbooks_read": 19,
+        "complete_16_item_records": 19,
+        "inspection_records_readback": 19,
+        "last_registration_id": "himeji-yearbook-2022-e11ebc76ebfeb5efcab0",
+        "evidence_path": "excel-inspection/acquisition/himeji-yearbook-2022-recovery-20261210T182157-14.json",
+        "archive_commit": "9f08a0d76ca112f57ce0691daac95797237276bb",
+        "stop_status": "",
+        "source_pages_with_scope_holds": 0,
+        "stream_complete": true
+      },
+      {
+        "source": "三島の統計 2026年版の公式Excel",
+        "publisher": "三島市",
+        "prefecture_code": "22",
+        "original_workbooks_read": 0,
+        "complete_16_item_records": 0,
+        "inspection_records_readback": 0,
+        "last_registration_id": "mishima-yearbook-2026-9983a219d85b57f8f269",
+        "evidence_path": "excel-inspection/acquisition/mishima-yearbook-2026-recovery-20261210T181826-0.json",
+        "archive_commit": "c16bfb072dc2278f25a69e2004511ae6439de9e4",
+        "stop_status": "next_after_source_hold",
+        "source_pages_with_scope_holds": 0,
+        "stream_complete": false
+      },
+      {
+        "source": "西宮市統計書 令和7年版の公式Excel",
+        "publisher": "西宮市",
+        "prefecture_code": "28",
+        "original_workbooks_read": 13,
+        "complete_16_item_records": 13,
+        "inspection_records_readback": 13,
+        "last_registration_id": "nishinomiya-yearbook-2025-87a1e839a6e1b0de3e3a",
+        "evidence_path": "excel-inspection/acquisition/nishinomiya-yearbook-2025-recovery-20261210T182204-7.json",
+        "archive_commit": "2aed34540e09d59af06eb1fb57403c4c4a4c9e0c",
+        "stop_status": "",
+        "source_pages_with_scope_holds": 0,
+        "stream_complete": true
+      },
+      {
+        "source": "姫路市統計要覧 令和3年版の公式Excel",
+        "publisher": "姫路市",
+        "prefecture_code": "28",
+        "original_workbooks_read": 19,
+        "complete_16_item_records": 18,
+        "inspection_records_readback": 18,
+        "last_registration_id": "himeji-yearbook-2021-fa60050f6d11cdc88ec0",
+        "evidence_path": "excel-inspection/acquisition/himeji-yearbook-2021-recovery-20261210T182519-14.json",
+        "archive_commit": "93064946ef869b659918ef678e7a52c0351045c4",
+        "stop_status": "",
+        "source_pages_with_scope_holds": 0,
+        "stream_complete": true
+      },
+      {
+        "source": "西宮市統計書 令和6年版の公式Excel",
+        "publisher": "西宮市",
+        "prefecture_code": "28",
+        "original_workbooks_read": 13,
+        "complete_16_item_records": 13,
+        "inspection_records_readback": 13,
+        "last_registration_id": "nishinomiya-yearbook-2024-1079d8216b9fcf920618",
+        "evidence_path": "excel-inspection/acquisition/nishinomiya-yearbook-2024-recovery-20261210T182417-7.json",
+        "archive_commit": "fa60b62da59974c268fa3355a9bae96f3a3dc38c",
+        "stop_status": "",
+        "source_pages_with_scope_holds": 0,
+        "stream_complete": true
+      },
+      {
+        "source": "西宮市統計書 令和5年版の公式Excel",
+        "publisher": "西宮市",
+        "prefecture_code": "28",
+        "original_workbooks_read": 13,
+        "complete_16_item_records": 13,
+        "inspection_records_readback": 13,
+        "last_registration_id": "nishinomiya-yearbook-2023-395b40b76ae24f54ddcc",
+        "evidence_path": "excel-inspection/acquisition/nishinomiya-yearbook-2023-recovery-20261210T182624-7.json",
+        "archive_commit": "bd91a43bfc5e917879f94ee38e8e11becf36845a",
+        "stop_status": "",
+        "source_pages_with_scope_holds": 0,
+        "stream_complete": true
+      },
+      {
+        "source": "姫路市統計要覧 令和2年版の公式Excel",
+        "publisher": "姫路市",
+        "prefecture_code": "28",
+        "original_workbooks_read": 19,
+        "complete_16_item_records": 19,
+        "inspection_records_readback": 19,
+        "last_registration_id": "himeji-yearbook-2020-cc95bce9582dbf4e33de",
+        "evidence_path": "excel-inspection/acquisition/himeji-yearbook-2020-recovery-20261210T182959-14.json",
+        "archive_commit": "9c2988908a282b6a88c9e5e772e3793f2f294e37",
+        "stop_status": "",
+        "source_pages_with_scope_holds": 0,
+        "stream_complete": true
+      },
+      {
+        "source": "西宮市統計書 令和4年版の公式Excel",
+        "publisher": "西宮市",
+        "prefecture_code": "28",
+        "original_workbooks_read": 13,
+        "complete_16_item_records": 13,
+        "inspection_records_readback": 13,
+        "last_registration_id": "nishinomiya-yearbook-2022-aaa396799c43466a4fea",
+        "evidence_path": "excel-inspection/acquisition/nishinomiya-yearbook-2022-recovery-20261210T183015-7.json",
+        "archive_commit": "bf5f08fb0270b93f690efcc2701aa1c6e2f9ae65",
+        "stop_status": "",
+        "source_pages_with_scope_holds": 0,
+        "stream_complete": true
+      },
+      {
+        "source": "姫路市統計要覧 令和1年版の公式Excel",
+        "publisher": "姫路市",
+        "prefecture_code": "28",
+        "original_workbooks_read": 19,
+        "complete_16_item_records": 19,
+        "inspection_records_readback": 19,
+        "last_registration_id": "himeji-yearbook-2019-0e26840af258e7e3073c",
+        "evidence_path": "excel-inspection/acquisition/himeji-yearbook-2019-recovery-20261210T183223-14.json",
+        "archive_commit": "37c2ebe14bd77a54a01bd8fc96d8c2d83b4e2e4a",
+        "stop_status": "",
+        "source_pages_with_scope_holds": 0,
+        "stream_complete": true
+      },
+      {
+        "source": "西宮市統計書 令和3年版の公式Excel",
+        "publisher": "西宮市",
+        "prefecture_code": "28",
+        "original_workbooks_read": 13,
+        "complete_16_item_records": 13,
+        "inspection_records_readback": 13,
+        "last_registration_id": "nishinomiya-yearbook-2021-5613d7071db6f62d5995",
+        "evidence_path": "excel-inspection/acquisition/nishinomiya-yearbook-2021-recovery-20261210T183134-7.json",
+        "archive_commit": "e4d5cc32d76c60e09a8a4986afaa985de27c2480",
+        "stop_status": "",
+        "source_pages_with_scope_holds": 0,
+        "stream_complete": true
+      },
+      {
+        "source": "西宮市統計書 令和2年版の公式Excel",
+        "publisher": "西宮市",
+        "prefecture_code": "28",
+        "original_workbooks_read": 13,
+        "complete_16_item_records": 12,
+        "inspection_records_readback": 12,
+        "last_registration_id": "nishinomiya-yearbook-2020-09b9af9e6f53c240824d",
+        "evidence_path": "excel-inspection/acquisition/nishinomiya-yearbook-2020-recovery-20261210T183404-7.json",
+        "archive_commit": "ad0195dca70ac0ba01c9e8d742eb18d1bacbe81e",
+        "stop_status": "",
+        "source_pages_with_scope_holds": 0,
+        "stream_complete": true
+      },
+      {
+        "source": "加古川市統計書 令和7年度版の公式Excel",
+        "publisher": "加古川市",
+        "prefecture_code": "28",
+        "original_workbooks_read": 104,
+        "complete_16_item_records": 104,
+        "inspection_records_readback": 104,
+        "last_registration_id": "kakogawa-yearbook-2025-d68f873a8b083150315b",
+        "evidence_path": "excel-inspection/acquisition/kakogawa-yearbook-2025-recovery-20261210T184914-98.json",
+        "archive_commit": "ccacbc71406baade93b16430b0d37655326dd96b",
+        "stop_status": "checkpoint_cutoff",
+        "source_pages_with_scope_holds": 0,
+        "stream_complete": false
+      },
+      {
+        "source": "西宮市統計書 令和1年版の公式Excel",
+        "publisher": "西宮市",
+        "prefecture_code": "28",
+        "original_workbooks_read": 13,
+        "complete_16_item_records": 13,
+        "inspection_records_readback": 13,
+        "last_registration_id": "nishinomiya-yearbook-2019-1558864e9d02538836f0",
+        "evidence_path": "excel-inspection/acquisition/nishinomiya-yearbook-2019-recovery-20261210T183635-7.json",
+        "archive_commit": "677d483a733bfe8035064d21393ba3b21beac934",
+        "stop_status": "",
+        "source_pages_with_scope_holds": 0,
+        "stream_complete": true
+      },
+      {
+        "source": "西宮市統計書 平成30年版の公式Excel",
+        "publisher": "西宮市",
+        "prefecture_code": "28",
+        "original_workbooks_read": 13,
+        "complete_16_item_records": 13,
+        "inspection_records_readback": 13,
+        "last_registration_id": "nishinomiya-yearbook-2018-672170faa0750668d956",
+        "evidence_path": "excel-inspection/acquisition/nishinomiya-yearbook-2018-recovery-20261210T183859-7.json",
+        "archive_commit": "955bd2667191c9f6f98c6c8944b6f27a3952b6ce",
+        "stop_status": "",
+        "source_pages_with_scope_holds": 0,
+        "stream_complete": true
+      },
+      {
+        "source": "西宮市統計書 平成29年版の公式Excel",
+        "publisher": "西宮市",
+        "prefecture_code": "28",
+        "original_workbooks_read": 13,
+        "complete_16_item_records": 13,
+        "inspection_records_readback": 13,
+        "last_registration_id": "nishinomiya-yearbook-2017-3cce8da0e6474991aa1a",
+        "evidence_path": "excel-inspection/acquisition/nishinomiya-yearbook-2017-recovery-20261210T184133-7.json",
+        "archive_commit": "883a937cc37f43c0aeb851fdcdb2699f8fc8f269",
+        "stop_status": "",
+        "source_pages_with_scope_holds": 0,
+        "stream_complete": true
+      },
+      {
+        "source": "磐田市統計書 令和7年版の公式Excel",
+        "publisher": "磐田市",
+        "prefecture_code": "22",
+        "original_workbooks_read": 17,
+        "complete_16_item_records": 17,
+        "inspection_records_readback": 17,
+        "last_registration_id": "iwata-yearbook-2025-0f62440fc9c381e8af3a",
+        "evidence_path": "excel-inspection/acquisition/iwata-yearbook-2025-recovery-20261210T184148-14.json",
+        "archive_commit": "73fcdd469d8b643d5eede3fc1ce46fd964ff1d6d",
+        "stop_status": "",
+        "source_pages_with_scope_holds": 0,
+        "stream_complete": true
+      },
+      {
+        "source": "西宮市統計書 平成28年版の公式Excel",
+        "publisher": "西宮市",
+        "prefecture_code": "28",
+        "original_workbooks_read": 13,
+        "complete_16_item_records": 13,
+        "inspection_records_readback": 13,
+        "last_registration_id": "nishinomiya-yearbook-2016-551783432cf0972f5ae5",
+        "evidence_path": "excel-inspection/acquisition/nishinomiya-yearbook-2016-recovery-20261210T184419-7.json",
+        "archive_commit": "35a9c65b8f798d1255f35a212cd02772297d7773",
+        "stop_status": "",
+        "source_pages_with_scope_holds": 0,
+        "stream_complete": true
+      },
+      {
+        "source": "磐田市統計書 令和6年版の公式Excel",
+        "publisher": "磐田市",
+        "prefecture_code": "22",
+        "original_workbooks_read": 17,
+        "complete_16_item_records": 17,
+        "inspection_records_readback": 17,
+        "last_registration_id": "iwata-yearbook-2024-e8e78a9513ae0b401bb3",
+        "evidence_path": "excel-inspection/acquisition/iwata-yearbook-2024-recovery-20261210T184553-14.json",
+        "archive_commit": "1d11705569b82fed68efc80015e0ff5ccf516d44",
+        "stop_status": "",
+        "source_pages_with_scope_holds": 0,
+        "stream_complete": true
+      },
+      {
+        "source": "静岡市統計書 第11～15回の公式Excel",
+        "publisher": "静岡市",
+        "prefecture_code": "22",
+        "original_workbooks_read": 16,
+        "complete_16_item_records": 0,
+        "inspection_records_readback": 0,
+        "last_registration_id": "shizuoka-city-yearbook-archive-e8d4a0bba2cd777eb1cd",
+        "evidence_path": "excel-inspection/acquisition/shizuoka-yearbook-11-15-recovery-20261210T184745-14.json",
+        "archive_commit": "1c2b784cf5abe16c62de4c698a23c08608a29992",
+        "stop_status": "",
+        "source_pages_with_scope_holds": 0,
+        "stream_complete": true
+      },
+      {
+        "source": "静岡県財政状況資料集 令和6年度の公式Excel",
+        "publisher": "静岡県",
+        "prefecture_code": "22",
+        "original_workbooks_read": 21,
+        "complete_16_item_records": 21,
+        "inspection_records_readback": 21,
+        "last_registration_id": "shizuoka-pref-fiscal-2024-ecfc7f0929af6bd51c66",
+        "evidence_path": "excel-inspection/acquisition/shizuoka-pref-fiscal-2024-recovery-20261210T184942-14.json",
+        "archive_commit": "6116ce9b864b0edf4b8ddc1d625903f1ef5c3e8a",
+        "stop_status": "checkpoint_cutoff",
+        "source_pages_with_scope_holds": 0,
+        "stream_complete": false
       }
     ],
     "finish_reason": "次の枠への保存と読戻しのため取得を締め、検査記録と公開状態を照合。",
     "resumption_candidates": [
       {
-        "prefecture_code": "22",
-        "publisher": "沼津市",
-        "source": "沼津市統計書 令和6年版の公式Excel",
-        "route": "numazu-yearbook-2024",
-        "source_page": "https://www.city.numazu.shizuoka.jp/shisei/profile/tokei/r06data/item16.htm",
-        "next_source_url": "https://www.city.numazu.shizuoka.jp/shisei/profile/tokei/r06data/i16/it16-10.xls",
-        "previous_completed_registration_id": "numazu-yearbook-2024-1b2098764aa5340c45bc",
-        "last_attempt_registration_id": "numazu-yearbook-2024-1b2098764aa5340c45bc",
-        "last_confirmed_distribution_url": "https://www.city.numazu.shizuoka.jp/shisei/profile/tokei/r06data/i16/it16-9.xls",
-        "position": "記録済み配布URLとSHAを照合し、指定位置から再開"
-      },
-      {
-        "prefecture_code": "22",
-        "publisher": "富士市",
-        "source": "富士市の年齢別・大字別・町内会別人口の公式Excel",
-        "route": "fuji-population-age-town",
-        "source_page": "https://www.city.fuji.shizuoka.jp/1005200000/p005023.html",
-        "next_source_url": "https://www.city.fuji.shizuoka.jp/documents/4965/fmervo000000z87m_1.xls",
-        "previous_completed_registration_id": "fuji-population-age-town-95f697dedf5af8ef8cc1",
-        "last_attempt_registration_id": "fuji-population-age-town-95f697dedf5af8ef8cc1",
-        "last_confirmed_distribution_url": "https://www.city.fuji.shizuoka.jp/documents/4965/fmervo000000z87l_1.xls",
-        "position": "記録済み配布URLとSHAを照合し、指定位置から再開"
-      },
-      {
         "prefecture_code": "31",
         "publisher": "鳥取県",
-        "source": "鳥取県統計年鑑 平成27年刊の公式Excel表",
-        "route": "tottori-yearbook-2015",
-        "source_page": "https://www.pref.tottori.lg.jp/254752.htm",
-        "next_source_url": "https://www.pref.tottori.lg.jp/secure/1014380/sy_2015_184.xls",
-        "previous_completed_registration_id": "tottori-yearbook-2015-c4127d088636bb4a72c3",
-        "last_attempt_registration_id": "tottori-yearbook-2015-c4127d088636bb4a72c3",
-        "last_confirmed_distribution_url": "https://www.pref.tottori.lg.jp/secure/1014380/sy_2015_183.xls",
+        "source": "鳥取県統計年鑑 平成26年刊の公式Excel表",
+        "route": "tottori-yearbook-2014",
+        "source_page": "https://www.pref.tottori.lg.jp/243144.htm",
+        "next_source_url": "https://www.pref.tottori.lg.jp/secure/948920/sy_2014_a002.xls",
+        "previous_completed_registration_id": "tottori-yearbook-2014-b3c73426f6430831826f",
+        "last_attempt_registration_id": "tottori-yearbook-2014-b3c73426f6430831826f",
+        "last_confirmed_distribution_url": "https://www.pref.tottori.lg.jp/secure/948920/sy_2014_a001.xls",
         "position": "記録済み配布URLとSHAを照合し、指定位置から再開"
       },
       {
-        "route": "shizuoka-yearbook-next-five",
         "prefecture_code": "22",
-        "publisher": "静岡市",
-        "source": "静岡市統計書 第6～10回の公式Excel",
-        "source_page": "https://www.city.shizuoka.lg.jp/p008373.html",
-        "position": "公式掲載ページの先頭から保存済みURL・原本SHAを照合し未処理分を再開"
+        "publisher": "三島市",
+        "source": "三島の統計 2026年版の公式Excel",
+        "route": "mishima-yearbook-2026",
+        "source_page": "https://www.city.mishima.shizuoka.jp/page/29644.html",
+        "next_source_url": "https://www.city.mishima.shizuoka.jp/uploaded/attachment/13629.xlsx",
+        "retry_after": "2026-12-12T03:18:08.352008+09:00",
+        "previous_completed_registration_id": null,
+        "last_attempt_registration_id": "mishima-yearbook-2026-9983a219d85b57f8f269",
+        "last_confirmed_distribution_url": "https://www.city.mishima.shizuoka.jp/uploaded/attachment/13629.xlsx",
+        "position": "公式の取得条件の変更か、別の許可済み公式配布先を確認してから再開"
+      },
+      {
+        "prefecture_code": "28",
+        "publisher": "加古川市",
+        "source": "加古川市統計書 令和7年度版の公式Excel",
+        "route": "kakogawa-yearbook-2025",
+        "source_page": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/somubu/somuka/kakogawashitokeijoho/kakogawashitokeisho/r7toukeisyo/49730.html",
+        "next_source_url": "https://www.city.kakogawa.lg.jp/material/files/group/11/R7-09-09.xlsx",
+        "previous_completed_registration_id": "kakogawa-yearbook-2025-d68f873a8b083150315b",
+        "last_attempt_registration_id": "kakogawa-yearbook-2025-d68f873a8b083150315b",
+        "last_confirmed_distribution_url": "https://www.city.kakogawa.lg.jp/material/files/group/11/R7-09-08.xlsx",
+        "position": "記録済み配布URLとSHAを照合し、指定位置から再開"
+      },
+      {
+        "prefecture_code": "22",
+        "publisher": "沼津市",
+        "source": "沼津市統計書 令和4年版の公式Excel",
+        "route": "numazu-yearbook-2022",
+        "source_page": "https://www.city.numazu.shizuoka.jp/shisei/profile/tokei/r04data/index.htm",
+        "previous_completed_registration_id": null,
+        "http_status": 404,
+        "position": "公式掲載ページがHTTP 404。許可済みの別の公式Excel配布先を確認してから再開"
+      },
+      {
+        "prefecture_code": "22",
+        "publisher": "静岡県",
+        "source": "静岡県財政状況資料集 令和6年度の公式Excel",
+        "route": "shizuoka-pref-fiscal-2024",
+        "source_page": "https://www.pref.shizuoka.jp/kensei/zaiseisuito/zaisei/1044537/1046000/1081111.html",
+        "next_source_url": "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/081/111/223018higashiizu_2024.xlsx",
+        "previous_completed_registration_id": "shizuoka-pref-fiscal-2024-ecfc7f0929af6bd51c66",
+        "last_attempt_registration_id": "shizuoka-pref-fiscal-2024-ecfc7f0929af6bd51c66",
+        "last_confirmed_distribution_url": "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/081/111/222267makinohara_2024.xlsx",
+        "position": "記録済み配布URLとSHAを照合し、指定位置から再開"
       },
       {
         "prefecture_code": "33",
@@ -35232,48 +35455,63 @@
   },
   "next_sources": [
     {
-      "prefecture_code": "22",
-      "publisher": "沼津市",
-      "source": "沼津市統計書 令和6年版の公式Excel",
-      "route": "numazu-yearbook-2024",
-      "source_page": "https://www.city.numazu.shizuoka.jp/shisei/profile/tokei/r06data/item16.htm",
-      "next_source_url": "https://www.city.numazu.shizuoka.jp/shisei/profile/tokei/r06data/i16/it16-10.xls",
-      "previous_completed_registration_id": "numazu-yearbook-2024-1b2098764aa5340c45bc",
-      "last_attempt_registration_id": "numazu-yearbook-2024-1b2098764aa5340c45bc",
-      "last_confirmed_distribution_url": "https://www.city.numazu.shizuoka.jp/shisei/profile/tokei/r06data/i16/it16-9.xls",
-      "position": "記録済み配布URLとSHAを照合し、指定位置から再開"
-    },
-    {
-      "prefecture_code": "22",
-      "publisher": "富士市",
-      "source": "富士市の年齢別・大字別・町内会別人口の公式Excel",
-      "route": "fuji-population-age-town",
-      "source_page": "https://www.city.fuji.shizuoka.jp/1005200000/p005023.html",
-      "next_source_url": "https://www.city.fuji.shizuoka.jp/documents/4965/fmervo000000z87m_1.xls",
-      "previous_completed_registration_id": "fuji-population-age-town-95f697dedf5af8ef8cc1",
-      "last_attempt_registration_id": "fuji-population-age-town-95f697dedf5af8ef8cc1",
-      "last_confirmed_distribution_url": "https://www.city.fuji.shizuoka.jp/documents/4965/fmervo000000z87l_1.xls",
-      "position": "記録済み配布URLとSHAを照合し、指定位置から再開"
-    },
-    {
       "prefecture_code": "31",
       "publisher": "鳥取県",
-      "source": "鳥取県統計年鑑 平成27年刊の公式Excel表",
-      "route": "tottori-yearbook-2015",
-      "source_page": "https://www.pref.tottori.lg.jp/254752.htm",
-      "next_source_url": "https://www.pref.tottori.lg.jp/secure/1014380/sy_2015_184.xls",
-      "previous_completed_registration_id": "tottori-yearbook-2015-c4127d088636bb4a72c3",
-      "last_attempt_registration_id": "tottori-yearbook-2015-c4127d088636bb4a72c3",
-      "last_confirmed_distribution_url": "https://www.pref.tottori.lg.jp/secure/1014380/sy_2015_183.xls",
+      "source": "鳥取県統計年鑑 平成26年刊の公式Excel表",
+      "route": "tottori-yearbook-2014",
+      "source_page": "https://www.pref.tottori.lg.jp/243144.htm",
+      "next_source_url": "https://www.pref.tottori.lg.jp/secure/948920/sy_2014_a002.xls",
+      "previous_completed_registration_id": "tottori-yearbook-2014-b3c73426f6430831826f",
+      "last_attempt_registration_id": "tottori-yearbook-2014-b3c73426f6430831826f",
+      "last_confirmed_distribution_url": "https://www.pref.tottori.lg.jp/secure/948920/sy_2014_a001.xls",
       "position": "記録済み配布URLとSHAを照合し、指定位置から再開"
     },
     {
-      "route": "shizuoka-yearbook-next-five",
       "prefecture_code": "22",
-      "publisher": "静岡市",
-      "source": "静岡市統計書 第6～10回の公式Excel",
-      "source_page": "https://www.city.shizuoka.lg.jp/p008373.html",
-      "position": "公式掲載ページの先頭から保存済みURL・原本SHAを照合し未処理分を再開"
+      "publisher": "三島市",
+      "source": "三島の統計 2026年版の公式Excel",
+      "route": "mishima-yearbook-2026",
+      "source_page": "https://www.city.mishima.shizuoka.jp/page/29644.html",
+      "next_source_url": "https://www.city.mishima.shizuoka.jp/uploaded/attachment/13629.xlsx",
+      "retry_after": "2026-12-12T03:18:08.352008+09:00",
+      "previous_completed_registration_id": null,
+      "last_attempt_registration_id": "mishima-yearbook-2026-9983a219d85b57f8f269",
+      "last_confirmed_distribution_url": "https://www.city.mishima.shizuoka.jp/uploaded/attachment/13629.xlsx",
+      "position": "公式の取得条件の変更か、別の許可済み公式配布先を確認してから再開"
+    },
+    {
+      "prefecture_code": "28",
+      "publisher": "加古川市",
+      "source": "加古川市統計書 令和7年度版の公式Excel",
+      "route": "kakogawa-yearbook-2025",
+      "source_page": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/somubu/somuka/kakogawashitokeijoho/kakogawashitokeisho/r7toukeisyo/49730.html",
+      "next_source_url": "https://www.city.kakogawa.lg.jp/material/files/group/11/R7-09-09.xlsx",
+      "previous_completed_registration_id": "kakogawa-yearbook-2025-d68f873a8b083150315b",
+      "last_attempt_registration_id": "kakogawa-yearbook-2025-d68f873a8b083150315b",
+      "last_confirmed_distribution_url": "https://www.city.kakogawa.lg.jp/material/files/group/11/R7-09-08.xlsx",
+      "position": "記録済み配布URLとSHAを照合し、指定位置から再開"
+    },
+    {
+      "prefecture_code": "22",
+      "publisher": "沼津市",
+      "source": "沼津市統計書 令和4年版の公式Excel",
+      "route": "numazu-yearbook-2022",
+      "source_page": "https://www.city.numazu.shizuoka.jp/shisei/profile/tokei/r04data/index.htm",
+      "previous_completed_registration_id": null,
+      "http_status": 404,
+      "position": "公式掲載ページがHTTP 404。許可済みの別の公式Excel配布先を確認してから再開"
+    },
+    {
+      "prefecture_code": "22",
+      "publisher": "静岡県",
+      "source": "静岡県財政状況資料集 令和6年度の公式Excel",
+      "route": "shizuoka-pref-fiscal-2024",
+      "source_page": "https://www.pref.shizuoka.jp/kensei/zaiseisuito/zaisei/1044537/1046000/1081111.html",
+      "next_source_url": "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/081/111/223018higashiizu_2024.xlsx",
+      "previous_completed_registration_id": "shizuoka-pref-fiscal-2024-ecfc7f0929af6bd51c66",
+      "last_attempt_registration_id": "shizuoka-pref-fiscal-2024-ecfc7f0929af6bd51c66",
+      "last_confirmed_distribution_url": "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/081/111/222267makinohara_2024.xlsx",
+      "position": "記録済み配布URLとSHAを照合し、指定位置から再開"
     },
     {
       "prefecture_code": "33",
@@ -35502,7 +35740,9 @@
           "source_url": "https://www.city.mishima.shizuoka.jp/uploaded/attachment/13629.xlsx",
           "source_page": "https://www.city.mishima.shizuoka.jp/page/29644.html",
           "outcome": "http_deferred",
-          "retry_after": "2026-12-12T03:18:08.352008+09:00"
+          "retry_after": "2026-12-12T03:18:08.352008+09:00",
+          "reason": "公式robots.txtがこの配布パスの自動取得を許可していないため保留",
+          "rules_url": "https://www.city.mishima.shizuoka.jp/robots.txt"
         }
       ],
       "archive_commit": "c16bfb072dc2278f25a69e2004511ae6439de9e4",
@@ -36940,6 +37180,15 @@
       "http_status": 302,
       "reason": "公式掲載ページのHTTP応答により対象一覧の取得を保留",
       "workbook_fetch_attempted": false
+    },
+    {
+      "prefecture_code": "22",
+      "publisher": "沼津市",
+      "source_page": "https://www.city.numazu.shizuoka.jp/shisei/profile/tokei/r04data/index.htm",
+      "stage": "source_page_fetch",
+      "http_status": 404,
+      "reason": "公式掲載ページのHTTP応答により対象一覧の取得を保留",
+      "workbook_fetch_attempted": false
     }
   ],
   "unresolved_acquisition": [
@@ -37090,6 +37339,15 @@
       "undetermined_reasons": {
         "activex": "BIFF8のObjまたはサブストリームの構造を確認できない"
       }
+    },
+    {
+      "registration_id": "mishima-yearbook-2026-9983a219d85b57f8f269",
+      "source_url": "https://www.city.mishima.shizuoka.jp/uploaded/attachment/13629.xlsx",
+      "source_page": "https://www.city.mishima.shizuoka.jp/page/29644.html",
+      "outcome": "http_deferred",
+      "retry_after": "2026-12-12T03:18:08.352008+09:00",
+      "reason": "公式robots.txtがこの配布パスの自動取得を許可していないため保留",
+      "rules_url": "https://www.city.mishima.shizuoka.jp/robots.txt"
     }
   ],
   "interrupted_inspection": {
@@ -37579,6 +37837,266 @@
       "last_evidence_path": "excel-inspection/acquisition/hyogo-yearbook-1995-chapters-recovery-20261210T174934-14.json",
       "verified_at_utc": "2026-12-10T17:51:58.543Z",
       "scope": "確認した公式掲載範囲のExcel配布URL"
+    },
+    "numazu-yearbook-2024": {
+      "source_page": "https://www.city.numazu.shizuoka.jp/shisei/profile/tokei/r06data/index.htm",
+      "complete_16_item_records": 209,
+      "duplicate_workbooks_excluded": 0,
+      "last_record_commit": "428f177c7af910293432373df7ff435eb8db018c",
+      "last_evidence_path": "excel-inspection/acquisition/numazu-yearbook-2024-recovery-20261210T180230-203.json",
+      "verified_at_utc": "2026-12-10T18:50:34.288Z",
+      "scope": "確認した公式掲載範囲のExcel配布URL"
+    },
+    "tottori-yearbook-2015": {
+      "source_page": "https://www.pref.tottori.lg.jp/254752.htm",
+      "complete_16_item_records": 215,
+      "duplicate_workbooks_excluded": 2,
+      "last_record_commit": "6b60ff6749110b23eaa698d2736b7e2ae0e22951",
+      "last_evidence_path": "excel-inspection/acquisition/tottori-yearbook-2015-recovery-20261210T180401-212.json",
+      "verified_at_utc": "2026-12-10T18:50:34.288Z",
+      "scope": "確認した公式掲載範囲のExcel配布URL"
+    },
+    "hyogo-yearbook-long-series": {
+      "source_page": "https://web.pref.hyogo.lg.jp/kk11/ac08_1_000000123.html",
+      "complete_16_item_records": 22,
+      "duplicate_workbooks_excluded": 0,
+      "last_record_commit": "263988ed3d857d25b109fd3ac6964a35962d18ed",
+      "last_evidence_path": "excel-inspection/acquisition/hyogo-yearbook-long-series-recovery-20261210T180623-21.json",
+      "verified_at_utc": "2026-12-10T18:50:34.288Z",
+      "scope": "確認した公式掲載範囲のExcel配布URL"
+    },
+    "numazu-yearbook-2023": {
+      "source_page": "https://www.city.numazu.shizuoka.jp/shisei/profile/tokei/r05data/index.htm",
+      "complete_16_item_records": 211,
+      "duplicate_workbooks_excluded": 0,
+      "last_record_commit": "45b446687c4953bd5a63509ef8a5fd9d7abcf428",
+      "last_evidence_path": "excel-inspection/acquisition/numazu-yearbook-2023-recovery-20261210T183704-210.json",
+      "verified_at_utc": "2026-12-10T18:50:34.288Z",
+      "scope": "確認した公式掲載範囲のExcel配布URL"
+    },
+    "amagasaki-yearbook-2025": {
+      "source_page": "https://www.city.amagasaki.hyogo.jp/shisei/sogo_annai/toukei/012toukeisho_top/1043229.html",
+      "complete_16_item_records": 21,
+      "duplicate_workbooks_excluded": 0,
+      "last_record_commit": "3c545c89e0cefb4f87ceeb10d7436232a00e9b3b",
+      "last_evidence_path": "excel-inspection/acquisition/amagasaki-yearbook-2025-recovery-20261210T180826-14.json",
+      "verified_at_utc": "2026-12-10T18:50:34.288Z",
+      "scope": "確認した公式掲載範囲のExcel配布URL"
+    },
+    "himeji-yearbook-2025": {
+      "source_page": "https://www.city.himeji.lg.jp/shisei/0000032987.html",
+      "complete_16_item_records": 19,
+      "duplicate_workbooks_excluded": 0,
+      "last_record_commit": "611e1f2a510b92ebc111364b8728d188b6c43d05",
+      "last_evidence_path": "excel-inspection/acquisition/himeji-yearbook-2025-recovery-20261210T180807-14.json",
+      "verified_at_utc": "2026-12-10T18:50:34.288Z",
+      "scope": "確認した公式掲載範囲のExcel配布URL"
+    },
+    "amagasaki-yearbook-2024": {
+      "source_page": "https://www.city.amagasaki.hyogo.jp/shisei/sogo_annai/toukei/012toukeisho_top/1040799.html",
+      "complete_16_item_records": 21,
+      "duplicate_workbooks_excluded": 0,
+      "last_record_commit": "c0b4502d085eb5eebad82cee5ebf863864a8e86a",
+      "last_evidence_path": "excel-inspection/acquisition/amagasaki-yearbook-2024-recovery-20261210T181422-14.json",
+      "verified_at_utc": "2026-12-10T18:50:34.288Z",
+      "scope": "確認した公式掲載範囲のExcel配布URL"
+    },
+    "himeji-yearbook-2024": {
+      "source_page": "https://www.city.himeji.lg.jp/shisei/0000030434.html",
+      "complete_16_item_records": 19,
+      "duplicate_workbooks_excluded": 1,
+      "last_record_commit": "1cc930d4c24f09a5a9a9603353be6b030a64edb4",
+      "last_evidence_path": "excel-inspection/acquisition/himeji-yearbook-2024-recovery-20261210T181354-14.json",
+      "verified_at_utc": "2026-12-10T18:50:34.288Z",
+      "scope": "確認した公式掲載範囲のExcel配布URL"
+    },
+    "himeji-yearbook-2023": {
+      "source_page": "https://www.city.himeji.lg.jp/shisei/0000027146.html",
+      "complete_16_item_records": 21,
+      "duplicate_workbooks_excluded": 0,
+      "last_record_commit": "7219a2d975385229b6e5feab5f5451d93d4523df",
+      "last_evidence_path": "excel-inspection/acquisition/himeji-yearbook-2023-recovery-20261210T181736-14.json",
+      "verified_at_utc": "2026-12-10T18:50:34.288Z",
+      "scope": "確認した公式掲載範囲のExcel配布URL"
+    },
+    "amagasaki-yearbook-2023": {
+      "source_page": "https://www.city.amagasaki.hyogo.jp/shisei/sogo_annai/toukei/012toukeisho_top/1037316.html",
+      "complete_16_item_records": 21,
+      "duplicate_workbooks_excluded": 0,
+      "last_record_commit": "92a41f775b84607ae6187bf5de2cd597a1126b9b",
+      "last_evidence_path": "excel-inspection/acquisition/amagasaki-yearbook-2023-recovery-20261210T181819-14.json",
+      "verified_at_utc": "2026-12-10T18:50:34.288Z",
+      "scope": "確認した公式掲載範囲のExcel配布URL"
+    },
+    "fuji-population-monthly": {
+      "source_page": "https://www.city.fuji.shizuoka.jp/1005200000/p005027.html",
+      "complete_16_item_records": 8,
+      "duplicate_workbooks_excluded": 0,
+      "last_record_commit": "aa5f1df8b7a3111cca337014a3573bd798a594c0",
+      "last_evidence_path": "excel-inspection/acquisition/fuji-population-monthly-recovery-20261210T181744-7.json",
+      "verified_at_utc": "2026-12-10T18:50:34.288Z",
+      "scope": "確認した公式掲載範囲のExcel配布URL"
+    },
+    "himeji-yearbook-2022": {
+      "source_page": "https://www.city.himeji.lg.jp/shisei/0000023815.html",
+      "complete_16_item_records": 19,
+      "duplicate_workbooks_excluded": 0,
+      "last_record_commit": "9f08a0d76ca112f57ce0691daac95797237276bb",
+      "last_evidence_path": "excel-inspection/acquisition/himeji-yearbook-2022-recovery-20261210T182157-14.json",
+      "verified_at_utc": "2026-12-10T18:50:34.288Z",
+      "scope": "確認した公式掲載範囲のExcel配布URL"
+    },
+    "nishinomiya-yearbook-2025": {
+      "source_page": "https://www.nishi.or.jp/shisei/tokei/tokeikankobutsu/tokeisho.html",
+      "complete_16_item_records": 13,
+      "duplicate_workbooks_excluded": 0,
+      "last_record_commit": "2aed34540e09d59af06eb1fb57403c4c4a4c9e0c",
+      "last_evidence_path": "excel-inspection/acquisition/nishinomiya-yearbook-2025-recovery-20261210T182204-7.json",
+      "verified_at_utc": "2026-12-10T18:50:34.288Z",
+      "scope": "確認した公式掲載範囲のExcel配布URL"
+    },
+    "himeji-yearbook-2021": {
+      "source_page": "https://www.city.himeji.lg.jp/shisei/0000020424.html",
+      "complete_16_item_records": 18,
+      "duplicate_workbooks_excluded": 1,
+      "last_record_commit": "93064946ef869b659918ef678e7a52c0351045c4",
+      "last_evidence_path": "excel-inspection/acquisition/himeji-yearbook-2021-recovery-20261210T182519-14.json",
+      "verified_at_utc": "2026-12-10T18:50:34.288Z",
+      "scope": "確認した公式掲載範囲のExcel配布URL"
+    },
+    "nishinomiya-yearbook-2024": {
+      "source_page": "https://www.nishi.or.jp/shisei/tokei/tokeikankobutsu/tokeisho_kako/toukeisyo_r6.html",
+      "complete_16_item_records": 13,
+      "duplicate_workbooks_excluded": 0,
+      "last_record_commit": "fa60b62da59974c268fa3355a9bae96f3a3dc38c",
+      "last_evidence_path": "excel-inspection/acquisition/nishinomiya-yearbook-2024-recovery-20261210T182417-7.json",
+      "verified_at_utc": "2026-12-10T18:50:34.288Z",
+      "scope": "確認した公式掲載範囲のExcel配布URL"
+    },
+    "nishinomiya-yearbook-2023": {
+      "source_page": "https://www.nishi.or.jp/shisei/tokei/tokeikankobutsu/tokeisho_kako/toukeisyo_r5.html",
+      "complete_16_item_records": 13,
+      "duplicate_workbooks_excluded": 0,
+      "last_record_commit": "bd91a43bfc5e917879f94ee38e8e11becf36845a",
+      "last_evidence_path": "excel-inspection/acquisition/nishinomiya-yearbook-2023-recovery-20261210T182624-7.json",
+      "verified_at_utc": "2026-12-10T18:50:34.288Z",
+      "scope": "確認した公式掲載範囲のExcel配布URL"
+    },
+    "himeji-yearbook-2020": {
+      "source_page": "https://www.city.himeji.lg.jp/shisei/0000017204.html",
+      "complete_16_item_records": 19,
+      "duplicate_workbooks_excluded": 0,
+      "last_record_commit": "9c2988908a282b6a88c9e5e772e3793f2f294e37",
+      "last_evidence_path": "excel-inspection/acquisition/himeji-yearbook-2020-recovery-20261210T182959-14.json",
+      "verified_at_utc": "2026-12-10T18:50:34.289Z",
+      "scope": "確認した公式掲載範囲のExcel配布URL"
+    },
+    "nishinomiya-yearbook-2022": {
+      "source_page": "https://www.nishi.or.jp/shisei/tokei/tokeikankobutsu/tokeisho_kako/toukeisyo_r4.html",
+      "complete_16_item_records": 13,
+      "duplicate_workbooks_excluded": 0,
+      "last_record_commit": "bf5f08fb0270b93f690efcc2701aa1c6e2f9ae65",
+      "last_evidence_path": "excel-inspection/acquisition/nishinomiya-yearbook-2022-recovery-20261210T183015-7.json",
+      "verified_at_utc": "2026-12-10T18:50:34.289Z",
+      "scope": "確認した公式掲載範囲のExcel配布URL"
+    },
+    "himeji-yearbook-2019": {
+      "source_page": "https://www.city.himeji.lg.jp/shisei/0000012265.html",
+      "complete_16_item_records": 19,
+      "duplicate_workbooks_excluded": 0,
+      "last_record_commit": "37c2ebe14bd77a54a01bd8fc96d8c2d83b4e2e4a",
+      "last_evidence_path": "excel-inspection/acquisition/himeji-yearbook-2019-recovery-20261210T183223-14.json",
+      "verified_at_utc": "2026-12-10T18:50:34.289Z",
+      "scope": "確認した公式掲載範囲のExcel配布URL"
+    },
+    "nishinomiya-yearbook-2021": {
+      "source_page": "https://www.nishi.or.jp/shisei/tokei/tokeikankobutsu/tokeisho_kako/toukeisyo_r3.html",
+      "complete_16_item_records": 13,
+      "duplicate_workbooks_excluded": 0,
+      "last_record_commit": "e4d5cc32d76c60e09a8a4986afaa985de27c2480",
+      "last_evidence_path": "excel-inspection/acquisition/nishinomiya-yearbook-2021-recovery-20261210T183134-7.json",
+      "verified_at_utc": "2026-12-10T18:50:34.289Z",
+      "scope": "確認した公式掲載範囲のExcel配布URL"
+    },
+    "nishinomiya-yearbook-2020": {
+      "source_page": "https://www.nishi.or.jp/shisei/tokei/tokeikankobutsu/tokeisho_kako/toukeisyo_r2.html",
+      "complete_16_item_records": 12,
+      "duplicate_workbooks_excluded": 1,
+      "last_record_commit": "ad0195dca70ac0ba01c9e8d742eb18d1bacbe81e",
+      "last_evidence_path": "excel-inspection/acquisition/nishinomiya-yearbook-2020-recovery-20261210T183404-7.json",
+      "verified_at_utc": "2026-12-10T18:50:34.289Z",
+      "scope": "確認した公式掲載範囲のExcel配布URL"
+    },
+    "nishinomiya-yearbook-2019": {
+      "source_page": "https://www.nishi.or.jp/shisei/tokei/tokeikankobutsu/tokeisho_kako/toukeisyo_r1.html",
+      "complete_16_item_records": 13,
+      "duplicate_workbooks_excluded": 0,
+      "last_record_commit": "677d483a733bfe8035064d21393ba3b21beac934",
+      "last_evidence_path": "excel-inspection/acquisition/nishinomiya-yearbook-2019-recovery-20261210T183635-7.json",
+      "verified_at_utc": "2026-12-10T18:50:34.289Z",
+      "scope": "確認した公式掲載範囲のExcel配布URL"
+    },
+    "nishinomiya-yearbook-2018": {
+      "source_page": "https://www.nishi.or.jp/shisei/tokei/tokeikankobutsu/tokeisho_kako/toukeisyo30.html",
+      "complete_16_item_records": 13,
+      "duplicate_workbooks_excluded": 0,
+      "last_record_commit": "955bd2667191c9f6f98c6c8944b6f27a3952b6ce",
+      "last_evidence_path": "excel-inspection/acquisition/nishinomiya-yearbook-2018-recovery-20261210T183859-7.json",
+      "verified_at_utc": "2026-12-10T18:50:34.289Z",
+      "scope": "確認した公式掲載範囲のExcel配布URL"
+    },
+    "nishinomiya-yearbook-2017": {
+      "source_page": "https://www.nishi.or.jp/shisei/tokei/tokeikankobutsu/tokeisho_kako/toukeisyo29.html",
+      "complete_16_item_records": 13,
+      "duplicate_workbooks_excluded": 0,
+      "last_record_commit": "883a937cc37f43c0aeb851fdcdb2699f8fc8f269",
+      "last_evidence_path": "excel-inspection/acquisition/nishinomiya-yearbook-2017-recovery-20261210T184133-7.json",
+      "verified_at_utc": "2026-12-10T18:50:34.289Z",
+      "scope": "確認した公式掲載範囲のExcel配布URL"
+    },
+    "iwata-yearbook-2025": {
+      "source_page": "https://www.city.iwata.shizuoka.jp/shiseijouhou/profile/toukei/1014742/1016203.html",
+      "complete_16_item_records": 17,
+      "duplicate_workbooks_excluded": 0,
+      "last_record_commit": "73fcdd469d8b643d5eede3fc1ce46fd964ff1d6d",
+      "last_evidence_path": "excel-inspection/acquisition/iwata-yearbook-2025-recovery-20261210T184148-14.json",
+      "verified_at_utc": "2026-12-10T18:50:34.289Z",
+      "scope": "確認した公式掲載範囲のExcel配布URL"
+    },
+    "nishinomiya-yearbook-2016": {
+      "source_page": "https://www.nishi.or.jp/shisei/tokei/tokeikankobutsu/tokeisho_kako/toukeisyo28.html",
+      "complete_16_item_records": 13,
+      "duplicate_workbooks_excluded": 0,
+      "last_record_commit": "35a9c65b8f798d1255f35a212cd02772297d7773",
+      "last_evidence_path": "excel-inspection/acquisition/nishinomiya-yearbook-2016-recovery-20261210T184419-7.json",
+      "verified_at_utc": "2026-12-10T18:50:34.289Z",
+      "scope": "確認した公式掲載範囲のExcel配布URL"
+    },
+    "iwata-yearbook-2024": {
+      "source_page": "https://www.city.iwata.shizuoka.jp/shiseijouhou/profile/toukei/1014742/1014744.html",
+      "complete_16_item_records": 17,
+      "duplicate_workbooks_excluded": 0,
+      "last_record_commit": "1d11705569b82fed68efc80015e0ff5ccf516d44",
+      "last_evidence_path": "excel-inspection/acquisition/iwata-yearbook-2024-recovery-20261210T184553-14.json",
+      "verified_at_utc": "2026-12-10T18:50:34.289Z",
+      "scope": "確認した公式掲載範囲のExcel配布URL"
+    },
+    "shizuoka-yearbook-11-15": {
+      "source_page": "https://www.city.shizuoka.lg.jp/p008373.html",
+      "complete_16_item_records": 0,
+      "duplicate_workbooks_excluded": 16,
+      "last_record_commit": "1c2b784cf5abe16c62de4c698a23c08608a29992",
+      "last_evidence_path": "excel-inspection/acquisition/shizuoka-yearbook-11-15-recovery-20261210T184745-14.json",
+      "verified_at_utc": "2026-12-10T18:50:34.289Z",
+      "scope": "確認した公式掲載範囲のExcel配布URL"
     }
+  },
+  "tottori_yearbook_2014": {
+    "source_page": "https://www.pref.tottori.lg.jp/243144.htm",
+    "official_excel_links_observed": 217,
+    "distribution_directory_digits": 6,
+    "checked_at_utc": "2026-12-10T18:16:31Z",
+    "earlier_source_page_retry_after": "2026-12-11T03:14:22.024968+09:00",
+    "inspection_records_readback_this_run": 215
   }
 }
