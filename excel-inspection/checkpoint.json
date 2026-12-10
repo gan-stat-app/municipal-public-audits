@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T20:19:09.888Z",
-  "archive_parent_commit": "ea1fd122e90d35a97cd06cb07b802163f05d3c23",
+  "checked_at_utc": "2026-12-10T20:19:17.456Z",
+  "archive_parent_commit": "3f01300c5db262b7b6d909b783a865f372fd0277",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "288e7cbe0f1bae39d3fcb8c8ca955d7f8a4a2ba6",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 529,
+    "ready_registration_count": 536,
     "ready_batches": [
       {
         "prefecture_code": "28",
@@ -1729,6 +1729,25 @@
         "evidence_path": "excel-inspection/acquisition/kakogawa-yearbook-2023-recovery-20261210T201907-21.json",
         "archive_commit": "ea1fd122e90d35a97cd06cb07b802163f05d3c23",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "28",
+        "first_ready_at_utc": "2026-12-10T20:19:17.456Z",
+        "count": 7,
+        "registration_ids": [
+          "himeji-ward-age-population-c270868de22904769a2c",
+          "himeji-ward-age-population-4c40e0e9c565b2fc65c1",
+          "himeji-ward-age-population-913f2d71da34902b06a2",
+          "himeji-ward-age-population-e598aa7d21b1ab56f9e5",
+          "himeji-ward-age-population-accc9928862ff5e9b2da",
+          "himeji-ward-age-population-3258c019ef5552255618",
+          "himeji-ward-age-population-cc5cc21536b0efdd184f"
+        ],
+        "batch_sha256": "6615a0ac96a0e3bce34792bb03c3ce71fbbfcb052be321ae2d2223a716f8bdd3",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/himeji-ward-age-population-recovery-20261210T201914-42.json",
+        "archive_commit": "3f01300c5db262b7b6d909b783a865f372fd0277",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1767,9 +1786,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T20:19:09.888Z",
+      "checked_at_utc": "2026-12-10T20:19:17.456Z",
       "active_publication_pr": 1230,
-      "ready_registrations": 529,
+      "ready_registrations": 536,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -1787,14 +1806,14 @@
       "most_recent_published_pr": 1229,
       "ready_registrations_by_prefecture": {
         "22": 176,
-        "28": 188,
+        "28": 195,
         "31": 165
       },
       "ready_reconciled_main_commit": "288e7cbe0f1bae39d3fcb8c8ca955d7f8a4a2ba6",
       "held_source_page_count": 148,
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 501,
-      "ready_not_selected_for_active_publication": 28,
+      "ready_not_selected_for_active_publication": 35,
       "run_started_at_utc": "2026-12-10T19:59:57.628Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -38409,18 +38428,18 @@
       "last_registration_id": "shizuoka-pref-fiscal-2012-7fbdb1c648a7f18b2bf6"
     },
     "himeji-ward-age-population": {
-      "read": 42,
-      "complete": 42,
-      "readback": 42,
+      "read": 49,
+      "complete": 49,
+      "readback": 49,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 347.563,
+      "acquisition_and_scan_seconds": 404.34,
       "holds": [],
-      "archive_commit": "f5bd13ebbd5f0466c565d9d79990adfa307b6d3c",
-      "evidence_path": "excel-inspection/acquisition/himeji-ward-age-population-recovery-20261210T201616-35.json",
-      "source_page": "https://www.city.himeji.lg.jp/shisei/0000031961.html",
-      "last_source_url": "https://www.city.himeji.lg.jp/shisei/cmsfiles/contents/0000031/31961/h022599.xls",
-      "last_registration_id": "himeji-ward-age-population-ba818b27185e7ea202b0"
+      "archive_commit": "3f01300c5db262b7b6d909b783a865f372fd0277",
+      "evidence_path": "excel-inspection/acquisition/himeji-ward-age-population-recovery-20261210T201914-42.json",
+      "source_page": "https://www.city.himeji.lg.jp/shisei/0000032499.html",
+      "last_source_url": "https://www.city.himeji.lg.jp/shisei/cmsfiles/contents/0000032/32499/03.xls",
+      "last_registration_id": "himeji-ward-age-population-cc5cc21536b0efdd184f"
     },
     "kakogawa-yearbook-2023": {
       "read": 28,
