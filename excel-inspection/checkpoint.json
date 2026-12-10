@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T01:21:42.867Z",
-  "archive_parent_commit": "08c92f5c5cb8a5e7ce4ca723115acfb2dcc80463",
+  "checked_at_utc": "2026-12-10T01:21:48.016Z",
+  "archive_parent_commit": "8d473e656df612246ff3ec75ced9a9d762095530",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "027d7017468e4ceb0a38cbafe32bb3ae17c0c30a",
     "last_processed_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
-    "ready_registration_count": 1212,
+    "ready_registration_count": 1220,
     "ready_batches": [
       {
         "prefecture_code": "15",
@@ -2940,6 +2940,26 @@
         "evidence_path": "excel-inspection/acquisition/niigata-economic-indicators-2018-2026-12-10-008.json",
         "archive_commit": "08c92f5c5cb8a5e7ce4ca723115acfb2dcc80463",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "27",
+        "first_ready_at_utc": "2026-12-10T01:21:48.016Z",
+        "count": 8,
+        "registration_ids": [
+          "osaka-monthly-population-0dc3e708c9822debd9de",
+          "osaka-monthly-population-61642158d5f82bc564a0",
+          "osaka-monthly-population-2320c9462e4db9da5f73",
+          "osaka-monthly-population-1084b29aaffa2df41a5e",
+          "osaka-monthly-population-8cba50c2381e193fee65",
+          "osaka-monthly-population-e0e676447118948ad60a",
+          "osaka-monthly-population-7fe675763c41216d907a",
+          "osaka-monthly-population-c5fb41bcf47974474e90"
+        ],
+        "batch_sha256": "36a55d14991081655861cfda0e935db3699fea32f3a7e95bc8c788fe4c8399e0",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/osaka-monthly-population-2026-12-10-012.json",
+        "archive_commit": "8d473e656df612246ff3ec75ced9a9d762095530",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -3001,9 +3021,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T01:21:42.866Z",
+      "checked_at_utc": "2026-12-10T01:21:48.016Z",
       "active_publication_pr": 1195,
-      "ready_registrations": 1212,
+      "ready_registrations": 1220,
       "status": "main_ci_pending",
       "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
       "held_registrations": 108,
@@ -3019,14 +3039,14 @@
       "ready_registrations_by_prefecture": {
         "15": 107,
         "22": 286,
-        "27": 627,
+        "27": 635,
         "40": 192
       },
       "ready_reconciled_main_commit": "718d981f7f75d9f1705e52c551d0414b834b21e5",
       "held_source_page_count": 142,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 505,
-      "ready_not_selected_for_active_publication": 707,
+      "ready_not_selected_for_active_publication": 715,
       "run_started_at_utc": "2026-12-10T01:02:13.167Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -19293,18 +19313,18 @@
       "last_registration_id": "niigata-economic-indicators-2018-49a8a070ac5404d2848f"
     },
     "osaka-monthly-population": {
-      "read": 11,
-      "complete": 11,
-      "readback": 11,
+      "read": 19,
+      "complete": 19,
+      "readback": 19,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 86.656,
+      "acquisition_and_scan_seconds": 150.005,
       "holds": [],
-      "archive_commit": "97f5e0e5e7e9e6e3b0630f910796ee8c65272005",
-      "evidence_path": "excel-inspection/acquisition/osaka-monthly-population-2026-12-10-001.json",
+      "archive_commit": "8d473e656df612246ff3ec75ced9a9d762095530",
+      "evidence_path": "excel-inspection/acquisition/osaka-monthly-population-2026-12-10-012.json",
       "source_page": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000541634.html",
-      "last_source_url": "https://www.city.osaka.lg.jp/toshikeikaku/cmsfiles/contents/0000541/541634/R8_1_suikei.xlsx",
-      "last_registration_id": "osaka-monthly-population-986ac843311d284af657"
+      "last_source_url": "https://www.city.osaka.lg.jp/toshikeikaku/cmsfiles/contents/0000541/541634/H12-10-kokuchojinkou.xlsx",
+      "last_registration_id": "osaka-monthly-population-c5fb41bcf47974474e90"
     }
   },
   "source_scope_holds": [
