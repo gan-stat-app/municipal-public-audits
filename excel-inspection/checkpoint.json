@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T19:45:42.336Z",
-  "archive_parent_commit": "4d824b005f6bb2dbc077405288eb0f819a87bdfe",
+  "checked_at_utc": "2026-12-10T19:45:48.727Z",
+  "archive_parent_commit": "9fcae5d6808cf4e83c53116ee88bcfd952dc49af",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "d551d20d2bac637747683af2408cb8ed332882f1",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 517,
+    "ready_registration_count": 524,
     "ready_batches": [
       {
         "prefecture_code": "28",
@@ -1738,6 +1738,25 @@
         "evidence_path": "excel-inspection/acquisition/kakogawa-yearbook-2024-recovery-20261210T194540-133.json",
         "archive_commit": "4d824b005f6bb2dbc077405288eb0f819a87bdfe",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "31",
+        "first_ready_at_utc": "2026-12-10T19:45:48.727Z",
+        "count": 7,
+        "registration_ids": [
+          "tottori-yearbook-2012-6582f3b10208a9ee4d3b",
+          "tottori-yearbook-2012-531d5c3181ee4f38c16d",
+          "tottori-yearbook-2012-84cc4f21b9e3e5bab72a",
+          "tottori-yearbook-2012-5a6331978fa925ec9d5f",
+          "tottori-yearbook-2012-8e491ef718357add0e0b",
+          "tottori-yearbook-2012-29a443c6a8757add3d26",
+          "tottori-yearbook-2012-820e7de34d4bf0d22e7d"
+        ],
+        "batch_sha256": "41e3b777d8cf232e4e56713ecdae3b79388e93580ca83ff9a0289c545da3dd9f",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2012-recovery-20261210T194546-9.json",
+        "archive_commit": "9fcae5d6808cf4e83c53116ee88bcfd952dc49af",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1776,9 +1795,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T19:45:42.336Z",
+      "checked_at_utc": "2026-12-10T19:45:48.727Z",
       "active_publication_pr": 1229,
-      "ready_registrations": 517,
+      "ready_registrations": 524,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -1797,13 +1816,13 @@
       "ready_registrations_by_prefecture": {
         "22": 231,
         "28": 200,
-        "31": 86
+        "31": 93
       },
       "ready_reconciled_main_commit": "d551d20d2bac637747683af2408cb8ed332882f1",
       "held_source_page_count": 146,
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 503,
-      "ready_not_selected_for_active_publication": 14,
+      "ready_not_selected_for_active_publication": 21,
       "run_started_at_utc": "2026-12-10T19:00:00.280Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -37623,12 +37642,12 @@
       "last_registration_id": "hyogo-city-indicators-2025-c94fa10b1c9398163c56"
     },
     "tottori-yearbook-2012": {
-      "read": 8,
-      "complete": 8,
-      "readback": 8,
+      "read": 15,
+      "complete": 15,
+      "readback": 15,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 71.282,
+      "acquisition_and_scan_seconds": 129.781,
       "holds": [
         {
           "registration_id": "tottori-yearbook-2012-6582f3b10208a9ee4d3b",
@@ -37638,11 +37657,11 @@
           "retry_after": "2026-12-11T04:43:22.657556+09:00"
         }
       ],
-      "archive_commit": "628d8945313fe2c25c622f3f668002921160813a",
-      "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2012-recovery-20261210T193334-7.json",
+      "archive_commit": "9fcae5d6808cf4e83c53116ee88bcfd952dc49af",
+      "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2012-recovery-20261210T194546-9.json",
       "source_page": "https://www.pref.tottori.lg.jp/209756.htm",
-      "last_source_url": "https://www.pref.tottori.lg.jp/secure/780375/sy_2012_015.xls",
-      "last_registration_id": "tottori-yearbook-2012-6582f3b10208a9ee4d3b"
+      "last_source_url": "https://www.pref.tottori.lg.jp/secure/780375/sy_2012_021.xls",
+      "last_registration_id": "tottori-yearbook-2012-820e7de34d4bf0d22e7d"
     },
     "hyogo-city-indicators-2024": {
       "read": 15,
