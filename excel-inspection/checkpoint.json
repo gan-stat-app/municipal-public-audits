@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T03:49:24.476Z",
-  "archive_parent_commit": "930e007219aa52991b4661c9f2936ef0d50a5961",
+  "checked_at_utc": "2026-12-10T03:49:57.121Z",
+  "archive_parent_commit": "1ef827c2f6dd87937fac0391684d8604d243d09d",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -1878,7 +1878,28 @@
         "40": 116
       },
       "status": "ci_pending",
-      "production_verified": false
+      "production_verified": false,
+      "current_pr_ci": {
+        "event": "pull_request",
+        "sha": "da52ffecf688421655f28ee958dbfc25dab5211e",
+        "run": 48466592656,
+        "status": "in_progress",
+        "conclusion": null,
+        "jobs": [
+          {
+            "name": "scope",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "feature-review (national-inspection-table)",
+            "status": "in_progress",
+            "conclusion": null,
+            "step": "Check publication boundary without rebuilding unrelated data"
+          }
+        ],
+        "passed": false
+      }
     },
     "checked_prs_url": "https://github.com/gan-stat-app/municipal-smr-site/pulls",
     "issue_url": "https://github.com/gan-stat-app/municipal-smr-site/issues/671",
@@ -1889,14 +1910,14 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T03:49:24.476Z",
+      "checked_at_utc": "2026-12-10T03:49:56.753Z",
       "active_publication_pr": 1201,
       "ready_registrations": 660,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
       "held_registrations": 108,
-      "site_publication_increment": 0,
-      "ci_run": 48465170472,
+      "site_publication_increment": 1494,
+      "ci_run": 48466592656,
       "workers_deployment": {
         "id": "067c132e-5a65-4d9a-8f0d-d2c08ec4aae8",
         "commit": "6f1d95037ed7cb8583d2c5bb9b8c97169ce186a9",
@@ -21346,82 +21367,128 @@
     "next_chapter_page": null
   },
   "last_inspection_summary": {
-    "run_started_at_utc": "2026-12-10T02:04:59.314Z",
-    "run_finished_at_utc": "2026-12-10T02:49:55.764Z",
-    "wall_duration_seconds": 2696,
-    "first_valid_retrieval": "2026-12-10T11:05:08+09:00",
-    "last_valid_retrieval": "2026-12-10T11:49:09+09:00",
-    "retrieval_span_seconds": 2641,
-    "original_workbooks_read": 965,
-    "complete_16_item_records": 957,
+    "run_started_at_utc": "2026-12-10T03:01:36.802Z",
+    "run_finished_at_utc": "2026-12-10T03:49:56.753Z",
+    "wall_duration_seconds": 2900,
+    "first_valid_retrieval": "2026-12-10T12:01:43+09:00",
+    "last_valid_retrieval": "2026-12-10T12:49:11+09:00",
+    "retrieval_span_seconds": 2848,
+    "original_workbooks_read": 1173,
+    "complete_16_item_records": 1172,
     "prior_inspection_records_saved_and_readback": 0,
-    "inspection_records_readback_verified": 957,
-    "duplicate_workbooks_excluded": 8,
-    "duplicate_bytes_excluded_from_records": 100078,
+    "inspection_records_readback_verified": 1172,
+    "duplicate_workbooks_excluded": 1,
+    "duplicate_bytes_excluded_from_records": 38912,
     "new_originals_archived": 0,
     "new_original_archive_bytes": 0,
-    "acquisition_and_scan_seconds": 9219.393,
+    "acquisition_and_scan_seconds": 11087.702,
     "official_zip_workbooks_read": 0,
     "official_zip_requests": 0,
     "official_zip_request_seconds": 0,
     "official_zip_member_scan_seconds": 0,
-    "direct_workbooks_read": 965,
-    "direct_acquisition_and_scan_seconds": 9219.393,
+    "direct_workbooks_read": 1173,
+    "direct_acquisition_and_scan_seconds": 11087.702,
     "prefecture_record_counts": {
-      "12": 29,
-      "13": 130,
-      "15": 60,
-      "22": 278,
-      "31": 207,
-      "40": 253
+      "13": 302,
+      "22": 296,
+      "31": 307,
+      "40": 267
     },
     "prefecture_new_16_item_counts": {
-      "12": 29,
-      "13": 130,
-      "15": 60,
-      "22": 278,
-      "31": 207,
-      "40": 253
+      "13": 302,
+      "22": 296,
+      "31": 307,
+      "40": 267
     },
-    "published_registrations": 501,
+    "published_registrations": 1494,
     "site_publications": [
       {
-        "number": 1197,
-        "count": 501,
+        "number": 1198,
+        "count": 514,
         "counts": {
-          "12": 140,
-          "15": 60,
-          "22": 159,
-          "40": 142
+          "12": 29,
+          "15": 65,
+          "22": 169,
+          "31": 90,
+          "40": 161
         },
         "totals": {
-          "12": 531,
-          "15": 3210,
-          "22": 2234,
-          "40": 1251
+          "12": 560,
+          "15": 3275,
+          "22": 2403,
+          "31": 91,
+          "40": 1412
         },
-        "merge": "95b4f5402dc5395da3b69b734bbf42993a30f249"
+        "merge": "045e490284f87560f92963369163d43434cc42d4"
+      },
+      {
+        "number": 1199,
+        "count": 468,
+        "counts": {
+          "13": 130,
+          "22": 120,
+          "31": 117,
+          "40": 101
+        },
+        "totals": {
+          "13": 7425,
+          "22": 2523,
+          "31": 208,
+          "40": 1513
+        },
+        "merge": "63e39d8ad3354a72f03945bcbb56cbb8c452d4f1"
+      },
+      {
+        "number": 1200,
+        "count": 512,
+        "counts": {
+          "13": 132,
+          "22": 136,
+          "31": 129,
+          "40": 115
+        },
+        "totals": {
+          "13": 7557,
+          "22": 2659,
+          "31": 337,
+          "40": 1628
+        },
+        "merge": "6f1d95037ed7cb8583d2c5bb9b8c97169ce186a9"
       }
     ],
-    "previous_ready_registrations": 526,
-    "new_ready_registrations": 957,
+    "previous_ready_registrations": 982,
+    "new_ready_registrations": 1172,
     "complete_records_with_publication_held": 0,
-    "ready_after_publication": 982,
-    "ready_not_selected_for_active_publication": 468,
+    "ready_after_publication": 660,
+    "ready_not_selected_for_active_publication": 150,
     "partial_or_failed_attempts": [
       {
-        "registration_id": "b009191e-1ad4-4fa3-a9e4-ece198fa071f",
-        "source_url": "https://data.bodik.jp/dataset/5c1a0101-36c6-4699-ba5c-4243f1a95386/resource/b009191e-1ad4-4fa3-a9e4-ece198fa071f/download/201104tourokujinkou.xls",
-        "source_page": "https://data.bodik.jp/dataset/401005_tourokujinkou",
+        "registration_id": "shizuoka-city-yearbook-archive-c1b0e1b25b899c2e615d",
+        "source_url": "https://www.city.shizuoka.lg.jp/documents/5645/000671519_1.xls",
+        "source_page": "https://www.city.shizuoka.lg.jp/s2934/s005768.html",
+        "outcome": "transport_error",
+        "error_type": "TimeoutError"
+      },
+      {
+        "registration_id": "60ad0e6f-5096-4758-bf4d-5fc93b460b15",
+        "source_url": "https://data.bodik.jp/dataset/9218001d-e2b5-4369-b4cc-3cadeb7fe992/resource/60ad0e6f-5096-4758-bf4d-5fc93b460b15/download/201105suikeijinkou.xls",
+        "source_page": "https://data.bodik.jp/dataset/401005_suikeijinkou",
         "outcome": "parse_error",
         "error_type": "ValueError"
       }
     ],
     "unresolved_attempts": [
       {
-        "registration_id": "b009191e-1ad4-4fa3-a9e4-ece198fa071f",
-        "source_url": "https://data.bodik.jp/dataset/5c1a0101-36c6-4699-ba5c-4243f1a95386/resource/b009191e-1ad4-4fa3-a9e4-ece198fa071f/download/201104tourokujinkou.xls",
-        "source_page": "https://data.bodik.jp/dataset/401005_tourokujinkou",
+        "registration_id": "shizuoka-city-yearbook-archive-c1b0e1b25b899c2e615d",
+        "source_url": "https://www.city.shizuoka.lg.jp/documents/5645/000671519_1.xls",
+        "source_page": "https://www.city.shizuoka.lg.jp/s2934/s005768.html",
+        "outcome": "transport_error",
+        "error_type": "TimeoutError"
+      },
+      {
+        "registration_id": "60ad0e6f-5096-4758-bf4d-5fc93b460b15",
+        "source_url": "https://data.bodik.jp/dataset/9218001d-e2b5-4369-b4cc-3cadeb7fe992/resource/60ad0e6f-5096-4758-bf4d-5fc93b460b15/download/201105suikeijinkou.xls",
+        "source_page": "https://data.bodik.jp/dataset/401005_suikeijinkou",
         "outcome": "parse_error",
         "error_type": "ValueError"
       }
@@ -21433,13 +21500,13 @@
         "source": "統計書 第1～21回の利用条件を確認したExcel",
         "publisher": "静岡市",
         "prefecture_code": "22",
-        "original_workbooks_read": 286,
-        "complete_16_item_records": 278,
-        "inspection_records_readback": 278,
-        "last_registration_id": "shizuoka-city-yearbook-archive-f541c7d0dda3f16ed14d",
-        "evidence_path": "excel-inspection/acquisition/shizuoka-city-yearbook-archive-2026-12-10-1592.json",
-        "archive_commit": "9ad5bb3cab39855b4423e4de201d69c6cce572c4",
-        "stop_status": "checkpoint_cutoff",
+        "original_workbooks_read": 296,
+        "complete_16_item_records": 296,
+        "inspection_records_readback": 296,
+        "last_registration_id": "shizuoka-city-yearbook-archive-c1b0e1b25b899c2e615d",
+        "evidence_path": "excel-inspection/acquisition/shizuoka-city-yearbook-archive-2026-12-10-1888.json",
+        "archive_commit": "176bf7b4a327555af91988fcfe23544337acd71e",
+        "stop_status": "next_after_source_hold",
         "source_pages_with_scope_holds": 0,
         "stream_complete": false
       },
@@ -21447,124 +21514,26 @@
         "source": "各月末登録人口・月初推計人口・人口異動・年齢別人口",
         "publisher": "北九州市",
         "prefecture_code": "40",
-        "original_workbooks_read": 253,
-        "complete_16_item_records": 253,
-        "inspection_records_readback": 253,
-        "last_registration_id": "fb9cb639-6dde-4fed-a780-7059aee3351f",
-        "evidence_path": "excel-inspection/acquisition/kitakyushu-bodik-population-2026-12-10-303.json",
-        "archive_commit": "d220efc4a99a90809c23881b2dc328e947220565",
+        "original_workbooks_read": 268,
+        "complete_16_item_records": 267,
+        "inspection_records_readback": 267,
+        "last_registration_id": "c4f12195-49a8-4a49-bea4-17063ff54ead",
+        "evidence_path": "excel-inspection/acquisition/kitakyushu-bodik-population-2026-12-10-574.json",
+        "archive_commit": "b2b3137ad53371a25b6307d4d2cfa5a65a2e5b4f",
         "stop_status": "checkpoint_cutoff",
         "source_pages_with_scope_holds": 0,
         "stream_complete": false
-      },
-      {
-        "source": "2011年度ニイガタ地域経済指標の公式Excel表",
-        "publisher": "新潟県",
-        "prefecture_code": "15",
-        "original_workbooks_read": 12,
-        "complete_16_item_records": 12,
-        "inspection_records_readback": 12,
-        "last_registration_id": "niigata-economic-indicators-2011-584495d4375106569397",
-        "evidence_path": "excel-inspection/acquisition/niigata-economic-indicators-2011-2026-12-10-009.json",
-        "archive_commit": "86e49ceb444cdbb6092a4ceae163e147cfb9d303",
-        "stop_status": "",
-        "source_pages_with_scope_holds": 0,
-        "stream_complete": true
-      },
-      {
-        "source": "令和2年国勢調査・移動人口の男女年齢等集計",
-        "publisher": "千葉市",
-        "prefecture_code": "12",
-        "original_workbooks_read": 4,
-        "complete_16_item_records": 4,
-        "inspection_records_readback": 4,
-        "last_registration_id": "chiba-census-2020-migration-98cde53c6a99b6b53c20",
-        "evidence_path": "excel-inspection/acquisition/chiba-census-2020-migration-2026-12-10-001.json",
-        "archive_commit": "0e9bfd3240bb28bbbb45ef5f3c30071e1bb6b7e6",
-        "stop_status": "",
-        "source_pages_with_scope_holds": 0,
-        "stream_complete": true
       },
       {
         "source": "鳥取県統計年鑑 令和7年刊の公式Excel表",
         "publisher": "鳥取県",
         "prefecture_code": "31",
-        "original_workbooks_read": 207,
-        "complete_16_item_records": 207,
-        "inspection_records_readback": 207,
-        "last_registration_id": "tottori-yearbook-2025-592bc169b4083ce0ff67",
-        "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2025-2026-12-10-203.json",
-        "archive_commit": "4387312efc7cb704ca34411e887a8a615487b42c",
-        "stop_status": "checkpoint_cutoff",
-        "source_pages_with_scope_holds": 0,
-        "stream_complete": false
-      },
-      {
-        "source": "2010年度ニイガタ地域経済指標の公式Excel表",
-        "publisher": "新潟県",
-        "prefecture_code": "15",
-        "original_workbooks_read": 12,
-        "complete_16_item_records": 12,
-        "inspection_records_readback": 12,
-        "last_registration_id": "niigata-economic-indicators-2010-97275f50352f0f60721a",
-        "evidence_path": "excel-inspection/acquisition/niigata-economic-indicators-2010-2026-12-10-009.json",
-        "archive_commit": "a98a5635e5537d25f2383455de2b104d033b067a",
-        "stop_status": "",
-        "source_pages_with_scope_holds": 0,
-        "stream_complete": true
-      },
-      {
-        "source": "令和2年国勢調査・人口、就業、従業地・通学地等の集計表",
-        "publisher": "千葉市",
-        "prefecture_code": "12",
-        "original_workbooks_read": 25,
-        "complete_16_item_records": 25,
-        "inspection_records_readback": 25,
-        "last_registration_id": "chiba-census-2020-tables-646e3d058e353b38c1cd",
-        "evidence_path": "excel-inspection/acquisition/chiba-census-2020-tables-2026-12-10-024.json",
-        "archive_commit": "04eedd53bd99348154bb9607066e559ff50bfbd9",
-        "stop_status": "",
-        "source_pages_with_scope_holds": 0,
-        "stream_complete": true
-      },
-      {
-        "source": "2009年度ニイガタ地域経済指標の公式Excel表",
-        "publisher": "新潟県",
-        "prefecture_code": "15",
-        "original_workbooks_read": 12,
-        "complete_16_item_records": 12,
-        "inspection_records_readback": 12,
-        "last_registration_id": "niigata-economic-indicators-2009-d7da14bf8adb7398cae3",
-        "evidence_path": "excel-inspection/acquisition/niigata-economic-indicators-2009-2026-12-10-008.json",
-        "archive_commit": "d7ecc9660e43b66bfc028443beef1d6a8ede1a54",
-        "stop_status": "",
-        "source_pages_with_scope_holds": 0,
-        "stream_complete": true
-      },
-      {
-        "source": "2008年度ニイガタ地域経済指標の公式Excel表",
-        "publisher": "新潟県",
-        "prefecture_code": "15",
-        "original_workbooks_read": 12,
-        "complete_16_item_records": 12,
-        "inspection_records_readback": 12,
-        "last_registration_id": "niigata-economic-indicators-2008-5ca826050257782ecc39",
-        "evidence_path": "excel-inspection/acquisition/niigata-economic-indicators-2008-2026-12-10-010.json",
-        "archive_commit": "df24d18ddec4356277fefc82ae5cc999021dc47d",
-        "stop_status": "",
-        "source_pages_with_scope_holds": 0,
-        "stream_complete": true
-      },
-      {
-        "source": "2007年度ニイガタ地域経済指標の公式Excel表",
-        "publisher": "新潟県",
-        "prefecture_code": "15",
-        "original_workbooks_read": 12,
-        "complete_16_item_records": 12,
-        "inspection_records_readback": 12,
-        "last_registration_id": "niigata-economic-indicators-2007-6fb245eea18480ea3534",
-        "evidence_path": "excel-inspection/acquisition/niigata-economic-indicators-2007-2026-12-10-008.json",
-        "archive_commit": "b101269b5de2664f5157b52fc42db1497194daa2",
+        "original_workbooks_read": 74,
+        "complete_16_item_records": 74,
+        "inspection_records_readback": 74,
+        "last_registration_id": "tottori-yearbook-2025-66dff006d415194e3921",
+        "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2025-2026-12-10-280.json",
+        "archive_commit": "fa6d53d1c140bec1ea90d0645fa9f7866c501c01",
         "stop_status": "",
         "source_pages_with_scope_holds": 0,
         "stream_complete": true
@@ -21573,46 +21542,57 @@
         "source": "人口の動き 令和5〜7年の公式Excel統計表",
         "publisher": "東京都",
         "prefecture_code": "13",
-        "original_workbooks_read": 130,
-        "complete_16_item_records": 130,
-        "inspection_records_readback": 130,
-        "last_registration_id": "tokyo-population-movement-b648fc4d920b0cfca433",
-        "evidence_path": "excel-inspection/acquisition/tokyo-population-movement-2026-12-10-126.json",
-        "archive_commit": "b6c8d356749b25ea25c7613fcd66f9f4096c3b12",
+        "original_workbooks_read": 14,
+        "complete_16_item_records": 14,
+        "inspection_records_readback": 14,
+        "last_registration_id": "tokyo-population-movement-8f8652ac8eba3d71e9db",
+        "evidence_path": "excel-inspection/acquisition/tokyo-population-movement-2026-12-10-131.json",
+        "archive_commit": "7b55a59c1ce5937ef1d73df78b7af0de0c5df8cd",
+        "stop_status": "",
+        "source_pages_with_scope_holds": 0,
+        "stream_complete": true
+      },
+      {
+        "source": "人口の動き 令和2〜4年の公式Excel統計表",
+        "publisher": "東京都",
+        "prefecture_code": "13",
+        "original_workbooks_read": 144,
+        "complete_16_item_records": 144,
+        "inspection_records_readback": 144,
+        "last_registration_id": "tokyo-population-movement-2020-2022-b67c434489970b7e3ec1",
+        "evidence_path": "excel-inspection/acquisition/tokyo-population-movement-2020-2022-2026-12-10-140.json",
+        "archive_commit": "f652bf4ddd65cc58e5c37588fa8bd0a191333081",
+        "stop_status": "",
+        "source_pages_with_scope_holds": 0,
+        "stream_complete": true
+      },
+      {
+        "source": "鳥取県統計年鑑 令和6年刊の公式Excel表",
+        "publisher": "鳥取県",
+        "prefecture_code": "31",
+        "original_workbooks_read": 233,
+        "complete_16_item_records": 233,
+        "inspection_records_readback": 233,
+        "last_registration_id": "tottori-yearbook-2024-6b44e9c765e60641297d",
+        "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2024-2026-12-10-231.json",
+        "archive_commit": "930e007219aa52991b4661c9f2936ef0d50a5961",
         "stop_status": "checkpoint_cutoff",
         "source_pages_with_scope_holds": 0,
         "stream_complete": false
-      }
-    ],
-    "source_connection_recoveries": [
+      },
       {
-        "prefecture_code": "31",
-        "publisher": "鳥取県",
-        "robots_verified_at": "2026-12-10T11:17:25.196510+09:00",
-        "first_original_read_at": "2026-12-10T11:17:52+09:00",
-        "source_page": "https://www.pref.tottori.lg.jp/327370.htm",
-        "official_excel_links": 281,
-        "additional_official_link_count": 3,
-        "initial_preflight": {
-          "prefecture_code": "31",
-          "publisher": "鳥取県",
-          "source_page": "https://www.pref.tottori.lg.jp/327370.htm",
-          "request_url": "https://www.pref.tottori.lg.jp/robots.txt",
-          "stage": "robots_preflight",
-          "http_status": 503,
-          "observed_at": "2026-12-10T11:07:00+09:00",
-          "observed_at_precision": "minute",
-          "retry_after": "2026-12-10T11:17:15.933156+09:00",
-          "reason": "公式ホストのrobots.txtがHTTP 503を返し、取得可否の確認を保留。再開時にrobots.txtを確認する。",
-          "workbook_fetch_attempted": false
-        },
-        "status": "source_recovered_inspection_resumable",
-        "original_preservation": "構造判定の検査記録を保存。配布原本は一時読込。",
-        "verified_16_item_records": 207,
-        "last_verifiable_batch": {
-          "archive_commit": "4387312efc7cb704ca34411e887a8a615487b42c",
-          "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2025-2026-12-10-203.json"
-        }
+        "source": "人口の動き 平成29年〜令和元年の公式Excel統計表",
+        "publisher": "東京都",
+        "prefecture_code": "13",
+        "original_workbooks_read": 144,
+        "complete_16_item_records": 144,
+        "inspection_records_readback": 144,
+        "last_registration_id": "tokyo-population-movement-2017-2019-17205e94c9e10d6f7401",
+        "evidence_path": "excel-inspection/acquisition/tokyo-population-movement-2017-2019-2026-12-10-139.json",
+        "archive_commit": "80c16051fb8fff4c7cb9aa2fc3f2c77ea76e4234",
+        "stop_status": "",
+        "source_pages_with_scope_holds": 0,
+        "stream_complete": true
       }
     ],
     "finish_reason": "次の枠への保存と読戻しのため取得を締め、検査記録と公開状態を照合。",
@@ -21622,11 +21602,11 @@
         "publisher": "静岡市",
         "source": "統計書 第1～21回の利用条件を確認したExcel",
         "route": "shizuoka-city-yearbook-archive",
-        "source_page": "https://www.city.shizuoka.lg.jp/s2934/s005775.html",
-        "next_source_url": "https://www.city.shizuoka.lg.jp/documents/5652/000720149_1.xls",
-        "previous_completed_registration_id": "shizuoka-city-yearbook-archive-f541c7d0dda3f16ed14d",
-        "last_attempt_registration_id": "shizuoka-city-yearbook-archive-f541c7d0dda3f16ed14d",
-        "position": "記録済み配布URLとSHAを照合し、指定位置から再開"
+        "source_page": "https://www.city.shizuoka.lg.jp/s2934/s005768.html",
+        "next_source_url": "https://www.city.shizuoka.lg.jp/documents/5645/000671519_1.xls",
+        "previous_completed_registration_id": "shizuoka-city-yearbook-archive-e5b91fa765b215f418b2",
+        "last_attempt_registration_id": "shizuoka-city-yearbook-archive-c1b0e1b25b899c2e615d",
+        "position": "通信保留と再試行期限を照合し、指定ページから再開"
       },
       {
         "prefecture_code": "40",
@@ -21634,32 +21614,30 @@
         "source": "各月末登録人口・月初推計人口・人口異動・年齢別人口",
         "route": "kitakyushu-bodik-population",
         "source_page": "https://data.bodik.jp/dataset/401005_suikeijinkou",
-        "next_source_url": "https://data.bodik.jp/dataset/9218001d-e2b5-4369-b4cc-3cadeb7fe992/resource/76552e38-6d9d-43ba-976d-0ebd4053e279/download/2025_10_suikeijinkou.xlsx",
-        "previous_completed_registration_id": "fb9cb639-6dde-4fed-a780-7059aee3351f",
-        "last_attempt_registration_id": "fb9cb639-6dde-4fed-a780-7059aee3351f",
+        "next_source_url": "https://data.bodik.jp/dataset/9218001d-e2b5-4369-b4cc-3cadeb7fe992/resource/ec28362c-cada-48b6-a0b6-cd3b1ef34adc/download/200306suikeijinkou.xls",
+        "previous_completed_registration_id": "c4f12195-49a8-4a49-bea4-17063ff54ead",
+        "last_attempt_registration_id": "c4f12195-49a8-4a49-bea4-17063ff54ead",
         "position": "記録済み配布URLとSHAを照合し、指定位置から再開"
       },
       {
         "prefecture_code": "31",
         "publisher": "鳥取県",
-        "source": "鳥取県統計年鑑 令和7年刊の公式Excel表",
-        "route": "tottori-yearbook-2025",
-        "source_page": "https://www.pref.tottori.lg.jp/327370.htm",
-        "next_source_url": "https://www.pref.tottori.lg.jp/secure/1418057/000001202512605.xlsx",
-        "previous_completed_registration_id": "tottori-yearbook-2025-592bc169b4083ce0ff67",
-        "last_attempt_registration_id": "tottori-yearbook-2025-592bc169b4083ce0ff67",
+        "source": "鳥取県統計年鑑 令和6年刊の公式Excel表",
+        "route": "tottori-yearbook-2024",
+        "source_page": "https://www.pref.tottori.lg.jp/321945.htm",
+        "next_source_url": "https://www.pref.tottori.lg.jp/secure/1384436/000001202412701.xlsx",
+        "previous_completed_registration_id": "tottori-yearbook-2024-6b44e9c765e60641297d",
+        "last_attempt_registration_id": "tottori-yearbook-2024-6b44e9c765e60641297d",
         "position": "記録済み配布URLとSHAを照合し、指定位置から再開"
       },
       {
         "prefecture_code": "13",
         "publisher": "東京都",
-        "source": "人口の動き 令和5〜7年の公式Excel統計表",
-        "route": "tokyo-population-movement",
-        "source_page": "https://www.toukei.metro.tokyo.lg.jp/jugoki/2024/ju24q10000.htm",
-        "next_source_url": "https://www.toukei.metro.tokyo.lg.jp/jugoki/2024/ju24qa1620.xls",
-        "previous_completed_registration_id": "tokyo-population-movement-b648fc4d920b0cfca433",
-        "last_attempt_registration_id": "tokyo-population-movement-b648fc4d920b0cfca433",
-        "position": "記録済み配布URLとSHAを照合し、指定位置から再開"
+        "source": "人口の動き 平成26〜28年の公式Excel統計表",
+        "route": "tokyo-population-movement-2014-2016",
+        "source_page": "https://www.toukei.metro.tokyo.lg.jp/jugoki/ju-index.htm",
+        "next_source_url": "https://www.toukei.metro.tokyo.lg.jp/jugoki/2014/ju14q10000.htm",
+        "position": "平成26年版の公式掲載ページから、既存記録のURL・SHAを照合して未処理のExcelを検査。"
       },
       {
         "prefecture_code": "33",
@@ -21688,11 +21666,11 @@
       "publisher": "静岡市",
       "source": "統計書 第1～21回の利用条件を確認したExcel",
       "route": "shizuoka-city-yearbook-archive",
-      "source_page": "https://www.city.shizuoka.lg.jp/s2934/s005775.html",
-      "next_source_url": "https://www.city.shizuoka.lg.jp/documents/5652/000720149_1.xls",
-      "previous_completed_registration_id": "shizuoka-city-yearbook-archive-f541c7d0dda3f16ed14d",
-      "last_attempt_registration_id": "shizuoka-city-yearbook-archive-f541c7d0dda3f16ed14d",
-      "position": "記録済み配布URLとSHAを照合し、指定位置から再開"
+      "source_page": "https://www.city.shizuoka.lg.jp/s2934/s005768.html",
+      "next_source_url": "https://www.city.shizuoka.lg.jp/documents/5645/000671519_1.xls",
+      "previous_completed_registration_id": "shizuoka-city-yearbook-archive-e5b91fa765b215f418b2",
+      "last_attempt_registration_id": "shizuoka-city-yearbook-archive-c1b0e1b25b899c2e615d",
+      "position": "通信保留と再試行期限を照合し、指定ページから再開"
     },
     {
       "prefecture_code": "40",
@@ -21700,32 +21678,30 @@
       "source": "各月末登録人口・月初推計人口・人口異動・年齢別人口",
       "route": "kitakyushu-bodik-population",
       "source_page": "https://data.bodik.jp/dataset/401005_suikeijinkou",
-      "next_source_url": "https://data.bodik.jp/dataset/9218001d-e2b5-4369-b4cc-3cadeb7fe992/resource/76552e38-6d9d-43ba-976d-0ebd4053e279/download/2025_10_suikeijinkou.xlsx",
-      "previous_completed_registration_id": "fb9cb639-6dde-4fed-a780-7059aee3351f",
-      "last_attempt_registration_id": "fb9cb639-6dde-4fed-a780-7059aee3351f",
+      "next_source_url": "https://data.bodik.jp/dataset/9218001d-e2b5-4369-b4cc-3cadeb7fe992/resource/ec28362c-cada-48b6-a0b6-cd3b1ef34adc/download/200306suikeijinkou.xls",
+      "previous_completed_registration_id": "c4f12195-49a8-4a49-bea4-17063ff54ead",
+      "last_attempt_registration_id": "c4f12195-49a8-4a49-bea4-17063ff54ead",
       "position": "記録済み配布URLとSHAを照合し、指定位置から再開"
     },
     {
       "prefecture_code": "31",
       "publisher": "鳥取県",
-      "source": "鳥取県統計年鑑 令和7年刊の公式Excel表",
-      "route": "tottori-yearbook-2025",
-      "source_page": "https://www.pref.tottori.lg.jp/327370.htm",
-      "next_source_url": "https://www.pref.tottori.lg.jp/secure/1418057/000001202512605.xlsx",
-      "previous_completed_registration_id": "tottori-yearbook-2025-592bc169b4083ce0ff67",
-      "last_attempt_registration_id": "tottori-yearbook-2025-592bc169b4083ce0ff67",
+      "source": "鳥取県統計年鑑 令和6年刊の公式Excel表",
+      "route": "tottori-yearbook-2024",
+      "source_page": "https://www.pref.tottori.lg.jp/321945.htm",
+      "next_source_url": "https://www.pref.tottori.lg.jp/secure/1384436/000001202412701.xlsx",
+      "previous_completed_registration_id": "tottori-yearbook-2024-6b44e9c765e60641297d",
+      "last_attempt_registration_id": "tottori-yearbook-2024-6b44e9c765e60641297d",
       "position": "記録済み配布URLとSHAを照合し、指定位置から再開"
     },
     {
       "prefecture_code": "13",
       "publisher": "東京都",
-      "source": "人口の動き 令和5〜7年の公式Excel統計表",
-      "route": "tokyo-population-movement",
-      "source_page": "https://www.toukei.metro.tokyo.lg.jp/jugoki/2024/ju24q10000.htm",
-      "next_source_url": "https://www.toukei.metro.tokyo.lg.jp/jugoki/2024/ju24qa1620.xls",
-      "previous_completed_registration_id": "tokyo-population-movement-b648fc4d920b0cfca433",
-      "last_attempt_registration_id": "tokyo-population-movement-b648fc4d920b0cfca433",
-      "position": "記録済み配布URLとSHAを照合し、指定位置から再開"
+      "source": "人口の動き 平成26〜28年の公式Excel統計表",
+      "route": "tokyo-population-movement-2014-2016",
+      "source_page": "https://www.toukei.metro.tokyo.lg.jp/jugoki/ju-index.htm",
+      "next_source_url": "https://www.toukei.metro.tokyo.lg.jp/jugoki/2014/ju14q10000.htm",
+      "position": "平成26年版の公式掲載ページから、既存記録のURL・SHAを照合して未処理のExcelを検査。"
     },
     {
       "prefecture_code": "33",
@@ -23067,6 +23043,20 @@
       "source_page": "https://data.bodik.jp/dataset/401005_tourokujinkou",
       "outcome": "parse_error",
       "error_type": "ValueError"
+    },
+    {
+      "registration_id": "shizuoka-city-yearbook-archive-c1b0e1b25b899c2e615d",
+      "source_url": "https://www.city.shizuoka.lg.jp/documents/5645/000671519_1.xls",
+      "source_page": "https://www.city.shizuoka.lg.jp/s2934/s005768.html",
+      "outcome": "transport_error",
+      "error_type": "TimeoutError"
+    },
+    {
+      "registration_id": "60ad0e6f-5096-4758-bf4d-5fc93b460b15",
+      "source_url": "https://data.bodik.jp/dataset/9218001d-e2b5-4369-b4cc-3cadeb7fe992/resource/60ad0e6f-5096-4758-bf4d-5fc93b460b15/download/201105suikeijinkou.xls",
+      "source_page": "https://data.bodik.jp/dataset/401005_suikeijinkou",
+      "outcome": "parse_error",
+      "error_type": "ValueError"
     }
   ],
   "interrupted_inspection": {
@@ -23253,5 +23243,18 @@
       "checked_at_utc": "2026-12-10T03:41:34.379Z",
       "public_table": "https://municipal-smr.jp/analysis/document-inspection/31/"
     }
+  },
+  "tottori_yearbook_2024": {
+    "source_page": "https://www.pref.tottori.lg.jp/321945.htm",
+    "checked_at_utc": "2026-12-10T03:49:48.727Z",
+    "official_excel_links": 280,
+    "verified_16_item_records": 233,
+    "unchecked_excel_links": 47,
+    "last_verifiable_batch": {
+      "archive_commit": "930e007219aa52991b4661c9f2936ef0d50a5961",
+      "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2024-2026-12-10-231.json",
+      "last_registration_id": "tottori-yearbook-2024-6b44e9c765e60641297d"
+    },
+    "resumption_url": "https://www.pref.tottori.lg.jp/secure/1384436/000001202412701.xlsx"
   }
 }
