@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T20:07:46.149Z",
-  "archive_parent_commit": "81fcf2f4a221e336fd084d7bb684b5575569e19a",
+  "checked_at_utc": "2026-12-10T20:07:52.698Z",
+  "archive_parent_commit": "1fa92dc8f5e43e4db3ad45372b4f05821aefd26c",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "288e7cbe0f1bae39d3fcb8c8ca955d7f8a4a2ba6",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 299,
+    "ready_registration_count": 305,
     "ready_batches": [
       {
         "prefecture_code": "28",
@@ -863,6 +863,24 @@
         "evidence_path": "excel-inspection/acquisition/shizuoka-pref-fiscal-2014-recovery-20261210T200743-28.json",
         "archive_commit": "81fcf2f4a221e336fd084d7bb684b5575569e19a",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "22",
+        "first_ready_at_utc": "2026-12-10T20:07:52.698Z",
+        "count": 6,
+        "registration_ids": [
+          "fujinomiya-census-2020-67f0cdd2a6591bb2af52",
+          "fujinomiya-census-2020-79b7b62887f4390bb991",
+          "fujinomiya-census-2020-e565e6894d0c3738fb23",
+          "fujinomiya-census-2020-5b5d968252bf6b99bd8d",
+          "fujinomiya-census-2020-0d9cd4af7d8236c73f12",
+          "fujinomiya-census-2020-cc026886bcb25a84ec2b"
+        ],
+        "batch_sha256": "315da261a118bedf6cc5bd3b25fb99deae6a64202e5d625eb48f2b02ccd183fd",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/fujinomiya-census-2020-recovery-20261210T200750-14.json",
+        "archive_commit": "1fa92dc8f5e43e4db3ad45372b4f05821aefd26c",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -875,9 +893,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T20:07:46.149Z",
+      "checked_at_utc": "2026-12-10T20:07:52.698Z",
       "active_publication_pr": null,
-      "ready_registrations": 299,
+      "ready_registrations": 305,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -894,7 +912,7 @@
       },
       "most_recent_published_pr": 1229,
       "ready_registrations_by_prefecture": {
-        "22": 137,
+        "22": 143,
         "28": 74,
         "31": 88
       },
@@ -902,7 +920,7 @@
       "held_source_page_count": 148,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 299,
+      "ready_not_selected_for_active_publication": 305,
       "run_started_at_utc": "2026-12-10T19:59:57.628Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -37243,18 +37261,18 @@
       "last_registration_id": "shizuoka-pref-fiscal-2014-3a6b01d70721e9c624b6"
     },
     "fujinomiya-census-2020": {
-      "read": 14,
-      "complete": 14,
-      "readback": 14,
+      "read": 20,
+      "complete": 20,
+      "readback": 20,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 114.066,
+      "acquisition_and_scan_seconds": 164.154,
       "holds": [],
-      "archive_commit": "444afbba65e9d19d0cef982c65f23564c7d04a35",
-      "evidence_path": "excel-inspection/acquisition/fujinomiya-census-2020-recovery-20261210T200702-7.json",
+      "archive_commit": "1fa92dc8f5e43e4db3ad45372b4f05821aefd26c",
+      "evidence_path": "excel-inspection/acquisition/fujinomiya-census-2020-recovery-20261210T200750-14.json",
       "source_page": "https://www.city.fujinomiya.lg.jp/1015410000/p002633.html",
-      "last_source_url": "https://www.city.fujinomiya.lg.jp/documents/2428/visuf8000002bliv.xls",
-      "last_registration_id": "fujinomiya-census-2020-224870e56907beb571ec"
+      "last_source_url": "https://www.city.fujinomiya.lg.jp/documents/2428/visuf8000002bljk.xls",
+      "last_registration_id": "fujinomiya-census-2020-cc026886bcb25a84ec2b"
     }
   },
   "source_scope_holds": [
