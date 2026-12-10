@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T23:49:38.516Z",
-  "archive_parent_commit": "b06dd0c1c2530832ffff0ab7b969bff92c2cecab",
+  "checked_at_utc": "2026-12-10T23:49:46.142Z",
+  "archive_parent_commit": "26417f1aa097b73b0e09cebb2b4e78359f9df317",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "a28dafdd3b20805546f850094b7738d660a99c35",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 542,
+    "ready_registration_count": 549,
     "ready_batches": [
       {
         "prefecture_code": "31",
@@ -1736,6 +1736,25 @@
         "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2024-recovery-20261210T234935-98.json",
         "archive_commit": "b06dd0c1c2530832ffff0ab7b969bff92c2cecab",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "28",
+        "first_ready_at_utc": "2026-12-10T23:49:46.142Z",
+        "count": 7,
+        "registration_ids": [
+          "kakogawa-yearbook-2019-ca86d6ceca95d758c72a",
+          "kakogawa-yearbook-2019-16cf87dd3132d0cbf956",
+          "kakogawa-yearbook-2019-6bd56838753a4cb11940",
+          "kakogawa-yearbook-2019-c06463a3a07776effb9d",
+          "kakogawa-yearbook-2019-93615fd8183631016211",
+          "kakogawa-yearbook-2019-c6d7b49f593c2ac72437",
+          "kakogawa-yearbook-2019-fea34b5d44e60ea3d581"
+        ],
+        "batch_sha256": "d44c84d39ce25cf55a11dbe47b8f45eb775b848f9922b87754002941e9f2d035",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/kakogawa-yearbook-2019-recovery-20261210T234943-28.json",
+        "archive_commit": "26417f1aa097b73b0e09cebb2b4e78359f9df317",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1775,9 +1794,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T23:49:38.516Z",
+      "checked_at_utc": "2026-12-10T23:49:46.142Z",
       "active_publication_pr": 1240,
-      "ready_registrations": 542,
+      "ready_registrations": 549,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -1795,7 +1814,7 @@
       "most_recent_published_pr": 1239,
       "ready_registrations_by_prefecture": {
         "26": 154,
-        "28": 134,
+        "28": 141,
         "31": 130,
         "44": 124
       },
@@ -1803,7 +1822,7 @@
       "held_source_page_count": 150,
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 500,
-      "ready_not_selected_for_active_publication": 42,
+      "ready_not_selected_for_active_publication": 49,
       "run_started_at_utc": "2026-12-10T23:02:32.398Z",
       "ci_head": "464acdb5838aeb5fef5667f3829d4ea2bdff2be4",
       "ci_status": "completed",
@@ -44121,12 +44140,12 @@
       "last_registration_id": "oita-city-yearbook-2024-1459fb17c749f07aeed4"
     },
     "kakogawa-yearbook-2019": {
-      "read": 28,
-      "complete": 26,
-      "readback": 27,
+      "read": 35,
+      "complete": 33,
+      "readback": 34,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 250.971,
+      "acquisition_and_scan_seconds": 319.866,
       "holds": [
         {
           "registration_id": "kakogawa-yearbook-2019-2b6aa305b7a17383c354",
@@ -44142,11 +44161,11 @@
           "error_type": "AssertionError"
         }
       ],
-      "archive_commit": "90fb0387968a0289340abc2809b0c853e5f32ecc",
-      "evidence_path": "excel-inspection/acquisition/kakogawa-yearbook-2019-recovery-20261210T234659-21.json",
+      "archive_commit": "26417f1aa097b73b0e09cebb2b4e78359f9df317",
+      "evidence_path": "excel-inspection/acquisition/kakogawa-yearbook-2019-recovery-20261210T234943-28.json",
       "source_page": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/somubu/somuka/kakogawashitokeijoho/kakogawashitokeisho/r1toukeisho_1/27013.html",
-      "last_source_url": "https://www.city.kakogawa.lg.jp/material/files/group/11/r1-02-16-4.xls",
-      "last_registration_id": "kakogawa-yearbook-2019-66cc4904890888f4a8bc"
+      "last_source_url": "https://www.city.kakogawa.lg.jp/material/files/group/11/r1-02-16-11.xls",
+      "last_registration_id": "kakogawa-yearbook-2019-fea34b5d44e60ea3d581"
     }
   },
   "source_scope_holds": [
