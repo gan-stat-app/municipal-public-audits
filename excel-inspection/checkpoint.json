@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T02:17:15.582Z",
-  "archive_parent_commit": "f2e29bc86a9fee47b323f3bd9cdd6a0e93e1d427",
+  "checked_at_utc": "2026-12-10T02:18:03.369Z",
+  "archive_parent_commit": "ac0a5ecd4f5cdd47887165e0c91472c4ab5009a0",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "95b4f5402dc5395da3b69b734bbf42993a30f249",
     "last_processed_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
-    "ready_registration_count": 230,
+    "ready_registration_count": 232,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -590,6 +590,20 @@
         "evidence_path": "excel-inspection/acquisition/kitakyushu-bodik-population-2026-12-10-120.json",
         "archive_commit": "f2e29bc86a9fee47b323f3bd9cdd6a0e93e1d427",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "31",
+        "first_ready_at_utc": "2026-12-10T02:18:03.369Z",
+        "count": 2,
+        "registration_ids": [
+          "tottori-yearbook-2025-04f44dd3345df30c8706",
+          "tottori-yearbook-2025-ac1d4579406542448cab"
+        ],
+        "batch_sha256": "b3f019ac7011c7745e7017654e16b58370919faca6df4461ab3f7e9f6e53bd43",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2025-2026-12-10-001.json",
+        "archive_commit": "ac0a5ecd4f5cdd47887165e0c91472c4ab5009a0",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -602,9 +616,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T02:17:15.582Z",
+      "checked_at_utc": "2026-12-10T02:18:03.369Z",
       "active_publication_pr": null,
-      "ready_registrations": 230,
+      "ready_registrations": 232,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
       "held_registrations": 108,
@@ -621,13 +635,14 @@
         "12": 29,
         "15": 36,
         "22": 84,
+        "31": 2,
         "40": 81
       },
       "ready_reconciled_main_commit": "95b4f5402dc5395da3b69b734bbf42993a30f249",
       "held_source_page_count": 145,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 230,
+      "ready_not_selected_for_active_publication": 232,
       "run_started_at_utc": "2026-12-10T02:04:59.314Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -18916,6 +18931,20 @@
       "source_page": "https://www.pref.niigata.lg.jp/sec/tokei/1252443708072.html",
       "last_source_url": "https://www.pref.niigata.lg.jp/uploaded/attachment/4361.xls",
       "last_registration_id": "niigata-economic-indicators-2009-30d2cc97808af59a432e"
+    },
+    "tottori-yearbook-2025": {
+      "read": 2,
+      "complete": 2,
+      "readback": 2,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 24.413,
+      "holds": [],
+      "archive_commit": "ac0a5ecd4f5cdd47887165e0c91472c4ab5009a0",
+      "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2025-2026-12-10-001.json",
+      "source_page": "https://www.pref.tottori.lg.jp/327370.htm",
+      "last_source_url": "https://www.pref.tottori.lg.jp/secure/1418031/000001202510104.xlsx",
+      "last_registration_id": "tottori-yearbook-2025-ac1d4579406542448cab"
     }
   },
   "source_scope_holds": [
