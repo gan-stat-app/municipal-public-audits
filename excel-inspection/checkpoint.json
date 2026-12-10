@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T08:37:24.671Z",
-  "archive_parent_commit": "4eb6436003b62f45c10d944f5c8019661a742517",
+  "checked_at_utc": "2026-12-10T08:37:31.669Z",
+  "archive_parent_commit": "4ceb0a5f837d9919af862b42c95b259ddbffc2f7",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "8fb54e662140f3b5b50910f0e5407453e9632400",
     "last_processed_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
-    "ready_registration_count": 497,
+    "ready_registration_count": 512,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -1265,6 +1265,33 @@
         "evidence_path": "excel-inspection/acquisition/sapporo-yearbook-2025-2026-12-10-054.json",
         "archive_commit": "4eb6436003b62f45c10d944f5c8019661a742517",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "28",
+        "first_ready_at_utc": "2026-12-10T08:37:31.669Z",
+        "count": 15,
+        "registration_ids": [
+          "kobe-resident-register-19e6f7992046889f715d",
+          "kobe-resident-register-959790192697b6c028ee",
+          "kobe-resident-register-756504067433c1927c81",
+          "kobe-resident-register-12e3f51f005aeb620383",
+          "kobe-resident-register-657e275a18c8b70e4dd3",
+          "kobe-resident-register-c29ebb1ece6dfd016f57",
+          "kobe-resident-register-776259353f1ba3884622",
+          "kobe-resident-register-00f5bc94f05ece2efd17",
+          "kobe-resident-register-f22cf563a67f88f3980d",
+          "kobe-resident-register-984c574db165b17f20ac",
+          "kobe-resident-register-878414ba33aa5c954726",
+          "kobe-resident-register-ad84fd9635016d1bb60e",
+          "kobe-resident-register-b0b08da939fd57ec220f",
+          "kobe-resident-register-bc98bd0c5fd6443adc8c",
+          "kobe-resident-register-834ab135377217162661"
+        ],
+        "batch_sha256": "93a3d7536b2b172aebd58789daeaca3bfa3d1fb999b9b086471955e78cebc2d9",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/kobe-resident-register-2026-12-10-001.json",
+        "archive_commit": "4ceb0a5f837d9919af862b42c95b259ddbffc2f7",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -1277,9 +1304,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T08:37:24.671Z",
+      "checked_at_utc": "2026-12-10T08:37:31.669Z",
       "active_publication_pr": null,
-      "ready_registrations": 497,
+      "ready_registrations": 512,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
       "held_registrations": 108,
@@ -1298,7 +1325,7 @@
       "ready_registrations_by_prefecture": {
         "13": 141,
         "22": 137,
-        "28": 49,
+        "28": 64,
         "31": 109,
         "01": 61
       },
@@ -1306,7 +1333,7 @@
       "held_source_page_count": 144,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 497,
+      "ready_not_selected_for_active_publication": 512,
       "run_started_at_utc": "2026-12-10T08:03:21.130Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -24986,6 +25013,20 @@
       "source_page": "https://www.city.sapporo.jp/s370/216898.html",
       "last_source_url": "https://www.city.sapporo.jp/documents/216898/03-12_r7.xls",
       "last_registration_id": "sapporo-yearbook-2025-90fd072ec2b9bc9e87a4"
+    },
+    "kobe-resident-register": {
+      "read": 15,
+      "complete": 15,
+      "readback": 15,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 130.009,
+      "holds": [],
+      "archive_commit": "4ceb0a5f837d9919af862b42c95b259ddbffc2f7",
+      "evidence_path": "excel-inspection/acquisition/kobe-resident-register-2026-12-10-001.json",
+      "source_page": "https://www.city.kobe.lg.jp/a47946/shise/toke/toukei/jinkou/juukijinkou.html",
+      "last_source_url": "https://www.city.kobe.lg.jp/documents/11527/202505zensi.xlsx",
+      "last_registration_id": "kobe-resident-register-834ab135377217162661"
     }
   },
   "source_scope_holds": [
