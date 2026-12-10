@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T14:45:33.907Z",
-  "archive_parent_commit": "2fa13379a8b58c5a84678386c42845c6660af2e1",
+  "checked_at_utc": "2026-12-10T14:45:45.408Z",
+  "archive_parent_commit": "6326f8c87cb231b92b32bb87b0073e02966006a6",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "92ab63cd8839aafc176597b7cbac7b036e9152ae",
     "last_processed_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
-    "ready_registration_count": 903,
+    "ready_registration_count": 910,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -2799,6 +2799,25 @@
         "evidence_path": "excel-inspection/acquisition/shizuoka-yearbook-first-five-recovery-20261210T144530-606.json",
         "archive_commit": "2fa13379a8b58c5a84678386c42845c6660af2e1",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "28",
+        "first_ready_at_utc": "2026-12-10T14:45:45.408Z",
+        "count": 7,
+        "registration_ids": [
+          "hyogo-yearbook-2018-d622a69a28b6964dfb73",
+          "hyogo-yearbook-2018-04ffe5c449754f3e60b5",
+          "hyogo-yearbook-2018-1678137b7ba89d6e76e9",
+          "hyogo-yearbook-2018-27dd76315cb74e35faa1",
+          "hyogo-yearbook-2018-c487d52e66b618c732ad",
+          "hyogo-yearbook-2018-b7e1782c6c1a3177db71",
+          "hyogo-yearbook-2018-43fb096b7e78cf45f0c1"
+        ],
+        "batch_sha256": "b5cdf39729008e43165807e263c244c3bfdb96346bbfff0bec75dba5bc511052",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/hyogo-yearbook-2018-recovery-20261210T144541-14.json",
+        "archive_commit": "6326f8c87cb231b92b32bb87b0073e02966006a6",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2874,9 +2893,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T14:45:33.907Z",
+      "checked_at_utc": "2026-12-10T14:45:45.408Z",
       "active_publication_pr": 1218,
-      "ready_registrations": 903,
+      "ready_registrations": 910,
       "status": "workers_delivery_pending",
       "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
       "held_registrations": 108,
@@ -2895,7 +2914,7 @@
       "ready_registrations_by_prefecture": {
         "13": 240,
         "22": 254,
-        "28": 158,
+        "28": 165,
         "31": 230,
         "01": 21
       },
@@ -2903,7 +2922,7 @@
       "held_source_page_count": 144,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 505,
-      "ready_not_selected_for_active_publication": 398,
+      "ready_not_selected_for_active_publication": 405,
       "run_started_at_utc": "2026-12-10T14:04:10.127Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -30459,18 +30478,18 @@
       "last_registration_id": "tottori-yearbook-2018-0c8761dacc0d33d1d485"
     },
     "hyogo-yearbook-2018": {
-      "read": 14,
-      "complete": 14,
-      "readback": 14,
+      "read": 21,
+      "complete": 21,
+      "readback": 21,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 151.532,
+      "acquisition_and_scan_seconds": 216.183,
       "holds": [],
-      "archive_commit": "f113a03976a88d8b0ed4d7758194518fe9ab8233",
-      "evidence_path": "excel-inspection/acquisition/hyogo-yearbook-2018-recovery-20261210T144452-7.json",
+      "archive_commit": "6326f8c87cb231b92b32bb87b0073e02966006a6",
+      "evidence_path": "excel-inspection/acquisition/hyogo-yearbook-2018-recovery-20261210T144541-14.json",
       "source_page": "https://web.pref.hyogo.lg.jp/kk11/oshirase-sougoude-ta/toukeisho30.html",
-      "last_source_url": "https://web.pref.hyogo.lg.jp/kk11/oshirase-sougoude-ta/documents/3014unyu.xls",
-      "last_registration_id": "hyogo-yearbook-2018-90aa936a7310bd932295"
+      "last_source_url": "https://web.pref.hyogo.lg.jp/kk11/oshirase-sougoude-ta/documents/3021kenminkezai.xls",
+      "last_registration_id": "hyogo-yearbook-2018-43fb096b7e78cf45f0c1"
     }
   },
   "source_scope_holds": [
