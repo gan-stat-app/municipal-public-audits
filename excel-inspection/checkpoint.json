@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T01:24:01.233Z",
-  "archive_parent_commit": "c1883053cebe93f9236e3247b2a719f878c1b069",
+  "checked_at_utc": "2026-12-10T01:24:07.153Z",
+  "archive_parent_commit": "1eacb2162000ce37c9906fcdf64cb53c0aab0967",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "027d7017468e4ceb0a38cbafe32bb3ae17c0c30a",
     "last_processed_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
-    "ready_registration_count": 1255,
+    "ready_registration_count": 1262,
     "ready_batches": [
       {
         "prefecture_code": "15",
@@ -3043,6 +3043,25 @@
         "evidence_path": "excel-inspection/acquisition/shizuoka-city-yearbook-archive-2026-12-10-1112.json",
         "archive_commit": "c1883053cebe93f9236e3247b2a719f878c1b069",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "15",
+        "first_ready_at_utc": "2026-12-10T01:24:07.153Z",
+        "count": 7,
+        "registration_ids": [
+          "niigata-economic-indicators-2017-66535470a8626bf7557b",
+          "niigata-economic-indicators-2017-b300b3320d47492a5228",
+          "niigata-economic-indicators-2017-70373045f5f336d7384c",
+          "niigata-economic-indicators-2017-3a6cb2767e3f5b02cc16",
+          "niigata-economic-indicators-2017-25f233557efd460da963",
+          "niigata-economic-indicators-2017-8a77ff82d98793ba967f",
+          "niigata-economic-indicators-2017-754075ca490a6eb08740"
+        ],
+        "batch_sha256": "43f489329585df40368923f566a429becaa15e3b328b519e84a61fcc28d4406d",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/niigata-economic-indicators-2017-2026-12-10-001.json",
+        "archive_commit": "1eacb2162000ce37c9906fcdf64cb53c0aab0967",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -3104,9 +3123,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T01:24:01.233Z",
+      "checked_at_utc": "2026-12-10T01:24:07.153Z",
       "active_publication_pr": 1195,
-      "ready_registrations": 1255,
+      "ready_registrations": 1262,
       "status": "main_ci_pending",
       "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
       "held_registrations": 108,
@@ -3120,7 +3139,7 @@
       },
       "most_recent_published_pr": 1193,
       "ready_registrations_by_prefecture": {
-        "15": 107,
+        "15": 114,
         "22": 305,
         "27": 635,
         "40": 208
@@ -3129,7 +3148,7 @@
       "held_source_page_count": 142,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 505,
-      "ready_not_selected_for_active_publication": 750,
+      "ready_not_selected_for_active_publication": 757,
       "run_started_at_utc": "2026-12-10T01:02:13.167Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -19408,6 +19427,20 @@
       "source_page": "https://www.city.osaka.lg.jp/toshikeikaku/page/0000541634.html",
       "last_source_url": "https://www.city.osaka.lg.jp/toshikeikaku/cmsfiles/contents/0000541/541634/H12-10-kokuchojinkou.xlsx",
       "last_registration_id": "osaka-monthly-population-c5fb41bcf47974474e90"
+    },
+    "niigata-economic-indicators-2017": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 64.495,
+      "holds": [],
+      "archive_commit": "1eacb2162000ce37c9906fcdf64cb53c0aab0967",
+      "evidence_path": "excel-inspection/acquisition/niigata-economic-indicators-2017-2026-12-10-001.json",
+      "source_page": "https://www.pref.niigata.lg.jp/sec/tokei/1356876361973.html",
+      "last_source_url": "https://www.pref.niigata.lg.jp/uploaded/attachment/8445.xlsx",
+      "last_registration_id": "niigata-economic-indicators-2017-754075ca490a6eb08740"
     }
   },
   "source_scope_holds": [
