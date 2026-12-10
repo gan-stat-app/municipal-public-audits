@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T21:57:59.511Z",
-  "archive_parent_commit": "52c29cb9a29b9179a1a71755393deaf5fbc52191",
+  "checked_at_utc": "2026-12-10T21:58:20.177Z",
+  "archive_parent_commit": "7fd2852d01e034c59611461221a8655c780b68f9",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -628,13 +628,13 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T21:57:59.120Z",
+      "checked_at_utc": "2026-12-10T21:58:19.774Z",
       "active_publication_pr": null,
       "ready_registrations": 220,
-      "status": "publication_verified",
+      "status": "awaiting_publication_window",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
-      "site_publication_increment": 505,
+      "site_publication_increment": 1010,
       "ci_run": 48655863321,
       "workers_deployment": {
         "id": "5946df5b-b7ee-4f3c-b2ec-044785727495",
@@ -647,14 +647,13 @@
       },
       "most_recent_published_pr": 1234,
       "ready_registrations_by_prefecture": {
-        "22": 50,
-        "28": 449,
-        "31": 226
+        "28": 145,
+        "31": 75
       },
       "ready_reconciled_main_commit": "1b2416c948259e181f62661aea7a8f332e61fa8b",
       "held_source_page_count": 148,
-      "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
-      "active_selected_registrations": 505,
+      "next_operation": "Resume the recorded source positions and publish at the applicable threshold.",
+      "active_selected_registrations": 0,
       "ready_not_selected_for_active_publication": 220,
       "run_started_at_utc": "2026-12-10T21:03:38.505Z",
       "ci_head": "8dc6831dac32ede154bc6960960bcd598553b09e",
@@ -38895,8 +38894,8 @@
   },
   "last_inspection_summary": {
     "run_started_at_utc": "2026-12-10T21:03:38.505Z",
-    "run_finished_at_utc": "2026-12-10T21:50:12.386Z",
-    "wall_duration_seconds": 2794,
+    "run_finished_at_utc": "2026-12-10T21:58:19.774Z",
+    "wall_duration_seconds": 3281,
     "first_valid_retrieval": "2026-12-11T06:05:02+09:00",
     "last_valid_retrieval": "2026-12-11T06:49:03+09:00",
     "retrieval_span_seconds": 2641,
@@ -38925,7 +38924,7 @@
       "28": 516,
       "31": 275
     },
-    "published_registrations": 505,
+    "published_registrations": 1010,
     "site_publications": [
       {
         "number": 1233,
@@ -38941,12 +38940,27 @@
           "31": 3622
         },
         "merge": "1fcfdfdf8fa48d4e960d1aadf9cb076238372597"
+      },
+      {
+        "number": 1234,
+        "count": 505,
+        "counts": {
+          "22": 50,
+          "28": 304,
+          "31": 151
+        },
+        "totals": {
+          "22": 6893,
+          "28": 3237,
+          "31": 3773
+        },
+        "merge": "1b2416c948259e181f62661aea7a8f332e61fa8b"
       }
     ],
     "previous_ready_registrations": 340,
     "new_ready_registrations": 890,
     "complete_records_with_publication_held": 0,
-    "ready_after_publication": 725,
+    "ready_after_publication": 220,
     "ready_not_selected_for_active_publication": 220,
     "partial_or_failed_attempts": [
       {
@@ -42282,7 +42296,7 @@
       "duplicate_workbooks_excluded": 0,
       "last_record_commit": "54c2829217b849651c0af9b3d3c8c1d16e89ca4d",
       "last_evidence_path": "excel-inspection/acquisition/tottori-yearbook-2011-recovery-20261210T211416-219.json",
-      "verified_at_utc": "2026-12-10T21:50:12.386Z",
+      "verified_at_utc": "2026-12-10T21:58:19.774Z",
       "scope": "確認した公式掲載範囲のExcel配布URL"
     },
     "hyogo-pref-fiscal-2022": {
@@ -42291,7 +42305,7 @@
       "duplicate_workbooks_excluded": 1,
       "last_record_commit": "1e829dd2d7d6a21e1106050558f02282319f60c3",
       "last_evidence_path": "excel-inspection/acquisition/hyogo-pref-fiscal-2022-recovery-20261210T210902-78.json",
-      "verified_at_utc": "2026-12-10T21:50:12.386Z",
+      "verified_at_utc": "2026-12-10T21:58:19.774Z",
       "scope": "確認した公式掲載範囲のExcel配布URL"
     },
     "hyogo-pref-fiscal-2021": {
@@ -42300,7 +42314,7 @@
       "duplicate_workbooks_excluded": 0,
       "last_record_commit": "e3f38094f974b8fb219ba998e8f4f7b86db0cbb0",
       "last_evidence_path": "excel-inspection/acquisition/hyogo-pref-fiscal-2021-recovery-20261210T211554-35.json",
-      "verified_at_utc": "2026-12-10T21:50:12.386Z",
+      "verified_at_utc": "2026-12-10T21:58:19.774Z",
       "scope": "確認した公式掲載範囲のExcel配布URL"
     },
     "tottori-yearbook-2010": {
@@ -42309,7 +42323,7 @@
       "duplicate_workbooks_excluded": 0,
       "last_record_commit": "4f53f16365ca7258279caf92f59b11e3d8db68a4",
       "last_evidence_path": "excel-inspection/acquisition/tottori-yearbook-2010-recovery-20261210T214850-217.json",
-      "verified_at_utc": "2026-12-10T21:50:12.386Z",
+      "verified_at_utc": "2026-12-10T21:58:19.774Z",
       "scope": "確認した公式掲載範囲のExcel配布URL"
     },
     "hyogo-pref-fiscal-2020": {
@@ -42318,7 +42332,7 @@
       "duplicate_workbooks_excluded": 0,
       "last_record_commit": "8d7230604b71adad70335011853f60553cf67ae8",
       "last_evidence_path": "excel-inspection/acquisition/hyogo-pref-fiscal-2020-recovery-20261210T212248-35.json",
-      "verified_at_utc": "2026-12-10T21:50:12.386Z",
+      "verified_at_utc": "2026-12-10T21:58:19.774Z",
       "scope": "確認した公式掲載範囲のExcel配布URL"
     },
     "hyogo-pref-fiscal-2019": {
@@ -42327,7 +42341,7 @@
       "duplicate_workbooks_excluded": 0,
       "last_record_commit": "4fde4a483ee0d5e4e696366990d009131538cace",
       "last_evidence_path": "excel-inspection/acquisition/hyogo-pref-fiscal-2019-recovery-20261210T212943-35.json",
-      "verified_at_utc": "2026-12-10T21:50:12.386Z",
+      "verified_at_utc": "2026-12-10T21:58:19.774Z",
       "scope": "確認した公式掲載範囲のExcel配布URL"
     },
     "hyogo-pref-fiscal-2018": {
@@ -42336,7 +42350,7 @@
       "duplicate_workbooks_excluded": 0,
       "last_record_commit": "7d9485693c0315ba4eac5f7bfe710e8e2b640819",
       "last_evidence_path": "excel-inspection/acquisition/hyogo-pref-fiscal-2018-recovery-20261210T213621-35.json",
-      "verified_at_utc": "2026-12-10T21:50:12.386Z",
+      "verified_at_utc": "2026-12-10T21:58:19.774Z",
       "scope": "確認した公式掲載範囲のExcel配布URL"
     },
     "hyogo-pref-fiscal-2017": {
@@ -42345,7 +42359,7 @@
       "duplicate_workbooks_excluded": 0,
       "last_record_commit": "52145fa20327f8a50d0ebcb2e8f37617023a6b59",
       "last_evidence_path": "excel-inspection/acquisition/hyogo-pref-fiscal-2017-recovery-20261210T214249-35.json",
-      "verified_at_utc": "2026-12-10T21:50:12.386Z",
+      "verified_at_utc": "2026-12-10T21:58:19.774Z",
       "scope": "確認した公式掲載範囲のExcel配布URL"
     }
   },
