@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T03:03:58.998Z",
-  "archive_parent_commit": "bc932bcd2d67133c792167fc1d48720f692ddb28",
+  "checked_at_utc": "2026-12-10T03:04:05.601Z",
+  "archive_parent_commit": "c5a142b16c21103d0185c5a997628cd802f9e907",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "045e490284f87560f92963369163d43434cc42d4",
     "last_processed_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
-    "ready_registration_count": 493,
+    "ready_registration_count": 509,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -1294,6 +1294,34 @@
         "evidence_path": "excel-inspection/acquisition/kitakyushu-bodik-population-2026-12-10-309.json",
         "archive_commit": "bc932bcd2d67133c792167fc1d48720f692ddb28",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "31",
+        "first_ready_at_utc": "2026-12-10T03:04:05.600Z",
+        "count": 16,
+        "registration_ids": [
+          "tottori-yearbook-2025-ad14f7c3f95cb8561002",
+          "tottori-yearbook-2025-fe3b1c6eaa5e5bb55160",
+          "tottori-yearbook-2025-2dc813bbe1d774be2f3c",
+          "tottori-yearbook-2025-12f51e69109dd3b5e770",
+          "tottori-yearbook-2025-2ac896b04133b17a4d25",
+          "tottori-yearbook-2025-f92b13c6cd5116a30a99",
+          "tottori-yearbook-2025-73e5b4dc2916a4ccb919",
+          "tottori-yearbook-2025-f0041f27779e92c87bd5",
+          "tottori-yearbook-2025-490a2466fe16b964aaae",
+          "tottori-yearbook-2025-6361f51398370a6df8bd",
+          "tottori-yearbook-2025-24d45b5fc0a7e170e415",
+          "tottori-yearbook-2025-3a8ac09d788490213fcd",
+          "tottori-yearbook-2025-adc8c1f6704625a3a6c6",
+          "tottori-yearbook-2025-27384a6467986ece1445",
+          "tottori-yearbook-2025-4cafd1002d3e201b249a",
+          "tottori-yearbook-2025-6d48e3808d0c1e7eef8f"
+        ],
+        "batch_sha256": "584798a2cf44ca0633203d7f375ad6c29975481a70e2b7382cf9fb45dfcc031d",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2025-2026-12-10-208.json",
+        "archive_commit": "c5a142b16c21103d0185c5a997628cd802f9e907",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1323,9 +1351,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T03:03:58.998Z",
+      "checked_at_utc": "2026-12-10T03:04:05.600Z",
       "active_publication_pr": 1199,
-      "ready_registrations": 493,
+      "ready_registrations": 509,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
       "held_registrations": 108,
@@ -1341,14 +1369,14 @@
       "ready_registrations_by_prefecture": {
         "13": 130,
         "22": 134,
-        "31": 117,
+        "31": 133,
         "40": 112
       },
       "ready_reconciled_main_commit": "045e490284f87560f92963369163d43434cc42d4",
       "held_source_page_count": 144,
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 468,
-      "ready_not_selected_for_active_publication": 25,
+      "ready_not_selected_for_active_publication": 41,
       "run_started_at_utc": "2026-12-10T03:01:36.802Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -20116,6 +20144,20 @@
       "source_page": "https://data.bodik.jp/dataset/401005_suikeijinkou",
       "last_source_url": "https://data.bodik.jp/dataset/9218001d-e2b5-4369-b4cc-3cadeb7fe992/resource/f73201d6-cf77-42de-a4af-6969490660c8/download/2024_12_suikeijinkou.xls",
       "last_registration_id": "f73201d6-cf77-42de-a4af-6969490660c8"
+    },
+    "tottori-yearbook-2025": {
+      "read": 16,
+      "complete": 16,
+      "readback": 16,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 140.147,
+      "holds": [],
+      "archive_commit": "c5a142b16c21103d0185c5a997628cd802f9e907",
+      "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2025-2026-12-10-208.json",
+      "source_page": "https://www.pref.tottori.lg.jp/327370.htm",
+      "last_source_url": "https://www.pref.tottori.lg.jp/secure/1418057/000001202512617.xlsx",
+      "last_registration_id": "tottori-yearbook-2025-6d48e3808d0c1e7eef8f"
     }
   },
   "source_scope_holds": [
