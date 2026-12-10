@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T19:35:22.654Z",
-  "archive_parent_commit": "c0808466703c5eaa55d760eeac94c9e303644dda",
+  "checked_at_utc": "2026-12-10T19:35:30.631Z",
+  "archive_parent_commit": "ee4c6faddaf9db86b0ad35f3e7cd145155dc0ad1",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "d551d20d2bac637747683af2408cb8ed332882f1",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 808,
+    "ready_registration_count": 811,
     "ready_batches": [
       {
         "prefecture_code": "28",
@@ -2548,6 +2548,21 @@
         "evidence_path": "excel-inspection/acquisition/hyogo-city-indicators-2024-recovery-20261210T193520-0.json",
         "archive_commit": "c0808466703c5eaa55d760eeac94c9e303644dda",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "28",
+        "first_ready_at_utc": "2026-12-10T19:35:30.631Z",
+        "count": 3,
+        "registration_ids": [
+          "hyogo-city-indicators-2024-7e8ee2eba63c48c1625e",
+          "hyogo-city-indicators-2024-de00c7953e1ead8bfedf",
+          "hyogo-city-indicators-2024-70a12306bc2e0eb2b298"
+        ],
+        "batch_sha256": "eb70da62ae085a0760f423c4c69a8cb65ecff4bf79672d72410dfac223e56a71",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/hyogo-city-indicators-2024-recovery-20261210T193528-7.json",
+        "archive_commit": "ee4c6faddaf9db86b0ad35f3e7cd145155dc0ad1",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2621,9 +2636,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T19:35:22.654Z",
+      "checked_at_utc": "2026-12-10T19:35:30.631Z",
       "active_publication_pr": 1228,
-      "ready_registrations": 808,
+      "ready_registrations": 811,
       "status": "workers_delivery_pending",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -2641,14 +2656,14 @@
       "most_recent_published_pr": 1227,
       "ready_registrations_by_prefecture": {
         "22": 346,
-        "28": 238,
+        "28": 241,
         "31": 224
       },
       "ready_reconciled_main_commit": "a86cd57f2ec8bb0efb5a4fe8bc93d1c2a857eba5",
       "held_source_page_count": 146,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 503,
-      "ready_not_selected_for_active_publication": 305,
+      "ready_not_selected_for_active_publication": 308,
       "run_started_at_utc": "2026-12-10T19:00:00.280Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -37800,18 +37815,18 @@
       "last_registration_id": "tottori-yearbook-2012-6582f3b10208a9ee4d3b"
     },
     "hyogo-city-indicators-2024": {
-      "read": 7,
-      "complete": 7,
-      "readback": 7,
-      "duplicate_count": 0,
-      "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 54.885,
+      "read": 14,
+      "complete": 10,
+      "readback": 10,
+      "duplicate_count": 4,
+      "duplicate_bytes": 148413,
+      "acquisition_and_scan_seconds": 113.584,
       "holds": [],
-      "archive_commit": "c0808466703c5eaa55d760eeac94c9e303644dda",
-      "evidence_path": "excel-inspection/acquisition/hyogo-city-indicators-2024-recovery-20261210T193520-0.json",
+      "archive_commit": "ee4c6faddaf9db86b0ad35f3e7cd145155dc0ad1",
+      "evidence_path": "excel-inspection/acquisition/hyogo-city-indicators-2024-recovery-20261210T193528-7.json",
       "source_page": "https://web.pref.hyogo.lg.jp/kk11/kankoubutu/2024sikuchou.html",
-      "last_source_url": "https://web.pref.hyogo.lg.jp/kk11/kankoubutu/documents/6-1kurashi.xlsx",
-      "last_registration_id": "hyogo-city-indicators-2024-eeea2a6336322245d5d0"
+      "last_source_url": "https://web.pref.hyogo.lg.jp/kk11/kankoubutu/documents/5jigyousho.xlsx",
+      "last_registration_id": "hyogo-city-indicators-2024-728170c10453cb8c5999"
     }
   },
   "source_scope_holds": [
