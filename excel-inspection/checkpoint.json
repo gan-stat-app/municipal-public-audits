@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T02:10:02.190Z",
-  "archive_parent_commit": "922926ab06ea5456d226461ca9384d256df353b4",
+  "checked_at_utc": "2026-12-10T02:10:08.693Z",
+  "archive_parent_commit": "86e49ceb444cdbb6092a4ceae163e147cfb9d303",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "95b4f5402dc5395da3b69b734bbf42993a30f249",
     "last_processed_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
-    "ready_registration_count": 91,
+    "ready_registration_count": 95,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -223,6 +223,22 @@
         "evidence_path": "excel-inspection/acquisition/shizuoka-city-yearbook-archive-2026-12-10-1327.json",
         "archive_commit": "922926ab06ea5456d226461ca9384d256df353b4",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "15",
+        "first_ready_at_utc": "2026-12-10T02:10:08.693Z",
+        "count": 4,
+        "registration_ids": [
+          "niigata-economic-indicators-2011-f7b856ab6bf0cd630fd4",
+          "niigata-economic-indicators-2011-ed155ceeb51c0a39dfc6",
+          "niigata-economic-indicators-2011-31edca6972a69f6a0149",
+          "niigata-economic-indicators-2011-584495d4375106569397"
+        ],
+        "batch_sha256": "7c67801124014c320ff1db62690fa3100f91ab649870bdd287a6d3f7297b2971",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/niigata-economic-indicators-2011-2026-12-10-009.json",
+        "archive_commit": "86e49ceb444cdbb6092a4ceae163e147cfb9d303",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -235,9 +251,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T02:10:02.190Z",
+      "checked_at_utc": "2026-12-10T02:10:08.693Z",
       "active_publication_pr": null,
-      "ready_registrations": 91,
+      "ready_registrations": 95,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
       "held_registrations": 108,
@@ -252,7 +268,7 @@
       "most_recent_published_pr": 1197,
       "ready_registrations_by_prefecture": {
         "12": 4,
-        "15": 13,
+        "15": 17,
         "22": 38,
         "40": 36
       },
@@ -260,7 +276,7 @@
       "held_source_page_count": 144,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 91,
+      "ready_not_selected_for_active_publication": 95,
       "run_started_at_utc": "2026-12-10T02:04:59.314Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -18495,18 +18511,18 @@
       "last_registration_id": "chiba-census-2020-migration-98cde53c6a99b6b53c20"
     },
     "niigata-economic-indicators-2011": {
-      "read": 8,
-      "complete": 8,
-      "readback": 8,
+      "read": 12,
+      "complete": 12,
+      "readback": 12,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 85.362,
+      "acquisition_and_scan_seconds": 123.862,
       "holds": [],
-      "archive_commit": "9d28e7a3192c2643fa5b5e0f86547f51fd90a95e",
-      "evidence_path": "excel-inspection/acquisition/niigata-economic-indicators-2011-2026-12-10-001.json",
-      "source_page": "https://www.pref.niigata.lg.jp/sec/tokei/1312927222155.html",
-      "last_source_url": "https://www.pref.niigata.lg.jp/uploaded/attachment/4095.xls",
-      "last_registration_id": "niigata-economic-indicators-2011-57ff31c19abc996741a3"
+      "archive_commit": "86e49ceb444cdbb6092a4ceae163e147cfb9d303",
+      "evidence_path": "excel-inspection/acquisition/niigata-economic-indicators-2011-2026-12-10-009.json",
+      "source_page": "https://www.pref.niigata.lg.jp/sec/tokei/1302472855739.html",
+      "last_source_url": "https://www.pref.niigata.lg.jp/uploaded/attachment/4862.xls",
+      "last_registration_id": "niigata-economic-indicators-2011-584495d4375106569397"
     }
   },
   "source_scope_holds": [
