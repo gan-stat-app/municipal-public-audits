@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T17:48:32.597Z",
-  "archive_parent_commit": "8f00b91016c5c05696cd1c3f8d650fa12f0283aa",
+  "checked_at_utc": "2026-12-10T17:48:41.563Z",
+  "archive_parent_commit": "c90eaf137db4ec66bd7faa35dc0b3d0c4f8238dd",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "9630592eb122b8ef6991126b8cc41bdd7a393f57",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 869,
+    "ready_registration_count": 876,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -2672,6 +2672,25 @@
         "evidence_path": "excel-inspection/acquisition/fuji-population-age-town-recovery-20261210T174829-196.json",
         "archive_commit": "8f00b91016c5c05696cd1c3f8d650fa12f0283aa",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "28",
+        "first_ready_at_utc": "2026-12-10T17:48:41.563Z",
+        "count": 7,
+        "registration_ids": [
+          "hyogo-yearbook-1995-chapters-5a8890b8e3b29e1875a3",
+          "hyogo-yearbook-1995-chapters-27dae363aa7f1164aeff",
+          "hyogo-yearbook-1995-chapters-82c5c34549bf1abacf45",
+          "hyogo-yearbook-1995-chapters-76a9ade41190e8156696",
+          "hyogo-yearbook-1995-chapters-b9111f9516e13878e488",
+          "hyogo-yearbook-1995-chapters-2c4b53d70ad36ca62342",
+          "hyogo-yearbook-1995-chapters-3475bda0326a74e96331"
+        ],
+        "batch_sha256": "5421e8a192f0bcd35b3ca8d0bd7f7dc115113c4aec3ea1bdc06a5c5900c0a00f",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/hyogo-yearbook-1995-chapters-recovery-20261210T174838-7.json",
+        "archive_commit": "c90eaf137db4ec66bd7faa35dc0b3d0c4f8238dd",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2745,9 +2764,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T17:48:32.597Z",
+      "checked_at_utc": "2026-12-10T17:48:41.563Z",
       "active_publication_pr": 1224,
-      "ready_registrations": 869,
+      "ready_registrations": 876,
       "status": "workers_delivery_pending",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -2765,14 +2784,14 @@
       "most_recent_published_pr": 1223,
       "ready_registrations_by_prefecture": {
         "22": 457,
-        "28": 163,
+        "28": 170,
         "31": 249
       },
       "ready_reconciled_main_commit": "22be8eaaa253091bddd3f36731cc547475487e35",
       "held_source_page_count": 145,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 510,
-      "ready_not_selected_for_active_publication": 359,
+      "ready_not_selected_for_active_publication": 366,
       "run_started_at_utc": "2026-12-10T17:08:06Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -34888,18 +34907,18 @@
       "last_registration_id": "hyogo-yearbook-1996-chapters-38c46506cf1bca7d681d"
     },
     "hyogo-yearbook-1995-chapters": {
-      "read": 7,
-      "complete": 7,
-      "readback": 7,
+      "read": 14,
+      "complete": 14,
+      "readback": 14,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 62.245,
+      "acquisition_and_scan_seconds": 125.95,
       "holds": [],
-      "archive_commit": "7700cdf79591b00a0e1528c26b0a5c75e9675875",
-      "evidence_path": "excel-inspection/acquisition/hyogo-yearbook-1995-chapters-recovery-20261210T174729-0.json",
-      "source_page": "https://web.pref.hyogo.lg.jp/kk11/ac08_1_000000101.html",
-      "last_source_url": "https://web.pref.hyogo.lg.jp/kk11/documents/000010901.xls",
-      "last_registration_id": "hyogo-yearbook-1995-chapters-5500db8f70f3eba89dcc"
+      "archive_commit": "c90eaf137db4ec66bd7faa35dc0b3d0c4f8238dd",
+      "evidence_path": "excel-inspection/acquisition/hyogo-yearbook-1995-chapters-recovery-20261210T174838-7.json",
+      "source_page": "https://web.pref.hyogo.lg.jp/kk11/ac08_1_000000103.html",
+      "last_source_url": "https://web.pref.hyogo.lg.jp/kk11/documents/000010919.xls",
+      "last_registration_id": "hyogo-yearbook-1995-chapters-3475bda0326a74e96331"
     }
   },
   "source_scope_holds": [
