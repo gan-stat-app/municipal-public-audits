@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T23:51:03.381Z",
-  "archive_parent_commit": "5b926f9da4ca5e1819864e0fb73151d41a791c7e",
+  "checked_at_utc": "2026-12-10T23:59:54.836Z",
+  "archive_parent_commit": "af0b8f9d2e3ea9c83460712120d18cc7425a1a80",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -1879,7 +1879,7 @@
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
-      "site_publication_increment": 1063,
+      "site_publication_increment": 0,
       "ci_run": 48674407575,
       "workers_deployment": {
         "id": "1ff82c2d-9696-4fe6-97e9-11923a8920a5",
@@ -1902,14 +1902,14 @@
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 500,
       "ready_not_selected_for_active_publication": 68,
-      "run_started_at_utc": "2026-12-10T23:02:32.398Z",
+      "run_started_at_utc": "2026-12-10T23:59:16.817Z",
       "ci_head": "464acdb5838aeb5fef5667f3829d4ea2bdff2be4",
       "ci_status": "completed",
       "ci_conclusion": "success",
       "production_verified": true,
       "workers_build_id": "1ff82c2d-9696-4fe6-97e9-11923a8920a5",
-      "starting_publication_count": 59,
-      "starting_unselected_registrations": 14
+      "starting_publication_count": 61,
+      "starting_unselected_registrations": 68
     },
     "held_batches": [
       {
@@ -42981,162 +42981,7 @@
       "position": "公式176リンクと既往158候補を配布URLで照合し、未処理範囲を確定。原本の再配布条件と構造集計の公開可否は個別に確認。"
     }
   ],
-  "current_inspection": {
-    "tottori-yearbook-2008": {
-      "read": 153,
-      "complete": 153,
-      "readback": 153,
-      "duplicate_count": 0,
-      "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 1378.282,
-      "holds": [
-        {
-          "registration_id": "tottori-yearbook-2008-fa981fc15891ef0ac17e",
-          "source_url": "https://www.pref.tottori.lg.jp/secure/308009/00000120081081.xls",
-          "source_page": "https://www.pref.tottori.lg.jp/95969.htm",
-          "outcome": "transport_error",
-          "error_type": "TimeoutError"
-        }
-      ],
-      "archive_commit": "c460d55672cc761bdfb3f27c4b469a6b8b6347cd",
-      "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2008-recovery-20261210T233039-217.json",
-      "source_page": "https://www.pref.tottori.lg.jp/95969.htm",
-      "last_source_url": "https://www.pref.tottori.lg.jp/secure/307994/00000120082002.xls",
-      "last_registration_id": "tottori-yearbook-2008-43ff9bf64b07c8d1c1cf"
-    },
-    "kakogawa-yearbook-2020": {
-      "read": 241,
-      "complete": 239,
-      "readback": 240,
-      "duplicate_count": 0,
-      "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 2119.721,
-      "holds": [
-        {
-          "registration_id": "kakogawa-yearbook-2020-1d6200c29666e161b8ed",
-          "source_url": "https://www.city.kakogawa.lg.jp/material/files/group/11/r2_01_04.xls",
-          "source_page": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/somubu/somuka/kakogawashitokeijoho/kakogawashitokeisho/r1toukeisho_2/30527.html",
-          "outcome": "incomplete",
-          "undetermined_reasons": {
-            "activex": "BIFF8のObjまたはサブストリームの構造を確認できない"
-          }
-        },
-        {
-          "registration_id": "kakogawa-yearbook-2020-162a73ba3ad831a3e6f0",
-          "source_url": "https://www.city.kakogawa.lg.jp/material/files/group/11/r2_02_03.xls",
-          "source_page": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/somubu/somuka/kakogawashitokeijoho/kakogawashitokeisho/r1toukeisho_2/30528.html",
-          "outcome": "parse_error",
-          "error_type": "AssertionError"
-        }
-      ],
-      "archive_commit": "934c12a78a0c20e2ddc9f751ace64e50b43a6adc",
-      "evidence_path": "excel-inspection/acquisition/kakogawa-yearbook-2020-recovery-20261210T234137-238.json",
-      "source_page": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/somubu/somuka/kakogawashitokeijoho/kakogawashitokeisho/r1toukeisho_2/30543.html",
-      "last_source_url": "https://www.city.kakogawa.lg.jp/material/files/group/11/r2_17_15.xls",
-      "last_registration_id": "kakogawa-yearbook-2020-374bd917bdf0ceec739b"
-    },
-    "chiba-city-register-population": {
-      "read": 15,
-      "complete": 15,
-      "readback": 15,
-      "duplicate_count": 0,
-      "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 141.21,
-      "holds": [],
-      "archive_commit": "3909085d03d5ade373678e5ce1c5ca4b7d1eff67",
-      "evidence_path": "excel-inspection/acquisition/chiba-city-register-population-recovery-20261210T230709-14.json",
-      "source_page": "https://www.city.chiba.jp/sogoseisaku/sogoseisaku/kikaku/tokei/jinkou-jyuki.html",
-      "last_source_url": "https://www.city.chiba.jp/sogoseisaku/sogoseisaku/kikaku/tokei/documents/sho_zin2026.xlsx",
-      "last_registration_id": "chiba-city-register-population-2aad7ca67a01f40ec758"
-    },
-    "oita-city-yearbook-2025": {
-      "read": 170,
-      "complete": 170,
-      "readback": 170,
-      "duplicate_count": 0,
-      "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 1475.602,
-      "holds": [],
-      "archive_commit": "205291ca415711b4b442474bd71652d4e469e456",
-      "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2025-recovery-20261210T233153-168.json",
-      "source_page": "https://www.city.oita.oita.jp/o001/2026toukeinenkan.html",
-      "last_source_url": "https://www.city.oita.oita.jp/o001/documents/fuhyo4.xlsx",
-      "last_registration_id": "oita-city-yearbook-2025-220a0778c809c59a5233"
-    },
-    "kyoto-city-current-yearbook": {
-      "read": 285,
-      "complete": 285,
-      "readback": 285,
-      "duplicate_count": 0,
-      "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 2554.791,
-      "holds": [],
-      "archive_commit": "bf47d3c2a9b0f006739114836cbfdb73efc21fd4",
-      "evidence_path": "excel-inspection/acquisition/kyoto-city-current-yearbook-recovery-20261210T235000-280.json",
-      "source_page": "https://www2.city.kyoto.lg.jp/sogo/toukei/Publish/YearBook/index.html",
-      "last_source_url": "https://www2.city.kyoto.lg.jp/sogo/toukei/Publish/YearBook/Data/chap10/10_05.xlsx",
-      "last_registration_id": "kyoto-city-current-yearbook-6baf44295017fe3ae531"
-    },
-    "tottori-yearbook-2007": {
-      "read": 107,
-      "complete": 107,
-      "readback": 107,
-      "duplicate_count": 0,
-      "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 979.788,
-      "holds": [],
-      "archive_commit": "b8ac458fe75d20b8fd45f95fea27399e9c011b69",
-      "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2007-recovery-20261210T235007-105.json",
-      "source_page": "https://www.pref.tottori.lg.jp/72935.htm",
-      "last_source_url": "https://www.pref.tottori.lg.jp/secure/218669/00000120071113.xls",
-      "last_registration_id": "tottori-yearbook-2007-4250307447b2e4ea3915"
-    },
-    "oita-city-yearbook-2024": {
-      "read": 109,
-      "complete": 105,
-      "readback": 105,
-      "duplicate_count": 4,
-      "duplicate_bytes": 64365,
-      "acquisition_and_scan_seconds": 982.297,
-      "holds": [],
-      "archive_commit": "49f29e6e0fe34b32224dbc15a1707b722c14ee38",
-      "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2024-recovery-20261210T235015-105.json",
-      "source_page": "https://www.city.oita.oita.jp/o001/r6toukeinenkan.html",
-      "last_source_url": "https://www.city.oita.oita.jp/o001/documents/118.xlsx",
-      "last_registration_id": "oita-city-yearbook-2024-5d1f350e05a0ba407b45"
-    },
-    "kakogawa-yearbook-2019": {
-      "read": 43,
-      "complete": 41,
-      "readback": 42,
-      "duplicate_count": 0,
-      "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 392.816,
-      "holds": [
-        {
-          "registration_id": "kakogawa-yearbook-2019-2b6aa305b7a17383c354",
-          "source_url": "https://www.city.kakogawa.lg.jp/material/files/group/11/r1-01-04.xls",
-          "source_page": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/somubu/somuka/kakogawashitokeijoho/kakogawashitokeisho/r1toukeisho_1/27012.html",
-          "outcome": "incomplete",
-          "undetermined_reasons": {
-            "activex": "BIFF8のObjまたはサブストリームの構造を確認できない"
-          }
-        },
-        {
-          "registration_id": "kakogawa-yearbook-2019-b34f9e34f337c39cd474",
-          "source_url": "https://www.city.kakogawa.lg.jp/material/files/group/11/r1-02-03.xls",
-          "source_page": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/somubu/somuka/kakogawashitokeijoho/kakogawashitokeisho/r1toukeisho_1/27013.html",
-          "outcome": "parse_error",
-          "error_type": "AssertionError"
-        }
-      ],
-      "archive_commit": "a5b6740b1bfe3673407529dc8341c61dcf988290",
-      "evidence_path": "excel-inspection/acquisition/kakogawa-yearbook-2019-recovery-20261210T235023-42.json",
-      "source_page": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/somubu/somuka/kakogawashitokeijoho/kakogawashitokeisho/r1toukeisho_1/27013.html",
-      "last_source_url": "https://www.city.kakogawa.lg.jp/material/files/group/11/r1-02-22.xls",
-      "last_registration_id": "kakogawa-yearbook-2019-375d7d64b084df2590ff"
-    }
-  },
+  "current_inspection": {},
   "source_scope_holds": [
     {
       "prefecture_code": "15",
