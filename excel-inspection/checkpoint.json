@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T16:32:37.364Z",
-  "archive_parent_commit": "99dc5a3955968ec71bd6cf1bb232f3d603332cd0",
+  "checked_at_utc": "2026-12-10T16:32:55.230Z",
+  "archive_parent_commit": "a2acd3488bd57cd6bda49e65539e96f58e1f3d0a",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "a852a79d287ef231dd0ab2e74129f2d14338e044",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 555,
+    "ready_registration_count": 562,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -1851,6 +1851,25 @@
         "evidence_path": "excel-inspection/acquisition/numazu-yearbook-2025-recovery-20261210T163234-63.json",
         "archive_commit": "99dc5a3955968ec71bd6cf1bb232f3d603332cd0",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "31",
+        "first_ready_at_utc": "2026-12-10T16:32:55.230Z",
+        "count": 7,
+        "registration_ids": [
+          "tottori-city-population-81a0ab4cd50f7cc8df54",
+          "tottori-city-population-77bfc260c69d0f36b6b9",
+          "tottori-city-population-1319f39c96bcda680d90",
+          "tottori-city-population-aa677899e29459327b31",
+          "tottori-city-population-cc72d67c031e0877440f",
+          "tottori-city-population-b8ef42dfe199013fae1a",
+          "tottori-city-population-a683a58c4fd753f14709"
+        ],
+        "batch_sha256": "82de0354a1e877cc5b99a54405a02090e893c8b21bd5ce5b60d6e799085dd88c",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/tottori-city-population-recovery-20261210T163252-7.json",
+        "archive_commit": "a2acd3488bd57cd6bda49e65539e96f58e1f3d0a",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1890,9 +1909,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T16:32:37.364Z",
+      "checked_at_utc": "2026-12-10T16:32:55.230Z",
       "active_publication_pr": 1222,
-      "ready_registrations": 555,
+      "ready_registrations": 562,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -1912,13 +1931,13 @@
         "13": 21,
         "22": 310,
         "28": 82,
-        "31": 142
+        "31": 149
       },
       "ready_reconciled_main_commit": "a852a79d287ef231dd0ab2e74129f2d14338e044",
       "held_source_page_count": 145,
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 509,
-      "ready_not_selected_for_active_publication": 46,
+      "ready_not_selected_for_active_publication": 53,
       "run_started_at_utc": "2026-12-10T16:00:59.702Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -32565,18 +32584,18 @@
       "last_registration_id": "tokyo-statistical-yearbook-2024-e12406827060b8371b56"
     },
     "tottori-city-population": {
-      "read": 7,
-      "complete": 7,
-      "readback": 7,
+      "read": 14,
+      "complete": 14,
+      "readback": 14,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 67.608,
+      "acquisition_and_scan_seconds": 133.089,
       "holds": [],
-      "archive_commit": "a0702988c13cc45b9ab8381c3b8e00e2b86ed7c5",
-      "evidence_path": "excel-inspection/acquisition/tottori-city-population-recovery-20261210T163158-0.json",
+      "archive_commit": "a2acd3488bd57cd6bda49e65539e96f58e1f3d0a",
+      "evidence_path": "excel-inspection/acquisition/tottori-city-population-recovery-20261210T163252-7.json",
       "source_page": "https://www.city.tottori.lg.jp/page/1012.html",
-      "last_source_url": "https://www.city.tottori.lg.jp/uploaded/attachment/48634.xlsx",
-      "last_registration_id": "tottori-city-population-f3872c21b27a1a82def3"
+      "last_source_url": "https://www.city.tottori.lg.jp/uploaded/attachment/1100.xlsx",
+      "last_registration_id": "tottori-city-population-a683a58c4fd753f14709"
     },
     "tottori-yearbook-2016": {
       "read": 7,
