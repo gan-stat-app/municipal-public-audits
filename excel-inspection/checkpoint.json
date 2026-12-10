@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T07:07:15.020Z",
-  "archive_parent_commit": "0e741effd6e36bca3fcf061c7dc7b8e5996634f6",
+  "checked_at_utc": "2026-12-10T07:07:32.979Z",
+  "archive_parent_commit": "7c3ff0d2d54ffe2694cf76c526fd4c20339e1b96",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "30bd3f7caa73c189bd80e120e0a46c9b46d983b0",
     "last_processed_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
-    "ready_registration_count": 193,
+    "ready_registration_count": 201,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -505,6 +505,26 @@
         "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2023-2026-12-10-224.json",
         "archive_commit": "0e741effd6e36bca3fcf061c7dc7b8e5996634f6",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "13",
+        "first_ready_at_utc": "2026-12-10T07:07:32.979Z",
+        "count": 8,
+        "registration_ids": [
+          "tokyo-population-movement-2008-2010-716c3553f59c470c071d",
+          "tokyo-population-movement-2008-2010-90d10d01291266597692",
+          "tokyo-population-movement-2008-2010-b1a2c9c26a7362827a18",
+          "tokyo-population-movement-2008-2010-af95e6b2323da6ebb359",
+          "tokyo-population-movement-2008-2010-864060a497e3e23198d6",
+          "tokyo-population-movement-2008-2010-7027e0d9b7249f404020",
+          "tokyo-population-movement-2008-2010-af40897c3842ac5f7409",
+          "tokyo-population-movement-2008-2010-f31bd2336dbe8a6cd950"
+        ],
+        "batch_sha256": "1424da8f4f5a2de5e619ff6fee3738b46460d8c97c732dd5d9001bea47f7165c",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/tokyo-population-movement-2008-2010-2026-12-10-025.json",
+        "archive_commit": "7c3ff0d2d54ffe2694cf76c526fd4c20339e1b96",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -517,9 +537,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T07:07:15.020Z",
+      "checked_at_utc": "2026-12-10T07:07:32.979Z",
       "active_publication_pr": null,
-      "ready_registrations": 193,
+      "ready_registrations": 201,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
       "held_registrations": 108,
@@ -533,7 +553,7 @@
       },
       "most_recent_published_pr": 1203,
       "ready_registrations_by_prefecture": {
-        "13": 44,
+        "13": 52,
         "22": 50,
         "31": 52,
         "40": 47
@@ -542,7 +562,7 @@
       "held_source_page_count": 144,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 193,
+      "ready_not_selected_for_active_publication": 201,
       "run_started_at_utc": "2026-12-10T07:01:16.765Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -22195,18 +22215,18 @@
       "last_registration_id": "86a774f7-df74-4dfd-8c8c-d8252796f596"
     },
     "tokyo-population-movement-2008-2010": {
-      "read": 24,
-      "complete": 24,
-      "readback": 24,
+      "read": 32,
+      "complete": 32,
+      "readback": 32,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 220.978,
+      "acquisition_and_scan_seconds": 295.464,
       "holds": [],
-      "archive_commit": "4b693537e590ba24c4b77f8171549f4a41053f98",
-      "evidence_path": "excel-inspection/acquisition/tokyo-population-movement-2008-2010-2026-12-10-018.json",
+      "archive_commit": "7c3ff0d2d54ffe2694cf76c526fd4c20339e1b96",
+      "evidence_path": "excel-inspection/acquisition/tokyo-population-movement-2008-2010-2026-12-10-025.json",
       "source_page": "https://www.toukei.metro.tokyo.lg.jp/jugoki/2010/ju10q10000.htm",
-      "last_source_url": "https://www.toukei.metro.tokyo.lg.jp/jugoki/2010/ju10qa0500.xls",
-      "last_registration_id": "tokyo-population-movement-2008-2010-85d5fb3aa94f40f601d8"
+      "last_source_url": "https://www.toukei.metro.tokyo.lg.jp/jugoki/2010/ju10qa1300.xls",
+      "last_registration_id": "tokyo-population-movement-2008-2010-f31bd2336dbe8a6cd950"
     }
   },
   "source_scope_holds": [
