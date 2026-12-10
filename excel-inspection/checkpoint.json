@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T18:06:48.130Z",
-  "archive_parent_commit": "c86ecd21a3f1815bed5965f1c7d90bb198c20316",
+  "checked_at_utc": "2026-12-10T18:06:56.182Z",
+  "archive_parent_commit": "8ae9c60afd2cf252eb8b9a8bc9586d14bf6f6ec2",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "9630592eb122b8ef6991126b8cc41bdd7a393f57",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 539,
+    "ready_registration_count": 546,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -1748,6 +1748,25 @@
         "evidence_path": "excel-inspection/acquisition/amagasaki-yearbook-2025-recovery-20261210T180645-0.json",
         "archive_commit": "c86ecd21a3f1815bed5965f1c7d90bb198c20316",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "28",
+        "first_ready_at_utc": "2026-12-10T18:06:56.182Z",
+        "count": 7,
+        "registration_ids": [
+          "himeji-yearbook-2025-8fef4a724f540302961a",
+          "himeji-yearbook-2025-c35b690e98d84ef00fb8",
+          "himeji-yearbook-2025-d10a474b4ee0eb23ac06",
+          "himeji-yearbook-2025-14d8741673d2e4a263ab",
+          "himeji-yearbook-2025-0cd1ba8e6fb5788f86dc",
+          "himeji-yearbook-2025-b3d043374e2f7487d8f6",
+          "himeji-yearbook-2025-1fb3b42901aa59063f3f"
+        ],
+        "batch_sha256": "838bff65c72e6b208bbc5be2321ceec4b5141a787071ec6ba611f1e486f0e07f",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/himeji-yearbook-2025-recovery-20261210T180653-0.json",
+        "archive_commit": "8ae9c60afd2cf252eb8b9a8bc9586d14bf6f6ec2",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1786,9 +1805,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T18:06:48.129Z",
+      "checked_at_utc": "2026-12-10T18:06:56.182Z",
       "active_publication_pr": 1225,
-      "ready_registrations": 539,
+      "ready_registrations": 546,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -1806,14 +1825,14 @@
       "most_recent_published_pr": 1224,
       "ready_registrations_by_prefecture": {
         "22": 286,
-        "28": 106,
+        "28": 113,
         "31": 147
       },
       "ready_reconciled_main_commit": "9630592eb122b8ef6991126b8cc41bdd7a393f57",
       "held_source_page_count": 145,
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 503,
-      "ready_not_selected_for_active_publication": 36,
+      "ready_not_selected_for_active_publication": 43,
       "run_started_at_utc": "2026-12-10T17:57:37.031Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -34387,6 +34406,20 @@
       "source_page": "https://www.city.amagasaki.hyogo.jp/shisei/sogo_annai/toukei/012toukeisho_top/1043229.html",
       "last_source_url": "https://www.city.amagasaki.hyogo.jp/_res/projects/default_project/_page_/001/043/229/r7-06seizougyou.xlsx",
       "last_registration_id": "amagasaki-yearbook-2025-edeac445de0df461f362"
+    },
+    "himeji-yearbook-2025": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 66.686,
+      "holds": [],
+      "archive_commit": "8ae9c60afd2cf252eb8b9a8bc9586d14bf6f6ec2",
+      "evidence_path": "excel-inspection/acquisition/himeji-yearbook-2025-recovery-20261210T180653-0.json",
+      "source_page": "https://www.city.himeji.lg.jp/shisei/0000032987.html",
+      "last_source_url": "https://www.city.himeji.lg.jp/shisei/cmsfiles/contents/0000032/32987/07.xlsx",
+      "last_registration_id": "himeji-yearbook-2025-1fb3b42901aa59063f3f"
     }
   },
   "source_scope_holds": [
