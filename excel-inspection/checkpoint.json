@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T16:13:23.565Z",
-  "archive_parent_commit": "cc2cbcb82d12c136d522d50351d7168b457fbeca",
+  "checked_at_utc": "2026-12-10T16:13:42.925Z",
+  "archive_parent_commit": "36aa5ca1fed68f52748e972411e2b7618fd011b4",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "a852a79d287ef231dd0ab2e74129f2d14338e044",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 232,
+    "ready_registration_count": 239,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -688,6 +688,25 @@
         "evidence_path": "excel-inspection/acquisition/shizuoka-yearbook-first-five-recovery-20261210T161321-864.json",
         "archive_commit": "cc2cbcb82d12c136d522d50351d7168b457fbeca",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "31",
+        "first_ready_at_utc": "2026-12-10T16:13:42.925Z",
+        "count": 7,
+        "registration_ids": [
+          "tottori-yearbook-2019-4f87464432927612fe90",
+          "tottori-yearbook-2019-002d5d9e91d1b76082e7",
+          "tottori-yearbook-2019-0a450cf976612e79c28d",
+          "tottori-yearbook-2019-fa79b2e13ed0482ad071",
+          "tottori-yearbook-2019-fe21198bbe0420581ac3",
+          "tottori-yearbook-2019-a9c16e4035580b584be9",
+          "tottori-yearbook-2019-5f7cd14e46dc10985647"
+        ],
+        "batch_sha256": "2ead6ef90362494b820d91c5a790e0637f7d8410290ad5362ef5256d1b2c3cde",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2019-recovery-20261210T161339-236.json",
+        "archive_commit": "36aa5ca1fed68f52748e972411e2b7618fd011b4",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -700,9 +719,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T16:13:23.565Z",
+      "checked_at_utc": "2026-12-10T16:13:42.925Z",
       "active_publication_pr": null,
-      "ready_registrations": 232,
+      "ready_registrations": 239,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -722,13 +741,13 @@
         "13": 21,
         "22": 105,
         "28": 28,
-        "31": 78
+        "31": 85
       },
       "ready_reconciled_main_commit": "a852a79d287ef231dd0ab2e74129f2d14338e044",
       "held_source_page_count": 145,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 232,
+      "ready_not_selected_for_active_publication": 239,
       "run_started_at_utc": "2026-12-10T16:00:59.702Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -31213,18 +31232,18 @@
       "last_registration_id": "hyogo-yearbook-2010-6b3b05464d92265b526d"
     },
     "tottori-yearbook-2019": {
-      "read": 28,
-      "complete": 28,
-      "readback": 28,
+      "read": 35,
+      "complete": 35,
+      "readback": 35,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 273.144,
+      "acquisition_and_scan_seconds": 340.971,
       "holds": [],
-      "archive_commit": "58588ca558bd2e20a756565173ce0bb1632ea0e9",
-      "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2019-recovery-20261210T161224-229.json",
+      "archive_commit": "36aa5ca1fed68f52748e972411e2b7618fd011b4",
+      "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2019-recovery-20261210T161339-236.json",
       "source_page": "https://www.pref.tottori.lg.jp/290762.htm",
-      "last_source_url": "https://www.pref.tottori.lg.jp/secure/1200851/000001201912623.xlsx",
-      "last_registration_id": "tottori-yearbook-2019-ddb02b02518c58dd9a2f"
+      "last_source_url": "https://www.pref.tottori.lg.jp/secure/1200831/000001201912703.xlsx",
+      "last_registration_id": "tottori-yearbook-2019-5f7cd14e46dc10985647"
     },
     "tokyo-resident-register-time-series": {
       "read": 11,
