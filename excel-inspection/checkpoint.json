@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T12:29:22.226Z",
-  "archive_parent_commit": "9d8be00c834930a4096f455e898222760a8d6805",
+  "checked_at_utc": "2026-12-10T12:29:29.176Z",
+  "archive_parent_commit": "1ffac427022ef11d067acf5e905f09532e80a2e3",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "030e94b0a3d8fc53518b30a5d578294361da1402",
     "last_processed_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
-    "ready_registration_count": 608,
+    "ready_registration_count": 613,
     "ready_batches": [
       {
         "prefecture_code": "31",
@@ -2168,6 +2168,23 @@
         "evidence_path": "excel-inspection/acquisition/shizuoka-yearbook-first-five-recovery-20261210T122919-226.json",
         "archive_commit": "9d8be00c834930a4096f455e898222760a8d6805",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "28",
+        "first_ready_at_utc": "2026-12-10T12:29:29.175Z",
+        "count": 5,
+        "registration_ids": [
+          "kobe-resident-register-fd2b0516813c372c67bd",
+          "kobe-resident-register-75b3e0ea2cbbbb321721",
+          "kobe-resident-register-becaadeefa0f91184a05",
+          "kobe-resident-register-187820ac77ced2a20c25",
+          "kobe-resident-register-479c33ca0c7154beb107"
+        ],
+        "batch_sha256": "2f4e1fa55642ee0d5dffd620e3e3f4bae56c27403f2b2fab8163cf8358763036",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/kobe-resident-register-recovery-20261210T122926-128.json",
+        "archive_commit": "1ffac427022ef11d067acf5e905f09532e80a2e3",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2208,9 +2225,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T12:29:22.226Z",
+      "checked_at_utc": "2026-12-10T12:29:29.175Z",
       "active_publication_pr": 1213,
-      "ready_registrations": 608,
+      "ready_registrations": 613,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
       "held_registrations": 108,
@@ -2229,7 +2246,7 @@
       "ready_registrations_by_prefecture": {
         "13": 133,
         "22": 150,
-        "28": 100,
+        "28": 105,
         "31": 81,
         "01": 144
       },
@@ -2237,7 +2254,7 @@
       "held_source_page_count": 144,
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 512,
-      "ready_not_selected_for_active_publication": 96,
+      "ready_not_selected_for_active_publication": 101,
       "run_started_at_utc": "2026-12-10T12:06:23.074Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -27928,12 +27945,12 @@
       "last_registration_id": "shizuoka-city-yearbook-archive-80f75707499a8d5e865a"
     },
     "kobe-resident-register": {
-      "read": 91,
-      "complete": 91,
-      "readback": 91,
+      "read": 96,
+      "complete": 96,
+      "readback": 96,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 790.755,
+      "acquisition_and_scan_seconds": 829.058,
       "holds": [
         {
           "registration_id": "kobe-resident-register-a4343c0a2547e363bc99",
@@ -27943,11 +27960,11 @@
           "error_type": "TimeoutError"
         }
       ],
-      "archive_commit": "b2de4a3ba1747d33d2cf67995b633944ab5ccb21",
-      "evidence_path": "excel-inspection/acquisition/kobe-resident-register-recovery-20261210T122838-121.json",
+      "archive_commit": "1ffac427022ef11d067acf5e905f09532e80a2e3",
+      "evidence_path": "excel-inspection/acquisition/kobe-resident-register-recovery-20261210T122926-128.json",
       "source_page": "https://www.city.kobe.lg.jp/a47946/shise/toke/toukei/jinkou/juukijinkou.html",
-      "last_source_url": "https://www.city.kobe.lg.jp/documents/11527/juuki1812_1.xls",
-      "last_registration_id": "kobe-resident-register-e9f71b29691809f34ff2"
+      "last_source_url": "https://www.city.kobe.lg.jp/documents/11527/juuki1312_1.xls",
+      "last_registration_id": "kobe-resident-register-479c33ca0c7154beb107"
     },
     "sapporo-yearbook-2024": {
       "read": 146,
