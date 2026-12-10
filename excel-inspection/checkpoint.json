@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T18:19:46.691Z",
-  "archive_parent_commit": "bde53600c8f99e36057b7b9db7fab205c103ad54",
+  "checked_at_utc": "2026-12-10T18:20:03.662Z",
+  "archive_parent_commit": "bd318f7d842c613cf3d859bda46c1e007058ad30",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "5a612c236fd070e71872d8052e78ed6cdec23a20",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 826,
+    "ready_registration_count": 833,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -2551,6 +2551,25 @@
         "evidence_path": "excel-inspection/acquisition/numazu-yearbook-2023-recovery-20261210T181943-91.json",
         "archive_commit": "bde53600c8f99e36057b7b9db7fab205c103ad54",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "28",
+        "first_ready_at_utc": "2026-12-10T18:20:03.661Z",
+        "count": 7,
+        "registration_ids": [
+          "himeji-yearbook-2022-3c4b7f6360b94741e6f5",
+          "himeji-yearbook-2022-5c8cf8e230222c737355",
+          "himeji-yearbook-2022-3df29d3c60f5628ceed4",
+          "himeji-yearbook-2022-f3871f7973d7a7317c96",
+          "himeji-yearbook-2022-b47fcdfd93444312696e",
+          "himeji-yearbook-2022-dc9877d81a4001fcadfd",
+          "himeji-yearbook-2022-f439c7a84b427618b6a1"
+        ],
+        "batch_sha256": "93dfa1c0b3529a53d0955f8540918c07327f4bd65722a24a58dd2c4ffacf4ef6",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/himeji-yearbook-2022-recovery-20261210T182001-7.json",
+        "archive_commit": "bd318f7d842c613cf3d859bda46c1e007058ad30",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2624,9 +2643,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T18:19:46.690Z",
+      "checked_at_utc": "2026-12-10T18:20:03.661Z",
       "active_publication_pr": 1225,
-      "ready_registrations": 826,
+      "ready_registrations": 833,
       "status": "workers_delivery_pending",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -2644,14 +2663,14 @@
       "most_recent_published_pr": 1224,
       "ready_registrations_by_prefecture": {
         "22": 440,
-        "28": 228,
+        "28": 235,
         "31": 158
       },
       "ready_reconciled_main_commit": "9630592eb122b8ef6991126b8cc41bdd7a393f57",
       "held_source_page_count": 145,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 503,
-      "ready_not_selected_for_active_publication": 323,
+      "ready_not_selected_for_active_publication": 330,
       "run_started_at_utc": "2026-12-10T17:57:37.031Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -35347,18 +35366,18 @@
       "last_registration_id": "mishima-yearbook-2026-9983a219d85b57f8f269"
     },
     "himeji-yearbook-2022": {
-      "read": 7,
-      "complete": 7,
-      "readback": 7,
+      "read": 14,
+      "complete": 14,
+      "readback": 14,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 63.013,
+      "acquisition_and_scan_seconds": 122.493,
       "holds": [],
-      "archive_commit": "006123ffc2666c0733944d7c4929dd937c380a1e",
-      "evidence_path": "excel-inspection/acquisition/himeji-yearbook-2022-recovery-20261210T181923-0.json",
+      "archive_commit": "bd318f7d842c613cf3d859bda46c1e007058ad30",
+      "evidence_path": "excel-inspection/acquisition/himeji-yearbook-2022-recovery-20261210T182001-7.json",
       "source_page": "https://www.city.himeji.lg.jp/shisei/0000023815.html",
-      "last_source_url": "https://www.city.himeji.lg.jp/shisei/cmsfiles/contents/0000023/23815/07.xlsx",
-      "last_registration_id": "himeji-yearbook-2022-d680769ed2c9c4264407"
+      "last_source_url": "https://www.city.himeji.lg.jp/shisei/cmsfiles/contents/0000023/23815/14.xlsx",
+      "last_registration_id": "himeji-yearbook-2022-f439c7a84b427618b6a1"
     }
   },
   "source_scope_holds": [
