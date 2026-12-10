@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T17:15:08.961Z",
-  "archive_parent_commit": "1c017d3522df0d63e6fffb2b2e4fe48428dac4db",
+  "checked_at_utc": "2026-12-10T17:15:29.575Z",
+  "archive_parent_commit": "5ff0084596a609c381638cd134cde3395a666005",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "31297dac6a2c09c7a2f9e1fbb39f1f1b0b175749",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 501,
+    "ready_registration_count": 508,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -1668,6 +1668,25 @@
         "pr": 1223,
         "pr_head": "5d2eab2574ef4ee4e64f6cd3ce76ca55b60168a8",
         "target_commit": "5d2eab2574ef4ee4e64f6cd3ce76ca55b60168a8"
+      },
+      {
+        "prefecture_code": "22",
+        "first_ready_at_utc": "2026-12-10T17:15:29.574Z",
+        "count": 7,
+        "registration_ids": [
+          "numazu-yearbook-2025-73f349fb87d6e2edf7cd",
+          "numazu-yearbook-2025-f96b5db55f1a28dc375a",
+          "numazu-yearbook-2025-ea45d748b6b076034797",
+          "numazu-yearbook-2025-a2c6e73216697a3d5689",
+          "numazu-yearbook-2025-eb9e432e2e0c46fb42e3",
+          "numazu-yearbook-2025-50c7690f53107714566f",
+          "numazu-yearbook-2025-7cbb4f03942bc322a742"
+        ],
+        "batch_sha256": "2f2e150ac177869c802f16ddd646c202d5271732dc0fafb3f4f1fa991ecad7ec",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/numazu-yearbook-2025-recovery-20261210T171527-176.json",
+        "archive_commit": "5ff0084596a609c381638cd134cde3395a666005",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1706,9 +1725,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T17:11:41.116Z",
+      "checked_at_utc": "2026-12-10T17:15:29.574Z",
       "active_publication_pr": 1223,
-      "ready_registrations": 501,
+      "ready_registrations": 508,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -1725,15 +1744,15 @@
       },
       "most_recent_published_pr": 1222,
       "ready_registrations_by_prefecture": {
-        "22": 221,
+        "22": 228,
         "28": 107,
         "31": 173
       },
       "ready_reconciled_main_commit": "31297dac6a2c09c7a2f9e1fbb39f1f1b0b175749",
       "held_source_page_count": 145,
       "next_operation": "Follow the fixed PR head through targeted CI.",
-      "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 501,
+      "active_selected_registrations": 501,
+      "ready_not_selected_for_active_publication": 7,
       "run_started_at_utc": "2026-12-10T17:08:06Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -32990,18 +33009,18 @@
       "last_registration_id": "hyogo-yearbook-2003-chapters-f2a324e1cbee9a17159c"
     },
     "numazu-yearbook-2025": {
-      "read": 7,
-      "complete": 7,
-      "readback": 7,
+      "read": 14,
+      "complete": 14,
+      "readback": 14,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 57.844,
+      "acquisition_and_scan_seconds": 118.46,
       "holds": [],
-      "archive_commit": "abbd4bdc182730c3b1b543636c7f4de8405e97be",
-      "evidence_path": "excel-inspection/acquisition/numazu-yearbook-2025-recovery-20261210T171103-169.json",
+      "archive_commit": "5ff0084596a609c381638cd134cde3395a666005",
+      "evidence_path": "excel-inspection/acquisition/numazu-yearbook-2025-recovery-20261210T171527-176.json",
       "source_page": "https://www.city.numazu.shizuoka.jp/shisei/profile/tokei/r07data/item15.htm",
-      "last_source_url": "https://www.city.numazu.shizuoka.jp/shisei/profile/tokei/r07data/i15/it15-17.xls",
-      "last_registration_id": "numazu-yearbook-2025-617e570f1b4044f6c090"
+      "last_source_url": "https://www.city.numazu.shizuoka.jp/shisei/profile/tokei/r07data/i15/it15-24.xls",
+      "last_registration_id": "numazu-yearbook-2025-7cbb4f03942bc322a742"
     }
   },
   "source_scope_holds": [
