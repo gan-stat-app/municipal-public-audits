@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T23:07:12.253Z",
-  "archive_parent_commit": "3909085d03d5ade373678e5ce1c5ca4b7d1eff67",
+  "checked_at_utc": "2026-12-10T23:07:30.472Z",
+  "archive_parent_commit": "3b39fe5c8174f2d907928bdcfa502556424624b3",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "52ce11797477f2ed12b2289b92237e93981c1299",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 571,
+    "ready_registration_count": 578,
     "ready_batches": [
       {
         "prefecture_code": "31",
@@ -1822,6 +1822,25 @@
         "evidence_path": "excel-inspection/acquisition/chiba-city-register-population-recovery-20261210T230709-14.json",
         "archive_commit": "3909085d03d5ade373678e5ce1c5ca4b7d1eff67",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "44",
+        "first_ready_at_utc": "2026-12-10T23:07:30.472Z",
+        "count": 7,
+        "registration_ids": [
+          "oita-city-yearbook-2025-0d75ce9d3c0ed5201d13",
+          "oita-city-yearbook-2025-208304dd6c5b5b1726fb",
+          "oita-city-yearbook-2025-65ca21101645e5edc39c",
+          "oita-city-yearbook-2025-43f82bfc35a701d01da6",
+          "oita-city-yearbook-2025-6a14422518fbd886e9b6",
+          "oita-city-yearbook-2025-22885d9cf4424be14617",
+          "oita-city-yearbook-2025-7ede3faf24e6abc7e1b9"
+        ],
+        "batch_sha256": "3de88ac2df7eeb4d28c0b20fcd673cd70b323bc9151aaab62a07f34e411209d0",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2025-recovery-20261210T230727-14.json",
+        "archive_commit": "3b39fe5c8174f2d907928bdcfa502556424624b3",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1895,9 +1914,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T23:07:12.253Z",
+      "checked_at_utc": "2026-12-10T23:07:30.472Z",
       "active_publication_pr": 1236,
-      "ready_registrations": 571,
+      "ready_registrations": 578,
       "status": "workers_delivery_pending",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -1918,13 +1937,13 @@
         "18": 111,
         "28": 237,
         "31": 194,
-        "44": 14
+        "44": 21
       },
       "ready_reconciled_main_commit": "c210f4ae446d2a0bd16a1660f9789cf73f21fc85",
       "held_source_page_count": 150,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 502,
-      "ready_not_selected_for_active_publication": 69,
+      "ready_not_selected_for_active_publication": 76,
       "run_started_at_utc": "2026-12-10T23:02:32.398Z",
       "ci_head": "9e1b146e4a60782b72cce271b239abc3b32462af",
       "ci_status": "completed",
@@ -42592,18 +42611,18 @@
       "last_registration_id": "chiba-city-register-population-2aad7ca67a01f40ec758"
     },
     "oita-city-yearbook-2025": {
-      "read": 14,
-      "complete": 14,
-      "readback": 14,
+      "read": 21,
+      "complete": 21,
+      "readback": 21,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 124.641,
+      "acquisition_and_scan_seconds": 187.46,
       "holds": [],
-      "archive_commit": "bfdb75d3b813b44c7fdf8f7a0f409e799b891c5c",
-      "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2025-recovery-20261210T230625-7.json",
+      "archive_commit": "3b39fe5c8174f2d907928bdcfa502556424624b3",
+      "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2025-recovery-20261210T230727-14.json",
       "source_page": "https://www.city.oita.oita.jp/o001/2026toukeinenkan.html",
-      "last_source_url": "https://www.city.oita.oita.jp/o001/documents/r7_02-0122.xlsx",
-      "last_registration_id": "oita-city-yearbook-2025-a8b5eab4fc91ef11331e"
+      "last_source_url": "https://www.city.oita.oita.jp/o001/documents/019.xlsx",
+      "last_registration_id": "oita-city-yearbook-2025-7ede3faf24e6abc7e1b9"
     }
   },
   "source_scope_holds": [
