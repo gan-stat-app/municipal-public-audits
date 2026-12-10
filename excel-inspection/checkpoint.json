@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T23:04:24.524Z",
-  "archive_parent_commit": "2fa8797aae6356daddfbde4a2249b6b10394d051",
+  "checked_at_utc": "2026-12-10T23:04:47.171Z",
+  "archive_parent_commit": "58c920541838aeac6dcda95db8c88d1468e268e2",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "52ce11797477f2ed12b2289b92237e93981c1299",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 516,
+    "ready_registration_count": 523,
     "ready_batches": [
       {
         "prefecture_code": "31",
@@ -1659,6 +1659,25 @@
         "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2008-recovery-20261210T225023-63.json",
         "archive_commit": "23cc545d1841ad63ae2637fde7a074a2c8a432b9",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "31",
+        "first_ready_at_utc": "2026-12-10T23:04:47.171Z",
+        "count": 7,
+        "registration_ids": [
+          "tottori-yearbook-2008-bd7334747d2a2051fc9b",
+          "tottori-yearbook-2008-4f35913dd19c7b26addd",
+          "tottori-yearbook-2008-e96748cb2680b732bef7",
+          "tottori-yearbook-2008-53aa5a0cd306fccbe077",
+          "tottori-yearbook-2008-cf44cc9dd790e1a33b4b",
+          "tottori-yearbook-2008-f3f8dd7b4c6d5b478e05",
+          "tottori-yearbook-2008-13e2789122bad042e739"
+        ],
+        "batch_sha256": "edf2c61faeb421613245b290f32235946e8ef1e76f37156821b06f7af9642981",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2008-recovery-20261210T230444-67.json",
+        "archive_commit": "58c920541838aeac6dcda95db8c88d1468e268e2",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1719,9 +1738,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T22:57:37.863Z",
+      "checked_at_utc": "2026-12-10T23:04:47.171Z",
       "active_publication_pr": 1236,
-      "ready_registrations": 516,
+      "ready_registrations": 523,
       "status": "main_ci_pending",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -1740,13 +1759,13 @@
       "ready_registrations_by_prefecture": {
         "18": 111,
         "28": 218,
-        "31": 187
+        "31": 194
       },
       "ready_reconciled_main_commit": "c210f4ae446d2a0bd16a1660f9789cf73f21fc85",
       "held_source_page_count": 150,
       "next_operation": "Verify the targeted main workflow, Workers deployment, and live data for the merged commit.",
       "active_selected_registrations": 502,
-      "ready_not_selected_for_active_publication": 14,
+      "ready_not_selected_for_active_publication": 21,
       "run_started_at_utc": "2026-12-10T23:02:32.398Z",
       "ci_head": "9e1b146e4a60782b72cce271b239abc3b32462af",
       "ci_status": "completed",
@@ -42348,7 +42367,22 @@
       "position": "公式176リンクと既往158候補を配布URLで照合し、未処理範囲を確定。原本の再配布条件と構造集計の公開可否は個別に確認。"
     }
   ],
-  "current_inspection": {},
+  "current_inspection": {
+    "tottori-yearbook-2008": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 62.296,
+      "holds": [],
+      "archive_commit": "58c920541838aeac6dcda95db8c88d1468e268e2",
+      "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2008-recovery-20261210T230444-67.json",
+      "source_page": "https://www.pref.tottori.lg.jp/95969.htm",
+      "last_source_url": "https://www.pref.tottori.lg.jp/secure/308009/00000120081080.xls",
+      "last_registration_id": "tottori-yearbook-2008-13e2789122bad042e739"
+    }
+  },
   "source_scope_holds": [
     {
       "prefecture_code": "15",
