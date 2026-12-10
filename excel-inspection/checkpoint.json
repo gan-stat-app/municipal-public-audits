@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T08:23:12.850Z",
-  "archive_parent_commit": "e00296ec5d8fb1c3d0e61c0058b6892b2eeef06c",
+  "checked_at_utc": "2026-12-10T08:23:21.075Z",
+  "archive_parent_commit": "b4c4da8f6bd4c711e8fc2c1c774a2421d6639a02",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "d34e0d77e02c625b474a3a265b1622d97219a644",
     "last_processed_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
-    "ready_registration_count": 669,
+    "ready_registration_count": 674,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -1824,6 +1824,23 @@
         "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2021-2026-12-10-009.json",
         "archive_commit": "e00296ec5d8fb1c3d0e61c0058b6892b2eeef06c",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "28",
+        "first_ready_at_utc": "2026-12-10T08:23:21.075Z",
+        "count": 5,
+        "registration_ids": [
+          "kobe-city-accounts-4059ca12db4c20e9a99e",
+          "kobe-city-accounts-ceb0f57ae25e54571f69",
+          "kobe-city-accounts-fb2fec60a1df7ba3bbc6",
+          "kobe-city-accounts-d82f8e783354bbafd5b0",
+          "kobe-city-accounts-eb1a22946367499b70a5"
+        ],
+        "batch_sha256": "858f86b20a5b7520047e90f70741d18ffbbc14ae621387f05811f5fe49ea6c1c",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/kobe-city-accounts-2026-12-10-001.json",
+        "archive_commit": "b4c4da8f6bd4c711e8fc2c1c774a2421d6639a02",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1863,9 +1880,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T08:23:12.850Z",
+      "checked_at_utc": "2026-12-10T08:23:21.075Z",
       "active_publication_pr": 1207,
-      "ready_registrations": 669,
+      "ready_registrations": 674,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
       "held_registrations": 108,
@@ -1884,14 +1901,14 @@
       "ready_registrations_by_prefecture": {
         "13": 171,
         "22": 168,
-        "28": 161,
+        "28": 166,
         "31": 169
       },
       "ready_reconciled_main_commit": "d34e0d77e02c625b474a3a265b1622d97219a644",
       "held_source_page_count": 144,
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 502,
-      "ready_not_selected_for_active_publication": 167,
+      "ready_not_selected_for_active_publication": 172,
       "run_started_at_utc": "2026-12-10T08:03:21.130Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -24912,6 +24929,20 @@
       "source_page": "https://www.pref.tottori.lg.jp/item/1276720.htm",
       "last_source_url": "https://www.pref.tottori.lg.jp/secure/1276731/000001202110306.xlsx",
       "last_registration_id": "tottori-yearbook-2021-ee6f2cc5a5a7352b6140"
+    },
+    "kobe-city-accounts": {
+      "read": 5,
+      "complete": 5,
+      "readback": 5,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 39.522,
+      "holds": [],
+      "archive_commit": "b4c4da8f6bd4c711e8fc2c1c774a2421d6639a02",
+      "evidence_path": "excel-inspection/acquisition/kobe-city-accounts-2026-12-10-001.json",
+      "source_page": "https://www.city.kobe.lg.jp/a47946/shise/toke/toukei/keizai/index.html",
+      "last_source_url": "https://www.city.kobe.lg.jp/documents/13638/05_2022_kanren.xlsx",
+      "last_registration_id": "kobe-city-accounts-eb1a22946367499b70a5"
     }
   },
   "source_scope_holds": [
