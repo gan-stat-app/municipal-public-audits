@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T07:37:58.308Z",
-  "archive_parent_commit": "d431b48bc538013f6aa6286ec7d9c991a9ec81de",
+  "checked_at_utc": "2026-12-10T07:38:26.727Z",
+  "archive_parent_commit": "894a1c8d8af3d37db3ad5a28bffa5ccf5d3e4789",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "de43da2e9a484836087e6159fbbad364f4a2ea6e",
     "last_processed_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
-    "ready_registration_count": 384,
+    "ready_registration_count": 391,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -900,6 +900,25 @@
         "evidence_path": "excel-inspection/acquisition/tokyo-resident-register-2024-2026-2026-12-10-001.json",
         "archive_commit": "d431b48bc538013f6aa6286ec7d9c991a9ec81de",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "28",
+        "first_ready_at_utc": "2026-12-10T07:38:26.727Z",
+        "count": 7,
+        "registration_ids": [
+          "kobe-large-city-statistics-1c3f38b4f280f0927769",
+          "kobe-large-city-statistics-df99c135cf5ecb6b0985",
+          "kobe-large-city-statistics-e315348f09c4341c02ae",
+          "kobe-large-city-statistics-17e183755471d8b273b8",
+          "kobe-large-city-statistics-cbaf9049a81921e8e262",
+          "kobe-large-city-statistics-bd0dd5d9087fecdf4a52",
+          "kobe-large-city-statistics-f2a74783f398be7ee499"
+        ],
+        "batch_sha256": "0b799ba035194064486a5aec199d7363d3684338b5a1c03f9097021d4e7d218e",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/kobe-large-city-statistics-2026-12-10-017.json",
+        "archive_commit": "894a1c8d8af3d37db3ad5a28bffa5ccf5d3e4789",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -912,9 +931,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T07:37:58.308Z",
+      "checked_at_utc": "2026-12-10T07:38:26.727Z",
       "active_publication_pr": null,
-      "ready_registrations": 384,
+      "ready_registrations": 391,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
       "held_registrations": 108,
@@ -930,7 +949,7 @@
       "ready_registrations_by_prefecture": {
         "13": 102,
         "22": 115,
-        "28": 42,
+        "28": 49,
         "31": 67,
         "40": 58
       },
@@ -938,7 +957,7 @@
       "held_source_page_count": 144,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 384,
+      "ready_not_selected_for_active_publication": 391,
       "run_started_at_utc": "2026-12-10T07:01:16.765Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -23351,18 +23370,18 @@
       "last_registration_id": "kobe-monthly-estimated-population-473b9a6098ba5f83e69e"
     },
     "kobe-large-city-statistics": {
-      "read": 16,
-      "complete": 16,
-      "readback": 16,
+      "read": 23,
+      "complete": 23,
+      "readback": 23,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 139.68,
+      "acquisition_and_scan_seconds": 200.728,
       "holds": [],
-      "archive_commit": "924b848ef2366aac7d75b76d1575cd444615164b",
-      "evidence_path": "excel-inspection/acquisition/kobe-large-city-statistics-2026-12-10-001.json",
-      "source_page": "https://www.city.kobe.lg.jp/a47946/shise/toke/toukei/hikaku/r6hikaku.html",
-      "last_source_url": "https://www.city.kobe.lg.jp/documents/84774/r6_16minsei.xlsx",
-      "last_registration_id": "kobe-large-city-statistics-d66113103f09e160c5af"
+      "archive_commit": "894a1c8d8af3d37db3ad5a28bffa5ccf5d3e4789",
+      "evidence_path": "excel-inspection/acquisition/kobe-large-city-statistics-2026-12-10-017.json",
+      "source_page": "https://www.city.kobe.lg.jp/a47946/shise/toke/toukei/hikaku/r5hikaku.html",
+      "last_source_url": "https://www.city.kobe.lg.jp/documents/79523/seigohr5_r0804.xlsx",
+      "last_registration_id": "kobe-large-city-statistics-f2a74783f398be7ee499"
     },
     "tokyo-resident-register-2024-2026": {
       "read": 12,
