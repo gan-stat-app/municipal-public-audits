@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T19:36:26.196Z",
-  "archive_parent_commit": "94cc3bbc9709133279ad68fa142a4f0b6865cdea",
+  "checked_at_utc": "2026-12-10T19:36:43.460Z",
+  "archive_parent_commit": "3fcebb82f1fc998a670c74b384e5c02034d50815",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "d551d20d2bac637747683af2408cb8ed332882f1",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 832,
+    "ready_registration_count": 839,
     "ready_batches": [
       {
         "prefecture_code": "28",
@@ -2620,6 +2620,25 @@
         "evidence_path": "excel-inspection/acquisition/kakogawa-yearbook-2024-recovery-20261210T193623-70.json",
         "archive_commit": "94cc3bbc9709133279ad68fa142a4f0b6865cdea",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "22",
+        "first_ready_at_utc": "2026-12-10T19:36:43.459Z",
+        "count": 7,
+        "registration_ids": [
+          "hamamatsu-ward-population-archive-92792d7650c28f812ec7",
+          "hamamatsu-ward-population-archive-7ecd1f95df37d390aaf8",
+          "hamamatsu-ward-population-archive-65360188e4e61ab72ae4",
+          "hamamatsu-ward-population-archive-cefbb80a26004c14e2d5",
+          "hamamatsu-ward-population-archive-ae18cff97b618515f538",
+          "hamamatsu-ward-population-archive-9bbd025c0259aa912460",
+          "hamamatsu-ward-population-archive-63f55b5afcfde056a1e1"
+        ],
+        "batch_sha256": "fad682f66efd78384f04387a8da73845b35b86c246c5a5c4d535af68e7a9be70",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/hamamatsu-ward-population-archive-recovery-20261210T193641-7.json",
+        "archive_commit": "3fcebb82f1fc998a670c74b384e5c02034d50815",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2693,9 +2712,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T19:36:26.196Z",
+      "checked_at_utc": "2026-12-10T19:36:43.459Z",
       "active_publication_pr": 1228,
-      "ready_registrations": 832,
+      "ready_registrations": 839,
       "status": "workers_delivery_pending",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -2712,7 +2731,7 @@
       },
       "most_recent_published_pr": 1227,
       "ready_registrations_by_prefecture": {
-        "22": 353,
+        "22": 360,
         "28": 255,
         "31": 224
       },
@@ -2720,7 +2739,7 @@
       "held_source_page_count": 146,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 503,
-      "ready_not_selected_for_active_publication": 329,
+      "ready_not_selected_for_active_publication": 336,
       "run_started_at_utc": "2026-12-10T19:00:00.280Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -37886,18 +37905,18 @@
       "last_registration_id": "hyogo-city-indicators-2024-17e2c94e5531d86e219b"
     },
     "hamamatsu-ward-population-archive": {
-      "read": 7,
-      "complete": 7,
-      "readback": 7,
+      "read": 14,
+      "complete": 14,
+      "readback": 14,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 58.565,
+      "acquisition_and_scan_seconds": 119.333,
       "holds": [],
-      "archive_commit": "50453e944b369ae62c7cffe3d2944d41be89bb1a",
-      "evidence_path": "excel-inspection/acquisition/hamamatsu-ward-population-archive-recovery-20261210T193606-0.json",
+      "archive_commit": "3fcebb82f1fc998a670c74b384e5c02034d50815",
+      "evidence_path": "excel-inspection/acquisition/hamamatsu-ward-population-archive-recovery-20261210T193641-7.json",
       "source_page": "https://www.city.hamamatsu.shizuoka.jp/gyousei/library/1_jinkou-setai/005_past_kubetsu2.html",
-      "last_source_url": "https://www.city.hamamatsu.shizuoka.jp/documents/89116/setaisu-jinkousu_area_r07-07.xlsx",
-      "last_registration_id": "hamamatsu-ward-population-archive-6c3e75d2057f1e9cf834"
+      "last_source_url": "https://www.city.hamamatsu.shizuoka.jp/documents/89116/setaisu-jinkousu_area_r06-02.xlsx",
+      "last_registration_id": "hamamatsu-ward-population-archive-63f55b5afcfde056a1e1"
     }
   },
   "source_scope_holds": [
