@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T02:12:26.260Z",
-  "archive_parent_commit": "4d49ddb48fa69458ec940b44efa7f87aeea58ae6",
+  "checked_at_utc": "2026-12-10T02:12:36.078Z",
+  "archive_parent_commit": "2636c887244c4a0f3798db0c29f121d2a455a1f9",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "95b4f5402dc5395da3b69b734bbf42993a30f249",
     "last_processed_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
-    "ready_registration_count": 126,
+    "ready_registration_count": 142,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -318,6 +318,34 @@
         "evidence_path": "excel-inspection/acquisition/kitakyushu-bodik-population-2026-12-10-089.json",
         "archive_commit": "4d49ddb48fa69458ec940b44efa7f87aeea58ae6",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "12",
+        "first_ready_at_utc": "2026-12-10T02:12:36.078Z",
+        "count": 16,
+        "registration_ids": [
+          "chiba-census-2020-tables-08a169c25db10a0933e5",
+          "chiba-census-2020-tables-995a12d95ce9d689de5d",
+          "chiba-census-2020-tables-37f4eafe1288e1ce426c",
+          "chiba-census-2020-tables-4210df6acff8a16cf427",
+          "chiba-census-2020-tables-5dd8311bdb97b3453428",
+          "chiba-census-2020-tables-222be6d0c1058660c53c",
+          "chiba-census-2020-tables-4f7e60455c00fc26ebce",
+          "chiba-census-2020-tables-46afdbad56a229dfa06f",
+          "chiba-census-2020-tables-d6d4d5ad0b3fd7421379",
+          "chiba-census-2020-tables-b081e1121bf7e1795891",
+          "chiba-census-2020-tables-da7012960d52754a2fb3",
+          "chiba-census-2020-tables-fa5ed195fd856fcd3d38",
+          "chiba-census-2020-tables-0d8a117d9172dfe1a32d",
+          "chiba-census-2020-tables-cab5eeafab039089993a",
+          "chiba-census-2020-tables-3ec421e67123eba60cf2",
+          "chiba-census-2020-tables-62b708b751b8608c0172"
+        ],
+        "batch_sha256": "978e40c87a7dfe0c8bef1d5f596869a236ac3ec5036e6c71301d1bdd4c9e7794",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/chiba-census-2020-tables-2026-12-10-001.json",
+        "archive_commit": "2636c887244c4a0f3798db0c29f121d2a455a1f9",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -330,9 +358,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T02:12:26.260Z",
+      "checked_at_utc": "2026-12-10T02:12:36.078Z",
       "active_publication_pr": null,
-      "ready_registrations": 126,
+      "ready_registrations": 142,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
       "held_registrations": 108,
@@ -346,7 +374,7 @@
       },
       "most_recent_published_pr": 1197,
       "ready_registrations_by_prefecture": {
-        "12": 4,
+        "12": 20,
         "15": 17,
         "22": 54,
         "40": 51
@@ -355,7 +383,7 @@
       "held_source_page_count": 145,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 126,
+      "ready_not_selected_for_active_publication": 142,
       "run_started_at_utc": "2026-12-10T02:04:59.314Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -18602,6 +18630,20 @@
       "source_page": "https://www.pref.niigata.lg.jp/sec/tokei/1302472855739.html",
       "last_source_url": "https://www.pref.niigata.lg.jp/uploaded/attachment/4862.xls",
       "last_registration_id": "niigata-economic-indicators-2011-584495d4375106569397"
+    },
+    "chiba-census-2020-tables": {
+      "read": 16,
+      "complete": 16,
+      "readback": 16,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 150.111,
+      "holds": [],
+      "archive_commit": "2636c887244c4a0f3798db0c29f121d2a455a1f9",
+      "evidence_path": "excel-inspection/acquisition/chiba-census-2020-tables-2026-12-10-001.json",
+      "source_page": "https://www.city.chiba.jp/sogoseisaku/sogoseisaku/kikaku/tokei/02kokuchou/3shugyoutou.html",
+      "last_source_url": "https://www.city.chiba.jp/sogoseisaku/sogoseisaku/kikaku/tokei/02kokuchou/documents/52-53_r2kokutyou_shugyoutou.xlsx",
+      "last_registration_id": "chiba-census-2020-tables-62b708b751b8608c0172"
     }
   },
   "source_scope_holds": [
