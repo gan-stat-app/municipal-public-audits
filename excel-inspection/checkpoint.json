@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T08:04:42.384Z",
-  "archive_parent_commit": "1cfef53e5bfdbd19b1cfe0ad69eea44b537e0304",
+  "checked_at_utc": "2026-12-10T08:04:48.669Z",
+  "archive_parent_commit": "a7ece640d0f14a3aa3ad1bf773283f088058c125",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "d34e0d77e02c625b474a3a265b1622d97219a644",
     "last_processed_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
-    "ready_registration_count": 184,
+    "ready_registration_count": 193,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -460,6 +460,27 @@
         "evidence_path": "excel-inspection/acquisition/shizuoka-city-yearbook-archive-2026-12-10-2435.json",
         "archive_commit": "1cfef53e5bfdbd19b1cfe0ad69eea44b537e0304",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "31",
+        "first_ready_at_utc": "2026-12-10T08:04:48.669Z",
+        "count": 9,
+        "registration_ids": [
+          "tottori-yearbook-2022-d9ed05d6b6f334ad965b",
+          "tottori-yearbook-2022-fcbc5eedf4f8ebd531cd",
+          "tottori-yearbook-2022-4c93d1a3aaaf96580ba7",
+          "tottori-yearbook-2022-31dab926ee3c9458f84e",
+          "tottori-yearbook-2022-79312bd4c02db13a877d",
+          "tottori-yearbook-2022-d2dddfbde32b3fdc9ff0",
+          "tottori-yearbook-2022-433274b81a900fec7259",
+          "tottori-yearbook-2022-c5ec05bef2334c35a28d",
+          "tottori-yearbook-2022-3ecb2b67f191a95ef59c"
+        ],
+        "batch_sha256": "9b5df3be31e31afee4c0d4188fa4faaea1c38d3e5c8c07c023c4f08a1f96869b",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2022-2026-12-10-173.json",
+        "archive_commit": "a7ece640d0f14a3aa3ad1bf773283f088058c125",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -472,9 +493,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T08:04:42.383Z",
+      "checked_at_utc": "2026-12-10T08:04:48.669Z",
       "active_publication_pr": null,
-      "ready_registrations": 184,
+      "ready_registrations": 193,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
       "held_registrations": 108,
@@ -494,13 +515,13 @@
         "13": 43,
         "22": 52,
         "28": 45,
-        "31": 44
+        "31": 53
       },
       "ready_reconciled_main_commit": "d34e0d77e02c625b474a3a265b1622d97219a644",
       "held_source_page_count": 144,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 184,
+      "ready_not_selected_for_active_publication": 193,
       "run_started_at_utc": "2026-12-10T08:03:21.130Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -23465,6 +23486,20 @@
       "source_page": "https://www.city.shizuoka.lg.jp/s2934/s005763.html",
       "last_source_url": "https://www.city.shizuoka.lg.jp/documents/5642/000104745_1.xls",
       "last_registration_id": "shizuoka-city-yearbook-archive-acb12808fa6d8fca139f"
+    },
+    "tottori-yearbook-2022": {
+      "read": 9,
+      "complete": 9,
+      "readback": 9,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 80.942,
+      "holds": [],
+      "archive_commit": "a7ece640d0f14a3aa3ad1bf773283f088058c125",
+      "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2022-2026-12-10-173.json",
+      "source_page": "https://www.pref.tottori.lg.jp/309369.htm",
+      "last_source_url": "https://www.pref.tottori.lg.jp/secure/1313511/000001202212405.xlsx",
+      "last_registration_id": "tottori-yearbook-2022-3ecb2b67f191a95ef59c"
     }
   },
   "source_scope_holds": [
