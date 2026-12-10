@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T19:09:51.491Z",
-  "archive_parent_commit": "5eea22238ced774eb52828ad0145ddbfab3a3a18",
+  "checked_at_utc": "2026-12-10T19:09:59.146Z",
+  "archive_parent_commit": "0884cffb2d5f5ef964756eb3391cba526b85572e",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "d6fd026db4700c50ccbd416cd028a3b96f2bceb7",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 708,
+    "ready_registration_count": 713,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -2247,6 +2247,23 @@
         "evidence_path": "excel-inspection/acquisition/kakogawa-yearbook-2025-recovery-20261210T190949-153.json",
         "archive_commit": "5eea22238ced774eb52828ad0145ddbfab3a3a18",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "31",
+        "first_ready_at_utc": "2026-12-10T19:09:59.146Z",
+        "count": 5,
+        "registration_ids": [
+          "tottori-yearbook-2013-b38620dc59b5201b8722",
+          "tottori-yearbook-2013-9a3c781787f9aaf22783",
+          "tottori-yearbook-2013-92e373ee056f61200656",
+          "tottori-yearbook-2013-3c2ac0862262066b4d0c",
+          "tottori-yearbook-2013-3e4fb5c116a95a2fd1b9"
+        ],
+        "batch_sha256": "76244aefb811ca27ed17f38ba01c6e28ff2f65c4150aeb9885b9b4288bbf8776",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2013-recovery-20261210T190956-56.json",
+        "archive_commit": "0884cffb2d5f5ef964756eb3391cba526b85572e",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2285,9 +2302,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T19:09:51.491Z",
+      "checked_at_utc": "2026-12-10T19:09:59.146Z",
       "active_publication_pr": 1227,
-      "ready_registrations": 708,
+      "ready_registrations": 713,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -2306,13 +2323,13 @@
       "ready_registrations_by_prefecture": {
         "22": 221,
         "28": 281,
-        "31": 206
+        "31": 211
       },
       "ready_reconciled_main_commit": "d6fd026db4700c50ccbd416cd028a3b96f2bceb7",
       "held_source_page_count": 146,
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 501,
-      "ready_not_selected_for_active_publication": 207,
+      "ready_not_selected_for_active_publication": 212,
       "run_started_at_utc": "2026-12-10T19:00:00.280Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -36471,18 +36488,33 @@
       "last_registration_id": "kakegawa-yearbook-2024-4d12541c2b37c64a4bae"
     },
     "tottori-yearbook-2013": {
-      "read": 56,
-      "complete": 56,
-      "readback": 56,
+      "read": 61,
+      "complete": 61,
+      "readback": 61,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 464.294,
-      "holds": [],
-      "archive_commit": "74ddfcfc5e1110ce1e9a9004a600e2d3ad451b85",
-      "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2013-recovery-20261210T190842-49.json",
+      "acquisition_and_scan_seconds": 518.166,
+      "holds": [
+        {
+          "registration_id": "tottori-yearbook-2013-15fa40a4627bcad1d027",
+          "source_url": "https://www.pref.tottori.lg.jp/secure/872996/sy_2013_064.xls",
+          "source_page": "https://www.pref.tottori.lg.jp/227757.htm",
+          "outcome": "http_error",
+          "http_status": 302
+        },
+        {
+          "registration_id": "tottori-yearbook-2013-cc9395c6784f150a821e",
+          "source_url": "https://www.pref.tottori.lg.jp/secure/872996/sy_2013_065.xls",
+          "source_page": "https://www.pref.tottori.lg.jp/227757.htm",
+          "outcome": "http_error",
+          "http_status": 302
+        }
+      ],
+      "archive_commit": "0884cffb2d5f5ef964756eb3391cba526b85572e",
+      "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2013-recovery-20261210T190956-56.json",
       "source_page": "https://www.pref.tottori.lg.jp/227757.htm",
-      "last_source_url": "https://www.pref.tottori.lg.jp/secure/872996/sy_2013_062.xls",
-      "last_registration_id": "tottori-yearbook-2013-7cd576bb736f9db64332"
+      "last_source_url": "https://www.pref.tottori.lg.jp/secure/872995/sy_2013_069.xls",
+      "last_registration_id": "tottori-yearbook-2013-3e4fb5c116a95a2fd1b9"
     },
     "shizuoka-pref-fiscal-2023": {
       "read": 33,
