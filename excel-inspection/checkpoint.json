@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T10:58:52.542Z",
-  "archive_parent_commit": "564c61db5731ddf4c1d2f68f4212727ce99f2906",
+  "checked_at_utc": "2026-12-10T10:59:00.299Z",
+  "archive_parent_commit": "cdff9efab5b39fa35bcbdc98640158130ba8065f",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "f12eb72fa9e3e03d65b50343a5507c868d81e68c",
     "last_processed_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
-    "ready_registration_count": 789,
+    "ready_registration_count": 791,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -2409,6 +2409,20 @@
         "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2020-recovery-20261210T105850-108.json",
         "archive_commit": "564c61db5731ddf4c1d2f68f4212727ce99f2906",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "22",
+        "first_ready_at_utc": "2026-12-10T10:59:00.299Z",
+        "count": 2,
+        "registration_ids": [
+          "shizuoka-city-yearbook-archive-d34af81981caa4f28899",
+          "shizuoka-city-yearbook-archive-c6da80d9ff2d801bb3bc"
+        ],
+        "batch_sha256": "28e5dac23235e481dd3b40a574a32f480342c4f1ade27690afb9e6d0ba5faa83",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/shizuoka-yearbook-first-five-recovery-20261210T105857-89.json",
+        "archive_commit": "cdff9efab5b39fa35bcbdc98640158130ba8065f",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2475,9 +2489,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T10:58:52.542Z",
+      "checked_at_utc": "2026-12-10T10:59:00.299Z",
       "active_publication_pr": 1210,
-      "ready_registrations": 789,
+      "ready_registrations": 791,
       "status": "main_ci_pending",
       "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
       "held_registrations": 108,
@@ -2495,7 +2509,7 @@
       "most_recent_published_pr": 1209,
       "ready_registrations_by_prefecture": {
         "13": 166,
-        "22": 213,
+        "22": 215,
         "28": 34,
         "31": 206,
         "01": 170
@@ -2504,7 +2518,7 @@
       "held_source_page_count": 144,
       "next_operation": "Verify the targeted main workflow, Workers deployment, and live data for the merged commit.",
       "active_selected_registrations": 766,
-      "ready_not_selected_for_active_publication": 23,
+      "ready_not_selected_for_active_publication": 25,
       "run_started_at_utc": "2026-12-10T10:57:09.132Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -27354,18 +27368,18 @@
       "last_registration_id": "tottori-yearbook-2020-ed810bf6b2684d753e59"
     },
     "shizuoka-yearbook-first-five": {
-      "read": 7,
-      "complete": 7,
-      "readback": 7,
+      "read": 9,
+      "complete": 9,
+      "readback": 9,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 59.44,
+      "acquisition_and_scan_seconds": 78.583,
       "holds": [],
-      "archive_commit": "fc7c4d86deb4c694442372ef2868fecd61513abf",
-      "evidence_path": "excel-inspection/acquisition/shizuoka-yearbook-first-five-recovery-20261210T105834-82.json",
+      "archive_commit": "cdff9efab5b39fa35bcbdc98640158130ba8065f",
+      "evidence_path": "excel-inspection/acquisition/shizuoka-yearbook-first-five-recovery-20261210T105857-89.json",
       "source_page": "https://www.city.shizuoka.lg.jp/s2934/s005760.html",
-      "last_source_url": "https://www.city.shizuoka.lg.jp/documents/5639/000070317_1.xls",
-      "last_registration_id": "shizuoka-city-yearbook-archive-c5d084cb49c6a28f36b7"
+      "last_source_url": "https://www.city.shizuoka.lg.jp/documents/5639/000070319_1.xls",
+      "last_registration_id": "shizuoka-city-yearbook-archive-c6da80d9ff2d801bb3bc"
     },
     "kobe-resident-register": {
       "read": 7,
