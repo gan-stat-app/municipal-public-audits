@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T15:31:29.974Z",
-  "archive_parent_commit": "567401b79b804e27f8afbba66728c66ccebfdcc1",
+  "checked_at_utc": "2026-12-10T15:31:59.809Z",
+  "archive_parent_commit": "19e62bf46487fa5fdd9ca57a1638127950cb83d9",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "6b9950757b122f584c850177ecda85f62e663143",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 681,
+    "ready_registration_count": 688,
     "ready_batches": [
       {
         "prefecture_code": "31",
@@ -2133,6 +2133,25 @@
         "evidence_path": "excel-inspection/acquisition/hyogo-yearbook-2013-recovery-20261210T153127-14.json",
         "archive_commit": "567401b79b804e27f8afbba66728c66ccebfdcc1",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "31",
+        "first_ready_at_utc": "2026-12-10T15:31:59.809Z",
+        "count": 7,
+        "registration_ids": [
+          "tottori-yearbook-2017-662ee3f9d85e627f6ec8",
+          "tottori-yearbook-2017-87db840dbac4b4b1f342",
+          "tottori-yearbook-2017-1e0d8bd843ba4147ddec",
+          "tottori-yearbook-2017-b6b3e7a38d7a52e2d835",
+          "tottori-yearbook-2017-d853206aeb41b0780cdf",
+          "tottori-yearbook-2017-3990635d8642cf30d049",
+          "tottori-yearbook-2017-5d8420b1cdd582c8868b"
+        ],
+        "batch_sha256": "4f627c3dcbd3a91d35013a2c1fa3515747b30e2fb7402a7431127dea10104eb3",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2017-recovery-20261210T153157-135.json",
+        "archive_commit": "19e62bf46487fa5fdd9ca57a1638127950cb83d9",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2172,9 +2191,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T15:31:29.974Z",
+      "checked_at_utc": "2026-12-10T15:31:59.809Z",
       "active_publication_pr": 1220,
-      "ready_registrations": 681,
+      "ready_registrations": 688,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -2194,13 +2213,13 @@
         "13": 175,
         "22": 155,
         "28": 237,
-        "31": 114
+        "31": 121
       },
       "ready_reconciled_main_commit": "6b9950757b122f584c850177ecda85f62e663143",
       "held_source_page_count": 145,
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 512,
-      "ready_not_selected_for_active_publication": 169,
+      "ready_not_selected_for_active_publication": 176,
       "run_started_at_utc": "2026-12-10T15:00:01.007Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -31131,12 +31150,12 @@
   ],
   "current_inspection": {
     "tottori-yearbook-2017": {
-      "read": 114,
-      "complete": 114,
-      "readback": 114,
+      "read": 121,
+      "complete": 121,
+      "readback": 121,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 1128.112,
+      "acquisition_and_scan_seconds": 1197.386,
       "holds": [
         {
           "registration_id": "tottori-yearbook-2017-3849e5b598cdda3978e7",
@@ -31146,11 +31165,11 @@
           "retry_after": "2026-12-11T00:17:03.668369+09:00"
         }
       ],
-      "archive_commit": "62b44b80a0c481108292abd0693bf958ab030201",
-      "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2017-recovery-20261210T153043-128.json",
+      "archive_commit": "19e62bf46487fa5fdd9ca57a1638127950cb83d9",
+      "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2017-recovery-20261210T153157-135.json",
       "source_page": "https://www.pref.tottori.lg.jp/272139.htm",
-      "last_source_url": "https://www.pref.tottori.lg.jp/secure/1105011/000001201711704.xlsx",
-      "last_registration_id": "tottori-yearbook-2017-d594544514fae429f7d0"
+      "last_source_url": "https://www.pref.tottori.lg.jp/secure/1105024/000001201711804.xlsx",
+      "last_registration_id": "tottori-yearbook-2017-5d8420b1cdd582c8868b"
     },
     "hyogo-yearbook-2017": {
       "read": 19,
