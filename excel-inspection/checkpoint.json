@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T19:39:30.564Z",
-  "archive_parent_commit": "b109f7bf4a4fbf5af23c652953f2a5ee5b5f6367",
+  "checked_at_utc": "2026-12-10T19:39:38.201Z",
+  "archive_parent_commit": "ddf221f7af6f2b1a0c9be0c7ec76f43d6f0742d3",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "d551d20d2bac637747683af2408cb8ed332882f1",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 406,
+    "ready_registration_count": 413,
     "ready_batches": [
       {
         "prefecture_code": "28",
@@ -1186,6 +1186,25 @@
         "evidence_path": "excel-inspection/acquisition/hamamatsu-ward-population-archive-recovery-20261210T193928-28.json",
         "archive_commit": "b109f7bf4a4fbf5af23c652953f2a5ee5b5f6367",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "28",
+        "first_ready_at_utc": "2026-12-10T19:39:38.201Z",
+        "count": 7,
+        "registration_ids": [
+          "hyogo-city-indicators-2022-3e390a55b00e6a55037d",
+          "hyogo-city-indicators-2022-08ebce63b12ff7662b69",
+          "hyogo-city-indicators-2022-3ebc999d38058cf18da6",
+          "hyogo-city-indicators-2022-9e2d4feddcc5eec9f0a1",
+          "hyogo-city-indicators-2022-9043df07b703802a6ef5",
+          "hyogo-city-indicators-2022-9a9e7ef4a992a01c9d97",
+          "hyogo-city-indicators-2022-3fb7afc70ea7c6f0ad83"
+        ],
+        "batch_sha256": "df2cbf2a78095d28d5872057533795c9d44797307b22e6aed2ecfdf37b3e43d8",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/hyogo-city-indicators-2022-recovery-20261210T193935-7.json",
+        "archive_commit": "ddf221f7af6f2b1a0c9be0c7ec76f43d6f0742d3",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -1198,9 +1217,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T19:39:30.564Z",
+      "checked_at_utc": "2026-12-10T19:39:38.201Z",
       "active_publication_pr": null,
-      "ready_registrations": 406,
+      "ready_registrations": 413,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -1218,14 +1237,14 @@
       "most_recent_published_pr": 1228,
       "ready_registrations_by_prefecture": {
         "22": 170,
-        "28": 150,
+        "28": 157,
         "31": 86
       },
       "ready_reconciled_main_commit": "d551d20d2bac637747683af2408cb8ed332882f1",
       "held_source_page_count": 146,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 406,
+      "ready_not_selected_for_active_publication": 413,
       "run_started_at_utc": "2026-12-10T19:00:00.280Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -37109,18 +37128,18 @@
       "last_registration_id": "shizuoka-pref-fiscal-2017-a92b83b7cf8621185c60"
     },
     "hyogo-city-indicators-2022": {
-      "read": 7,
-      "complete": 7,
-      "readback": 7,
+      "read": 14,
+      "complete": 14,
+      "readback": 14,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 54.468,
+      "acquisition_and_scan_seconds": 112.993,
       "holds": [],
-      "archive_commit": "65a6d9bc5da6ca72a78fc9335d2401b77bb712a7",
-      "evidence_path": "excel-inspection/acquisition/hyogo-city-indicators-2022-recovery-20261210T193832-0.json",
+      "archive_commit": "ddf221f7af6f2b1a0c9be0c7ec76f43d6f0742d3",
+      "evidence_path": "excel-inspection/acquisition/hyogo-city-indicators-2022-recovery-20261210T193935-7.json",
       "source_page": "https://web.pref.hyogo.lg.jp/kk11/kankoubutu/2022sikucyou.html",
-      "last_source_url": "https://web.pref.hyogo.lg.jp/kk11/kankoubutu/documents/2207.xlsx",
-      "last_registration_id": "hyogo-city-indicators-2022-9351c3b315cfe85d2ee9"
+      "last_source_url": "https://web.pref.hyogo.lg.jp/kk11/kankoubutu/documents/2214.xlsx",
+      "last_registration_id": "hyogo-city-indicators-2022-3fb7afc70ea7c6f0ad83"
     }
   },
   "source_scope_holds": [
