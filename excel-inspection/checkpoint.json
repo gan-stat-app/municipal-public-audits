@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T16:27:56.736Z",
-  "archive_parent_commit": "a12c5840981d0c5824a7d4272807e08fcf09cfec",
+  "checked_at_utc": "2026-12-10T16:28:05.259Z",
+  "archive_parent_commit": "55f6aba70906f8aa657aacdafb01ac3a24c3723e",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "a852a79d287ef231dd0ab2e74129f2d14338e044",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 462,
+    "ready_registration_count": 469,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -1350,6 +1350,25 @@
         "evidence_path": "excel-inspection/acquisition/numazu-yearbook-2025-recovery-20261210T162754-35.json",
         "archive_commit": "a12c5840981d0c5824a7d4272807e08fcf09cfec",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "22",
+        "first_ready_at_utc": "2026-12-10T16:28:05.259Z",
+        "count": 7,
+        "registration_ids": [
+          "fuji-yearbook-recent-0c60698284967d909a4a",
+          "fuji-yearbook-recent-b2ea604f7b3823fb33aa",
+          "fuji-yearbook-recent-b1e5b81a3ef273f8e4b9",
+          "fuji-yearbook-recent-2ed7b6ea4f87736c69c7",
+          "fuji-yearbook-recent-1b5678f0b6d6dcdc09b0",
+          "fuji-yearbook-recent-6461cb6920b6e3269118",
+          "fuji-yearbook-recent-df780fb640de2eb1ca7c"
+        ],
+        "batch_sha256": "e1b1bd8bc3dd5e854d4bdfd955dc9557326c55150361773b804b417e17cf7aa9",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/fuji-yearbook-recent-recovery-20261210T162802-0.json",
+        "archive_commit": "55f6aba70906f8aa657aacdafb01ac3a24c3723e",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -1362,9 +1381,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T16:27:56.736Z",
+      "checked_at_utc": "2026-12-10T16:28:05.259Z",
       "active_publication_pr": null,
-      "ready_registrations": 462,
+      "ready_registrations": 469,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -1382,7 +1401,7 @@
       "most_recent_published_pr": 1221,
       "ready_registrations_by_prefecture": {
         "13": 21,
-        "22": 256,
+        "22": 263,
         "28": 57,
         "31": 128
       },
@@ -1390,7 +1409,7 @@
       "held_source_page_count": 145,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 462,
+      "ready_not_selected_for_active_publication": 469,
       "run_started_at_utc": "2026-12-10T16:00:59.702Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -31993,6 +32012,20 @@
       "source_page": "https://www.city.hamamatsu.shizuoka.jp/gyousei/library/1_jinkou-setai/006_suikeijinkou.html",
       "last_source_url": "https://www.city.hamamatsu.shizuoka.jp/documents/3762/suikeijinkou-jinkoudoutai_h18.xls",
       "last_registration_id": "hamamatsu-population-9864bcd6be5db6a78657"
+    },
+    "fuji-yearbook-recent": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 60.997,
+      "holds": [],
+      "archive_commit": "55f6aba70906f8aa657aacdafb01ac3a24c3723e",
+      "evidence_path": "excel-inspection/acquisition/fuji-yearbook-recent-recovery-20261210T162802-0.json",
+      "source_page": "https://www.city.fuji.shizuoka.jp/1005200000/p007800.html",
+      "last_source_url": "https://www.city.fuji.shizuoka.jp/documents/17178/11hoken.xls",
+      "last_registration_id": "fuji-yearbook-recent-df780fb640de2eb1ca7c"
     }
   },
   "source_scope_holds": [
