@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T16:23:29.402Z",
-  "archive_parent_commit": "bceef8511012baa4433e9ba3756118694104c2cf",
+  "checked_at_utc": "2026-12-10T16:23:47.529Z",
+  "archive_parent_commit": "c37e63967e85c8f6090df49ad8ca7e5f2657373c",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "a852a79d287ef231dd0ab2e74129f2d14338e044",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 426,
+    "ready_registration_count": 433,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -1242,6 +1242,25 @@
         "evidence_path": "excel-inspection/acquisition/hamamatsu-population-recovery-20261210T162326-7.json",
         "archive_commit": "bceef8511012baa4433e9ba3756118694104c2cf",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "22",
+        "first_ready_at_utc": "2026-12-10T16:23:47.529Z",
+        "count": 7,
+        "registration_ids": [
+          "numazu-yearbook-2025-212026d0f5f531723857",
+          "numazu-yearbook-2025-7bb59d178ad61d09c2f7",
+          "numazu-yearbook-2025-36702f278e352fe104f2",
+          "numazu-yearbook-2025-8d5a4ecc55d012a76619",
+          "numazu-yearbook-2025-b9d600239b173fbeb5f1",
+          "numazu-yearbook-2025-b61ac20b7ada90417651",
+          "numazu-yearbook-2025-9db3d1f03d9a80cb36bf"
+        ],
+        "batch_sha256": "61651862d026c1cd37693ded6f651ecaf70c9d0485ede52974cfc9fb6e3654a9",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/numazu-yearbook-2025-recovery-20261210T162345-14.json",
+        "archive_commit": "c37e63967e85c8f6090df49ad8ca7e5f2657373c",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -1254,9 +1273,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T16:23:29.402Z",
+      "checked_at_utc": "2026-12-10T16:23:47.529Z",
       "active_publication_pr": null,
-      "ready_registrations": 426,
+      "ready_registrations": 433,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -1274,7 +1293,7 @@
       "most_recent_published_pr": 1221,
       "ready_registrations_by_prefecture": {
         "13": 21,
-        "22": 220,
+        "22": 227,
         "28": 57,
         "31": 128
       },
@@ -1282,7 +1301,7 @@
       "held_source_page_count": 145,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 426,
+      "ready_not_selected_for_active_publication": 433,
       "run_started_at_utc": "2026-12-10T16:00:59.702Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -31859,18 +31878,18 @@
       "last_registration_id": "hyogo-yearbook-2008-chapters-9172d7404401a1588e99"
     },
     "numazu-yearbook-2025": {
-      "read": 14,
-      "complete": 14,
-      "readback": 14,
+      "read": 21,
+      "complete": 21,
+      "readback": 21,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 126.579,
+      "acquisition_and_scan_seconds": 190.223,
       "holds": [],
-      "archive_commit": "f2339edade11cd920b9f9ba82deb44af45b8875a",
-      "evidence_path": "excel-inspection/acquisition/numazu-yearbook-2025-recovery-20261210T162237-7.json",
+      "archive_commit": "c37e63967e85c8f6090df49ad8ca7e5f2657373c",
+      "evidence_path": "excel-inspection/acquisition/numazu-yearbook-2025-recovery-20261210T162345-14.json",
       "source_page": "https://www.city.numazu.shizuoka.jp/shisei/profile/tokei/r07data/item2.htm",
-      "last_source_url": "https://www.city.numazu.shizuoka.jp/shisei/profile/tokei/r07data/i2/it2-6.xls",
-      "last_registration_id": "numazu-yearbook-2025-15a43cd44a27deae1c09"
+      "last_source_url": "https://www.city.numazu.shizuoka.jp/shisei/profile/tokei/r07data/i2/it2-13.xls",
+      "last_registration_id": "numazu-yearbook-2025-9db3d1f03d9a80cb36bf"
     },
     "hamamatsu-population": {
       "read": 14,
