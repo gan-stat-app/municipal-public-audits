@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T16:50:53.250Z",
-  "archive_parent_commit": "1aa989628acfe76b2bf6a96db437726dced5a7b3",
+  "checked_at_utc": "2026-12-10T16:51:10.424Z",
+  "archive_parent_commit": "f9b4346a5251870cccb779fc5dd99c480ce0f9fe",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -1264,13 +1264,13 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T16:50:53.250Z",
+      "checked_at_utc": "2026-12-10T16:51:10.000Z",
       "active_publication_pr": null,
       "ready_registrations": 436,
-      "status": "publication_verified",
+      "status": "awaiting_publication_window",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
-      "site_publication_increment": 993,
+      "site_publication_increment": 1025,
       "ci_run": 48595944372,
       "workers_deployment": {
         "id": "c056dce8-57f9-4537-8c6c-ee0d857f0340",
@@ -1289,7 +1289,7 @@
       },
       "ready_reconciled_main_commit": "31297dac6a2c09c7a2f9e1fbb39f1f1b0b175749",
       "held_source_page_count": 145,
-      "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
+      "next_operation": "Resume the recorded source positions and publish at the applicable threshold.",
       "active_selected_registrations": 0,
       "ready_not_selected_for_active_publication": 436,
       "run_started_at_utc": "2026-12-10T16:00:59.702Z",
@@ -31895,146 +31895,127 @@
     "next_chapter_page": null
   },
   "last_inspection_summary": {
-    "run_started_at_utc": "2026-12-10T15:00:01.007Z",
-    "run_finished_at_utc": "2026-12-10T15:52:49.419Z",
-    "wall_duration_seconds": 3168,
-    "first_valid_retrieval": "2026-12-11T00:00:49+09:00",
-    "last_valid_retrieval": "2026-12-11T00:49:04+09:00",
-    "retrieval_span_seconds": 2895,
-    "original_workbooks_read": 1075,
-    "complete_16_item_records": 1073,
+    "run_started_at_utc": "2026-12-10T16:00:59.702Z",
+    "run_finished_at_utc": "2026-12-10T16:51:10.000Z",
+    "wall_duration_seconds": 3010,
+    "first_valid_retrieval": "2026-12-11T01:01:34+09:00",
+    "last_valid_retrieval": "2026-12-11T01:49:11+09:00",
+    "retrieval_span_seconds": 2857,
+    "original_workbooks_read": 909,
+    "complete_16_item_records": 900,
     "prior_inspection_records_saved_and_readback": 0,
-    "inspection_records_readback_verified": 1073,
-    "duplicate_workbooks_excluded": 2,
-    "duplicate_bytes_excluded_from_records": 37624,
+    "inspection_records_readback_verified": 900,
+    "duplicate_workbooks_excluded": 9,
+    "duplicate_bytes_excluded_from_records": 217272,
     "new_originals_archived": 0,
     "new_original_archive_bytes": 0,
-    "acquisition_and_scan_seconds": 10379.977,
+    "acquisition_and_scan_seconds": 8806.45,
     "official_zip_workbooks_read": 0,
     "official_zip_requests": 0,
     "official_zip_request_seconds": 0,
     "official_zip_member_scan_seconds": 0,
-    "direct_workbooks_read": 1075,
-    "direct_acquisition_and_scan_seconds": 10379.977,
+    "direct_workbooks_read": 909,
+    "direct_acquisition_and_scan_seconds": 8806.45,
     "prefecture_record_counts": {
-      "13": 276,
-      "22": 171,
-      "28": 396,
-      "31": 230
+      "13": 11,
+      "22": 466,
+      "28": 162,
+      "31": 261,
+      "33": 0
     },
     "prefecture_new_16_item_counts": {
-      "13": 276,
-      "22": 171,
-      "28": 396,
-      "31": 230
+      "13": 11,
+      "22": 466,
+      "28": 162,
+      "31": 261,
+      "33": 0
     },
-    "published_registrations": 993,
+    "published_registrations": 1025,
     "site_publications": [
       {
-        "number": 1219,
-        "count": 481,
+        "number": 1221,
+        "count": 516,
         "counts": {
-          "13": 139,
-          "22": 141,
-          "28": 100,
-          "31": 101
+          "13": 140,
+          "22": 15,
+          "28": 222,
+          "31": 139
         },
         "totals": {
-          "13": 9295,
-          "22": 4480,
-          "28": 697,
-          "31": 1940
+          "13": 9561,
+          "22": 4635,
+          "28": 1093,
+          "31": 2151
         },
-        "merge": "6b9950757b122f584c850177ecda85f62e663143"
+        "merge": "a852a79d287ef231dd0ab2e74129f2d14338e044"
       },
       {
-        "number": 1220,
-        "count": 512,
+        "number": 1222,
+        "count": 509,
         "counts": {
-          "13": 126,
-          "22": 140,
-          "28": 174,
-          "31": 72
+          "13": 21,
+          "22": 289,
+          "28": 71,
+          "31": 128
         },
         "totals": {
-          "13": 9421,
-          "22": 4620,
-          "28": 871,
-          "31": 2012
+          "13": 9582,
+          "22": 4924,
+          "28": 1164,
+          "31": 2279
         },
-        "merge": "884760b6abd64388ac15f7fa902f0821a05877e0"
+        "merge": "31297dac6a2c09c7a2f9e1fbb39f1f1b0b175749"
       }
     ],
-    "previous_ready_registrations": 481,
-    "new_ready_registrations": 1073,
+    "previous_ready_registrations": 561,
+    "new_ready_registrations": 900,
     "complete_records_with_publication_held": 0,
-    "ready_after_publication": 561,
-    "ready_not_selected_for_active_publication": 45,
+    "ready_after_publication": 436,
+    "ready_not_selected_for_active_publication": 436,
     "partial_or_failed_attempts": [
       {
-        "registration_id": "shizuoka-city-yearbook-archive-c9f1d10fdbdfe3cd8b05",
-        "source_url": "https://www.city.shizuoka.lg.jp/documents/5637/000010155_1.xls",
-        "source_page": "https://www.city.shizuoka.lg.jp/s2934/s005758.html",
+        "registration_id": "kurashiki-population-2f71eb0ab617892622a0",
+        "source_url": "https://www.city.kurashiki.okayama.jp/_res/projects/default_project/_page_/001/002/818/j2414.xls",
+        "source_page": "https://www.city.kurashiki.okayama.jp/cityinfo/statistics/1002699/1002816/1002818.html",
+        "outcome": "http_deferred",
+        "retry_after": "2026-12-12T01:05:20.078485+09:00",
+        "reason": "公式サイトのrobots.txtが配布パスの自動取得を許可していないため保留",
+        "rules_url": "https://www.city.kurashiki.okayama.jp/robots.txt"
+      },
+      {
+        "registration_id": "tottori-yearbook-2016-dcd6b6dcb079c691e43a",
+        "source_url": "https://www.pref.tottori.lg.jp/secure/1056148/00000120161120.xls",
+        "source_page": "https://www.pref.tottori.lg.jp/262391.htm",
         "outcome": "transport_error",
         "error_type": "URLError"
-      },
-      {
-        "registration_id": "tottori-yearbook-2017-3849e5b598cdda3978e7",
-        "source_url": "https://www.pref.tottori.lg.jp/secure/1105014/000001201710907.xlsx",
-        "source_page": "https://www.pref.tottori.lg.jp/272139.htm",
-        "outcome": "http_deferred",
-        "retry_after": "2026-12-11T00:17:03.668369+09:00"
-      },
-      {
-        "registration_id": "hyogo-yearbook-2017-81fe74d44d15bae0b1fc",
-        "source_url": "https://web.pref.hyogo.lg.jp/kk11/oshirase-sougoude-ta/documents/2910kinnyu.xls",
-        "source_page": "https://web.pref.hyogo.lg.jp/kk11/oshirase-sougoude-ta/toukeisho29.html",
-        "outcome": "http_error",
-        "http_status": 302
-      },
-      {
-        "registration_id": "hyogo-yearbook-2016-98fe6cae4503d2243b73",
-        "source_url": "https://web.pref.hyogo.lg.jp/kk11/oshirase-sougoude-ta/documents/2815enerugi.xls",
-        "source_page": "https://web.pref.hyogo.lg.jp/kk11/oshirase-sougoude-ta/toukeisho28.html",
-        "outcome": "http_error",
-        "http_status": 302
-      },
-      {
-        "registration_id": "takarazuka-yearbook-2b30db821460e7ab553d",
-        "source_url": "https://www.city.takarazuka.hyogo.jp/_res/projects/default_project/_page_/001/018/042/tsh1413.xls",
-        "source_page": "https://www.city.takarazuka.hyogo.jp/1060687/1060729/1009913/1018036/1018042/index.html",
-        "outcome": "http_deferred",
-        "retry_after": "2026-12-11T00:55:08.629465+09:00"
-      },
-      {
-        "registration_id": "hyogo-yearbook-2011-e7fae9cd3ce75e6aba7a",
-        "source_url": "https://web.pref.hyogo.lg.jp/kk11/oshirase-sougoude-ta/documents/t2305b.xls",
-        "source_page": "https://web.pref.hyogo.lg.jp/kk11/oshirase-sougoude-ta/toukeisho23.html",
-        "outcome": "http_error",
-        "http_status": 302
-      },
-      {
-        "registration_id": "hyogo-yearbook-2010-6b3b05464d92265b526d",
-        "source_url": "https://web.pref.hyogo.lg.jp/kk11/oshirase-sougoude-ta/documents/h2324huroku.xls",
-        "source_page": "https://web.pref.hyogo.lg.jp/kk11/oshirase-sougoude-ta/toukeisyoheisei22nen.html",
-        "outcome": "http_deferred",
-        "retry_after": "2026-12-11T00:55:02.970485+09:00"
       }
     ],
     "unresolved_attempts": [
       {
-        "registration_id": "hyogo-yearbook-2017-81fe74d44d15bae0b1fc",
-        "source_url": "https://web.pref.hyogo.lg.jp/kk11/oshirase-sougoude-ta/documents/2910kinnyu.xls",
-        "source_page": "https://web.pref.hyogo.lg.jp/kk11/oshirase-sougoude-ta/toukeisho29.html",
-        "outcome": "http_error",
-        "http_status": 302
+        "registration_id": "kurashiki-population-2f71eb0ab617892622a0",
+        "source_url": "https://www.city.kurashiki.okayama.jp/_res/projects/default_project/_page_/001/002/818/j2414.xls",
+        "source_page": "https://www.city.kurashiki.okayama.jp/cityinfo/statistics/1002699/1002816/1002818.html",
+        "outcome": "http_deferred",
+        "retry_after": "2026-12-12T01:05:20.078485+09:00",
+        "reason": "公式サイトのrobots.txtが配布パスの自動取得を許可していないため保留",
+        "rules_url": "https://www.city.kurashiki.okayama.jp/robots.txt"
       },
       {
-        "registration_id": "hyogo-yearbook-2016-98fe6cae4503d2243b73",
-        "source_url": "https://web.pref.hyogo.lg.jp/kk11/oshirase-sougoude-ta/documents/2815enerugi.xls",
-        "source_page": "https://web.pref.hyogo.lg.jp/kk11/oshirase-sougoude-ta/toukeisho28.html",
-        "outcome": "http_error",
-        "http_status": 302
+        "registration_id": "tottori-yearbook-2016-dcd6b6dcb079c691e43a",
+        "source_url": "https://www.pref.tottori.lg.jp/secure/1056148/00000120161120.xls",
+        "source_page": "https://www.pref.tottori.lg.jp/262391.htm",
+        "outcome": "transport_error",
+        "error_type": "URLError"
+      }
+    ],
+    "resolved_attempts": [],
+    "recovered_prior_acquisition": [
+      {
+        "registration_id": "tottori-yearbook-2019-74582d205835eac493ac",
+        "source_url": "https://www.pref.tottori.lg.jp/secure/1200825/000001201912510.xlsx",
+        "source_page": "https://www.pref.tottori.lg.jp/290762.htm",
+        "outcome": "transport_error",
+        "error_type": "URLError"
       },
       {
         "registration_id": "takarazuka-yearbook-2b30db821460e7ab553d",
@@ -32044,13 +32025,6 @@
         "retry_after": "2026-12-11T00:55:08.629465+09:00"
       },
       {
-        "registration_id": "hyogo-yearbook-2011-e7fae9cd3ce75e6aba7a",
-        "source_url": "https://web.pref.hyogo.lg.jp/kk11/oshirase-sougoude-ta/documents/t2305b.xls",
-        "source_page": "https://web.pref.hyogo.lg.jp/kk11/oshirase-sougoude-ta/toukeisho23.html",
-        "outcome": "http_error",
-        "http_status": 302
-      },
-      {
         "registration_id": "hyogo-yearbook-2010-6b3b05464d92265b526d",
         "source_url": "https://web.pref.hyogo.lg.jp/kk11/oshirase-sougoude-ta/documents/h2324huroku.xls",
         "source_page": "https://web.pref.hyogo.lg.jp/kk11/oshirase-sougoude-ta/toukeisyoheisei22nen.html",
@@ -32058,48 +32032,17 @@
         "retry_after": "2026-12-11T00:55:02.970485+09:00"
       }
     ],
-    "resolved_attempts": [
-      {
-        "registration_id": "shizuoka-city-yearbook-archive-c9f1d10fdbdfe3cd8b05",
-        "source_url": "https://www.city.shizuoka.lg.jp/documents/5637/000010155_1.xls",
-        "source_page": "https://www.city.shizuoka.lg.jp/s2934/s005758.html",
-        "outcome": "transport_error",
-        "error_type": "URLError"
-      },
-      {
-        "registration_id": "tottori-yearbook-2017-3849e5b598cdda3978e7",
-        "source_url": "https://www.pref.tottori.lg.jp/secure/1105014/000001201710907.xlsx",
-        "source_page": "https://www.pref.tottori.lg.jp/272139.htm",
-        "outcome": "http_deferred",
-        "retry_after": "2026-12-11T00:17:03.668369+09:00"
-      }
-    ],
-    "recovered_prior_acquisition": [],
     "source_results": [
       {
         "source": "静岡市統計書 第1～5回の公式Excel",
         "publisher": "静岡市",
         "prefecture_code": "22",
-        "original_workbooks_read": 172,
-        "complete_16_item_records": 171,
-        "inspection_records_readback": 171,
-        "last_registration_id": "shizuoka-city-yearbook-archive-d7d9897b3b759646bbb8",
-        "evidence_path": "excel-inspection/acquisition/shizuoka-yearbook-first-five-recovery-20261210T155138-806.json",
-        "archive_commit": "9d07bf5e55f038aab844bc3326e87858c4c1d927",
-        "stop_status": "checkpoint_cutoff",
-        "source_pages_with_scope_holds": 0,
-        "stream_complete": false
-      },
-      {
-        "source": "住民基本台帳による世帯と人口 令和2〜5年の公式Excel",
-        "publisher": "東京都",
-        "prefecture_code": "13",
-        "original_workbooks_read": 276,
-        "complete_16_item_records": 276,
-        "inspection_records_readback": 276,
-        "last_registration_id": "tokyo-resident-register-2020-2023-ec2f43aa3b32033a25c7",
-        "evidence_path": "excel-inspection/acquisition/tokyo-resident-register-2020-2023-recovery-20261210T155155-806.json",
-        "archive_commit": "351d02801e975098f94e7c45ae3e4d3736672a5b",
+        "original_workbooks_read": 98,
+        "complete_16_item_records": 96,
+        "inspection_records_readback": 96,
+        "last_registration_id": "shizuoka-city-yearbook-archive-eb2e68f859325f0601d1",
+        "evidence_path": "excel-inspection/acquisition/shizuoka-yearbook-first-five-recovery-20261210T161914-899.json",
+        "archive_commit": "442ad75b9a107830742c7f43391df7e23aef24e9",
         "stop_status": "",
         "source_pages_with_scope_holds": 0,
         "stream_complete": true
@@ -32108,54 +32051,12 @@
         "source": "鳥取県統計年鑑 平成29年刊の公式Excel表",
         "publisher": "鳥取県",
         "prefecture_code": "31",
-        "original_workbooks_read": 231,
-        "complete_16_item_records": 230,
-        "inspection_records_readback": 230,
-        "last_registration_id": "tottori-yearbook-2017-9ed7a45e71e31193c6a5",
-        "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2017-recovery-20261210T155226-247.json",
-        "archive_commit": "91c591d2e4dac2dd4c79e5d645bd962ac4d7ccfc",
-        "stop_status": "checkpoint_cutoff",
-        "source_pages_with_scope_holds": 0,
-        "stream_complete": false
-      },
-      {
-        "source": "兵庫県統計書 平成29年版の公式Excel",
-        "publisher": "兵庫県",
-        "prefecture_code": "28",
-        "original_workbooks_read": 19,
-        "complete_16_item_records": 19,
-        "inspection_records_readback": 19,
-        "last_registration_id": "hyogo-yearbook-2017-1dea32c5f153015aa2f0",
-        "evidence_path": "excel-inspection/acquisition/hyogo-yearbook-2017-recovery-20261210T150429-18.json",
-        "archive_commit": "5d5fec7b68b1ba47be2a591adfb69afe8bab012f",
-        "stop_status": "",
-        "source_pages_with_scope_holds": 0,
-        "stream_complete": true
-      },
-      {
-        "source": "兵庫県統計書 平成28年版の公式Excel",
-        "publisher": "兵庫県",
-        "prefecture_code": "28",
-        "original_workbooks_read": 23,
-        "complete_16_item_records": 23,
-        "inspection_records_readback": 23,
-        "last_registration_id": "hyogo-yearbook-2016-f10018340de6c19e8694",
-        "evidence_path": "excel-inspection/acquisition/hyogo-yearbook-2016-recovery-20261210T150856-21.json",
-        "archive_commit": "345ee3c3fa66a435d139a819910eb7714af29e7d",
-        "stop_status": "",
-        "source_pages_with_scope_holds": 0,
-        "stream_complete": true
-      },
-      {
-        "source": "兵庫県統計書 平成27年版の公式Excel",
-        "publisher": "兵庫県",
-        "prefecture_code": "28",
-        "original_workbooks_read": 24,
-        "complete_16_item_records": 24,
-        "inspection_records_readback": 24,
-        "last_registration_id": "hyogo-yearbook-2015-d10f622fdff6eaadaed2",
-        "evidence_path": "excel-inspection/acquisition/hyogo-yearbook-2015-recovery-20261210T151304-21.json",
-        "archive_commit": "95b0f4d579b00c28daaf293859850399b39d29b9",
+        "original_workbooks_read": 31,
+        "complete_16_item_records": 31,
+        "inspection_records_readback": 31,
+        "last_registration_id": "tottori-yearbook-2017-b727921815fbe4624d6a",
+        "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2017-recovery-20261210T160728-280.json",
+        "archive_commit": "1d83c74e96ba5168d96cb1808d9faf88de909086",
         "stop_status": "",
         "source_pages_with_scope_holds": 0,
         "stream_complete": true
@@ -32164,68 +32065,12 @@
         "source": "宝塚市統計書の公式Excel",
         "publisher": "宝塚市",
         "prefecture_code": "28",
-        "original_workbooks_read": 212,
-        "complete_16_item_records": 212,
-        "inspection_records_readback": 212,
-        "last_registration_id": "takarazuka-yearbook-2b30db821460e7ab553d",
-        "evidence_path": "excel-inspection/acquisition/takarazuka-yearbook-recovery-20261210T154635-210.json",
-        "archive_commit": "42e42e5789c693d29bfa1fbe77b3af2d27e1f8b0",
-        "stop_status": "next_after_source_hold",
-        "source_pages_with_scope_holds": 0,
-        "stream_complete": false
-      },
-      {
-        "source": "兵庫県統計書 平成26年版の公式Excel",
-        "publisher": "兵庫県",
-        "prefecture_code": "28",
-        "original_workbooks_read": 24,
-        "complete_16_item_records": 24,
-        "inspection_records_readback": 24,
-        "last_registration_id": "hyogo-yearbook-2014-de27663c777d67d0b4b6",
-        "evidence_path": "excel-inspection/acquisition/hyogo-yearbook-2014-recovery-20261210T151839-21.json",
-        "archive_commit": "b7e8654c66987d8e41cb3d6e70858fca2b57c02f",
-        "stop_status": "",
-        "source_pages_with_scope_holds": 0,
-        "stream_complete": true
-      },
-      {
-        "source": "兵庫県統計書 平成25年版の公式Excel",
-        "publisher": "兵庫県",
-        "prefecture_code": "28",
-        "original_workbooks_read": 24,
-        "complete_16_item_records": 24,
-        "inspection_records_readback": 24,
-        "last_registration_id": "hyogo-yearbook-2013-61254c52a72098a2f1e4",
-        "evidence_path": "excel-inspection/acquisition/hyogo-yearbook-2013-recovery-20261210T153213-21.json",
-        "archive_commit": "9c51f36d4e0c09c506ff5426458a471c047480c4",
-        "stop_status": "",
-        "source_pages_with_scope_holds": 0,
-        "stream_complete": true
-      },
-      {
-        "source": "兵庫県統計書 平成24年版の公式Excel",
-        "publisher": "兵庫県",
-        "prefecture_code": "28",
-        "original_workbooks_read": 24,
-        "complete_16_item_records": 24,
-        "inspection_records_readback": 24,
-        "last_registration_id": "hyogo-yearbook-2012-a02718489a21d5cf481f",
-        "evidence_path": "excel-inspection/acquisition/hyogo-yearbook-2012-recovery-20261210T153639-21.json",
-        "archive_commit": "9db71c95eed364959481274447bf6654d6596b1c",
-        "stop_status": "",
-        "source_pages_with_scope_holds": 0,
-        "stream_complete": true
-      },
-      {
-        "source": "兵庫県統計書 平成23年版の公式Excel",
-        "publisher": "兵庫県",
-        "prefecture_code": "28",
-        "original_workbooks_read": 23,
-        "complete_16_item_records": 23,
-        "inspection_records_readback": 23,
-        "last_registration_id": "hyogo-yearbook-2011-406190fe0ca02fe7e06b",
-        "evidence_path": "excel-inspection/acquisition/hyogo-yearbook-2011-recovery-20261210T154052-21.json",
-        "archive_commit": "b353d0e3f47c99d53b6b7c7a5f6a97739f63cc0a",
+        "original_workbooks_read": 6,
+        "complete_16_item_records": 6,
+        "inspection_records_readback": 6,
+        "last_registration_id": "takarazuka-yearbook-c85c5b1d567551da5f4f",
+        "evidence_path": "excel-inspection/acquisition/takarazuka-yearbook-recovery-20261210T160523-213.json",
+        "archive_commit": "25fb17d03748351390f192c50e47c46f0afd5982",
         "stop_status": "",
         "source_pages_with_scope_holds": 0,
         "stream_complete": true
@@ -32234,13 +32079,265 @@
         "source": "兵庫県統計書 平成22年版の公式Excel",
         "publisher": "兵庫県",
         "prefecture_code": "28",
-        "original_workbooks_read": 23,
-        "complete_16_item_records": 23,
-        "inspection_records_readback": 23,
+        "original_workbooks_read": 1,
+        "complete_16_item_records": 1,
+        "inspection_records_readback": 1,
         "last_registration_id": "hyogo-yearbook-2010-6b3b05464d92265b526d",
-        "evidence_path": "excel-inspection/acquisition/hyogo-yearbook-2010-recovery-20261210T154644-21.json",
-        "archive_commit": "5efecafc41faa42853b8c81ec8de19120580e6c7",
+        "evidence_path": "excel-inspection/acquisition/hyogo-yearbook-2010-recovery-20261210T160553-24.json",
+        "archive_commit": "ca7bd3491f55da3a2efde1ced84f43c2e782df44",
+        "stop_status": "",
+        "source_pages_with_scope_holds": 0,
+        "stream_complete": true
+      },
+      {
+        "source": "鳥取県統計年鑑 令和元年刊の公式Excel表",
+        "publisher": "鳥取県",
+        "prefecture_code": "31",
+        "original_workbooks_read": 78,
+        "complete_16_item_records": 78,
+        "inspection_records_readback": 78,
+        "last_registration_id": "tottori-yearbook-2019-2f78a709dee4bf8092af",
+        "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2019-recovery-20261210T162026-285.json",
+        "archive_commit": "73306060e6032fc882f2d985dc6781ebef6b3273",
+        "stop_status": "",
+        "source_pages_with_scope_holds": 0,
+        "stream_complete": true
+      },
+      {
+        "source": "東京都の世帯と人口 時系列の公式Excel",
+        "publisher": "東京都",
+        "prefecture_code": "13",
+        "original_workbooks_read": 11,
+        "complete_16_item_records": 11,
+        "inspection_records_readback": 11,
+        "last_registration_id": "tokyo-resident-register-time-series-3dbe8070ea4d31c1a301",
+        "evidence_path": "excel-inspection/acquisition/tokyo-resident-register-time-series-recovery-20261210T160944-7.json",
+        "archive_commit": "f7b0489454a51f720f8cb79d8900026e8c6d19c6",
+        "stop_status": "",
+        "source_pages_with_scope_holds": 0,
+        "stream_complete": true
+      },
+      {
+        "source": "浜松市統計書の公式Excel",
+        "publisher": "浜松市",
+        "prefecture_code": "22",
+        "original_workbooks_read": 80,
+        "complete_16_item_records": 80,
+        "inspection_records_readback": 80,
+        "last_registration_id": "hamamatsu-yearbook-d7762634996bef32deaf",
+        "evidence_path": "excel-inspection/acquisition/hamamatsu-yearbook-recovery-20261210T162103-77.json",
+        "archive_commit": "0207a4f56cb3f9f1579531d6959377167b39f15e",
+        "stop_status": "",
+        "source_pages_with_scope_holds": 0,
+        "stream_complete": true
+      },
+      {
+        "source": "兵庫県統計書 平成21年版の章別公式Excel",
+        "publisher": "兵庫県",
+        "prefecture_code": "28",
+        "original_workbooks_read": 25,
+        "complete_16_item_records": 25,
+        "inspection_records_readback": 25,
+        "last_registration_id": "hyogo-yearbook-2009-chapters-a34b6c8d34ad036ddb51",
+        "evidence_path": "excel-inspection/acquisition/hyogo-yearbook-2009-chapters-recovery-20261210T161358-21.json",
+        "archive_commit": "1e447927439915dd27f95d9686987a174aa9cbee",
+        "stop_status": "",
+        "source_pages_with_scope_holds": 0,
+        "stream_complete": true
+      },
+      {
+        "source": "倉敷市統計書 平成24年版 人口の公式Excel",
+        "publisher": "倉敷市",
+        "prefecture_code": "33",
+        "original_workbooks_read": 0,
+        "complete_16_item_records": 0,
+        "inspection_records_readback": 0,
+        "last_registration_id": "kurashiki-population-2f71eb0ab617892622a0",
+        "evidence_path": "excel-inspection/acquisition/kurashiki-population-recovery-20261210T161000-0.json",
+        "archive_commit": "d411ad267265fcc3edadec931ec2fd357ac5de85",
         "stop_status": "next_after_source_hold",
+        "source_pages_with_scope_holds": 0,
+        "stream_complete": false
+      },
+      {
+        "source": "兵庫県統計書 平成20年版の章別公式Excel",
+        "publisher": "兵庫県",
+        "prefecture_code": "28",
+        "original_workbooks_read": 25,
+        "complete_16_item_records": 25,
+        "inspection_records_readback": 25,
+        "last_registration_id": "hyogo-yearbook-2008-chapters-9172d7404401a1588e99",
+        "evidence_path": "excel-inspection/acquisition/hyogo-yearbook-2008-chapters-recovery-20261210T161949-21.json",
+        "archive_commit": "07bf195fdcbd6ea5026b2223f3999b7a757bb4a2",
+        "stop_status": "",
+        "source_pages_with_scope_holds": 0,
+        "stream_complete": true
+      },
+      {
+        "source": "沼津市統計書 令和7年版の公式Excel",
+        "publisher": "沼津市",
+        "prefecture_code": "22",
+        "original_workbooks_read": 169,
+        "complete_16_item_records": 169,
+        "inspection_records_readback": 169,
+        "last_registration_id": "numazu-yearbook-2025-c9f8947f8f49807b8aa7",
+        "evidence_path": "excel-inspection/acquisition/numazu-yearbook-2025-recovery-20261210T164936-168.json",
+        "archive_commit": "2fd01fbc6cb9ec6dab03454ec3ef7919e1cdeac0",
+        "stop_status": "checkpoint_cutoff",
+        "source_pages_with_scope_holds": 0,
+        "stream_complete": false
+      },
+      {
+        "source": "鳥取県統計年鑑 平成28年刊の公式Excel表",
+        "publisher": "鳥取県",
+        "prefecture_code": "31",
+        "original_workbooks_read": 113,
+        "complete_16_item_records": 113,
+        "inspection_records_readback": 113,
+        "last_registration_id": "tottori-yearbook-2016-dcd6b6dcb079c691e43a",
+        "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2016-recovery-20261210T164951-112.json",
+        "archive_commit": "ee3be5073d364adb836da4b2cd5972f200872ca8",
+        "stop_status": "next_after_source_hold",
+        "source_pages_with_scope_holds": 0,
+        "stream_complete": false
+      },
+      {
+        "source": "浜松市の推計人口・人口動態の公式Excel",
+        "publisher": "浜松市",
+        "prefecture_code": "22",
+        "original_workbooks_read": 22,
+        "complete_16_item_records": 22,
+        "inspection_records_readback": 22,
+        "last_registration_id": "hamamatsu-population-9864bcd6be5db6a78657",
+        "evidence_path": "excel-inspection/acquisition/hamamatsu-population-recovery-20261210T162452-21.json",
+        "archive_commit": "770e1ee74f6869693629dce30bb3a714f247d594",
+        "stop_status": "",
+        "source_pages_with_scope_holds": 0,
+        "stream_complete": true
+      },
+      {
+        "source": "富士市統計書 令和6～7年版の公式Excel",
+        "publisher": "富士市",
+        "prefecture_code": "22",
+        "original_workbooks_read": 26,
+        "complete_16_item_records": 26,
+        "inspection_records_readback": 26,
+        "last_registration_id": "fuji-yearbook-recent-c7838f375025cf0989c9",
+        "evidence_path": "excel-inspection/acquisition/fuji-yearbook-recent-recovery-20261210T162825-21.json",
+        "archive_commit": "dad052e8d3149a0a057e7a4238f99f3644deb60a",
+        "stop_status": "",
+        "source_pages_with_scope_holds": 0,
+        "stream_complete": true
+      },
+      {
+        "source": "兵庫県統計書 平成19年版の章別公式Excel",
+        "publisher": "兵庫県",
+        "prefecture_code": "28",
+        "original_workbooks_read": 25,
+        "complete_16_item_records": 25,
+        "inspection_records_readback": 25,
+        "last_registration_id": "hyogo-yearbook-2007-chapters-b391705968ffcbfc08c3",
+        "evidence_path": "excel-inspection/acquisition/hyogo-yearbook-2007-chapters-recovery-20261210T163130-21.json",
+        "archive_commit": "e1952b2e2cbac57d01e4d88e1b65882b15102434",
+        "stop_status": "",
+        "source_pages_with_scope_holds": 0,
+        "stream_complete": true
+      },
+      {
+        "source": "東京都統計年鑑 令和6年の既公開Excelとの重複照合",
+        "publisher": "東京都",
+        "prefecture_code": "13",
+        "original_workbooks_read": 7,
+        "complete_16_item_records": 0,
+        "inspection_records_readback": 0,
+        "last_registration_id": "tokyo-statistical-yearbook-2024-e12406827060b8371b56",
+        "evidence_path": "excel-inspection/acquisition/tokyo-yearbook-2024-already-published-recovery-20261210T162840-0.json",
+        "archive_commit": "d45d0dba8a8480d74c73bdfa0108e50bce690268",
+        "stop_status": "",
+        "source_pages_with_scope_holds": 0,
+        "stream_complete": false
+      },
+      {
+        "source": "鳥取市の町別世帯数・人口の公式Excel",
+        "publisher": "鳥取市",
+        "prefecture_code": "31",
+        "original_workbooks_read": 39,
+        "complete_16_item_records": 39,
+        "inspection_records_readback": 39,
+        "last_registration_id": "tottori-city-population-86c5857e863d0b41a6b5",
+        "evidence_path": "excel-inspection/acquisition/tottori-city-population-recovery-20261210T163701-35.json",
+        "archive_commit": "dbeed49438be8566d93c1ee356fa6a03a6eeee0b",
+        "stop_status": "",
+        "source_pages_with_scope_holds": 0,
+        "stream_complete": true
+      },
+      {
+        "source": "兵庫県統計書 平成18年版の章別公式Excel",
+        "publisher": "兵庫県",
+        "prefecture_code": "28",
+        "original_workbooks_read": 21,
+        "complete_16_item_records": 21,
+        "inspection_records_readback": 21,
+        "last_registration_id": "hyogo-yearbook-2006-chapters-b5e03e0bf1c81c3b4706",
+        "evidence_path": "excel-inspection/acquisition/hyogo-yearbook-2006-chapters-recovery-20261210T163930-14.json",
+        "archive_commit": "f80e27248d1d2400de461df0d33172dc706e52c1",
+        "stop_status": "",
+        "source_pages_with_scope_holds": 0,
+        "stream_complete": true
+      },
+      {
+        "source": "兵庫県統計書 平成17年版の章別公式Excel",
+        "publisher": "兵庫県",
+        "prefecture_code": "28",
+        "original_workbooks_read": 25,
+        "complete_16_item_records": 25,
+        "inspection_records_readback": 25,
+        "last_registration_id": "hyogo-yearbook-2005-chapters-88d72dbf3d4e0f50519a",
+        "evidence_path": "excel-inspection/acquisition/hyogo-yearbook-2005-chapters-recovery-20261210T164055-21.json",
+        "archive_commit": "032676063333f197fe3d0494d1c3b34b00f62aac",
+        "stop_status": "",
+        "source_pages_with_scope_holds": 0,
+        "stream_complete": true
+      },
+      {
+        "source": "富士市の地区別・年齢別人口の公式Excel",
+        "publisher": "富士市",
+        "prefecture_code": "22",
+        "original_workbooks_read": 73,
+        "complete_16_item_records": 73,
+        "inspection_records_readback": 73,
+        "last_registration_id": "fuji-population-districts-10bd55859655d6ebd0ed",
+        "evidence_path": "excel-inspection/acquisition/fuji-population-districts-recovery-20261210T165006-70.json",
+        "archive_commit": "b464fda3c2fb6408f28cf6292757894028cf397e",
+        "stop_status": "checkpoint_cutoff",
+        "source_pages_with_scope_holds": 0,
+        "stream_complete": false
+      },
+      {
+        "source": "兵庫県統計書 平成16年版の章別公式Excel",
+        "publisher": "兵庫県",
+        "prefecture_code": "28",
+        "original_workbooks_read": 25,
+        "complete_16_item_records": 25,
+        "inspection_records_readback": 25,
+        "last_registration_id": "hyogo-yearbook-2004-chapters-319d253d47072c56fea5",
+        "evidence_path": "excel-inspection/acquisition/hyogo-yearbook-2004-chapters-recovery-20261210T165036-21.json",
+        "archive_commit": "62e94571f169c9a3e648ced013dce82f3df02043",
+        "stop_status": "",
+        "source_pages_with_scope_holds": 0,
+        "stream_complete": true
+      },
+      {
+        "source": "兵庫県統計書 平成15年版の章別公式Excel",
+        "publisher": "兵庫県",
+        "prefecture_code": "28",
+        "original_workbooks_read": 9,
+        "complete_16_item_records": 9,
+        "inspection_records_readback": 9,
+        "last_registration_id": "hyogo-yearbook-2003-chapters-04d3494e703b6f66359c",
+        "evidence_path": "excel-inspection/acquisition/hyogo-yearbook-2003-chapters-recovery-20261210T165050-7.json",
+        "archive_commit": "1aa989628acfe76b2bf6a96db437726dced5a7b3",
+        "stop_status": "checkpoint_cutoff",
         "source_pages_with_scope_holds": 0,
         "stream_complete": false
       }
@@ -32248,66 +32345,65 @@
     "finish_reason": "次の枠への保存と読戻しのため取得を締め、検査記録と公開状態を照合。",
     "resumption_candidates": [
       {
+        "prefecture_code": "33",
+        "publisher": "倉敷市",
+        "source": "倉敷市統計書 平成24年版 人口の公式Excel",
+        "route": "kurashiki-population",
+        "source_page": "https://www.city.kurashiki.okayama.jp/cityinfo/statistics/1002699/1002816/1002818.html",
+        "next_source_url": "https://www.city.kurashiki.okayama.jp/_res/projects/default_project/_page_/001/002/818/j2414.xls",
+        "retry_after": "2026-12-12T01:05:20.078485+09:00",
+        "previous_completed_registration_id": null,
+        "last_attempt_registration_id": "kurashiki-population-2f71eb0ab617892622a0",
+        "last_confirmed_distribution_url": "https://www.city.kurashiki.okayama.jp/_res/projects/default_project/_page_/001/002/818/j2414.xls",
+        "position": "公式サイトの取得条件に変更があるか、別の許可済み公式配布先を確認後に再開"
+      },
+      {
         "prefecture_code": "22",
-        "publisher": "静岡市",
-        "source": "静岡市統計書 第1～5回の公式Excel",
-        "route": "shizuoka-yearbook-first-five",
-        "source_page": "https://www.city.shizuoka.lg.jp/s2934/s005758.html",
-        "next_source_url": "https://www.city.shizuoka.lg.jp/documents/5637/000010171_1.xls",
-        "previous_completed_registration_id": "shizuoka-city-yearbook-archive-d7d9897b3b759646bbb8",
-        "last_attempt_registration_id": "shizuoka-city-yearbook-archive-d7d9897b3b759646bbb8",
-        "last_confirmed_distribution_url": "https://www.city.shizuoka.lg.jp/documents/5637/000010170_1.xls",
+        "publisher": "沼津市",
+        "source": "沼津市統計書 令和7年版の公式Excel",
+        "route": "numazu-yearbook-2025",
+        "source_page": "https://www.city.numazu.shizuoka.jp/shisei/profile/tokei/r07data/item15.htm",
+        "next_source_url": "https://www.city.numazu.shizuoka.jp/shisei/profile/tokei/r07data/i15/it15-11.xls",
+        "previous_completed_registration_id": "numazu-yearbook-2025-c9f8947f8f49807b8aa7",
+        "last_attempt_registration_id": "numazu-yearbook-2025-c9f8947f8f49807b8aa7",
+        "last_confirmed_distribution_url": "https://www.city.numazu.shizuoka.jp/shisei/profile/tokei/r07data/i15/it15-10.xls",
         "position": "記録済み配布URLとSHAを照合し、指定位置から再開"
       },
       {
         "prefecture_code": "31",
         "publisher": "鳥取県",
-        "source": "鳥取県統計年鑑 平成29年刊の公式Excel表",
-        "route": "tottori-yearbook-2017",
-        "source_page": "https://www.pref.tottori.lg.jp/272139.htm",
-        "next_source_url": "https://www.pref.tottori.lg.jp/secure/1105626/000001201712901.xlsx",
-        "previous_completed_registration_id": "tottori-yearbook-2017-9ed7a45e71e31193c6a5",
-        "last_attempt_registration_id": "tottori-yearbook-2017-9ed7a45e71e31193c6a5",
-        "last_confirmed_distribution_url": "https://www.pref.tottori.lg.jp/secure/1105625/000001201712807.xlsx",
-        "position": "記録済み配布URLとSHAを照合し、指定位置から再開"
+        "source": "鳥取県統計年鑑 平成28年刊の公式Excel表",
+        "route": "tottori-yearbook-2016",
+        "source_page": "https://www.pref.tottori.lg.jp/262391.htm",
+        "next_source_url": "https://www.pref.tottori.lg.jp/secure/1056148/00000120161120.xls",
+        "previous_completed_registration_id": "tottori-yearbook-2016-c2b3f86d10f76c0af73a",
+        "last_attempt_registration_id": "tottori-yearbook-2016-dcd6b6dcb079c691e43a",
+        "last_confirmed_distribution_url": "https://www.pref.tottori.lg.jp/secure/1056148/00000120161120.xls",
+        "position": "通信保留と再試行期限を照合し、指定ページから再開"
       },
       {
-        "prefecture_code": "28",
-        "publisher": "宝塚市",
-        "source": "宝塚市統計書の公式Excel",
-        "route": "takarazuka-yearbook",
-        "source_page": "https://www.city.takarazuka.hyogo.jp/1060687/1060729/1009913/1018036/1018042/index.html",
-        "next_source_url": "https://www.city.takarazuka.hyogo.jp/_res/projects/default_project/_page_/001/018/042/tsh1413.xls",
-        "retry_after": "2026-12-11T00:55:08.629465+09:00",
-        "previous_completed_registration_id": "takarazuka-yearbook-3296cbaffde092085ce9",
-        "last_attempt_registration_id": "takarazuka-yearbook-2b30db821460e7ab553d",
-        "last_confirmed_distribution_url": "https://www.city.takarazuka.hyogo.jp/_res/projects/default_project/_page_/001/018/042/tsh1413.xls",
-        "position": "通信保留と再試行期限を照合し、指定ページから再開"
+        "prefecture_code": "22",
+        "publisher": "富士市",
+        "source": "富士市の地区別・年齢別人口の公式Excel",
+        "route": "fuji-population-districts",
+        "source_page": "https://www.city.fuji.shizuoka.jp/1005200000/p005025.html",
+        "next_source_url": "https://www.city.fuji.shizuoka.jp/documents/4967/fmervo000000s4nq_1.xls",
+        "previous_completed_registration_id": "fuji-population-districts-10bd55859655d6ebd0ed",
+        "last_attempt_registration_id": "fuji-population-districts-10bd55859655d6ebd0ed",
+        "last_confirmed_distribution_url": "https://www.city.fuji.shizuoka.jp/documents/4967/fmervo0000018mah_1.xls",
+        "position": "記録済み配布URLとSHAを照合し、指定位置から再開"
       },
       {
         "prefecture_code": "28",
         "publisher": "兵庫県",
-        "source": "兵庫県統計書 平成22年版の公式Excel",
-        "route": "hyogo-yearbook-2010",
-        "source_page": "https://web.pref.hyogo.lg.jp/kk11/oshirase-sougoude-ta/toukeisyoheisei22nen.html",
-        "next_source_url": "https://web.pref.hyogo.lg.jp/kk11/oshirase-sougoude-ta/documents/h2324huroku.xls",
-        "retry_after": "2026-12-11T00:55:02.970485+09:00",
-        "previous_completed_registration_id": "hyogo-yearbook-2010-a5aba6a6c46f6f1c129f",
-        "last_attempt_registration_id": "hyogo-yearbook-2010-6b3b05464d92265b526d",
-        "last_confirmed_distribution_url": "https://web.pref.hyogo.lg.jp/kk11/oshirase-sougoude-ta/documents/h2324huroku.xls",
-        "position": "通信保留と再試行期限を照合し、指定ページから再開"
-      },
-      {
-        "prefecture_code": "31",
-        "publisher": "鳥取県",
-        "source": "鳥取県統計年鑑 令和元年刊の公式Excel表",
-        "route": "tottori-yearbook-2019",
-        "source_page": "https://www.pref.tottori.lg.jp/290762.htm",
-        "next_source_url": "https://www.pref.tottori.lg.jp/secure/1200825/000001201912510.xlsx",
-        "previous_completed_registration_id": "tottori-yearbook-2019-dde020b851271f6b2e64",
-        "last_attempt_registration_id": "tottori-yearbook-2019-74582d205835eac493ac",
-        "last_confirmed_distribution_url": "https://www.pref.tottori.lg.jp/secure/1200825/000001201912510.xlsx",
-        "position": "通信保留と再試行期限を照合し、指定ページから再開"
+        "source": "兵庫県統計書 平成15年版の章別公式Excel",
+        "route": "hyogo-yearbook-2003-chapters",
+        "source_page": "https://web.pref.hyogo.lg.jp/kk11/ac08_1_000000053.html",
+        "next_source_url": "https://web.pref.hyogo.lg.jp/kk11/documents/000010278.xls",
+        "previous_completed_registration_id": "hyogo-yearbook-2003-chapters-04d3494e703b6f66359c",
+        "last_attempt_registration_id": "hyogo-yearbook-2003-chapters-04d3494e703b6f66359c",
+        "last_confirmed_distribution_url": "https://web.pref.hyogo.lg.jp/kk11/documents/000010277.xls",
+        "position": "記録済み配布URLとSHAを照合し、指定位置から再開"
       },
       {
         "prefecture_code": "01",
@@ -32320,96 +32416,75 @@
         "position": "通信保留と再試行期限を照合し、指定ページから再開"
       },
       {
-        "prefecture_code": "33",
-        "publisher": "倉敷市",
-        "source": "町名別人口と統計書の人口章",
-        "route": "kurashiki-population",
-        "source_page": "https://www.city.kurashiki.okayama.jp/cityinfo/statistics/1002699/1002816/1002818.html",
-        "next_source_url": "https://www.city.kurashiki.okayama.jp/_res/projects/default_project/_page_/001/002/818/j2414.xls",
-        "retry_after": "2026-12-11T00:33:14.334526+09:00",
-        "previous_completed_registration_id": null,
-        "last_attempt_registration_id": "kurashiki-population-2f71eb0ab617892622a0",
-        "position": "通信保留と再試行期限を照合し、指定ページから再開"
-      },
-      {
         "prefecture_code": "29",
         "publisher": "奈良市",
         "source": "統計書 平成28年版 除外13章",
         "source_page": "https://www.city.nara.lg.jp/soshiki/7/4793.html",
         "position": "公式176リンクと既往158候補を配布URLで照合し、未処理範囲を確定。原本の再配布条件と構造集計の公開可否は個別に確認。"
-      },
-      {
-        "route": "tokyo-resident-register-2024-2026-extended",
-        "prefecture_code": "13",
-        "publisher": "東京都",
-        "source": "住民基本台帳による世帯と人口 令和6～8年の公式Excel",
-        "source_page": "https://www.toukei.metro.tokyo.lg.jp/juukiy/jy-index.htm",
-        "position": "前の公式資料群の保存済み結果を照合し、この掲載ページから未処理のExcelを再開"
       }
     ]
   },
   "next_sources": [
     {
+      "prefecture_code": "33",
+      "publisher": "倉敷市",
+      "source": "倉敷市統計書 平成24年版 人口の公式Excel",
+      "route": "kurashiki-population",
+      "source_page": "https://www.city.kurashiki.okayama.jp/cityinfo/statistics/1002699/1002816/1002818.html",
+      "next_source_url": "https://www.city.kurashiki.okayama.jp/_res/projects/default_project/_page_/001/002/818/j2414.xls",
+      "retry_after": "2026-12-12T01:05:20.078485+09:00",
+      "previous_completed_registration_id": null,
+      "last_attempt_registration_id": "kurashiki-population-2f71eb0ab617892622a0",
+      "last_confirmed_distribution_url": "https://www.city.kurashiki.okayama.jp/_res/projects/default_project/_page_/001/002/818/j2414.xls",
+      "position": "公式サイトの取得条件に変更があるか、別の許可済み公式配布先を確認後に再開"
+    },
+    {
       "prefecture_code": "22",
-      "publisher": "静岡市",
-      "source": "静岡市統計書 第1～5回の公式Excel",
-      "route": "shizuoka-yearbook-first-five",
-      "source_page": "https://www.city.shizuoka.lg.jp/s2934/s005758.html",
-      "next_source_url": "https://www.city.shizuoka.lg.jp/documents/5637/000010171_1.xls",
-      "previous_completed_registration_id": "shizuoka-city-yearbook-archive-d7d9897b3b759646bbb8",
-      "last_attempt_registration_id": "shizuoka-city-yearbook-archive-d7d9897b3b759646bbb8",
-      "last_confirmed_distribution_url": "https://www.city.shizuoka.lg.jp/documents/5637/000010170_1.xls",
+      "publisher": "沼津市",
+      "source": "沼津市統計書 令和7年版の公式Excel",
+      "route": "numazu-yearbook-2025",
+      "source_page": "https://www.city.numazu.shizuoka.jp/shisei/profile/tokei/r07data/item15.htm",
+      "next_source_url": "https://www.city.numazu.shizuoka.jp/shisei/profile/tokei/r07data/i15/it15-11.xls",
+      "previous_completed_registration_id": "numazu-yearbook-2025-c9f8947f8f49807b8aa7",
+      "last_attempt_registration_id": "numazu-yearbook-2025-c9f8947f8f49807b8aa7",
+      "last_confirmed_distribution_url": "https://www.city.numazu.shizuoka.jp/shisei/profile/tokei/r07data/i15/it15-10.xls",
       "position": "記録済み配布URLとSHAを照合し、指定位置から再開"
     },
     {
       "prefecture_code": "31",
       "publisher": "鳥取県",
-      "source": "鳥取県統計年鑑 平成29年刊の公式Excel表",
-      "route": "tottori-yearbook-2017",
-      "source_page": "https://www.pref.tottori.lg.jp/272139.htm",
-      "next_source_url": "https://www.pref.tottori.lg.jp/secure/1105626/000001201712901.xlsx",
-      "previous_completed_registration_id": "tottori-yearbook-2017-9ed7a45e71e31193c6a5",
-      "last_attempt_registration_id": "tottori-yearbook-2017-9ed7a45e71e31193c6a5",
-      "last_confirmed_distribution_url": "https://www.pref.tottori.lg.jp/secure/1105625/000001201712807.xlsx",
-      "position": "記録済み配布URLとSHAを照合し、指定位置から再開"
+      "source": "鳥取県統計年鑑 平成28年刊の公式Excel表",
+      "route": "tottori-yearbook-2016",
+      "source_page": "https://www.pref.tottori.lg.jp/262391.htm",
+      "next_source_url": "https://www.pref.tottori.lg.jp/secure/1056148/00000120161120.xls",
+      "previous_completed_registration_id": "tottori-yearbook-2016-c2b3f86d10f76c0af73a",
+      "last_attempt_registration_id": "tottori-yearbook-2016-dcd6b6dcb079c691e43a",
+      "last_confirmed_distribution_url": "https://www.pref.tottori.lg.jp/secure/1056148/00000120161120.xls",
+      "position": "通信保留と再試行期限を照合し、指定ページから再開"
     },
     {
-      "prefecture_code": "28",
-      "publisher": "宝塚市",
-      "source": "宝塚市統計書の公式Excel",
-      "route": "takarazuka-yearbook",
-      "source_page": "https://www.city.takarazuka.hyogo.jp/1060687/1060729/1009913/1018036/1018042/index.html",
-      "next_source_url": "https://www.city.takarazuka.hyogo.jp/_res/projects/default_project/_page_/001/018/042/tsh1413.xls",
-      "retry_after": "2026-12-11T00:55:08.629465+09:00",
-      "previous_completed_registration_id": "takarazuka-yearbook-3296cbaffde092085ce9",
-      "last_attempt_registration_id": "takarazuka-yearbook-2b30db821460e7ab553d",
-      "last_confirmed_distribution_url": "https://www.city.takarazuka.hyogo.jp/_res/projects/default_project/_page_/001/018/042/tsh1413.xls",
-      "position": "通信保留と再試行期限を照合し、指定ページから再開"
+      "prefecture_code": "22",
+      "publisher": "富士市",
+      "source": "富士市の地区別・年齢別人口の公式Excel",
+      "route": "fuji-population-districts",
+      "source_page": "https://www.city.fuji.shizuoka.jp/1005200000/p005025.html",
+      "next_source_url": "https://www.city.fuji.shizuoka.jp/documents/4967/fmervo000000s4nq_1.xls",
+      "previous_completed_registration_id": "fuji-population-districts-10bd55859655d6ebd0ed",
+      "last_attempt_registration_id": "fuji-population-districts-10bd55859655d6ebd0ed",
+      "last_confirmed_distribution_url": "https://www.city.fuji.shizuoka.jp/documents/4967/fmervo0000018mah_1.xls",
+      "position": "記録済み配布URLとSHAを照合し、指定位置から再開"
     },
     {
       "prefecture_code": "28",
       "publisher": "兵庫県",
-      "source": "兵庫県統計書 平成22年版の公式Excel",
-      "route": "hyogo-yearbook-2010",
-      "source_page": "https://web.pref.hyogo.lg.jp/kk11/oshirase-sougoude-ta/toukeisyoheisei22nen.html",
-      "next_source_url": "https://web.pref.hyogo.lg.jp/kk11/oshirase-sougoude-ta/documents/h2324huroku.xls",
-      "retry_after": "2026-12-11T00:55:02.970485+09:00",
-      "previous_completed_registration_id": "hyogo-yearbook-2010-a5aba6a6c46f6f1c129f",
-      "last_attempt_registration_id": "hyogo-yearbook-2010-6b3b05464d92265b526d",
-      "last_confirmed_distribution_url": "https://web.pref.hyogo.lg.jp/kk11/oshirase-sougoude-ta/documents/h2324huroku.xls",
-      "position": "通信保留と再試行期限を照合し、指定ページから再開"
-    },
-    {
-      "prefecture_code": "31",
-      "publisher": "鳥取県",
-      "source": "鳥取県統計年鑑 令和元年刊の公式Excel表",
-      "route": "tottori-yearbook-2019",
-      "source_page": "https://www.pref.tottori.lg.jp/290762.htm",
-      "next_source_url": "https://www.pref.tottori.lg.jp/secure/1200825/000001201912510.xlsx",
-      "previous_completed_registration_id": "tottori-yearbook-2019-dde020b851271f6b2e64",
-      "last_attempt_registration_id": "tottori-yearbook-2019-74582d205835eac493ac",
-      "last_confirmed_distribution_url": "https://www.pref.tottori.lg.jp/secure/1200825/000001201912510.xlsx",
-      "position": "通信保留と再試行期限を照合し、指定ページから再開"
+      "source": "兵庫県統計書 平成15年版の章別公式Excel",
+      "route": "hyogo-yearbook-2003-chapters",
+      "source_page": "https://web.pref.hyogo.lg.jp/kk11/ac08_1_000000053.html",
+      "next_source_url": "https://web.pref.hyogo.lg.jp/kk11/documents/000010278.xls",
+      "previous_completed_registration_id": "hyogo-yearbook-2003-chapters-04d3494e703b6f66359c",
+      "last_attempt_registration_id": "hyogo-yearbook-2003-chapters-04d3494e703b6f66359c",
+      "last_confirmed_distribution_url": "https://web.pref.hyogo.lg.jp/kk11/documents/000010277.xls",
+      "position": "記録済み配布URLとSHAを照合し、指定位置から再開"
     },
     {
       "prefecture_code": "01",
@@ -32422,31 +32497,11 @@
       "position": "通信保留と再試行期限を照合し、指定ページから再開"
     },
     {
-      "prefecture_code": "33",
-      "publisher": "倉敷市",
-      "source": "町名別人口と統計書の人口章",
-      "route": "kurashiki-population",
-      "source_page": "https://www.city.kurashiki.okayama.jp/cityinfo/statistics/1002699/1002816/1002818.html",
-      "next_source_url": "https://www.city.kurashiki.okayama.jp/_res/projects/default_project/_page_/001/002/818/j2414.xls",
-      "retry_after": "2026-12-11T00:33:14.334526+09:00",
-      "previous_completed_registration_id": null,
-      "last_attempt_registration_id": "kurashiki-population-2f71eb0ab617892622a0",
-      "position": "通信保留と再試行期限を照合し、指定ページから再開"
-    },
-    {
       "prefecture_code": "29",
       "publisher": "奈良市",
       "source": "統計書 平成28年版 除外13章",
       "source_page": "https://www.city.nara.lg.jp/soshiki/7/4793.html",
       "position": "公式176リンクと既往158候補を配布URLで照合し、未処理範囲を確定。原本の再配布条件と構造集計の公開可否は個別に確認。"
-    },
-    {
-      "route": "tokyo-resident-register-2024-2026-extended",
-      "prefecture_code": "13",
-      "publisher": "東京都",
-      "source": "住民基本台帳による世帯と人口 令和6～8年の公式Excel",
-      "source_page": "https://www.toukei.metro.tokyo.lg.jp/juukiy/jy-index.htm",
-      "position": "前の公式資料群の保存済み結果を照合し、この掲載ページから未処理のExcelを再開"
     }
   ],
   "current_inspection": {
@@ -32561,7 +32616,9 @@
           "source_url": "https://www.city.kurashiki.okayama.jp/_res/projects/default_project/_page_/001/002/818/j2414.xls",
           "source_page": "https://www.city.kurashiki.okayama.jp/cityinfo/statistics/1002699/1002816/1002818.html",
           "outcome": "http_deferred",
-          "retry_after": "2026-12-12T01:05:20.078485+09:00"
+          "retry_after": "2026-12-12T01:05:20.078485+09:00",
+          "reason": "公式サイトのrobots.txtが配布パスの自動取得を許可していないため保留",
+          "rules_url": "https://www.city.kurashiki.okayama.jp/robots.txt"
         }
       ],
       "archive_commit": "d411ad267265fcc3edadec931ec2fd357ac5de85",
@@ -33959,7 +34016,9 @@
       "source_url": "https://www.city.kurashiki.okayama.jp/_res/projects/default_project/_page_/001/002/818/j2414.xls",
       "source_page": "https://www.city.kurashiki.okayama.jp/cityinfo/statistics/1002699/1002816/1002818.html",
       "outcome": "http_deferred",
-      "retry_after": "2026-12-11T00:33:14.334526+09:00"
+      "retry_after": "2026-12-12T01:05:20.078485+09:00",
+      "reason": "公式サイトのrobots.txtが配布パスの自動取得を許可していないため保留",
+      "rules_url": "https://www.city.kurashiki.okayama.jp/robots.txt"
     },
     {
       "registration_id": "a746da32-f53b-4e5d-8ca9-df161b22e75f",
@@ -34039,13 +34098,6 @@
       "http_status": 302
     },
     {
-      "registration_id": "tottori-yearbook-2019-74582d205835eac493ac",
-      "source_url": "https://www.pref.tottori.lg.jp/secure/1200825/000001201912510.xlsx",
-      "source_page": "https://www.pref.tottori.lg.jp/290762.htm",
-      "outcome": "transport_error",
-      "error_type": "URLError"
-    },
-    {
       "registration_id": "hyogo-yearbook-2017-81fe74d44d15bae0b1fc",
       "source_url": "https://web.pref.hyogo.lg.jp/kk11/oshirase-sougoude-ta/documents/2910kinnyu.xls",
       "source_page": "https://web.pref.hyogo.lg.jp/kk11/oshirase-sougoude-ta/toukeisho29.html",
@@ -34060,13 +34112,6 @@
       "http_status": 302
     },
     {
-      "registration_id": "takarazuka-yearbook-2b30db821460e7ab553d",
-      "source_url": "https://www.city.takarazuka.hyogo.jp/_res/projects/default_project/_page_/001/018/042/tsh1413.xls",
-      "source_page": "https://www.city.takarazuka.hyogo.jp/1060687/1060729/1009913/1018036/1018042/index.html",
-      "outcome": "http_deferred",
-      "retry_after": "2026-12-11T00:55:08.629465+09:00"
-    },
-    {
       "registration_id": "hyogo-yearbook-2011-e7fae9cd3ce75e6aba7a",
       "source_url": "https://web.pref.hyogo.lg.jp/kk11/oshirase-sougoude-ta/documents/t2305b.xls",
       "source_page": "https://web.pref.hyogo.lg.jp/kk11/oshirase-sougoude-ta/toukeisho23.html",
@@ -34074,11 +34119,11 @@
       "http_status": 302
     },
     {
-      "registration_id": "hyogo-yearbook-2010-6b3b05464d92265b526d",
-      "source_url": "https://web.pref.hyogo.lg.jp/kk11/oshirase-sougoude-ta/documents/h2324huroku.xls",
-      "source_page": "https://web.pref.hyogo.lg.jp/kk11/oshirase-sougoude-ta/toukeisyoheisei22nen.html",
-      "outcome": "http_deferred",
-      "retry_after": "2026-12-11T00:55:02.970485+09:00"
+      "registration_id": "tottori-yearbook-2016-dcd6b6dcb079c691e43a",
+      "source_url": "https://www.pref.tottori.lg.jp/secure/1056148/00000120161120.xls",
+      "source_page": "https://www.pref.tottori.lg.jp/262391.htm",
+      "outcome": "transport_error",
+      "error_type": "URLError"
     }
   ],
   "interrupted_inspection": {
@@ -34417,5 +34462,47 @@
     "scope": "公式掲載ページの収集対象を末尾まで処理し、配布URL・原本SHA・検査JSONのSHAを照合。",
     "next_source": "鳥取県統計年鑑 令和元年刊",
     "next_source_page": "https://www.pref.tottori.lg.jp/290762.htm"
+  },
+  "tottori_yearbook_2017": {
+    "source_page": "https://www.pref.tottori.lg.jp/272139.htm",
+    "archive_commit": "f7cbf320596cbdc773c50ba16ddd761654cec00b",
+    "direct_distribution_urls": 282,
+    "inspection_records_readback": 281,
+    "duplicates_excluded": 1,
+    "sorted_original_sha256": "546d5120e34829fc22cb1950a100cc8d75f5d641a6103fc7b5330e136b29e277",
+    "scope": "処理済みの公式配布URLに対応する16項目検査記録をコミット固定で照合",
+    "status": "complete_16_item_records_readback"
+  },
+  "takarazuka_yearbook": {
+    "source_page": "https://www.city.takarazuka.hyogo.jp/1060687/1060729/1009913/1018036/index.html",
+    "archive_commit": "f7cbf320596cbdc773c50ba16ddd761654cec00b",
+    "direct_distribution_urls": 218,
+    "inspection_records_readback": 218,
+    "duplicates_excluded": 0,
+    "sorted_original_sha256": "d0916790bd2d73c884739439fd789fe603f637abadd30f8419cf237bffb556a0",
+    "scope": "確認済みの公式掲載ページにある処理対象Excelの検査記録をコミット固定で照合",
+    "status": "complete_16_item_records_readback"
+  },
+  "tottori_yearbook_2019": {
+    "source_page": "https://www.pref.tottori.lg.jp/290762.htm",
+    "archive_commit": "572b4b0c7f0090817d18a5c416afe6d46451524d",
+    "direct_distribution_urls": 284,
+    "inspection_records_readback": 284,
+    "duplicates_excluded": 0,
+    "sorted_original_sha256": "7449cabd25b9ed6031acf30268c1a022788cf2baae89e25c83c25ecc24b4e0d2",
+    "scope": "公式掲載ページの処理対象Excelの16項目検査記録をコミット固定で照合",
+    "status": "complete_16_item_records_readback"
+  },
+  "tottori_yearbook_2016": {
+    "source_page": "https://www.pref.tottori.lg.jp/262391.htm",
+    "previous_source_page_retry_after": "2026-12-11T01:30:41.064323+09:00",
+    "inspection_records_readback_this_run": 113
+  },
+  "preacquisition_deduplication": {
+    "main_commit": "a852a79d287ef231dd0ab2e74129f2d14338e044",
+    "scope": "mainの16項目完全判定済み公開バッチの配布URL・URL由来ID・原本SHAと、保存済み検査記録を取得前に照合",
+    "tokyo_yearbook_reacquired_matched": 7,
+    "tokyo_yearbook_verified_eligible_urls": 34,
+    "tokyo_yearbook_workbooks_read_after_correction": 0
   }
 }
