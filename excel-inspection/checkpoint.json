@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T03:21:03.957Z",
-  "archive_parent_commit": "24e927fe5d6876031074c98825c76c073cd99a8c",
+  "checked_at_utc": "2026-12-10T03:21:21.387Z",
+  "archive_parent_commit": "f0896d91db1142f327dc06bab6da936270484b28",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "63e39d8ad3354a72f03945bcbb56cbb8c452d4f1",
     "last_processed_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
-    "ready_registration_count": 926,
+    "ready_registration_count": 934,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -2375,6 +2375,26 @@
         "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2024-2026-12-10-035.json",
         "archive_commit": "24e927fe5d6876031074c98825c76c073cd99a8c",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "40",
+        "first_ready_at_utc": "2026-12-10T03:21:21.387Z",
+        "count": 8,
+        "registration_ids": [
+          "3af79469-89e1-4888-b2cd-2f35d8c01353",
+          "59b18bcc-08e7-430c-a5be-d09a4f87cc2a",
+          "63626135-835d-4f82-86e5-706ee193e0f7",
+          "d921dbd1-1593-481a-9744-fad759d2c021",
+          "04ac2ce0-9ff7-4a35-b4b1-d81300876a3e",
+          "d47724f9-96e3-42aa-a579-6b3a2c7a544c",
+          "5bc4a725-b941-4b48-803d-ddbb44ca5bab",
+          "ae9273b6-a1c4-4975-84dd-3c8b64d7eebf"
+        ],
+        "batch_sha256": "7c2f96871ca4bf5b8bf256d9c4221e78ea804f91e2f8958d76363625e5ee3698",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/kitakyushu-bodik-population-2026-12-10-409.json",
+        "archive_commit": "f0896d91db1142f327dc06bab6da936270484b28",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2436,9 +2456,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T03:21:03.957Z",
+      "checked_at_utc": "2026-12-10T03:21:21.387Z",
       "active_publication_pr": 1199,
-      "ready_registrations": 926,
+      "ready_registrations": 934,
       "status": "main_ci_pending",
       "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
       "held_registrations": 108,
@@ -2455,13 +2475,13 @@
         "13": 247,
         "22": 241,
         "31": 238,
-        "40": 200
+        "40": 208
       },
       "ready_reconciled_main_commit": "045e490284f87560f92963369163d43434cc42d4",
       "held_source_page_count": 144,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 468,
-      "ready_not_selected_for_active_publication": 458,
+      "ready_not_selected_for_active_publication": 466,
       "run_started_at_utc": "2026-12-10T03:01:36.802Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -21217,18 +21237,18 @@
       "last_registration_id": "shizuoka-city-yearbook-archive-deef62909d47fd7301d5"
     },
     "kitakyushu-bodik-population": {
-      "read": 100,
-      "complete": 99,
-      "readback": 99,
+      "read": 108,
+      "complete": 107,
+      "readback": 107,
       "duplicate_count": 1,
       "duplicate_bytes": 38912,
-      "acquisition_and_scan_seconds": 1094.578,
+      "acquisition_and_scan_seconds": 1177.195,
       "holds": [],
-      "archive_commit": "6d55df409a74348af90aefde0d7099c6ff39fc17",
-      "evidence_path": "excel-inspection/acquisition/kitakyushu-bodik-population-2026-12-10-402.json",
+      "archive_commit": "f0896d91db1142f327dc06bab6da936270484b28",
+      "evidence_path": "excel-inspection/acquisition/kitakyushu-bodik-population-2026-12-10-409.json",
       "source_page": "https://data.bodik.jp/dataset/401005_suikeijinkou",
-      "last_source_url": "https://data.bodik.jp/dataset/9218001d-e2b5-4369-b4cc-3cadeb7fe992/resource/03a65280-5532-4e1a-adb5-721078363a82/download/2017_09_suikeijinkou.xls",
-      "last_registration_id": "03a65280-5532-4e1a-adb5-721078363a82"
+      "last_source_url": "https://data.bodik.jp/dataset/9218001d-e2b5-4369-b4cc-3cadeb7fe992/resource/ae9273b6-a1c4-4975-84dd-3c8b64d7eebf/download/2017_01_suikeijinkou.xls",
+      "last_registration_id": "ae9273b6-a1c4-4975-84dd-3c8b64d7eebf"
     },
     "tottori-yearbook-2025": {
       "read": 74,
