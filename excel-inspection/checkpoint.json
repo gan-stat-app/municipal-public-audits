@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T14:43:10.934Z",
-  "archive_parent_commit": "236a0f63aeac369e1f04ed6097fbe8c518d0e109",
+  "checked_at_utc": "2026-12-10T14:43:21.466Z",
+  "archive_parent_commit": "5f1c0df7ccf8abe06292de86e7fbf6408841f65c",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "92ab63cd8839aafc176597b7cbac7b036e9152ae",
     "last_processed_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
-    "ready_registration_count": 844,
+    "ready_registration_count": 851,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -2632,6 +2632,25 @@
         "evidence_path": "excel-inspection/acquisition/shizuoka-yearbook-first-five-recovery-20261210T144307-592.json",
         "archive_commit": "236a0f63aeac369e1f04ed6097fbe8c518d0e109",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "28",
+        "first_ready_at_utc": "2026-12-10T14:43:21.466Z",
+        "count": 7,
+        "registration_ids": [
+          "hyogo-yearbook-2018-ecb647558ef5dff5969b",
+          "hyogo-yearbook-2018-a9b796841b2326a8d8fa",
+          "hyogo-yearbook-2018-4bd6d41f3e49d52ec77f",
+          "hyogo-yearbook-2018-ad0ea214e579c0dccbd4",
+          "hyogo-yearbook-2018-da5e3f9a6f4e0d005b7e",
+          "hyogo-yearbook-2018-2110c7f355061ab38b87",
+          "hyogo-yearbook-2018-68957a945ebfe63b3b39"
+        ],
+        "batch_sha256": "599327a21c0a33134fdbf27d90fad92770a267fb1c40b5b84b2a457ad217b996",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/hyogo-yearbook-2018-recovery-20261210T144318-0.json",
+        "archive_commit": "5f1c0df7ccf8abe06292de86e7fbf6408841f65c",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2707,9 +2726,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T14:43:10.934Z",
+      "checked_at_utc": "2026-12-10T14:43:21.466Z",
       "active_publication_pr": 1218,
-      "ready_registrations": 844,
+      "ready_registrations": 851,
       "status": "workers_delivery_pending",
       "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
       "held_registrations": 108,
@@ -2728,7 +2747,7 @@
       "ready_registrations_by_prefecture": {
         "13": 226,
         "22": 240,
-        "28": 144,
+        "28": 151,
         "31": 213,
         "01": 21
       },
@@ -2736,7 +2755,7 @@
       "held_source_page_count": 144,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 505,
-      "ready_not_selected_for_active_publication": 339,
+      "ready_not_selected_for_active_publication": 346,
       "run_started_at_utc": "2026-12-10T14:04:10.127Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -30290,6 +30309,20 @@
       "source_page": "https://www.pref.tottori.lg.jp/283430.htm",
       "last_source_url": "https://www.pref.tottori.lg.jp/secure/1160693/chp13.xls",
       "last_registration_id": "tottori-yearbook-2018-f0f4f3534965b58204c4"
+    },
+    "hyogo-yearbook-2018": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 75.014,
+      "holds": [],
+      "archive_commit": "5f1c0df7ccf8abe06292de86e7fbf6408841f65c",
+      "evidence_path": "excel-inspection/acquisition/hyogo-yearbook-2018-recovery-20261210T144318-0.json",
+      "source_page": "https://web.pref.hyogo.lg.jp/kk11/oshirase-sougoude-ta/toukeisho30.html",
+      "last_source_url": "https://web.pref.hyogo.lg.jp/kk11/oshirase-sougoude-ta/documents/3007koukougyou.xls",
+      "last_registration_id": "hyogo-yearbook-2018-68957a945ebfe63b3b39"
     }
   },
   "source_scope_holds": [
