@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T16:10:29.962Z",
-  "archive_parent_commit": "04889eeef9c89007d8443c82d20f53a1c3329f10",
+  "checked_at_utc": "2026-12-10T16:10:37.656Z",
+  "archive_parent_commit": "9ba92c3116fe3bbf6d9acd73ab52baef5df34aeb",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "a852a79d287ef231dd0ab2e74129f2d14338e044",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 156,
+    "ready_registration_count": 163,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -480,6 +480,25 @@
         "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2019-recovery-20261210T161027-215.json",
         "archive_commit": "04889eeef9c89007d8443c82d20f53a1c3329f10",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "22",
+        "first_ready_at_utc": "2026-12-10T16:10:37.655Z",
+        "count": 7,
+        "registration_ids": [
+          "hamamatsu-yearbook-f63ccc09e50ea31895c1",
+          "hamamatsu-yearbook-bcdb8bf28b8a17410413",
+          "hamamatsu-yearbook-5292fd39aca42ad84520",
+          "hamamatsu-yearbook-338d0849e271d35217be",
+          "hamamatsu-yearbook-bf9808838186000841af",
+          "hamamatsu-yearbook-a14d424a25df60c87b6d",
+          "hamamatsu-yearbook-641ffcc99876e56e7472"
+        ],
+        "batch_sha256": "9c2f08fbddbec53867d29b42b4efbe431c40031734f4c9a63ef60b61476aecd5",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/hamamatsu-yearbook-recovery-20261210T161035-7.json",
+        "archive_commit": "9ba92c3116fe3bbf6d9acd73ab52baef5df34aeb",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -492,9 +511,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T16:10:29.962Z",
+      "checked_at_utc": "2026-12-10T16:10:37.655Z",
       "active_publication_pr": null,
-      "ready_registrations": 156,
+      "ready_registrations": 163,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -512,7 +531,7 @@
       "most_recent_published_pr": 1221,
       "ready_registrations_by_prefecture": {
         "13": 21,
-        "22": 64,
+        "22": 71,
         "28": 7,
         "31": 64
       },
@@ -520,7 +539,7 @@
       "held_source_page_count": 145,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 156,
+      "ready_not_selected_for_active_publication": 163,
       "run_started_at_utc": "2026-12-10T16:00:59.702Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -31033,18 +31052,18 @@
       "last_registration_id": "tokyo-resident-register-time-series-3dbe8070ea4d31c1a301"
     },
     "hamamatsu-yearbook": {
-      "read": 7,
-      "complete": 7,
-      "readback": 7,
+      "read": 14,
+      "complete": 14,
+      "readback": 14,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 86.418,
+      "acquisition_and_scan_seconds": 158.027,
       "holds": [],
-      "archive_commit": "beb6a4b4c3f5396b531009f19e4b81ba7dad572e",
-      "evidence_path": "excel-inspection/acquisition/hamamatsu-yearbook-recovery-20261210T160952-0.json",
+      "archive_commit": "9ba92c3116fe3bbf6d9acd73ab52baef5df34aeb",
+      "evidence_path": "excel-inspection/acquisition/hamamatsu-yearbook-recovery-20261210T161035-7.json",
       "source_page": "https://www.city.hamamatsu.shizuoka.jp/gyousei/library/toukeisyo/004_r02-toukeisyo.html",
-      "last_source_url": "https://www.city.hamamatsu.shizuoka.jp/documents/136185/07_r02kinnyuu.xls",
-      "last_registration_id": "hamamatsu-yearbook-b11a3a97303b6e5bd096"
+      "last_source_url": "https://www.city.hamamatsu.shizuoka.jp/documents/136185/14_r02doboku.xls",
+      "last_registration_id": "hamamatsu-yearbook-641ffcc99876e56e7472"
     },
     "kurashiki-population": {
       "read": 0,
