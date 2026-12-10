@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T14:49:49.287Z",
-  "archive_parent_commit": "aa38857e337fade2462c8f15fb8c0e1320cb2cb8",
+  "checked_at_utc": "2026-12-10T14:49:58.824Z",
+  "archive_parent_commit": "60f107be83d7157f458029ae6f9704d15f2effeb",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "92ab63cd8839aafc176597b7cbac7b036e9152ae",
     "last_processed_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
-    "ready_registration_count": 477,
+    "ready_registration_count": 481,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -1389,6 +1389,22 @@
         "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2017-recovery-20261210T144945-14.json",
         "archive_commit": "aa38857e337fade2462c8f15fb8c0e1320cb2cb8",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "28",
+        "first_ready_at_utc": "2026-12-10T14:49:58.824Z",
+        "count": 4,
+        "registration_ids": [
+          "hyogo-yearbook-2017-a80ac0ccbb8fb0819f9b",
+          "hyogo-yearbook-2017-0e4618781a7fcff49af0",
+          "hyogo-yearbook-2017-89a02cfe55e082863ca0",
+          "hyogo-yearbook-2017-edf2ae3da2e2becf586f"
+        ],
+        "batch_sha256": "1ec26501feeec138cac71d33895b671685e33f8ff117f93ac14e3cf0c28a049e",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/hyogo-yearbook-2017-recovery-20261210T144955-0.json",
+        "archive_commit": "60f107be83d7157f458029ae6f9704d15f2effeb",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -1401,9 +1417,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T14:49:49.287Z",
+      "checked_at_utc": "2026-12-10T14:49:58.824Z",
       "active_publication_pr": null,
-      "ready_registrations": 477,
+      "ready_registrations": 481,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
       "held_registrations": 108,
@@ -1422,14 +1438,14 @@
       "ready_registrations_by_prefecture": {
         "13": 139,
         "22": 141,
-        "28": 96,
+        "28": 100,
         "31": 101
       },
       "ready_reconciled_main_commit": "92ab63cd8839aafc176597b7cbac7b036e9152ae",
       "held_source_page_count": 144,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 477,
+      "ready_not_selected_for_active_publication": 481,
       "run_started_at_utc": "2026-12-10T14:04:10.127Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -29727,6 +29743,20 @@
       "source_page": "https://www.pref.tottori.lg.jp/272139.htm",
       "last_source_url": "https://www.pref.tottori.lg.jp/secure/1105017/000001201710312.xlsx",
       "last_registration_id": "tottori-yearbook-2017-9adbe13d09bb74fef8a6"
+    },
+    "hyogo-yearbook-2017": {
+      "read": 4,
+      "complete": 4,
+      "readback": 4,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 35.679,
+      "holds": [],
+      "archive_commit": "60f107be83d7157f458029ae6f9704d15f2effeb",
+      "evidence_path": "excel-inspection/acquisition/hyogo-yearbook-2017-recovery-20261210T144955-0.json",
+      "source_page": "https://web.pref.hyogo.lg.jp/kk11/oshirase-sougoude-ta/toukeisho29.html",
+      "last_source_url": "https://web.pref.hyogo.lg.jp/kk11/oshirase-sougoude-ta/documents/2904nougyou.xls",
+      "last_registration_id": "hyogo-yearbook-2017-edf2ae3da2e2becf586f"
     }
   },
   "source_scope_holds": [
