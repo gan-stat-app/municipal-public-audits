@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T09:38:32.111Z",
-  "archive_parent_commit": "2db972759642f7f3be5c392708946f8ce44691dc",
+  "checked_at_utc": "2026-12-10T09:38:37.750Z",
+  "archive_parent_commit": "14b881432b5b302903565901314a7dbcfb9c6c10",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -1353,7 +1353,7 @@
       "checked_at_utc": "2026-12-10T09:38:32.110Z",
       "active_publication_pr": null,
       "ready_registrations": 522,
-      "status": "publication_verified",
+      "status": "publication_generation_recovery",
       "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
       "held_registrations": 108,
       "site_publication_increment": 0,
@@ -1376,7 +1376,7 @@
       },
       "ready_reconciled_main_commit": "000757b5a4b49392c2a527b97750541682238619",
       "held_source_page_count": 144,
-      "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
+      "next_operation": "Recover the exact main inspection inputs, apply the commit-pinned records, and run the scope and national table checks.",
       "active_selected_registrations": 0,
       "ready_not_selected_for_active_publication": 522,
       "run_started_at_utc": "2026-12-10T09:01:32.556Z",
@@ -25528,6 +25528,13 @@
         "conclusion": "success",
         "public_check_url": "https://github.com/gan-stat-app/municipal-smr-site/runs/148981655787"
       }
+    },
+    "recovery_publication_pending": {
+      "recorded_at_utc": "2026-12-10T09:38:37.320Z",
+      "first_500_ready_at_utc": "2026-12-10T09:38:09.494Z",
+      "ready_count_at_decision": 522,
+      "reference_main": "000757b5a4b49392c2a527b97750541682238619",
+      "reason": "最新mainの全国台帳および既存の公開差分をそろえて共通取込・生成一致を再確認する必要がある。"
     }
   },
   "original_storage": {
