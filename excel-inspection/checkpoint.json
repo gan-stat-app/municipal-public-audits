@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T05:28:51.028Z",
-  "archive_parent_commit": "0d3effcba40f95eef2c30a6e56e223cf6c87750f",
+  "checked_at_utc": "2026-12-10T05:28:56.930Z",
+  "archive_parent_commit": "25669690627a1bf9f69267ffe1a4a2f88c4683b0",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "edc043377404c08ba9a130d6cbfeba8d73891ee0",
     "last_processed_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
-    "ready_registration_count": 736,
+    "ready_registration_count": 745,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -2074,6 +2074,27 @@
         "evidence_path": "excel-inspection/acquisition/shizuoka-city-yearbook-archive-2026-12-10-2040.json",
         "archive_commit": "0d3effcba40f95eef2c30a6e56e223cf6c87750f",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "13",
+        "first_ready_at_utc": "2026-12-10T05:28:56.930Z",
+        "count": 9,
+        "registration_ids": [
+          "tokyo-population-movement-2011-2013-a1abd67a1d4420d02259",
+          "tokyo-population-movement-2011-2013-83fb9ec434d0af90ac62",
+          "tokyo-population-movement-2011-2013-b66e8c8b5832918d6d81",
+          "tokyo-population-movement-2011-2013-c53b83c50a3d0c277544",
+          "tokyo-population-movement-2011-2013-d2732e783585f5bf0400",
+          "tokyo-population-movement-2011-2013-e4ebdc3c9452481dfec4",
+          "tokyo-population-movement-2011-2013-e430faaf77f110c823fa",
+          "tokyo-population-movement-2011-2013-36018d4164219cafdc4d",
+          "tokyo-population-movement-2011-2013-f786efcab425da5e8302"
+        ],
+        "batch_sha256": "2bb1f5b9f3754f0cac8eb55159c7b3b323a04db2a18788fc4e44d7808381bdeb",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/tokyo-population-movement-2011-2013-2026-12-10-001.json",
+        "archive_commit": "25669690627a1bf9f69267ffe1a4a2f88c4683b0",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2125,9 +2146,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T05:28:51.028Z",
+      "checked_at_utc": "2026-12-10T05:28:56.930Z",
       "active_publication_pr": 1202,
-      "ready_registrations": 736,
+      "ready_registrations": 745,
       "status": "main_ci_pending",
       "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
       "held_registrations": 108,
@@ -2141,7 +2162,7 @@
       },
       "most_recent_published_pr": 1201,
       "ready_registrations_by_prefecture": {
-        "13": 185,
+        "13": 194,
         "22": 185,
         "31": 197,
         "40": 169
@@ -2150,7 +2171,7 @@
       "held_source_page_count": 144,
       "next_operation": "Verify the targeted main workflow, Workers deployment, and live data for the merged commit.",
       "active_selected_registrations": 505,
-      "ready_not_selected_for_active_publication": 231,
+      "ready_not_selected_for_active_publication": 240,
       "run_started_at_utc": "2026-12-10T05:03:54.912Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -22629,6 +22650,20 @@
       "source_page": "https://www.pref.tottori.lg.jp/316864.htm",
       "last_source_url": "https://www.pref.tottori.lg.jp/secure/1353364/000001202311502.xlsx",
       "last_registration_id": "tottori-yearbook-2023-ce251e35fd5de5b32a52"
+    },
+    "tokyo-population-movement-2011-2013": {
+      "read": 9,
+      "complete": 9,
+      "readback": 9,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 89.91,
+      "holds": [],
+      "archive_commit": "25669690627a1bf9f69267ffe1a4a2f88c4683b0",
+      "evidence_path": "excel-inspection/acquisition/tokyo-population-movement-2011-2013-2026-12-10-001.json",
+      "source_page": "https://www.toukei.metro.tokyo.lg.jp/jugoki/2011/ju11q10000.htm",
+      "last_source_url": "https://www.toukei.metro.tokyo.lg.jp/jugoki/2011/ju11qa0900.xls",
+      "last_registration_id": "tokyo-population-movement-2011-2013-f786efcab425da5e8302"
     }
   },
   "source_scope_holds": [
