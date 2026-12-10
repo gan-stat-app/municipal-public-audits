@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T02:07:25.057Z",
-  "archive_parent_commit": "5e3cf5a49cf7b0be59f6affec8bea16499a5cf9c",
+  "checked_at_utc": "2026-12-10T02:07:31.781Z",
+  "archive_parent_commit": "0e9bfd3240bb28bbbb45ef5f3c30071e1bb6b7e6",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "95b4f5402dc5395da3b69b734bbf42993a30f249",
     "last_processed_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
-    "ready_registration_count": 550,
+    "ready_registration_count": 554,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -1627,6 +1627,22 @@
         "evidence_path": "excel-inspection/acquisition/kitakyushu-bodik-population-2026-12-10-055.json",
         "archive_commit": "5e3cf5a49cf7b0be59f6affec8bea16499a5cf9c",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "12",
+        "first_ready_at_utc": "2026-12-10T02:07:31.780Z",
+        "count": 4,
+        "registration_ids": [
+          "chiba-census-2020-migration-72544dc8e6b63a52a68e",
+          "chiba-census-2020-migration-a13354170def375bfdac",
+          "chiba-census-2020-migration-177eb814efaea4e1f92d",
+          "chiba-census-2020-migration-98cde53c6a99b6b53c20"
+        ],
+        "batch_sha256": "4cb84c6feaad587ab1e52de4fb4c36b223417c222b1c5bbbd7e0baf6617a1740",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/chiba-census-2020-migration-2026-12-10-001.json",
+        "archive_commit": "0e9bfd3240bb28bbbb45ef5f3c30071e1bb6b7e6",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1688,9 +1704,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T02:07:25.057Z",
+      "checked_at_utc": "2026-12-10T02:07:31.780Z",
       "active_publication_pr": 1197,
-      "ready_registrations": 550,
+      "ready_registrations": 554,
       "status": "main_ci_pending",
       "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
       "held_registrations": 108,
@@ -1704,7 +1720,7 @@
       },
       "most_recent_published_pr": 1196,
       "ready_registrations_by_prefecture": {
-        "12": 140,
+        "12": 144,
         "15": 65,
         "22": 181,
         "40": 164
@@ -1713,7 +1729,7 @@
       "held_source_page_count": 144,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 501,
-      "ready_not_selected_for_active_publication": 49,
+      "ready_not_selected_for_active_publication": 53,
       "run_started_at_utc": "2026-12-10T02:04:59.314Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -19310,6 +19326,20 @@
       "source_page": "https://data.bodik.jp/dataset/401005_tourokujinkou",
       "last_source_url": "https://data.bodik.jp/dataset/5c1a0101-36c6-4699-ba5c-4243f1a95386/resource/254b3c6a-6ed8-4466-8029-a0e0301140ad/download/2021_04_tourokujinkou.xls",
       "last_registration_id": "254b3c6a-6ed8-4466-8029-a0e0301140ad"
+    },
+    "chiba-census-2020-migration": {
+      "read": 4,
+      "complete": 4,
+      "readback": 4,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 54.459,
+      "holds": [],
+      "archive_commit": "0e9bfd3240bb28bbbb45ef5f3c30071e1bb6b7e6",
+      "evidence_path": "excel-inspection/acquisition/chiba-census-2020-migration-2026-12-10-001.json",
+      "source_page": "https://www.city.chiba.jp/sogoseisaku/sogoseisaku/kikaku/tokei/02kokuchou/2idoujunkou.html",
+      "last_source_url": "https://www.city.chiba.jp/sogoseisaku/sogoseisaku/kikaku/tokei/02kokuchou/documents/15-17_r2kokutyou_idoujinkou.xlsx",
+      "last_registration_id": "chiba-census-2020-migration-98cde53c6a99b6b53c20"
     }
   },
   "source_scope_holds": [
