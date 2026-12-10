@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T16:43:51.358Z",
-  "archive_parent_commit": "8363ed5d4f1eaabfcbfe1d26a82b0860ae12bf00",
+  "checked_at_utc": "2026-12-10T16:43:59.379Z",
+  "archive_parent_commit": "0eaaada850f85a315b267ef2a342c34282607bcb",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -2556,7 +2556,7 @@
           }
         ]
       },
-      "status": "main_ci_pending",
+      "status": "workers_delivery_pending",
       "production_verified": false,
       "merge_commit": "31297dac6a2c09c7a2f9e1fbb39f1f1b0b175749",
       "merge_base": "a852a79d287ef231dd0ab2e74129f2d14338e044",
@@ -2579,7 +2579,20 @@
           }
         ],
         "passed": true
-      }
+      },
+      "main_ci_run": 48595944372,
+      "main_ci_status": "completed",
+      "main_ci_conclusion": "success",
+      "workers_deployment": {
+        "id": "c056dce8-57f9-4537-8c6c-ee0d857f0340",
+        "commit": "31297dac6a2c09c7a2f9e1fbb39f1f1b0b175749",
+        "status": "in_progress",
+        "conclusion": null,
+        "started_at": "2026-12-10T16:42:47Z",
+        "completed_at": null,
+        "public_check_url": "https://github.com/gan-stat-app/municipal-smr-site/runs/149329263891"
+      },
+      "production_artifacts_matched": false
     },
     "checked_prs_url": "https://github.com/gan-stat-app/municipal-smr-site/pulls",
     "issue_url": "https://github.com/gan-stat-app/municipal-smr-site/issues/671",
@@ -2593,19 +2606,19 @@
       "checked_at_utc": "2026-12-10T16:43:51.358Z",
       "active_publication_pr": 1222,
       "ready_registrations": 801,
-      "status": "main_ci_pending",
+      "status": "workers_delivery_pending",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
       "site_publication_increment": 993,
-      "ci_run": 48587428706,
+      "ci_run": 48595944372,
       "workers_deployment": {
-        "id": "a75b8d1d-7fc7-4580-8ff4-0a9f736b513c",
-        "commit": "a852a79d287ef231dd0ab2e74129f2d14338e044",
+        "id": "c056dce8-57f9-4537-8c6c-ee0d857f0340",
+        "commit": "31297dac6a2c09c7a2f9e1fbb39f1f1b0b175749",
         "status": "in_progress",
         "conclusion": null,
-        "started_at": "2026-12-10T16:01:49Z",
+        "started_at": "2026-12-10T16:42:47Z",
         "completed_at": null,
-        "public_check_url": "https://github.com/gan-stat-app/municipal-smr-site/runs/149298041846"
+        "public_check_url": "https://github.com/gan-stat-app/municipal-smr-site/runs/149329263891"
       },
       "most_recent_published_pr": 1221,
       "ready_registrations_by_prefecture": {
@@ -2616,7 +2629,7 @@
       },
       "ready_reconciled_main_commit": "a852a79d287ef231dd0ab2e74129f2d14338e044",
       "held_source_page_count": 145,
-      "next_operation": "Verify the targeted main workflow, Workers deployment, and live data for the merged commit.",
+      "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 509,
       "ready_not_selected_for_active_publication": 292,
       "run_started_at_utc": "2026-12-10T16:00:59.702Z",
