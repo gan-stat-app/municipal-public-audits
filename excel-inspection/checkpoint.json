@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T17:29:24.191Z",
-  "archive_parent_commit": "a69058ab5b6dedea7df724c88726d75347a34fab",
+  "checked_at_utc": "2026-12-10T17:29:31.203Z",
+  "archive_parent_commit": "50120719f248cd83f2a222677ef534536faaa72d",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "22be8eaaa253091bddd3f36731cc547475487e35",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 886,
+    "ready_registration_count": 893,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -2749,6 +2749,25 @@
         "evidence_path": "excel-inspection/acquisition/numazu-yearbook-2024-recovery-20261210T172920-56.json",
         "archive_commit": "a69058ab5b6dedea7df724c88726d75347a34fab",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "28",
+        "first_ready_at_utc": "2026-12-10T17:29:31.203Z",
+        "count": 7,
+        "registration_ids": [
+          "hyogo-yearbook-1999-chapters-a78a449d77fa2f462e0b",
+          "hyogo-yearbook-1999-chapters-c27fa8c9d593f90cd2a6",
+          "hyogo-yearbook-1999-chapters-9f5f328b750eeb88ae25",
+          "hyogo-yearbook-1999-chapters-4e147834e4bbc95ca312",
+          "hyogo-yearbook-1999-chapters-2ad2246b10f570486815",
+          "hyogo-yearbook-1999-chapters-b170d7e18b3accc4c8e0",
+          "hyogo-yearbook-1999-chapters-2de6d42bad3dc2299744"
+        ],
+        "batch_sha256": "461619619714b53be5bbf151f58a995f792dcead7e8b53104cffa33e4203348d",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/hyogo-yearbook-1999-chapters-recovery-20261210T172928-0.json",
+        "archive_commit": "50120719f248cd83f2a222677ef534536faaa72d",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2822,9 +2841,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T17:29:24.191Z",
+      "checked_at_utc": "2026-12-10T17:29:31.203Z",
       "active_publication_pr": 1223,
-      "ready_registrations": 886,
+      "ready_registrations": 893,
       "status": "workers_delivery_pending",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -2842,14 +2861,14 @@
       "most_recent_published_pr": 1222,
       "ready_registrations_by_prefecture": {
         "22": 419,
-        "28": 176,
+        "28": 183,
         "31": 291
       },
       "ready_reconciled_main_commit": "31297dac6a2c09c7a2f9e1fbb39f1f1b0b175749",
       "held_source_page_count": 145,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 501,
-      "ready_not_selected_for_active_publication": 385,
+      "ready_not_selected_for_active_publication": 392,
       "run_started_at_utc": "2026-12-10T17:08:06Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -34221,6 +34240,20 @@
       "source_page": "https://www.pref.tottori.lg.jp/254752.htm",
       "last_source_url": "https://www.pref.tottori.lg.jp/secure/1014381/sy_2015_041.xls",
       "last_registration_id": "tottori-yearbook-2015-2a150d4482b3c205c3fb"
+    },
+    "hyogo-yearbook-1999-chapters": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 61.508,
+      "holds": [],
+      "archive_commit": "50120719f248cd83f2a222677ef534536faaa72d",
+      "evidence_path": "excel-inspection/acquisition/hyogo-yearbook-1999-chapters-recovery-20261210T172928-0.json",
+      "source_page": "https://web.pref.hyogo.lg.jp/kk11/ac08_1_000000076.html",
+      "last_source_url": "https://web.pref.hyogo.lg.jp/kk11/documents/000010597.xls",
+      "last_registration_id": "hyogo-yearbook-1999-chapters-2de6d42bad3dc2299744"
     }
   },
   "source_scope_holds": [
