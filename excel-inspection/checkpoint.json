@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T07:02:38.052Z",
-  "archive_parent_commit": "aa613feb3fa5141bd9f6f4b8c6003fc9805cf05c",
+  "checked_at_utc": "2026-12-10T07:02:54.232Z",
+  "archive_parent_commit": "30d9f4c85de5000f96ddb7735d36414504f98c4a",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "30bd3f7caa73c189bd80e120e0a46c9b46d983b0",
     "last_processed_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
-    "ready_registration_count": 80,
+    "ready_registration_count": 88,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -212,6 +212,26 @@
         "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2023-2026-12-10-193.json",
         "archive_commit": "aa613feb3fa5141bd9f6f4b8c6003fc9805cf05c",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "40",
+        "first_ready_at_utc": "2026-12-10T07:02:54.232Z",
+        "count": 8,
+        "registration_ids": [
+          "2ef8a1ef-6925-40d0-a715-62cfe6654175",
+          "a1dc52bd-ce32-4171-9a33-af9360213afe",
+          "5553c52a-34c2-4ac8-8f1d-f0135fb4aa48",
+          "0075d01f-706d-45de-9091-04c208bb1443",
+          "1f096328-b74c-46e3-9cbf-21000ed2ebfe",
+          "fa5c984f-2a80-40f0-8f16-79d343467446",
+          "7d96b9c0-9018-4bd4-ae52-94b2b0522736",
+          "5111bdd0-524b-4d92-984c-1d591ffdf0c2"
+        ],
+        "batch_sha256": "3318a98d703d11f02f63e977c1199802e39cd838bc5e86917c2bfc7c3a7eb3ec",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/kitakyushu-bodik-population-2026-12-10-790.json",
+        "archive_commit": "30d9f4c85de5000f96ddb7735d36414504f98c4a",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -224,9 +244,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T07:02:38.052Z",
+      "checked_at_utc": "2026-12-10T07:02:54.232Z",
       "active_publication_pr": null,
-      "ready_registrations": 80,
+      "ready_registrations": 88,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
       "held_registrations": 108,
@@ -243,13 +263,13 @@
         "13": 20,
         "22": 21,
         "31": 22,
-        "40": 17
+        "40": 25
       },
       "ready_reconciled_main_commit": "30bd3f7caa73c189bd80e120e0a46c9b46d983b0",
       "held_source_page_count": 144,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 80,
+      "ready_not_selected_for_active_publication": 88,
       "run_started_at_utc": "2026-12-10T07:01:16.765Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -21886,6 +21906,20 @@
       "source_page": "https://www.pref.tottori.lg.jp/316864.htm",
       "last_source_url": "https://www.pref.tottori.lg.jp/secure/1353552/000001202312508.xlsx",
       "last_registration_id": "tottori-yearbook-2023-292576f93b20c922c98e"
+    },
+    "kitakyushu-bodik-population": {
+      "read": 8,
+      "complete": 8,
+      "readback": 8,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 84.583,
+      "holds": [],
+      "archive_commit": "30d9f4c85de5000f96ddb7735d36414504f98c4a",
+      "evidence_path": "excel-inspection/acquisition/kitakyushu-bodik-population-2026-12-10-790.json",
+      "source_page": "https://data.bodik.jp/dataset/401005_idoujyoukyou",
+      "last_source_url": "https://data.bodik.jp/dataset/9271761a-e327-43c4-9d62-74dce97a3c9c/resource/5111bdd0-524b-4d92-984c-1d591ffdf0c2/download/200910idoujyoukyou.xls",
+      "last_registration_id": "5111bdd0-524b-4d92-984c-1d591ffdf0c2"
     }
   },
   "source_scope_holds": [
