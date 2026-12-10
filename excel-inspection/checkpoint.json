@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T15:22:26.635Z",
-  "archive_parent_commit": "32fb275749b3f74afcb2cf419599c3af4c9791ef",
+  "checked_at_utc": "2026-12-10T15:22:44.857Z",
+  "archive_parent_commit": "b31c205c609f7d891fb61619bb05cc3a18491ca1",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "6b9950757b122f584c850177ecda85f62e663143",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 463,
+    "ready_registration_count": 470,
     "ready_batches": [
       {
         "prefecture_code": "31",
@@ -1303,6 +1303,25 @@
         "evidence_path": "excel-inspection/acquisition/tokyo-resident-register-2020-2023-recovery-20261210T152224-645.json",
         "archive_commit": "32fb275749b3f74afcb2cf419599c3af4c9791ef",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "28",
+        "first_ready_at_utc": "2026-12-10T15:22:44.857Z",
+        "count": 7,
+        "registration_ids": [
+          "takarazuka-yearbook-e23daa0922aa02057f4a",
+          "takarazuka-yearbook-bdd4d31ab469d59ea740",
+          "takarazuka-yearbook-2fe3dedd81c53b7adc5b",
+          "takarazuka-yearbook-abcfd34768c6ad79aebc",
+          "takarazuka-yearbook-058b7fdfd2d69dedaa38",
+          "takarazuka-yearbook-97039479f097c54f078b",
+          "takarazuka-yearbook-763b2ae73a46213247a0"
+        ],
+        "batch_sha256": "f0c7a49b4c103221bb4f2b08f6a28d043bba4748c76dca65d9bd69582970999d",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/takarazuka-yearbook-recovery-20261210T152241-70.json",
+        "archive_commit": "b31c205c609f7d891fb61619bb05cc3a18491ca1",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -1315,9 +1334,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T15:22:26.634Z",
+      "checked_at_utc": "2026-12-10T15:22:44.857Z",
       "active_publication_pr": null,
-      "ready_registrations": 463,
+      "ready_registrations": 470,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -1336,14 +1355,14 @@
       "ready_registrations_by_prefecture": {
         "13": 119,
         "22": 126,
-        "28": 160,
+        "28": 167,
         "31": 58
       },
       "ready_reconciled_main_commit": "6b9950757b122f584c850177ecda85f62e663143",
       "held_source_page_count": 145,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 463,
+      "ready_not_selected_for_active_publication": 470,
       "run_started_at_utc": "2026-12-10T15:00:01.007Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -30382,18 +30401,18 @@
       "last_registration_id": "hyogo-yearbook-2015-d10f622fdff6eaadaed2"
     },
     "takarazuka-yearbook": {
-      "read": 70,
-      "complete": 70,
-      "readback": 70,
+      "read": 77,
+      "complete": 77,
+      "readback": 77,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 680.076,
+      "acquisition_and_scan_seconds": 746.707,
       "holds": [],
-      "archive_commit": "08328fb9fdf1c00dd9c673e347b44ed3bf8e7dd2",
-      "evidence_path": "excel-inspection/acquisition/takarazuka-yearbook-recovery-20261210T152119-63.json",
-      "source_page": "https://www.city.takarazuka.hyogo.jp/1060687/1060729/1009913/1018036/1041567/index.html",
-      "last_source_url": "https://www.city.takarazuka.hyogo.jp/_res/projects/default_project/_page_/001/041/567/0214.xls",
-      "last_registration_id": "takarazuka-yearbook-46cad95af92bced0b1e7"
+      "archive_commit": "b31c205c609f7d891fb61619bb05cc3a18491ca1",
+      "evidence_path": "excel-inspection/acquisition/takarazuka-yearbook-recovery-20261210T152241-70.json",
+      "source_page": "https://www.city.takarazuka.hyogo.jp/1060687/1060729/1009913/1018036/1037322/index.html",
+      "last_source_url": "https://www.city.takarazuka.hyogo.jp/_res/projects/default_project/_page_/001/037/322/0103.xls",
+      "last_registration_id": "takarazuka-yearbook-763b2ae73a46213247a0"
     },
     "hyogo-yearbook-2014": {
       "read": 24,
