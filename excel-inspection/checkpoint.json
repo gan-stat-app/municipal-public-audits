@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T03:44:19.510Z",
-  "archive_parent_commit": "4e9db4a317d2bf6538718c80ea6b3a3137b46335",
+  "checked_at_utc": "2026-12-10T03:44:25.943Z",
+  "archive_parent_commit": "140dc215f5c1e4940a82ab30ca22073dabeca16f",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "6f1d95037ed7cb8583d2c5bb9b8c97169ce186a9",
     "last_processed_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
-    "ready_registration_count": 523,
+    "ready_registration_count": 533,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -1507,6 +1507,28 @@
         "evidence_path": "excel-inspection/acquisition/shizuoka-city-yearbook-archive-2026-12-10-1861.json",
         "archive_commit": "4e9db4a317d2bf6538718c80ea6b3a3137b46335",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "40",
+        "first_ready_at_utc": "2026-12-10T03:44:25.942Z",
+        "count": 10,
+        "registration_ids": [
+          "91a2ba35-108c-4d81-9b01-a13a7b6f585e",
+          "5c3a007e-5625-43a2-addb-a2569aa99f1f",
+          "cfa5f3d0-e602-419d-a0cc-0803a2969e32",
+          "71703ebe-f899-4137-84b7-b736655b0ae6",
+          "582428db-7dbb-4c10-bd79-3bc012c8cfbe",
+          "09c925ef-026e-455f-842f-889d5ca3f19d",
+          "7ffd0aac-72db-48dc-b462-2943b8850bd6",
+          "371d40e7-27f9-41de-b10d-7590abe38636",
+          "21841517-9e70-40d6-b3b1-92a0a6e9ec59",
+          "fc74f840-120d-4719-94cb-e7951eedc5d8"
+        ],
+        "batch_sha256": "501b01472c26fc58632ff1f982895fefb8251e3cf51d8012bfad86615359461a",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/kitakyushu-bodik-population-2026-12-10-542.json",
+        "archive_commit": "140dc215f5c1e4940a82ab30ca22073dabeca16f",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1536,9 +1558,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T03:44:19.510Z",
+      "checked_at_utc": "2026-12-10T03:44:25.942Z",
       "active_publication_pr": 1201,
-      "ready_registrations": 523,
+      "ready_registrations": 533,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
       "held_registrations": 108,
@@ -1555,13 +1577,13 @@
         "13": 129,
         "22": 144,
         "31": 134,
-        "40": 116
+        "40": 126
       },
       "ready_reconciled_main_commit": "6f1d95037ed7cb8583d2c5bb9b8c97169ce186a9",
       "held_source_page_count": 144,
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 510,
-      "ready_not_selected_for_active_publication": 13,
+      "ready_not_selected_for_active_publication": 23,
       "run_started_at_utc": "2026-12-10T03:01:36.802Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -21410,12 +21432,12 @@
       "last_registration_id": "shizuoka-city-yearbook-archive-c4fdc5762a388d6403cc"
     },
     "kitakyushu-bodik-population": {
-      "read": 232,
-      "complete": 231,
-      "readback": 231,
+      "read": 242,
+      "complete": 241,
+      "readback": 241,
       "duplicate_count": 1,
       "duplicate_bytes": 38912,
-      "acquisition_and_scan_seconds": 2445.992,
+      "acquisition_and_scan_seconds": 2560.589,
       "holds": [
         {
           "registration_id": "60ad0e6f-5096-4758-bf4d-5fc93b460b15",
@@ -21425,11 +21447,11 @@
           "error_type": "ValueError"
         }
       ],
-      "archive_commit": "cba35e7d30eb1ee9e629c8d6062316f98c0cff4c",
-      "evidence_path": "excel-inspection/acquisition/kitakyushu-bodik-population-2026-12-10-533.json",
+      "archive_commit": "140dc215f5c1e4940a82ab30ca22073dabeca16f",
+      "evidence_path": "excel-inspection/acquisition/kitakyushu-bodik-population-2026-12-10-542.json",
       "source_page": "https://data.bodik.jp/dataset/401005_suikeijinkou",
-      "last_source_url": "https://data.bodik.jp/dataset/9218001d-e2b5-4369-b4cc-3cadeb7fe992/resource/fcc5be56-4ba5-4d0c-b8c2-dbb7dc57eb0a/download/200607suikeijinkou.xls",
-      "last_registration_id": "fcc5be56-4ba5-4d0c-b8c2-dbb7dc57eb0a"
+      "last_source_url": "https://data.bodik.jp/dataset/9218001d-e2b5-4369-b4cc-3cadeb7fe992/resource/fc74f840-120d-4719-94cb-e7951eedc5d8/download/200509suikeijinkou.xls",
+      "last_registration_id": "fc74f840-120d-4719-94cb-e7951eedc5d8"
     },
     "tottori-yearbook-2025": {
       "read": 74,
