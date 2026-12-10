@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T17:19:36.982Z",
-  "archive_parent_commit": "ef718c85b265aeeb1f8822285c219e27bad29017",
+  "checked_at_utc": "2026-12-10T17:20:00.055Z",
+  "archive_parent_commit": "4041905333ad5f8107fb320ac4843f6c3f709963",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "31297dac6a2c09c7a2f9e1fbb39f1f1b0b175749",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 657,
+    "ready_registration_count": 664,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -2100,6 +2100,25 @@
         "evidence_path": "excel-inspection/acquisition/fuji-population-age-town-recovery-20261210T171934-0.json",
         "archive_commit": "ef718c85b265aeeb1f8822285c219e27bad29017",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "22",
+        "first_ready_at_utc": "2026-12-10T17:20:00.055Z",
+        "count": 7,
+        "registration_ids": [
+          "numazu-yearbook-2024-21b2d25b2aac56f4186f",
+          "numazu-yearbook-2024-5826c5aea10abfbb27ca",
+          "numazu-yearbook-2024-8139a676f101d6e86eee",
+          "numazu-yearbook-2024-662d8ac497d51fd14bfc",
+          "numazu-yearbook-2024-2d77273e097543ebe54e",
+          "numazu-yearbook-2024-f9210aa81090366ae245",
+          "numazu-yearbook-2024-4a4cf0a84d3465979a82"
+        ],
+        "batch_sha256": "72ca8bec071eb7f9c440748705667314b6ac9ca50f66fbdc0589ddda4724d43a",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/numazu-yearbook-2024-recovery-20261210T171957-0.json",
+        "archive_commit": "4041905333ad5f8107fb320ac4843f6c3f709963",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2138,9 +2157,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T17:19:36.982Z",
+      "checked_at_utc": "2026-12-10T17:20:00.055Z",
       "active_publication_pr": 1223,
-      "ready_registrations": 657,
+      "ready_registrations": 664,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -2157,7 +2176,7 @@
       },
       "most_recent_published_pr": 1222,
       "ready_registrations_by_prefecture": {
-        "22": 296,
+        "22": 303,
         "28": 132,
         "31": 229
       },
@@ -2165,7 +2184,7 @@
       "held_source_page_count": 145,
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 501,
-      "ready_not_selected_for_active_publication": 156,
+      "ready_not_selected_for_active_publication": 163,
       "run_started_at_utc": "2026-12-10T17:08:06Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -33462,6 +33481,20 @@
       "source_page": "https://www.city.fuji.shizuoka.jp/1005200000/p005022.html",
       "last_source_url": "https://www.city.fuji.shizuoka.jp/documents/4964/hngtkl000000pj4d.xls",
       "last_registration_id": "fuji-population-age-town-cb4409293c2b5bc35ec3"
+    },
+    "numazu-yearbook-2024": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 64.086,
+      "holds": [],
+      "archive_commit": "4041905333ad5f8107fb320ac4843f6c3f709963",
+      "evidence_path": "excel-inspection/acquisition/numazu-yearbook-2024-recovery-20261210T171957-0.json",
+      "source_page": "https://www.city.numazu.shizuoka.jp/shisei/profile/tokei/r06data/item1.htm",
+      "last_source_url": "https://www.city.numazu.shizuoka.jp/shisei/profile/tokei/r06data/i1/it1-7.xls",
+      "last_registration_id": "numazu-yearbook-2024-4a4cf0a84d3465979a82"
     }
   },
   "source_scope_holds": [
