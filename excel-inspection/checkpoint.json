@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T01:37:37.006Z",
-  "archive_parent_commit": "4c246bc46569148c7688f1c07b66aedd6f5364ce",
+  "checked_at_utc": "2026-12-10T01:37:58.179Z",
+  "archive_parent_commit": "95de085227cf833f1d643919a4542c829c4cac1c",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "b951ed6b1102b5d60bc1361dc5d377237ea8fb28",
     "last_processed_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
-    "ready_registration_count": 1062,
+    "ready_registration_count": 1070,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -2586,6 +2586,26 @@
         "evidence_path": "excel-inspection/acquisition/fukuoka-bodik-school-meals-2026-12-10-177.json",
         "archive_commit": "4c246bc46569148c7688f1c07b66aedd6f5364ce",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "12",
+        "first_ready_at_utc": "2026-12-10T01:37:58.179Z",
+        "count": 8,
+        "registration_ids": [
+          "chiba-vital-statistics-987e015180f6a2b43c46",
+          "chiba-vital-statistics-5194e624f0479b4e7045",
+          "chiba-vital-statistics-62268a0661f13ee5e385",
+          "chiba-vital-statistics-69e874c8ecfe642c41cd",
+          "chiba-vital-statistics-8a6a9c43f1f677c80e21",
+          "chiba-vital-statistics-63ab5b3d73f881b4c9a7",
+          "chiba-vital-statistics-482a773c40cafda1020d",
+          "chiba-vital-statistics-e8429e13ef47be23b5bc"
+        ],
+        "batch_sha256": "2f4042812d6b10b5ad87f7faeb4e7659da5bb94061dc664e6a25b9308c41389e",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/chiba-vital-statistics-2026-12-10-001.json",
+        "archive_commit": "95de085227cf833f1d643919a4542c829c4cac1c",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2647,9 +2667,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T01:37:37.006Z",
+      "checked_at_utc": "2026-12-10T01:37:58.179Z",
       "active_publication_pr": 1196,
-      "ready_registrations": 1062,
+      "ready_registrations": 1070,
       "status": "main_ci_pending",
       "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
       "held_registrations": 108,
@@ -2663,7 +2683,7 @@
       },
       "most_recent_published_pr": 1195,
       "ready_registrations_by_prefecture": {
-        "12": 79,
+        "12": 87,
         "15": 79,
         "22": 232,
         "27": 491,
@@ -2673,7 +2693,7 @@
       "held_source_page_count": 142,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 779,
-      "ready_not_selected_for_active_publication": 283,
+      "ready_not_selected_for_active_publication": 291,
       "run_started_at_utc": "2026-12-10T01:02:13.167Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -19637,6 +19657,20 @@
       "source_page": "https://www.city.chiba.jp/sogoseisaku/sogoseisaku/kikaku/tokei/sna.html",
       "last_source_url": "https://www.city.chiba.jp/sogoseisaku/sogoseisaku/kikaku/tokei/documents/r4sna_4_fuhyo.xlsx",
       "last_registration_id": "chiba-population-and-accounts-9eec3b6649546b9ff50c"
+    },
+    "chiba-vital-statistics": {
+      "read": 8,
+      "complete": 8,
+      "readback": 8,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 65.702,
+      "holds": [],
+      "archive_commit": "95de085227cf833f1d643919a4542c829c4cac1c",
+      "evidence_path": "excel-inspection/acquisition/chiba-vital-statistics-2026-12-10-001.json",
+      "source_page": "https://www.city.chiba.jp/hokenfukushi/somu/documents/hokentokei2025.html",
+      "last_source_url": "https://www.city.chiba.jp/hokenfukushi/somu/documents/documents/6hyou5-15-2.xlsx",
+      "last_registration_id": "chiba-vital-statistics-e8429e13ef47be23b5bc"
     }
   },
   "source_scope_holds": [
