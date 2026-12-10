@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T15:33:40.319Z",
-  "archive_parent_commit": "246fd3a8eac35ed8133121930d29b2a8a4a552d2",
+  "checked_at_utc": "2026-12-10T15:33:47.920Z",
+  "archive_parent_commit": "87ab80aa105a103775f5569c3f65358ce50ffa39",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "6b9950757b122f584c850177ecda85f62e663143",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 726,
+    "ready_registration_count": 733,
     "ready_batches": [
       {
         "prefecture_code": "31",
@@ -2262,6 +2262,25 @@
         "evidence_path": "excel-inspection/acquisition/tokyo-resident-register-2020-2023-recovery-20261210T153337-715.json",
         "archive_commit": "246fd3a8eac35ed8133121930d29b2a8a4a552d2",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "28",
+        "first_ready_at_utc": "2026-12-10T15:33:47.920Z",
+        "count": 7,
+        "registration_ids": [
+          "hyogo-yearbook-2012-0dfc7e09ffc04bdcd27c",
+          "hyogo-yearbook-2012-2ca8e6534c40f303c28b",
+          "hyogo-yearbook-2012-b946b9b3a294de78cc16",
+          "hyogo-yearbook-2012-1ce70dbf529d1d28a531",
+          "hyogo-yearbook-2012-c7b874cd4b12cc8153b7",
+          "hyogo-yearbook-2012-d04046b5f5d1d4ae59fa",
+          "hyogo-yearbook-2012-598eca14c692bc2d3ac8"
+        ],
+        "batch_sha256": "6ee3db6216084ee55e6365082ca8dc5ea41b656819c78e68029122460c7a524e",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/hyogo-yearbook-2012-recovery-20261210T153345-0.json",
+        "archive_commit": "87ab80aa105a103775f5569c3f65358ce50ffa39",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2301,9 +2320,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T15:33:40.319Z",
+      "checked_at_utc": "2026-12-10T15:33:47.920Z",
       "active_publication_pr": 1220,
-      "ready_registrations": 726,
+      "ready_registrations": 733,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -2322,14 +2341,14 @@
       "ready_registrations_by_prefecture": {
         "13": 189,
         "22": 155,
-        "28": 254,
+        "28": 261,
         "31": 128
       },
       "ready_reconciled_main_commit": "6b9950757b122f584c850177ecda85f62e663143",
       "held_source_page_count": 145,
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 512,
-      "ready_not_selected_for_active_publication": 214,
+      "ready_not_selected_for_active_publication": 221,
       "run_started_at_utc": "2026-12-10T15:00:01.007Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -31416,6 +31435,20 @@
       "source_page": "https://web.pref.hyogo.lg.jp/kk11/oshirase-sougoude-ta/toukeisho25.html",
       "last_source_url": "https://web.pref.hyogo.lg.jp/kk11/oshirase-sougoude-ta/documents/t2524furoku.xls",
       "last_registration_id": "hyogo-yearbook-2013-61254c52a72098a2f1e4"
+    },
+    "hyogo-yearbook-2012": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 66.832,
+      "holds": [],
+      "archive_commit": "87ab80aa105a103775f5569c3f65358ce50ffa39",
+      "evidence_path": "excel-inspection/acquisition/hyogo-yearbook-2012-recovery-20261210T153345-0.json",
+      "source_page": "https://web.pref.hyogo.lg.jp/kk11/oshirase-sougoude-ta/toukeisho24.html",
+      "last_source_url": "https://web.pref.hyogo.lg.jp/kk11/oshirase-sougoude-ta/documents/h2407koukougyou.xls",
+      "last_registration_id": "hyogo-yearbook-2012-598eca14c692bc2d3ac8"
     }
   },
   "source_scope_holds": [
