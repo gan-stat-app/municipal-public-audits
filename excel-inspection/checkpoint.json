@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T02:09:45.573Z",
-  "archive_parent_commit": "6677cfb1f2acb2682fd443b72ffc4f40a3bc61ad",
+  "checked_at_utc": "2026-12-10T02:10:02.190Z",
+  "archive_parent_commit": "922926ab06ea5456d226461ca9384d256df353b4",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "95b4f5402dc5395da3b69b734bbf42993a30f249",
     "last_processed_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
-    "ready_registration_count": 82,
+    "ready_registration_count": 91,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -202,6 +202,27 @@
         "evidence_path": "excel-inspection/acquisition/kitakyushu-bodik-population-2026-12-10-068.json",
         "archive_commit": "6677cfb1f2acb2682fd443b72ffc4f40a3bc61ad",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "22",
+        "first_ready_at_utc": "2026-12-10T02:10:02.190Z",
+        "count": 9,
+        "registration_ids": [
+          "shizuoka-city-yearbook-archive-08f36de6506a66bc522d",
+          "shizuoka-city-yearbook-archive-8f695cb3ea6c7285d033",
+          "shizuoka-city-yearbook-archive-c37dab8e01c60be0352b",
+          "shizuoka-city-yearbook-archive-2b17cbe821185157d9d1",
+          "shizuoka-city-yearbook-archive-af3d3eb5eb8f1902f3c7",
+          "shizuoka-city-yearbook-archive-ccb8fad2c55d336cb6b0",
+          "shizuoka-city-yearbook-archive-79ace87075462a9aac83",
+          "shizuoka-city-yearbook-archive-14d11091fcb13ef8b266",
+          "shizuoka-city-yearbook-archive-9347c31cc469edaf62fd"
+        ],
+        "batch_sha256": "20d8af522766149c670d058a8fed30b1b3bfc47675dced36e8911e88724b1b12",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/shizuoka-city-yearbook-archive-2026-12-10-1327.json",
+        "archive_commit": "922926ab06ea5456d226461ca9384d256df353b4",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -214,9 +235,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T02:09:45.573Z",
+      "checked_at_utc": "2026-12-10T02:10:02.190Z",
       "active_publication_pr": null,
-      "ready_registrations": 82,
+      "ready_registrations": 91,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
       "held_registrations": 108,
@@ -232,14 +253,14 @@
       "ready_registrations_by_prefecture": {
         "12": 4,
         "15": 13,
-        "22": 29,
+        "22": 38,
         "40": 36
       },
       "ready_reconciled_main_commit": "95b4f5402dc5395da3b69b734bbf42993a30f249",
       "held_source_page_count": 144,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 82,
+      "ready_not_selected_for_active_publication": 91,
       "run_started_at_utc": "2026-12-10T02:04:59.314Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -18432,18 +18453,18 @@
   ],
   "current_inspection": {
     "shizuoka-city-yearbook-archive": {
-      "read": 19,
-      "complete": 18,
-      "readback": 18,
-      "duplicate_count": 1,
-      "duplicate_bytes": 12671,
-      "acquisition_and_scan_seconds": 186.943,
+      "read": 29,
+      "complete": 27,
+      "readback": 27,
+      "duplicate_count": 2,
+      "duplicate_bytes": 24014,
+      "acquisition_and_scan_seconds": 280.482,
       "holds": [],
-      "archive_commit": "218b4c257491b3fa4984244e09662e88e5e726b3",
-      "evidence_path": "excel-inspection/acquisition/shizuoka-city-yearbook-archive-2026-12-10-1320.json",
+      "archive_commit": "922926ab06ea5456d226461ca9384d256df353b4",
+      "evidence_path": "excel-inspection/acquisition/shizuoka-city-yearbook-archive-2026-12-10-1327.json",
       "source_page": "https://www.city.shizuoka.lg.jp/s2934/s005777.html",
-      "last_source_url": "https://www.city.shizuoka.lg.jp/documents/5654/000745729_1.xlsx",
-      "last_registration_id": "shizuoka-city-yearbook-archive-5380c1bda107ff502784"
+      "last_source_url": "https://www.city.shizuoka.lg.jp/documents/5654/000745739_1.xlsx",
+      "last_registration_id": "shizuoka-city-yearbook-archive-9347c31cc469edaf62fd"
     },
     "kitakyushu-bodik-population": {
       "read": 27,
