@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T07:32:13.551Z",
-  "archive_parent_commit": "4989a8919d87476c6eb52154676932812e3e39ff",
+  "checked_at_utc": "2026-12-10T07:32:20.868Z",
+  "archive_parent_commit": "7355994e4490b0722f27109b9b0406585c612cd1",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "de43da2e9a484836087e6159fbbad364f4a2ea6e",
     "last_processed_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
-    "ready_registration_count": 744,
+    "ready_registration_count": 758,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -2097,6 +2097,32 @@
         "evidence_path": "excel-inspection/acquisition/tokyo-population-movement-2003-2004-2026-12-10-026.json",
         "archive_commit": "4989a8919d87476c6eb52154676932812e3e39ff",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "28",
+        "first_ready_at_utc": "2026-12-10T07:32:20.868Z",
+        "count": 14,
+        "registration_ids": [
+          "kobe-statistical-yearbook-b77f197f8ef6544163c3",
+          "kobe-statistical-yearbook-31733813ada673bb8f59",
+          "kobe-statistical-yearbook-a538e8008c880ff698e4",
+          "kobe-statistical-yearbook-bf5908d55e43ba1e49ec",
+          "kobe-statistical-yearbook-46a41a61545cab69682a",
+          "kobe-statistical-yearbook-7265742c5be1b613973c",
+          "kobe-statistical-yearbook-b601ae6c683e6c356b99",
+          "kobe-statistical-yearbook-3154de6609fd852e1d8b",
+          "kobe-statistical-yearbook-abe5487a5d0658f5c688",
+          "kobe-statistical-yearbook-32661257f851955f6cb5",
+          "kobe-statistical-yearbook-8a48199ce23964a5f4ad",
+          "kobe-statistical-yearbook-29b13b30784b34e1a84e",
+          "kobe-statistical-yearbook-5ec485c448ff8c4abd11",
+          "kobe-statistical-yearbook-c207939a840f010999eb"
+        ],
+        "batch_sha256": "68026546367747525eebe42e345853b294ac7934e9b754240a24c37d924bf6b9",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/kobe-statistical-yearbook-2026-12-10-001.json",
+        "archive_commit": "7355994e4490b0722f27109b9b0406585c612cd1",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2168,9 +2194,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T07:32:13.550Z",
+      "checked_at_utc": "2026-12-10T07:32:20.868Z",
       "active_publication_pr": 1205,
-      "ready_registrations": 744,
+      "ready_registrations": 758,
       "status": "workers_delivery_pending",
       "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
       "held_registrations": 108,
@@ -2186,6 +2212,7 @@
       "ready_registrations_by_prefecture": {
         "13": 198,
         "22": 206,
+        "28": 14,
         "31": 160,
         "40": 180
       },
@@ -2193,7 +2220,7 @@
       "held_source_page_count": 144,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 502,
-      "ready_not_selected_for_active_publication": 242,
+      "ready_not_selected_for_active_publication": 256,
       "run_started_at_utc": "2026-12-10T07:01:16.765Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -23908,6 +23935,20 @@
       "source_page": "https://www.toukei.metro.tokyo.lg.jp/jugoki/2004/ju04q10000.htm",
       "last_source_url": "https://www.toukei.metro.tokyo.lg.jp/jugoki/2004/ju04qa1300.xls",
       "last_registration_id": "tokyo-population-movement-2003-2004-c00a107adf84e26fb161"
+    },
+    "kobe-statistical-yearbook": {
+      "read": 14,
+      "complete": 14,
+      "readback": 14,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 142.638,
+      "holds": [],
+      "archive_commit": "7355994e4490b0722f27109b9b0406585c612cd1",
+      "evidence_path": "excel-inspection/acquisition/kobe-statistical-yearbook-2026-12-10-001.json",
+      "source_page": "https://www.city.kobe.lg.jp/a47946/shise/toke/toukei/toukeisho/index.html",
+      "last_source_url": "https://www.city.kobe.lg.jp/documents/7273/14_shokuin_senkyo_2025.xlsx",
+      "last_registration_id": "kobe-statistical-yearbook-c207939a840f010999eb"
     }
   },
   "source_scope_holds": [
