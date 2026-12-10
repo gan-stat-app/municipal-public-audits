@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T01:42:07.555Z",
-  "archive_parent_commit": "7b5527ed702a11018d3931641c3e17b5732dab18",
+  "checked_at_utc": "2026-12-10T01:42:13.379Z",
+  "archive_parent_commit": "773c49a7982255f1171788db96249e986078db7b",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "b951ed6b1102b5d60bc1361dc5d377237ea8fb28",
     "last_processed_scheduled_slot_jst": "2026-12-10T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
-    "ready_registration_count": 1156,
+    "ready_registration_count": 1163,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -2848,6 +2848,25 @@
         "evidence_path": "excel-inspection/acquisition/chiba-vital-statistics-2026-12-10-030.json",
         "archive_commit": "7b5527ed702a11018d3931641c3e17b5732dab18",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "15",
+        "first_ready_at_utc": "2026-12-10T01:42:13.379Z",
+        "count": 7,
+        "registration_ids": [
+          "niigata-economic-indicators-2013-10a879aadb2ff8e8ff4c",
+          "niigata-economic-indicators-2013-0fbe2523b86c681ddbf0",
+          "niigata-economic-indicators-2013-df658caa9ab8cd107943",
+          "niigata-economic-indicators-2013-ce0570daa3d891fcce91",
+          "niigata-economic-indicators-2013-1dc2c98ecbf134abf144",
+          "niigata-economic-indicators-2013-be71120879a2b095790e",
+          "niigata-economic-indicators-2013-be5f1eb3b4efa4d7ae32"
+        ],
+        "batch_sha256": "8058a908820e31238b16b28df7e26afef916b108b13a0721d2fbd80a1ded2a06",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/niigata-economic-indicators-2013-2026-12-10-001.json",
+        "archive_commit": "773c49a7982255f1171788db96249e986078db7b",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2909,9 +2928,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T01:42:07.555Z",
+      "checked_at_utc": "2026-12-10T01:42:13.379Z",
       "active_publication_pr": 1196,
-      "ready_registrations": 1156,
+      "ready_registrations": 1163,
       "status": "main_ci_pending",
       "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
       "held_registrations": 108,
@@ -2926,7 +2945,7 @@
       "most_recent_published_pr": 1195,
       "ready_registrations_by_prefecture": {
         "12": 115,
-        "15": 91,
+        "15": 98,
         "22": 258,
         "27": 491,
         "40": 201
@@ -2935,7 +2954,7 @@
       "held_source_page_count": 142,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 779,
-      "ready_not_selected_for_active_publication": 377,
+      "ready_not_selected_for_active_publication": 384,
       "run_started_at_utc": "2026-12-10T01:02:13.167Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -19941,6 +19960,20 @@
       "source_page": "https://data.bodik.jp/dataset/401005_tourokujinkou",
       "last_source_url": "https://data.bodik.jp/dataset/5c1a0101-36c6-4699-ba5c-4243f1a95386/resource/f3b3e766-fd73-4fc2-b00c-3d73b9785285/download/2026_4_tourokujinkou.xls",
       "last_registration_id": "f3b3e766-fd73-4fc2-b00c-3d73b9785285"
+    },
+    "niigata-economic-indicators-2013": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 66.813,
+      "holds": [],
+      "archive_commit": "773c49a7982255f1171788db96249e986078db7b",
+      "evidence_path": "excel-inspection/acquisition/niigata-economic-indicators-2013-2026-12-10-001.json",
+      "source_page": "https://www.pref.niigata.lg.jp/sec/tokei/1356767751435.html",
+      "last_source_url": "https://www.pref.niigata.lg.jp/uploaded/attachment/4505.xls",
+      "last_registration_id": "niigata-economic-indicators-2013-be5f1eb3b4efa4d7ae32"
     }
   },
   "source_scope_holds": [
