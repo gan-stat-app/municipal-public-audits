@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T17:15:54.702Z",
-  "archive_parent_commit": "36aa3b66ba30c44b966802e90e9b9ba37b331fc5",
+  "checked_at_utc": "2026-12-10T17:16:02.493Z",
+  "archive_parent_commit": "4ff4007e368af7bf4a93fb9192fd7f18d7470edb",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "31297dac6a2c09c7a2f9e1fbb39f1f1b0b175749",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 529,
+    "ready_registration_count": 536,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -1744,6 +1744,25 @@
         "evidence_path": "excel-inspection/acquisition/numazu-yearbook-2025-recovery-20261210T171552-197.json",
         "archive_commit": "36aa3b66ba30c44b966802e90e9b9ba37b331fc5",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "31",
+        "first_ready_at_utc": "2026-12-10T17:16:02.493Z",
+        "count": 7,
+        "registration_ids": [
+          "tottori-yearbook-2016-279641f57796412c952e",
+          "tottori-yearbook-2016-b563079c1d3422093adc",
+          "tottori-yearbook-2016-323d67eb60c7532ffd79",
+          "tottori-yearbook-2016-4e8e97261a1db54371da",
+          "tottori-yearbook-2016-b8490d88a775f76268b6",
+          "tottori-yearbook-2016-446275e7f5991b9cb4f3",
+          "tottori-yearbook-2016-6df7b6c9361c93c85241"
+        ],
+        "batch_sha256": "ec3f61ababad77a974a21c236fb1ba46abcd33c14be2a60d80219376892db636",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2016-recovery-20261210T171559-135.json",
+        "archive_commit": "4ff4007e368af7bf4a93fb9192fd7f18d7470edb",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1782,9 +1801,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T17:15:54.701Z",
+      "checked_at_utc": "2026-12-10T17:16:02.493Z",
       "active_publication_pr": 1223,
-      "ready_registrations": 529,
+      "ready_registrations": 536,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -1803,13 +1822,13 @@
       "ready_registrations_by_prefecture": {
         "22": 249,
         "28": 107,
-        "31": 173
+        "31": 180
       },
       "ready_reconciled_main_commit": "31297dac6a2c09c7a2f9e1fbb39f1f1b0b175749",
       "held_source_page_count": 145,
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 501,
-      "ready_not_selected_for_active_publication": 28,
+      "ready_not_selected_for_active_publication": 35,
       "run_started_at_utc": "2026-12-10T17:08:06Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -33024,18 +33043,18 @@
   ],
   "current_inspection": {
     "tottori-yearbook-2016": {
-      "read": 21,
-      "complete": 21,
-      "readback": 21,
+      "read": 28,
+      "complete": 28,
+      "readback": 28,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 176.101,
+      "acquisition_and_scan_seconds": 235.393,
       "holds": [],
-      "archive_commit": "0959be93c0f16b30ec5ead357592edd14c1d1f73",
-      "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2016-recovery-20261210T171111-128.json",
+      "archive_commit": "4ff4007e368af7bf4a93fb9192fd7f18d7470edb",
+      "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2016-recovery-20261210T171559-135.json",
       "source_page": "https://www.pref.tottori.lg.jp/262391.htm",
-      "last_source_url": "https://www.pref.tottori.lg.jp/secure/1056146/00000120161140.xls",
-      "last_registration_id": "tottori-yearbook-2016-9671c08a96fc1c58c15d"
+      "last_source_url": "https://www.pref.tottori.lg.jp/secure/1056144/00000120161147.xls",
+      "last_registration_id": "tottori-yearbook-2016-6df7b6c9361c93c85241"
     },
     "fuji-population-districts": {
       "read": 21,
