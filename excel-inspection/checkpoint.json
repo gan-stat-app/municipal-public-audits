@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T01:16:14.160Z",
-  "archive_parent_commit": "5b984b05e6d21556f43c9ff3dd80d9fdd54e16de",
+  "checked_at_utc": "2026-12-10T01:16:18.740Z",
+  "archive_parent_commit": "0c7a06619e5cbcbcda0fe6023b6ff58d3f9e7f01",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -2519,7 +2519,17 @@
           }
         ],
         "passed": true
-      }
+      },
+      "main_ci_run": 48446853998,
+      "main_ci_status": "in_progress",
+      "main_ci_conclusion": null,
+      "workers_deployment": {
+        "id": "dd1e4081-2185-4f3f-bead-4018e4d1f4d8",
+        "commit": "027d7017468e4ceb0a38cbafe32bb3ae17c0c30a",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      "production_artifacts_matched": false
     },
     "checked_prs_url": "https://github.com/gan-stat-app/municipal-smr-site/pulls",
     "issue_url": "https://github.com/gan-stat-app/municipal-smr-site/issues/671",
@@ -2537,12 +2547,12 @@
       "next_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
       "held_registrations": 108,
       "site_publication_increment": 0,
-      "ci_run": 48441588681,
+      "ci_run": 48446853998,
       "workers_deployment": {
-        "id": "650e2c12-d3c7-4463-822b-e748c8bfcf80",
-        "commit": "c85aaf51c4b227ba92c70976bc1db571919c773a",
-        "status": "completed",
-        "conclusion": "success"
+        "id": "dd1e4081-2185-4f3f-bead-4018e4d1f4d8",
+        "commit": "027d7017468e4ceb0a38cbafe32bb3ae17c0c30a",
+        "status": "in_progress",
+        "conclusion": null
       },
       "most_recent_published_pr": 1193,
       "ready_registrations_by_prefecture": {
@@ -2553,7 +2563,7 @@
       },
       "ready_reconciled_main_commit": "718d981f7f75d9f1705e52c551d0414b834b21e5",
       "held_source_page_count": 142,
-      "next_operation": "Verify the targeted main workflow, Workers deployment, and live data for the merged commit.",
+      "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 505,
       "ready_not_selected_for_active_publication": 498,
       "run_started_at_utc": "2026-12-10T01:02:13.167Z",
