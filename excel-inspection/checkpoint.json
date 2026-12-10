@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T17:10:27.210Z",
-  "archive_parent_commit": "6d068971de2622a4641b417f0a1c54453645ad3b",
+  "checked_at_utc": "2026-12-10T17:10:39.528Z",
+  "archive_parent_commit": "0bbea425ea7cf720ee861d8ae59c5cd94f70e3fc",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "31297dac6a2c09c7a2f9e1fbb39f1f1b0b175749",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 464,
+    "ready_registration_count": 471,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -1328,6 +1328,25 @@
         "evidence_path": "excel-inspection/acquisition/fuji-population-districts-recovery-20261210T171019-80.json",
         "archive_commit": "6d068971de2622a4641b417f0a1c54453645ad3b",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "28",
+        "first_ready_at_utc": "2026-12-10T17:10:39.528Z",
+        "count": 7,
+        "registration_ids": [
+          "hyogo-yearbook-2003-chapters-55cff4e80a7c1882f06a",
+          "hyogo-yearbook-2003-chapters-b16e48f3a955289061a2",
+          "hyogo-yearbook-2003-chapters-1d94b4454302fce8b129",
+          "hyogo-yearbook-2003-chapters-811d28772949a9d53dce",
+          "hyogo-yearbook-2003-chapters-2ecfeeb2de261ec0fbf4",
+          "hyogo-yearbook-2003-chapters-1d3e03b72f70c7c31c78",
+          "hyogo-yearbook-2003-chapters-5e83fdb39072b9e0d825"
+        ],
+        "batch_sha256": "2ad9f3aa92c420a8aacf543b9bf8e5889f451491378f937124b212d93a561afa",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/hyogo-yearbook-2003-chapters-recovery-20261210T171037-9.json",
+        "archive_commit": "0bbea425ea7cf720ee861d8ae59c5cd94f70e3fc",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -1340,9 +1359,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T17:10:27.210Z",
+      "checked_at_utc": "2026-12-10T17:10:39.528Z",
       "active_publication_pr": null,
-      "ready_registrations": 464,
+      "ready_registrations": 471,
       "status": "awaiting_publication_window",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -1360,14 +1379,14 @@
       "most_recent_published_pr": 1222,
       "ready_registrations_by_prefecture": {
         "22": 207,
-        "28": 91,
+        "28": 98,
         "31": 166
       },
       "ready_reconciled_main_commit": "31297dac6a2c09c7a2f9e1fbb39f1f1b0b175749",
       "held_source_page_count": 145,
       "next_operation": "Resume the recorded source positions and publish at the applicable threshold.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 464,
+      "ready_not_selected_for_active_publication": 471,
       "run_started_at_utc": "2026-12-10T17:08:06Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -32608,6 +32627,20 @@
       "source_page": "https://www.city.fuji.shizuoka.jp/1005200000/p005025.html",
       "last_source_url": "https://www.city.fuji.shizuoka.jp/documents/4967/fmervo000000z895_1.xls",
       "last_registration_id": "fuji-population-districts-90503b2bf6345522a873"
+    },
+    "hyogo-yearbook-2003-chapters": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 59.893,
+      "holds": [],
+      "archive_commit": "0bbea425ea7cf720ee861d8ae59c5cd94f70e3fc",
+      "evidence_path": "excel-inspection/acquisition/hyogo-yearbook-2003-chapters-recovery-20261210T171037-9.json",
+      "source_page": "https://web.pref.hyogo.lg.jp/kk11/ac08_1_000000054.html",
+      "last_source_url": "https://web.pref.hyogo.lg.jp/kk11/documents/000010300.xls",
+      "last_registration_id": "hyogo-yearbook-2003-chapters-5e83fdb39072b9e0d825"
     }
   },
   "source_scope_holds": [
