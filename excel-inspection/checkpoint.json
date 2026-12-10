@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T16:18:52.135Z",
-  "archive_parent_commit": "f3baa60fcff496a243316a28f678ac608a988cf4",
+  "checked_at_utc": "2026-12-10T16:18:59.455Z",
+  "archive_parent_commit": "25fdd3f48f2f43ef7cfc8886f02b2e46a09db353",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "a852a79d287ef231dd0ab2e74129f2d14338e044",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 348,
+    "ready_registration_count": 355,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -1008,6 +1008,25 @@
         "evidence_path": "excel-inspection/acquisition/hamamatsu-yearbook-recovery-20261210T161849-56.json",
         "archive_commit": "f3baa60fcff496a243316a28f678ac608a988cf4",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "28",
+        "first_ready_at_utc": "2026-12-10T16:18:59.455Z",
+        "count": 7,
+        "registration_ids": [
+          "hyogo-yearbook-2008-chapters-a5241df1574a25696585",
+          "hyogo-yearbook-2008-chapters-250db772eaf25ef45397",
+          "hyogo-yearbook-2008-chapters-ad84d8bab61002c36f88",
+          "hyogo-yearbook-2008-chapters-9dfbf62c6b89f17ae25f",
+          "hyogo-yearbook-2008-chapters-5d5e8c6ba7b54bd7acff",
+          "hyogo-yearbook-2008-chapters-9d07545ef7477e75d966",
+          "hyogo-yearbook-2008-chapters-14e4850545b25bed3753"
+        ],
+        "batch_sha256": "7388c249cbd14af9469cb10799de9ea63204e68961de00d4d7ff42f0fc90996c",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/hyogo-yearbook-2008-chapters-recovery-20261210T161857-14.json",
+        "archive_commit": "25fdd3f48f2f43ef7cfc8886f02b2e46a09db353",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -1020,9 +1039,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T16:18:52.135Z",
+      "checked_at_utc": "2026-12-10T16:18:59.455Z",
       "active_publication_pr": null,
-      "ready_registrations": 348,
+      "ready_registrations": 355,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -1041,14 +1060,14 @@
       "ready_registrations_by_prefecture": {
         "13": 21,
         "22": 168,
-        "28": 46,
+        "28": 53,
         "31": 113
       },
       "ready_reconciled_main_commit": "a852a79d287ef231dd0ab2e74129f2d14338e044",
       "held_source_page_count": 145,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 348,
+      "ready_not_selected_for_active_publication": 355,
       "run_started_at_utc": "2026-12-10T16:00:59.702Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -31611,18 +31630,18 @@
       "last_registration_id": "hyogo-yearbook-2009-chapters-a34b6c8d34ad036ddb51"
     },
     "hyogo-yearbook-2008-chapters": {
-      "read": 14,
-      "complete": 14,
-      "readback": 14,
+      "read": 21,
+      "complete": 21,
+      "readback": 21,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 139.722,
+      "acquisition_and_scan_seconds": 199.227,
       "holds": [],
-      "archive_commit": "55d425f21594170e9b00fabebe9bc0c08cae8b76",
-      "evidence_path": "excel-inspection/acquisition/hyogo-yearbook-2008-chapters-recovery-20261210T161830-7.json",
-      "source_page": "https://web.pref.hyogo.lg.jp/kk11/ac08_1_000000442.html",
-      "last_source_url": "https://web.pref.hyogo.lg.jp/kk11/documents/000151017.xls",
-      "last_registration_id": "hyogo-yearbook-2008-chapters-9c98f62226fdb4f547be"
+      "archive_commit": "25fdd3f48f2f43ef7cfc8886f02b2e46a09db353",
+      "evidence_path": "excel-inspection/acquisition/hyogo-yearbook-2008-chapters-recovery-20261210T161857-14.json",
+      "source_page": "https://web.pref.hyogo.lg.jp/kk11/ac08_1_000000443.html",
+      "last_source_url": "https://web.pref.hyogo.lg.jp/kk11/documents/000151025.xls",
+      "last_registration_id": "hyogo-yearbook-2008-chapters-14e4850545b25bed3753"
     }
   },
   "source_scope_holds": [
