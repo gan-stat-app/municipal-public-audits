@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T22:12:09.524Z",
-  "archive_parent_commit": "36d96f8bcf1019c8f8967b50ca0ea9da627c54e8",
+  "checked_at_utc": "2026-12-10T22:12:29.237Z",
+  "archive_parent_commit": "c8c7ca0665b918fdc74bdef08e4a75413ea39a66",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "1b2416c948259e181f62661aea7a8f332e61fa8b",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 310,
+    "ready_registration_count": 317,
     "ready_batches": [
       {
         "prefecture_code": "28",
@@ -862,6 +862,25 @@
         "evidence_path": "excel-inspection/acquisition/hyogo-pref-fiscal-2015-recovery-20261210T221206-28.json",
         "archive_commit": "36d96f8bcf1019c8f8967b50ca0ea9da627c54e8",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "31",
+        "first_ready_at_utc": "2026-12-10T22:12:29.236Z",
+        "count": 7,
+        "registration_ids": [
+          "tottori-yearbook-2009-bab1dac87035d09dfaae",
+          "tottori-yearbook-2009-f1ea80b6c574c582d4f8",
+          "tottori-yearbook-2009-27baa756db7a71fc625f",
+          "tottori-yearbook-2009-909a6f848da272871828",
+          "tottori-yearbook-2009-231878c532566c18cbc7",
+          "tottori-yearbook-2009-249f3bde74e1fc4fb1f2",
+          "tottori-yearbook-2009-5e7ac46303b1cccece72"
+        ],
+        "batch_sha256": "8abace93d4d36bf47e074636f34f351cfa2a9c06cbd8be455edecdeeb3dfe976",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2009-recovery-20261210T221225-42.json",
+        "archive_commit": "c8c7ca0665b918fdc74bdef08e4a75413ea39a66",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -874,9 +893,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T22:12:09.524Z",
+      "checked_at_utc": "2026-12-10T22:12:29.236Z",
       "active_publication_pr": null,
-      "ready_registrations": 310,
+      "ready_registrations": 317,
       "status": "awaiting_publication_window",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -894,13 +913,13 @@
       "most_recent_published_pr": 1234,
       "ready_registrations_by_prefecture": {
         "28": 193,
-        "31": 117
+        "31": 124
       },
       "ready_reconciled_main_commit": "1b2416c948259e181f62661aea7a8f332e61fa8b",
       "held_source_page_count": 148,
       "next_operation": "Resume the recorded source positions and publish at the applicable threshold.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 310,
+      "ready_not_selected_for_active_publication": 317,
       "run_started_at_utc": "2026-12-10T22:03:48.277Z",
       "ci_head": "8dc6831dac32ede154bc6960960bcd598553b09e",
       "ci_status": "completed",
@@ -39634,18 +39653,18 @@
   ],
   "current_inspection": {
     "tottori-yearbook-2009": {
-      "read": 42,
-      "complete": 42,
-      "readback": 42,
+      "read": 49,
+      "complete": 49,
+      "readback": 49,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 402.813,
+      "acquisition_and_scan_seconds": 471.415,
       "holds": [],
-      "archive_commit": "a1307025f7997c0368f0e3118249575ecfba6761",
-      "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2009-recovery-20261210T221127-35.json",
+      "archive_commit": "c8c7ca0665b918fdc74bdef08e4a75413ea39a66",
+      "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2009-recovery-20261210T221225-42.json",
       "source_page": "https://www.pref.tottori.lg.jp/122872.htm",
-      "last_source_url": "https://www.pref.tottori.lg.jp/secure/428352/00000120091048.xls",
-      "last_registration_id": "tottori-yearbook-2009-1b047108d74194352c4e"
+      "last_source_url": "https://www.pref.tottori.lg.jp/secure/428351/00000120091055.xls",
+      "last_registration_id": "tottori-yearbook-2009-5e7ac46303b1cccece72"
     },
     "hyogo-pref-fiscal-2016": {
       "read": 7,
