@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T22:23:51.456Z",
-  "archive_parent_commit": "4836b29a143ecf138eeb5663076bcc87ccf44441",
+  "checked_at_utc": "2026-12-10T22:23:59.281Z",
+  "archive_parent_commit": "6b043ceb4679c89cc295892b148d0260780e789b",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "1b2416c948259e181f62661aea7a8f332e61fa8b",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 548,
+    "ready_registration_count": 555,
     "ready_batches": [
       {
         "prefecture_code": "28",
@@ -1745,6 +1745,25 @@
         "evidence_path": "excel-inspection/acquisition/kakogawa-yearbook-2021-recovery-20261210T222348-70.json",
         "archive_commit": "4836b29a143ecf138eeb5663076bcc87ccf44441",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "18",
+        "first_ready_at_utc": "2026-12-10T22:23:59.281Z",
+        "count": 7,
+        "registration_ids": [
+          "fukui-city-population-3de8854c3fe2d1686c04",
+          "fukui-city-population-1cb61cfbc676cac72dba",
+          "fukui-city-population-30583161e2ac025c675e",
+          "fukui-city-population-dcfa61af2df4288b72d4",
+          "fukui-city-population-15483090cc09edaa9ead",
+          "fukui-city-population-4dff05747ee0b6ae770b",
+          "fukui-city-population-b902ec02190b133e2811"
+        ],
+        "batch_sha256": "8e2e9c3fefcddd83eb1bfdc1a55326300399c114e9a936d3925eb7abeef9f9e0",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/fukui-city-population-recovery-20261210T222356-28.json",
+        "archive_commit": "6b043ceb4679c89cc295892b148d0260780e789b",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1783,9 +1802,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T22:23:51.456Z",
+      "checked_at_utc": "2026-12-10T22:23:59.281Z",
       "active_publication_pr": 1235,
-      "ready_registrations": 548,
+      "ready_registrations": 555,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -1802,7 +1821,7 @@
       },
       "most_recent_published_pr": 1234,
       "ready_registrations_by_prefecture": {
-        "18": 48,
+        "18": 55,
         "28": 306,
         "31": 194
       },
@@ -1810,7 +1829,7 @@
       "held_source_page_count": 148,
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 513,
-      "ready_not_selected_for_active_publication": 35,
+      "ready_not_selected_for_active_publication": 42,
       "run_started_at_utc": "2026-12-10T22:03:48.277Z",
       "ci_head": "8dc6831dac32ede154bc6960960bcd598553b09e",
       "ci_status": "completed",
@@ -40665,18 +40684,18 @@
       "last_registration_id": "fukui-city-yearbook-2025-0fea30dfa67f9a76f7ce"
     },
     "fukui-city-population": {
-      "read": 28,
-      "complete": 28,
-      "readback": 28,
+      "read": 35,
+      "complete": 35,
+      "readback": 35,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 240.16,
+      "acquisition_and_scan_seconds": 303.534,
       "holds": [],
-      "archive_commit": "e51a21cb0b813f11f2f94b5b670b93017bcb1137",
-      "evidence_path": "excel-inspection/acquisition/fukui-city-population-recovery-20261210T222051-21.json",
+      "archive_commit": "6b043ceb4679c89cc295892b148d0260780e789b",
+      "evidence_path": "excel-inspection/acquisition/fukui-city-population-recovery-20261210T222356-28.json",
       "source_page": "https://www.city.fukui.lg.jp/sisei/tokei/opendata/p018979.html",
-      "last_source_url": "https://www.city.fukui.lg.jp/sisei/tokei/opendata/p018979_d/fil/chikunenrei202604.xlsx",
-      "last_registration_id": "fukui-city-population-ea23f438533de9ecfe53"
+      "last_source_url": "https://www.city.fukui.lg.jp/sisei/tokei/opendata/p018979_d/fil/chikunenrei202611.xlsx",
+      "last_registration_id": "fukui-city-population-b902ec02190b133e2811"
     }
   },
   "source_scope_holds": [
