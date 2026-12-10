@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T08:47:52.463Z",
-  "archive_parent_commit": "06a0edffad1adefa50a7b642ef5bcb319c7fe4d1",
+  "checked_at_utc": "2026-12-10T08:48:09.412Z",
+  "archive_parent_commit": "7bc92edf92b10a34c6cea64f3c2d944fee793289",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "948983357f6b5c4a5aad927eca0f6de982a4f53b",
     "last_processed_scheduled_slot_jst": "2026-12-10T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
-    "ready_registration_count": 765,
+    "ready_registration_count": 772,
     "ready_batches": [
       {
         "prefecture_code": "22",
@@ -2097,6 +2097,25 @@
         "evidence_path": "excel-inspection/acquisition/kobe-resident-register-2026-12-10-073.json",
         "archive_commit": "06a0edffad1adefa50a7b642ef5bcb319c7fe4d1",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "31",
+        "first_ready_at_utc": "2026-12-10T08:48:09.412Z",
+        "count": 7,
+        "registration_ids": [
+          "tottori-yearbook-2021-f4610a303c3c04563af4",
+          "tottori-yearbook-2021-517d5e12aae3a0ac5677",
+          "tottori-yearbook-2021-03580ecb4254cae03240",
+          "tottori-yearbook-2021-105089cac05033510581",
+          "tottori-yearbook-2021-ee263a01743ebfcb7b50",
+          "tottori-yearbook-2021-46b82f662b1ef3c810ef",
+          "tottori-yearbook-2021-ad93ea7a95384e63ca21"
+        ],
+        "batch_sha256": "5ddac6c3dfeb255897194ecc1013b6c68737d298caa653defd24ddc7e8114fd0",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2021-2026-12-10-107.json",
+        "archive_commit": "7bc92edf92b10a34c6cea64f3c2d944fee793289",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2159,9 +2178,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T08:47:52.462Z",
+      "checked_at_utc": "2026-12-10T08:48:09.412Z",
       "active_publication_pr": 1208,
-      "ready_registrations": 765,
+      "ready_registrations": 772,
       "status": "main_ci_pending",
       "next_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
       "held_registrations": 108,
@@ -2181,14 +2200,14 @@
         "13": 209,
         "22": 204,
         "28": 130,
-        "31": 131,
+        "31": 138,
         "01": 91
       },
       "ready_reconciled_main_commit": "8fb54e662140f3b5b50910f0e5407453e9632400",
       "held_source_page_count": 144,
       "next_operation": "Verify the targeted main workflow, Workers deployment, and live data for the merged commit.",
       "active_selected_registrations": 512,
-      "ready_not_selected_for_active_publication": 253,
+      "ready_not_selected_for_active_publication": 260,
       "run_started_at_utc": "2026-12-10T08:03:21.130Z",
       "ci_head": "1026358b177aeae2cdbfe1ff6e91555049ef9c51",
       "ci_status": "completed",
@@ -25784,12 +25803,12 @@
       "last_registration_id": "tokyo-resident-register-2024-2026-55db4f1af1a7970d20fe"
     },
     "tottori-yearbook-2021": {
-      "read": 105,
-      "complete": 105,
-      "readback": 105,
+      "read": 112,
+      "complete": 112,
+      "readback": 112,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 959.374,
+      "acquisition_and_scan_seconds": 1023.702,
       "holds": [
         {
           "registration_id": "tottori-yearbook-2021-9d2c148960e3fd1c343e",
@@ -25799,11 +25818,11 @@
           "retry_after": "2026-12-10T17:43:26.349629+09:00"
         }
       ],
-      "archive_commit": "788f1cf4c0051e9c3bf919a939ef73e538e1bd96",
-      "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2021-2026-12-10-100.json",
+      "archive_commit": "7bc92edf92b10a34c6cea64f3c2d944fee793289",
+      "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2021-2026-12-10-107.json",
       "source_page": "https://www.pref.tottori.lg.jp/item/1276720.htm",
-      "last_source_url": "https://www.pref.tottori.lg.jp/secure/1276724/000001202111501.xlsx",
-      "last_registration_id": "tottori-yearbook-2021-cd401df64e06a9b3aa55"
+      "last_source_url": "https://www.pref.tottori.lg.jp/secure/1276717/000001202111603.xlsx",
+      "last_registration_id": "tottori-yearbook-2021-ad93ea7a95384e63ca21"
     },
     "kobe-city-accounts": {
       "read": 5,
