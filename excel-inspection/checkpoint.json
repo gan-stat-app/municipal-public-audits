@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-11T03:01:44.907Z",
-  "archive_parent_commit": "5f6779b56f3e349d3076721178accaf07198f060",
+  "checked_at_utc": "2026-12-11T03:02:38.000Z",
+  "archive_parent_commit": "f101b780a1688471bac3ac4f83625abd732542f7",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "59fc0f79200bd47722e5d411fb9abae7d8652c6f",
     "last_processed_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
-    "ready_registration_count": 79,
+    "ready_registration_count": 86,
     "ready_batches": [
       {
         "prefecture_code": "31",
@@ -271,6 +271,25 @@
         "pr": 1244,
         "pr_head": "22956cc3866a7581e0ea71dd5991e2e69a8bc513",
         "target_commit": "22956cc3866a7581e0ea71dd5991e2e69a8bc513"
+      },
+      {
+        "prefecture_code": "43",
+        "first_ready_at_utc": "2026-12-11T03:02:38.000Z",
+        "count": 7,
+        "registration_ids": [
+          "kumamoto-city-yearbook-2022-71985553b0db5b816a6b",
+          "kumamoto-city-yearbook-2022-5d3388bbbeff875e84b9",
+          "kumamoto-city-yearbook-2022-59f3f86bc031f2fdc4a9",
+          "kumamoto-city-yearbook-2022-8d1a662b3fb9cea1a5fa",
+          "kumamoto-city-yearbook-2022-c07a6a0e601466a66500",
+          "kumamoto-city-yearbook-2022-76b0f09ae246a60161b3",
+          "kumamoto-city-yearbook-2022-8b803d367773a8ef2400"
+        ],
+        "batch_sha256": "a9c44094d8ec3dc4e109074e0776dce260dc21bbf0e74e453e688512043544b0",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/kumamoto-city-yearbook-2022-recovery-20261211T030235-129.json",
+        "archive_commit": "f101b780a1688471bac3ac4f83625abd732542f7",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -310,9 +329,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-11T03:00:30.322Z",
+      "checked_at_utc": "2026-12-11T03:02:38.000Z",
       "active_publication_pr": 1244,
-      "ready_registrations": 79,
+      "ready_registrations": 86,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
       "held_registrations": 108,
@@ -329,18 +348,16 @@
       },
       "most_recent_published_pr": 1243,
       "ready_registrations_by_prefecture": {
-        "11": 109,
-        "26": 13,
-        "28": 26,
-        "31": 154,
-        "43": 121,
-        "44": 160
+        "11": 21,
+        "31": 14,
+        "43": 31,
+        "44": 20
       },
       "ready_reconciled_main_commit": "59fc0f79200bd47722e5d411fb9abae7d8652c6f",
       "held_source_page_count": 153,
       "next_operation": "Follow the fixed PR head through targeted CI.",
-      "active_selected_registrations": 504,
-      "ready_not_selected_for_active_publication": 79,
+      "active_selected_registrations": 79,
+      "ready_not_selected_for_active_publication": 7,
       "run_started_at_utc": "2026-12-11T02:57:51.020298Z",
       "ci_head": "974a52999367945388873f2ef72be254ef294091",
       "ci_status": "completed",
@@ -44376,7 +44393,22 @@
       "position": "公式176リンクと既往158候補を配布URLで照合し、未処理範囲を確定。原本の再配布条件と構造集計の公開可否は個別に確認。"
     }
   ],
-  "current_inspection": {},
+  "current_inspection": {
+    "kumamoto-city-yearbook-2022": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 61.668,
+      "holds": [],
+      "archive_commit": "f101b780a1688471bac3ac4f83625abd732542f7",
+      "evidence_path": "excel-inspection/acquisition/kumamoto-city-yearbook-2022-recovery-20261211T030235-129.json",
+      "source_page": "https://www.city.kumamoto.jp/kiji00354241/index.html",
+      "last_source_url": "https://www.city.kumamoto.jp/kiji00354241/5_54241_386724_up_LE7VVWT1.xlsx",
+      "last_registration_id": "kumamoto-city-yearbook-2022-8b803d367773a8ef2400"
+    }
+  },
   "source_scope_holds": [
     {
       "prefecture_code": "15",
