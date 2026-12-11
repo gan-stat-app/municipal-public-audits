@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-11T04:39:40.212Z",
-  "archive_parent_commit": "9410ca239bf907f47e934ccd5d76c4aa47d83095",
+  "checked_at_utc": "2026-12-11T04:39:46.505Z",
+  "archive_parent_commit": "bdbab5ea6f10d2614e63102492cb8512f6cb8e25",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "6af49f75c68f2955fe7ba3907ab90c2471fb838f",
     "last_processed_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
-    "ready_registration_count": 1930,
+    "ready_registration_count": 1937,
     "ready_batches": [
       {
         "prefecture_code": "31",
@@ -4198,6 +4198,25 @@
         "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2019-recovery-20261211T043938-42.json",
         "archive_commit": "9410ca239bf907f47e934ccd5d76c4aa47d83095",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "31",
+        "first_ready_at_utc": "2026-12-11T04:39:46.505Z",
+        "count": 7,
+        "registration_ids": [
+          "tottori-yearbook-2003-c031b8a9aab9fbc1e678",
+          "tottori-yearbook-2003-b7eb142eeb98ae296cda",
+          "tottori-yearbook-2003-fd79e3d9bff7cbb5e3b5",
+          "tottori-yearbook-2003-a648b9b7b38efceb86ac",
+          "tottori-yearbook-2003-945a06621af48af79f1d",
+          "tottori-yearbook-2003-2b8e07af3194eab6d71c",
+          "tottori-yearbook-2003-37ba7646c031abceef26"
+        ],
+        "batch_sha256": "06e50b6033194bf53bc39f8507229e016b0fba83ef5949f103edca672d0892e3",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2003-recovery-20261211T043944-0.json",
+        "archive_commit": "bdbab5ea6f10d2614e63102492cb8512f6cb8e25",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -4238,9 +4257,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-11T04:39:40.212Z",
+      "checked_at_utc": "2026-12-11T04:39:46.505Z",
       "active_publication_pr": 1249,
-      "ready_registrations": 1930,
+      "ready_registrations": 1937,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
       "held_registrations": 108,
@@ -4259,7 +4278,7 @@
       "ready_registrations_by_prefecture": {
         "11": 21,
         "18": 1456,
-        "31": 138,
+        "31": 145,
         "43": 175,
         "44": 140
       },
@@ -4267,7 +4286,7 @@
       "held_source_page_count": 153,
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 1134,
-      "ready_not_selected_for_active_publication": 796,
+      "ready_not_selected_for_active_publication": 803,
       "run_started_at_utc": "2026-12-11T04:00:21.433544Z",
       "ci_head": "d48c28031c41ff87fe495bd6de79703f90567a90",
       "ci_status": "completed",
@@ -51437,6 +51456,20 @@
       "source_page": "https://www.city.oita.oita.jp/o001/shisejoho/annai/toukei-nenkan-r1.html",
       "last_source_url": "https://www.city.oita.oita.jp/o001/shisejoho/annai/documents/r1_09-046.xlsx",
       "last_registration_id": "oita-city-yearbook-2019-f73901056e1fbc65f43a"
+    },
+    "tottori-yearbook-2003": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 61.86,
+      "holds": [],
+      "archive_commit": "bdbab5ea6f10d2614e63102492cb8512f6cb8e25",
+      "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2003-recovery-20261211T043944-0.json",
+      "source_page": "https://www.pref.tottori.lg.jp/37102.htm",
+      "last_source_url": "https://www.pref.tottori.lg.jp/secure/104246/00000120031013.xls",
+      "last_registration_id": "tottori-yearbook-2003-37ba7646c031abceef26"
     }
   },
   "source_scope_holds": [
