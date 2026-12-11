@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-11T03:10:40.214Z",
-  "archive_parent_commit": "fbc07ed2e07b14ea1c309a957c3a648d05eb83b9",
+  "checked_at_utc": "2026-12-11T03:10:51.011Z",
+  "archive_parent_commit": "b3bc6a7343013118c818b03aa1ae5e7d568cea52",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "59fc0f79200bd47722e5d411fb9abae7d8652c6f",
     "last_processed_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
-    "ready_registration_count": 308,
+    "ready_registration_count": 312,
     "ready_batches": [
       {
         "prefecture_code": "31",
@@ -920,6 +920,22 @@
         "evidence_path": "excel-inspection/acquisition/fukui-city-yearbook-official-zip-recovery-20261211T031037-14.json",
         "archive_commit": "fbc07ed2e07b14ea1c309a957c3a648d05eb83b9",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "18",
+        "first_ready_at_utc": "2026-12-11T03:10:51.011Z",
+        "count": 4,
+        "registration_ids": [
+          "fukui-city-yearbook-official-zip-ca690b36141bd44fdc-002",
+          "fukui-city-yearbook-official-zip-ca690b36141bd44fdc-005",
+          "fukui-city-yearbook-official-zip-ca690b36141bd44fdc-007",
+          "fukui-city-yearbook-official-zip-ca690b36141bd44fdc-008"
+        ],
+        "batch_sha256": "cfc6b71017383836fe85a568c1b1dd23be43fbf5d326320a2af2f026ad9fedba",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/fukui-city-yearbook-official-zip-recovery-20261211T031046-21.json",
+        "archive_commit": "b3bc6a7343013118c818b03aa1ae5e7d568cea52",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -959,9 +975,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-11T03:10:40.214Z",
+      "checked_at_utc": "2026-12-11T03:10:51.011Z",
       "active_publication_pr": 1244,
-      "ready_registrations": 308,
+      "ready_registrations": 312,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
       "held_registrations": 108,
@@ -979,7 +995,7 @@
       "most_recent_published_pr": 1243,
       "ready_registrations_by_prefecture": {
         "11": 41,
-        "18": 20,
+        "18": 24,
         "31": 77,
         "43": 87,
         "44": 83
@@ -988,7 +1004,7 @@
       "held_source_page_count": 153,
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 79,
-      "ready_not_selected_for_active_publication": 229,
+      "ready_not_selected_for_active_publication": 233,
       "run_started_at_utc": "2026-12-11T02:57:51.020298Z",
       "ci_head": "974a52999367945388873f2ef72be254ef294091",
       "ci_status": "completed",
@@ -45096,18 +45112,18 @@
       "last_registration_id": "saitama-city-yearbook-2016-296ec36a2dfbeef896ea"
     },
     "fukui-city-yearbook-official-zip": {
-      "read": 21,
-      "complete": 20,
-      "readback": 20,
-      "duplicate_count": 1,
-      "duplicate_bytes": 226619,
-      "acquisition_and_scan_seconds": 0.506,
+      "read": 28,
+      "complete": 24,
+      "readback": 24,
+      "duplicate_count": 4,
+      "duplicate_bytes": 717429,
+      "acquisition_and_scan_seconds": 0.607,
       "holds": [],
-      "archive_commit": "fbc07ed2e07b14ea1c309a957c3a648d05eb83b9",
-      "evidence_path": "excel-inspection/acquisition/fukui-city-yearbook-official-zip-recovery-20261211T031037-14.json",
+      "archive_commit": "b3bc6a7343013118c818b03aa1ae5e7d568cea52",
+      "evidence_path": "excel-inspection/acquisition/fukui-city-yearbook-official-zip-recovery-20261211T031046-21.json",
       "source_page": "https://www.city.fukui.lg.jp/sisei/tokei/fukuisi/p026881.html",
       "last_source_url": "https://www.city.fukui.lg.jp/sisei/tokei/fukuisi/p026881_d/fil/R05.zip",
-      "last_registration_id": "fukui-city-yearbook-official-zip-ca690b36141bd44fdc-001"
+      "last_registration_id": "fukui-city-yearbook-official-zip-ca690b36141bd44fdc-008"
     }
   },
   "source_scope_holds": [
