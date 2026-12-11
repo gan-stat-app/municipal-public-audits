@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-11T00:07:54.761Z",
-  "archive_parent_commit": "d9f8d048a583bb1298574c2243c6cc4a84fd07b6",
+  "checked_at_utc": "2026-12-11T00:08:23.276Z",
+  "archive_parent_commit": "9cd0d018d07bb9175f44b993c9f43f453ef858d9",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "be129562350c250bbe0eb010ac578b30bfb1a6bb",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 746,
+    "ready_registration_count": 751,
     "ready_batches": [
       {
         "prefecture_code": "31",
@@ -2324,6 +2324,23 @@
         "evidence_path": "excel-inspection/acquisition/kakogawa-yearbook-2019-recovery-20261211T000752-78.json",
         "archive_commit": "d9f8d048a583bb1298574c2243c6cc4a84fd07b6",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "44",
+        "first_ready_at_utc": "2026-12-11T00:08:23.275Z",
+        "count": 5,
+        "registration_ids": [
+          "oita-city-yearbook-2023-ffce724fe101c1bc2ee5",
+          "oita-city-yearbook-2023-cb8672e0704a0773cb06",
+          "oita-city-yearbook-2023-2c91e75c225f8d8a6e4e",
+          "oita-city-yearbook-2023-1eca661d976b23824377",
+          "oita-city-yearbook-2023-8be4a44624324061423f"
+        ],
+        "batch_sha256": "0913a77a4734b86850a43969b40eb53c533466cc9be2dbc093b1220ec5f7542b",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2023-recovery-20261211T000820-0.json",
+        "archive_commit": "9cd0d018d07bb9175f44b993c9f43f453ef858d9",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2398,9 +2415,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-11T00:07:54.761Z",
+      "checked_at_utc": "2026-12-11T00:08:23.275Z",
       "active_publication_pr": 1240,
-      "ready_registrations": 746,
+      "ready_registrations": 751,
       "status": "main_ci_pending",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -2420,13 +2437,13 @@
         "26": 208,
         "28": 191,
         "31": 181,
-        "44": 166
+        "44": 171
       },
       "ready_reconciled_main_commit": "a28dafdd3b20805546f850094b7738d660a99c35",
       "held_source_page_count": 150,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 500,
-      "ready_not_selected_for_active_publication": 246,
+      "ready_not_selected_for_active_publication": 251,
       "run_started_at_utc": "2026-12-10T23:59:16.817Z",
       "ci_head": "464acdb5838aeb5fef5667f3829d4ea2bdff2be4",
       "ci_status": "completed",
@@ -43562,6 +43579,20 @@
       "source_page": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/somubu/somuka/kakogawashitokeijoho/kakogawashitokeisho/r1toukeisho_1/27019.html",
       "last_source_url": "https://www.city.kakogawa.lg.jp/material/files/group/11/r1-08-03.xls",
       "last_registration_id": "kakogawa-yearbook-2019-89907bef29dc508989bc"
+    },
+    "oita-city-yearbook-2023": {
+      "read": 7,
+      "complete": 5,
+      "readback": 5,
+      "duplicate_count": 2,
+      "duplicate_bytes": 24212,
+      "acquisition_and_scan_seconds": 62.872,
+      "holds": [],
+      "archive_commit": "9cd0d018d07bb9175f44b993c9f43f453ef858d9",
+      "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2023-recovery-20261211T000820-0.json",
+      "source_page": "https://www.city.oita.oita.jp/o001/r5toukeinenkan.html",
+      "last_source_url": "https://www.city.oita.oita.jp/o001/documents/r5_01-006.xlsx",
+      "last_registration_id": "oita-city-yearbook-2023-8be4a44624324061423f"
     }
   },
   "source_scope_holds": [
