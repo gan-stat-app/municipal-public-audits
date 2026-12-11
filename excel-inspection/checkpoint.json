@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-11T09:06:02.794Z",
-  "archive_parent_commit": "f05f89f0ca20f2f2b651855ef3d8cf27386633fa",
+  "checked_at_utc": "2026-12-11T09:06:13.540Z",
+  "archive_parent_commit": "675b9d7eff896819e5499fe3723f6db0ed308f4e",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "0c9dda743371785cdae0d898cb125f0c07ecc5ce",
     "last_processed_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
-    "ready_registration_count": 573,
+    "ready_registration_count": 580,
     "ready_batches": [
       {
         "prefecture_code": "43",
@@ -1839,6 +1839,25 @@
         "evidence_path": "excel-inspection/acquisition/nagasaki-pref-yearbook-2024-recovery-20261211T090559-246.json",
         "archive_commit": "f05f89f0ca20f2f2b651855ef3d8cf27386633fa",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "31",
+        "first_ready_at_utc": "2026-12-11T09:06:13.540Z",
+        "count": 7,
+        "registration_ids": [
+          "tottori-yearbook-2000-a4dd88d9bd4a184c983c",
+          "tottori-yearbook-2000-c5029a31044608b018fe",
+          "tottori-yearbook-2000-daca077a1ed8af0636d3",
+          "tottori-yearbook-2000-447c27eb1b9101de565e",
+          "tottori-yearbook-2000-a0e5a5189c59de7e4be2",
+          "tottori-yearbook-2000-3af625ba1125d457b23d",
+          "tottori-yearbook-2000-866968dcb0fed05979bc"
+        ],
+        "batch_sha256": "fed4acb04e6e13bb859ad98d93e3551515fec41fccfb40181e766c8802e32ce6",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2000-recovery-20261211T090609-41.json",
+        "archive_commit": "675b9d7eff896819e5499fe3723f6db0ed308f4e",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1931,9 +1950,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-11T09:06:02.793Z",
+      "checked_at_utc": "2026-12-11T09:06:13.540Z",
       "active_publication_pr": 1258,
-      "ready_registrations": 573,
+      "ready_registrations": 580,
       "status": "main_ci_pending",
       "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
       "held_registrations": 108,
@@ -1950,7 +1969,7 @@
       },
       "most_recent_published_pr": 1257,
       "ready_registrations_by_prefecture": {
-        "31": 88,
+        "31": 95,
         "42": 155,
         "43": 143,
         "44": 143,
@@ -1960,7 +1979,7 @@
       "held_source_page_count": 153,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 500,
-      "ready_not_selected_for_active_publication": 73,
+      "ready_not_selected_for_active_publication": 80,
       "run_started_at_utc": "2026-12-11T09:03:22.356815Z",
       "ci_head": "349592dc3d916408ec1f770e7b547c6dea023fe4",
       "ci_status": "completed",
@@ -54446,6 +54465,20 @@
       "source_page": "https://www.pref.nagasaki.lg.jp/doc/page-724568.html",
       "last_source_url": "https://www.pref.nagasaki.lg.jp/uploads/2025/05/1746577848.xls",
       "last_registration_id": "nagasaki-pref-yearbook-2024-fbb53828352991a705cb"
+    },
+    "tottori-yearbook-2000": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 58.9,
+      "holds": [],
+      "archive_commit": "675b9d7eff896819e5499fe3723f6db0ed308f4e",
+      "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2000-recovery-20261211T090609-41.json",
+      "source_page": "https://www.pref.tottori.lg.jp/40267.htm",
+      "last_source_url": "https://www.pref.tottori.lg.jp/secure/113801/00000120001053.xls",
+      "last_registration_id": "tottori-yearbook-2000-866968dcb0fed05979bc"
     }
   },
   "source_scope_holds": [
