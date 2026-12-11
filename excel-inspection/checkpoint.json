@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-11T15:12:42.341Z",
-  "archive_parent_commit": "13ffb16f4cffd87c3d0a03fca3eb9a26f880f4ba",
+  "checked_at_utc": "2026-12-11T15:12:50.180Z",
+  "archive_parent_commit": "257210b54a97fb5428463549825947a94f0c5632",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "7356a3f078b9ac4a2a782c42ad37b528832644e8",
     "last_processed_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-12T12:00:00+09:00",
-    "ready_registration_count": 699,
+    "ready_registration_count": 706,
     "ready_batches": [
       {
         "prefecture_code": "42",
@@ -2280,6 +2280,25 @@
         "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2009-recovery-20261211T151239-76.json",
         "archive_commit": "13ffb16f4cffd87c3d0a03fca3eb9a26f880f4ba",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "04",
+        "first_ready_at_utc": "2026-12-11T15:12:50.180Z",
+        "count": 7,
+        "registration_ids": [
+          "sendai-city-yearbook-2015-136bbab0cb63d1b5c91c",
+          "sendai-city-yearbook-2015-41344cdd3509b041d0b5",
+          "sendai-city-yearbook-2015-001f64a36dec6233f089",
+          "sendai-city-yearbook-2015-9c3bee2354d246d0d738",
+          "sendai-city-yearbook-2015-742a93d399155c0ae058",
+          "sendai-city-yearbook-2015-9ed46dba994889b40824",
+          "sendai-city-yearbook-2015-b1b108481586510f39da"
+        ],
+        "batch_sha256": "1723af8216256c3a55561c811b7458ae85f021a295aa387384d48f338dbe6e12",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/sendai-city-yearbook-2015-recovery-20261211T151247-0.json",
+        "archive_commit": "257210b54a97fb5428463549825947a94f0c5632",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2339,9 +2358,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-11T15:12:42.341Z",
+      "checked_at_utc": "2026-12-11T15:12:50.180Z",
       "active_publication_pr": 1266,
-      "ready_registrations": 699,
+      "ready_registrations": 706,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-12T12:00:00+09:00",
       "held_registrations": 108,
@@ -2361,13 +2380,13 @@
         "23": 120,
         "42": 332,
         "44": 224,
-        "04": 23
+        "04": 30
       },
       "ready_reconciled_main_commit": "7356a3f078b9ac4a2a782c42ad37b528832644e8",
       "held_source_page_count": 155,
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 498,
-      "ready_not_selected_for_active_publication": 201,
+      "ready_not_selected_for_active_publication": 208,
       "run_started_at_utc": "2026-12-11T14:59:19.144705Z",
       "ci_head": "07c545406257c78de3eaa2a83e3fda061175afa5",
       "ci_status": "in_progress",
@@ -58487,6 +58506,20 @@
       "source_page": "https://www.city.sendai.jp/chosatoke/shise/toke/tokesho/h26-01/index.html",
       "last_source_url": "https://www.city.sendai.jp/chosatoke/shise/toke/tokesho/h26-01/documents/h26-23.xlsx",
       "last_registration_id": "sendai-city-yearbook-2014-7a08fd1f97aa43d2da01"
+    },
+    "sendai-city-yearbook-2015": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 62.37,
+      "holds": [],
+      "archive_commit": "257210b54a97fb5428463549825947a94f0c5632",
+      "evidence_path": "excel-inspection/acquisition/sendai-city-yearbook-2015-recovery-20261211T151247-0.json",
+      "source_page": "https://www.city.sendai.jp/chosatoke/shise/toke/tokesho/h27-01/index.html",
+      "last_source_url": "https://www.city.sendai.jp/chosatoke/shise/toke/tokesho/h27-01/documents/h27-7.xlsx",
+      "last_registration_id": "sendai-city-yearbook-2015-b1b108481586510f39da"
     }
   },
   "source_scope_holds": [
