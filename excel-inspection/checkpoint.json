@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-11T06:59:08.179Z",
-  "archive_parent_commit": "2b577d49fea10d8ea0050ceccc5c608b0e4d5219",
+  "checked_at_utc": "2026-12-11T07:00:07.336Z",
+  "archive_parent_commit": "ddd21866a429a2ffd55fae8a42f196dc634f7743",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "344255e310f1fdb6281edbef5daca8ed7cf264b1",
     "last_processed_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
-    "ready_registration_count": 481,
+    "ready_registration_count": 488,
     "ready_batches": [
       {
         "prefecture_code": "43",
@@ -1453,6 +1453,25 @@
         "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2017-recovery-20261211T064422-21.json",
         "archive_commit": "41f1b3f714bf74fa5b7f8ba594bdc4f09f2be079",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "43",
+        "first_ready_at_utc": "2026-12-11T07:00:07.335Z",
+        "count": 7,
+        "registration_ids": [
+          "kumamoto-city-yearbook-2018-006ebd3124cc0f963748",
+          "kumamoto-city-yearbook-2018-32ada04a2d8eabfbb1bf",
+          "kumamoto-city-yearbook-2018-9aedc003b4adf8e44865",
+          "kumamoto-city-yearbook-2018-e027bb4cae6dd1aa7122",
+          "kumamoto-city-yearbook-2018-82823c5f5f32d94c081c",
+          "kumamoto-city-yearbook-2018-d96c4273eed897d10171",
+          "kumamoto-city-yearbook-2018-d13f103d7068e7faf7ce"
+        ],
+        "batch_sha256": "7ea3816b5c8bc03b55fb3679cce9a51c106739bb015203768fea4d792ea985c8",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/kumamoto-city-yearbook-2018-recovery-20261211T070004-48.json",
+        "archive_commit": "ddd21866a429a2ffd55fae8a42f196dc634f7743",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -1465,9 +1484,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-11T06:59:07.863Z",
+      "checked_at_utc": "2026-12-11T07:00:07.335Z",
       "active_publication_pr": null,
-      "ready_registrations": 481,
+      "ready_registrations": 488,
       "status": "awaiting_publication_window",
       "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
       "held_registrations": 108,
@@ -1487,14 +1506,14 @@
         "11": 14,
         "12": 90,
         "31": 96,
-        "43": 140,
+        "43": 147,
         "44": 141
       },
       "ready_reconciled_main_commit": "344255e310f1fdb6281edbef5daca8ed7cf264b1",
       "held_source_page_count": 153,
       "next_operation": "Resume the recorded source positions and publish at the applicable threshold.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 481,
+      "ready_not_selected_for_active_publication": 488,
       "run_started_at_utc": "2026-12-11T06:57:14.903776Z",
       "ci_head": "10d1d6a97e43d37bf4dc136bbb6b67cda52f37c7",
       "ci_status": "completed",
@@ -51078,7 +51097,22 @@
       "position": "公式176リンクと既往158候補を配布URLで照合し、未処理範囲を確定。原本の再配布条件と構造集計の公開可否は個別に確認。"
     }
   ],
-  "current_inspection": {},
+  "current_inspection": {
+    "kumamoto-city-yearbook-2018": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 62.705,
+      "holds": [],
+      "archive_commit": "ddd21866a429a2ffd55fae8a42f196dc634f7743",
+      "evidence_path": "excel-inspection/acquisition/kumamoto-city-yearbook-2018-recovery-20261211T070004-48.json",
+      "source_page": "https://www.city.kumamoto.jp/kiji00324629/index.html",
+      "last_source_url": "https://www.city.kumamoto.jp/kiji00324629/5_24629_173966_up_CHYGA6LH.xls",
+      "last_registration_id": "kumamoto-city-yearbook-2018-d13f103d7068e7faf7ce"
+    }
+  },
   "source_scope_holds": [
     {
       "prefecture_code": "15",
