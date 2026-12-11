@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-11T03:27:22.032Z",
-  "archive_parent_commit": "e8d0affbda5effe603ca6bd3467c5a50ad587a69",
+  "checked_at_utc": "2026-12-11T03:27:28.126Z",
+  "archive_parent_commit": "5a590d3fa8e906bbe933397d2625817735b9aa50",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "87e7b9409faf5b5ddb300cb7395e921d62b30118",
     "last_processed_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
-    "ready_registration_count": 749,
+    "ready_registration_count": 756,
     "ready_batches": [
       {
         "prefecture_code": "43",
@@ -2381,6 +2381,25 @@
         "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2021-recovery-20261211T032720-35.json",
         "archive_commit": "e8d0affbda5effe603ca6bd3467c5a50ad587a69",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "11",
+        "first_ready_at_utc": "2026-12-11T03:27:28.126Z",
+        "count": 7,
+        "registration_ids": [
+          "saitama-city-yearbook-2013-13f1cd89703ddc6506dc",
+          "saitama-city-yearbook-2013-db8abc038eb9f5fd8b1e",
+          "saitama-city-yearbook-2013-6417a6256ec409de91a5",
+          "saitama-city-yearbook-2013-47c0dfc814bfeb02be28",
+          "saitama-city-yearbook-2013-234f04c87678e06ede86",
+          "saitama-city-yearbook-2013-7f3f1fca354b4269162b",
+          "saitama-city-yearbook-2013-2fb90e08627cefe373d5"
+        ],
+        "batch_sha256": "5eef2bce5531a6d3eb3c45a5cbdce12f9bac2c09251e84f1eea3387dca60dbe4",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/saitama-city-yearbook-2013-recovery-20261211T032726-0.json",
+        "archive_commit": "5a590d3fa8e906bbe933397d2625817735b9aa50",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2421,9 +2440,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-11T03:27:22.031Z",
+      "checked_at_utc": "2026-12-11T03:27:28.126Z",
       "active_publication_pr": 1245,
-      "ready_registrations": 749,
+      "ready_registrations": 756,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
       "held_registrations": 108,
@@ -2440,7 +2459,7 @@
       },
       "most_recent_published_pr": 1244,
       "ready_registrations_by_prefecture": {
-        "11": 64,
+        "11": 71,
         "18": 175,
         "31": 182,
         "43": 159,
@@ -2450,7 +2469,7 @@
       "held_source_page_count": 153,
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 501,
-      "ready_not_selected_for_active_publication": 248,
+      "ready_not_selected_for_active_publication": 255,
       "run_started_at_utc": "2026-12-11T02:57:51.020298Z",
       "ci_head": "22956cc3866a7581e0ea71dd5991e2e69a8bc513",
       "ci_status": "completed",
@@ -46881,6 +46900,20 @@
       "source_page": "https://www.city.fukui.lg.jp/sisei/tokei/fukuisi/p026881.html",
       "last_source_url": "https://www.city.fukui.lg.jp/sisei/tokei/fukuisi/p026881_d/fil/H28.zip",
       "last_registration_id": "fukui-city-yearbook-official-zip-earlier-58fa6d789b4e417fbc-020"
+    },
+    "saitama-city-yearbook-2013": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 59.814,
+      "holds": [],
+      "archive_commit": "5a590d3fa8e906bbe933397d2625817735b9aa50",
+      "evidence_path": "excel-inspection/acquisition/saitama-city-yearbook-2013-recovery-20261211T032726-0.json",
+      "source_page": "https://www.city.saitama.lg.jp/006/013/001/005/p035630.html",
+      "last_source_url": "https://www.city.saitama.lg.jp/006/013/001/005/p035630_d/fil/6.xlsx",
+      "last_registration_id": "saitama-city-yearbook-2013-2fb90e08627cefe373d5"
     }
   },
   "source_scope_holds": [
