@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-11T15:07:28.399Z",
-  "archive_parent_commit": "d39e4ff9172c711a56e8335deefbd6862e41f116",
+  "checked_at_utc": "2026-12-11T15:07:36.116Z",
+  "archive_parent_commit": "2abecb343d7b57e4b8b0fd3255e4e7ea96ef7e35",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "7356a3f078b9ac4a2a782c42ad37b528832644e8",
     "last_processed_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-12T12:00:00+09:00",
-    "ready_registration_count": 577,
+    "ready_registration_count": 584,
     "ready_batches": [
       {
         "prefecture_code": "42",
@@ -1930,6 +1930,25 @@
         "evidence_path": "excel-inspection/acquisition/nagasaki-pref-yearbook-1972-recovery-20261211T150725-14.json",
         "archive_commit": "d39e4ff9172c711a56e8335deefbd6862e41f116",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "04",
+        "first_ready_at_utc": "2026-12-11T15:07:36.116Z",
+        "count": 7,
+        "registration_ids": [
+          "sendai-city-yearbook-2014-627d6f4ac3c987dad7a1",
+          "sendai-city-yearbook-2014-7b616d44a532a997d9b0",
+          "sendai-city-yearbook-2014-6cd37634f7f269e8e90c",
+          "sendai-city-yearbook-2014-732d85814d39a7a1ee5f",
+          "sendai-city-yearbook-2014-22d9b606bd7f42e0d741",
+          "sendai-city-yearbook-2014-640f91edb9b5c06d501d",
+          "sendai-city-yearbook-2014-139666ba9aeae207c3de"
+        ],
+        "batch_sha256": "5f3dcd696d071e2a4815ccfd79c7c7db64adc4a8064d2ca5646278a62445d04f",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/sendai-city-yearbook-2014-recovery-20261211T150733-0.json",
+        "archive_commit": "2abecb343d7b57e4b8b0fd3255e4e7ea96ef7e35",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1968,9 +1987,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-11T15:07:28.399Z",
+      "checked_at_utc": "2026-12-11T15:07:36.116Z",
       "active_publication_pr": 1266,
-      "ready_registrations": 577,
+      "ready_registrations": 584,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-12T12:00:00+09:00",
       "held_registrations": 108,
@@ -1989,13 +2008,14 @@
       "ready_registrations_by_prefecture": {
         "23": 92,
         "42": 297,
-        "44": 188
+        "44": 188,
+        "04": 7
       },
       "ready_reconciled_main_commit": "7356a3f078b9ac4a2a782c42ad37b528832644e8",
       "held_source_page_count": 155,
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 498,
-      "ready_not_selected_for_active_publication": 79,
+      "ready_not_selected_for_active_publication": 86,
       "run_started_at_utc": "2026-12-11T14:59:19.144705Z",
       "ci_head": "b2a9f522104a302e0d14cde75f68d29661e848ef",
       "ci_status": "completed",
@@ -58101,6 +58121,20 @@
       "source_page": "https://www.pref.nagasaki.lg.jp/doc/page-116502.html",
       "last_source_url": "https://www.pref.nagasaki.lg.jp/uploads/2013/11/1384821924.xls",
       "last_registration_id": "nagasaki-pref-yearbook-1972-9d03d6efdb125e8aff2d"
+    },
+    "sendai-city-yearbook-2014": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 59.209,
+      "holds": [],
+      "archive_commit": "2abecb343d7b57e4b8b0fd3255e4e7ea96ef7e35",
+      "evidence_path": "excel-inspection/acquisition/sendai-city-yearbook-2014-recovery-20261211T150733-0.json",
+      "source_page": "https://www.city.sendai.jp/chosatoke/shise/toke/tokesho/h26-01/index.html",
+      "last_source_url": "https://www.city.sendai.jp/chosatoke/shise/toke/tokesho/h26-01/documents/h26-7.xlsx",
+      "last_registration_id": "sendai-city-yearbook-2014-139666ba9aeae207c3de"
     }
   },
   "source_scope_holds": [
