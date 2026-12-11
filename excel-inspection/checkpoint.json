@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-11T22:20:53.178Z",
-  "archive_parent_commit": "df526913cf1d8bb6ed6590af70bab418bb20f00a",
+  "checked_at_utc": "2026-12-11T22:25:34.152Z",
+  "archive_parent_commit": "41c37f56977b07ae7b63ff2ae7d84da71b530ec6",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -69315,7 +69315,18 @@
         "public_check_url": "https://github.com/gan-stat-app/municipal-smr-site/runs/148981655787"
       }
     },
-    "recovery_publication_pending": null,
+    "recovery_publication_pending": {
+      "status": "eligible_awaiting_publication",
+      "eligible_registrations": 522,
+      "conditions": [
+        {
+          "kind": "500_registrations",
+          "first_reached_at_utc": "2026-12-11T22:20:23+00:00"
+        }
+      ],
+      "checked_at_utc": "2026-12-11T22:25:33.690Z",
+      "main_commit": "0ab32fe2e660260d182eec574198c9c9022e3459"
+    },
     "publication_generation_recovery_resolved": {
       "recorded_at_utc": "2026-12-10T09:38:37.320Z",
       "first_500_ready_at_utc": "2026-12-10T09:38:09.494Z",
@@ -69674,14 +69685,14 @@
     "next_chapter_page": null
   },
   "last_inspection_summary": {
-    "observed_at_utc": "2026-12-11T21:58:02.544Z",
-    "elapsed_wall_seconds": 1731.363,
-    "source_processing_seconds": 4848.135,
-    "acquired": 564,
-    "new_16_item_complete": 564,
-    "complete_record_readback": 564,
-    "record_readback_including_partial": 564,
-    "duplicates": 0,
+    "observed_at_utc": "2026-12-11T22:25:33.690Z",
+    "elapsed_wall_seconds": 1269.452,
+    "source_processing_seconds": 4407.939,
+    "acquired": 503,
+    "new_16_item_complete": 502,
+    "complete_record_readback": 502,
+    "record_readback_including_partial": 502,
+    "duplicates": 1,
     "unresolved_attempts": 0,
     "unresolved_details": [
       {
@@ -69696,157 +69707,60 @@
       }
     ],
     "originals_archived": 0,
-    "site_published": 1029,
+    "site_published": 522,
     "site_published_prs": [
-      1274,
-      1275
+      1276
     ],
-    "ready_registrations": 542,
-    "ready_not_selected": 20,
+    "ready_registrations": 522,
+    "ready_not_selected": 522,
     "sources": {
-      "sendai-city-yearbook-2019": {
-        "prefecture_code": "04",
-        "publisher": "仙台市",
-        "read": 23,
-        "complete": 23,
-        "readback": 23,
-        "duplicate": 0,
-        "holds": 0,
-        "source_seconds": 189.896,
-        "archive_commit": "7b1c6ea232a071f838646888c93a89f733e13854",
-        "evidence_path": "excel-inspection/acquisition/sendai-city-yearbook-2019-recovery-20261211T213903-241.json"
-      },
-      "nagasaki-pref-yearbook-1980": {
-        "prefecture_code": "42",
-        "publisher": "長崎県",
-        "read": 142,
-        "complete": 142,
-        "readback": 142,
-        "duplicate": 0,
-        "holds": 0,
-        "source_seconds": 1216.13,
-        "archive_commit": "50572f856e9ad17e826b7c83c1f3f1fa661bc5d6",
-        "evidence_path": "excel-inspection/acquisition/nagasaki-pref-yearbook-1980-recovery-20261211T215101-264.json"
-      },
-      "oita-city-yearbook-2003": {
-        "prefecture_code": "44",
-        "publisher": "大分市",
-        "read": 166,
-        "complete": 166,
-        "readback": 166,
-        "duplicate": 0,
-        "holds": 0,
-        "source_seconds": 1423.067,
-        "archive_commit": "6361f0fedcf01ee2e15ff5108cf7c2362bc8eb6d",
-        "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2003-recovery-20261211T215502-205.json"
-      },
       "aichi-pref-yearbook-2011": {
         "prefecture_code": "23",
         "publisher": "愛知県",
-        "read": 169,
-        "complete": 169,
-        "readback": 169,
-        "duplicate": 0,
+        "read": 123,
+        "complete": 122,
+        "readback": 122,
+        "duplicate": 1,
         "holds": 0,
-        "source_seconds": 1459.775,
-        "archive_commit": "c1ee5b3e0f1ff8f5ad451930e58f79636678e387",
-        "evidence_path": "excel-inspection/acquisition/aichi-pref-yearbook-2011-recovery-20261211T215744-167.json"
-      },
-      "numazu-yearbook-2021": {
-        "prefecture_code": "22",
-        "publisher": "沼津市",
-        "read": 0,
-        "complete": 0,
-        "readback": 0,
-        "duplicate": 0,
-        "holds": 0,
-        "source_seconds": 0
-      },
-      "chiba-city-yearbook-2018": {
-        "prefecture_code": "12",
-        "publisher": "千葉市",
-        "read": 0,
-        "complete": 0,
-        "readback": 0,
-        "duplicate": 0,
-        "holds": 0,
-        "source_seconds": 0
-      },
-      "niigata-pref-yearbook-2018": {
-        "prefecture_code": "15",
-        "publisher": "新潟県",
-        "read": 0,
-        "complete": 0,
-        "readback": 0,
-        "duplicate": 0,
-        "holds": 0,
-        "source_seconds": 0
-      },
-      "fuji-yearbook-2023": {
-        "prefecture_code": "22",
-        "publisher": "富士市",
-        "read": 0,
-        "complete": 0,
-        "readback": 0,
-        "duplicate": 0,
-        "holds": 0,
-        "source_seconds": 0
-      },
-      "chiba-city-yearbook-2025": {
-        "prefecture_code": "12",
-        "publisher": "千葉市",
-        "read": 0,
-        "complete": 0,
-        "readback": 0,
-        "duplicate": 0,
-        "holds": 0,
-        "source_seconds": 0
-      },
-      "kakegawa-yearbook-2016": {
-        "prefecture_code": "22",
-        "publisher": "掛川市",
-        "read": 0,
-        "complete": 0,
-        "readback": 0,
-        "duplicate": 0,
-        "holds": 0,
-        "source_seconds": 0
+        "source_seconds": 1063.145,
+        "archive_commit": "df526913cf1d8bb6ed6590af70bab418bb20f00a",
+        "evidence_path": "excel-inspection/acquisition/aichi-pref-yearbook-2011-recovery-20261211T222049-294.json"
       },
       "nagasaki-pref-yearbook-1981": {
         "prefecture_code": "42",
         "publisher": "長崎県",
-        "read": 34,
-        "complete": 34,
-        "readback": 34,
+        "read": 128,
+        "complete": 128,
+        "readback": 128,
         "duplicate": 0,
         "holds": 0,
-        "source_seconds": 298.073,
-        "archive_commit": "c1ee5b3e0f1ff8f5ad451930e58f79636678e387",
-        "evidence_path": "excel-inspection/acquisition/nagasaki-pref-yearbook-1981-recovery-20261211T215744-28.json"
-      },
-      "numazu-census-2020": {
-        "prefecture_code": "22",
-        "publisher": "沼津市",
-        "read": 18,
-        "complete": 18,
-        "readback": 18,
-        "duplicate": 0,
-        "holds": 0,
-        "source_seconds": 154.878,
-        "archive_commit": "c1ee5b3e0f1ff8f5ad451930e58f79636678e387",
-        "evidence_path": "excel-inspection/acquisition/numazu-census-2020-recovery-20261211T215744-16.json"
+        "source_seconds": 1154.634,
+        "archive_commit": "df526913cf1d8bb6ed6590af70bab418bb20f00a",
+        "evidence_path": "excel-inspection/acquisition/nagasaki-pref-yearbook-1981-recovery-20261211T222049-160.json"
       },
       "oita-city-yearbook-2002": {
         "prefecture_code": "44",
         "publisher": "大分市",
-        "read": 12,
-        "complete": 12,
-        "readback": 12,
+        "read": 133,
+        "complete": 133,
+        "readback": 133,
         "duplicate": 0,
         "holds": 0,
-        "source_seconds": 106.316,
-        "archive_commit": "c1ee5b3e0f1ff8f5ad451930e58f79636678e387",
-        "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2002-recovery-20261211T215744-6.json"
+        "source_seconds": 1151.972,
+        "archive_commit": "df526913cf1d8bb6ed6590af70bab418bb20f00a",
+        "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2002-recovery-20261211T222049-143.json"
+      },
+      "sendai-city-yearbook-2020": {
+        "prefecture_code": "04",
+        "publisher": "仙台市",
+        "read": 119,
+        "complete": 119,
+        "readback": 119,
+        "duplicate": 0,
+        "holds": 0,
+        "source_seconds": 1038.188,
+        "archive_commit": "df526913cf1d8bb6ed6590af70bab418bb20f00a",
+        "evidence_path": "excel-inspection/acquisition/sendai-city-yearbook-2020-recovery-20261211T222049-117.json"
       }
     },
     "source_positions": [
@@ -69855,21 +69769,13 @@
         "source": "https://www.pref.aichi.jp/soshiki/toukei/0000058698.html",
         "prefecture_code": "23",
         "publisher": "愛知県",
-        "source_page": "https://www.pref.aichi.jp/soshiki/toukei/0000058711.html",
-        "next_source_url": "https://www.pref.aichi.jp/uploaded/attachment/33974.xls",
-        "last_attempt_registration_id": "aichi-pref-yearbook-2011-3ef3d7990dfa30a402c3",
-        "previous_completed_registration_id": "aichi-pref-yearbook-2011-3ef3d7990dfa30a402c3",
-        "last_confirmed_distribution_url": "https://www.pref.aichi.jp/uploaded/attachment/33973.xls",
-        "position": "公式一覧から前回の取得済みURLとSHA-256を照合し、未処理分だけ再開"
-      },
-      {
-        "route": "numazu-yearbook-2021",
-        "source": "https://www.city.numazu.shizuoka.jp/shisei/profile/tokei/r03data/index.htm",
-        "prefecture_code": "22",
-        "publisher": "沼津市",
-        "position": "公式一覧から前回の取得済みURLとSHA-256を照合し、未処理分だけ再開",
-        "source_page": "https://www.city.numazu.shizuoka.jp/shisei/profile/tokei/r03data/index.htm",
-        "hold_reason": "旧掲載ページがHTTP 404。現行市目次の指定先である県公開カタログの令和3年版・事業所と市民生活はCSV。Excel版の配布先は未確認。次回は県カタログの残りの章を確認。"
+        "source_page": "https://www.pref.aichi.jp/soshiki/toukei/0000058721.html",
+        "last_attempt_registration_id": "aichi-pref-yearbook-2011-0c9d64fbae0b47c55bb5",
+        "previous_completed_registration_id": "aichi-pref-yearbook-2011-0c9d64fbae0b47c55bb5",
+        "last_confirmed_distribution_url": "https://www.pref.aichi.jp/uploaded/attachment/34096.xls",
+        "position": "公式一覧で最終読戻し済みの配布URLを照合し、次の未処理リンクから再開",
+        "archive_commit": "df526913cf1d8bb6ed6590af70bab418bb20f00a",
+        "evidence_path": "excel-inspection/acquisition/aichi-pref-yearbook-2011-recovery-20261211T222049-294.json"
       },
       {
         "route": "nagasaki-pref-yearbook-1981",
@@ -69877,11 +69783,12 @@
         "prefecture_code": "42",
         "publisher": "長崎県",
         "source_page": "https://www.pref.nagasaki.lg.jp/doc/page-53953.html",
-        "next_source_url": "https://www.pref.nagasaki.lg.jp/uploads/2013/07/1372643481.xls",
-        "last_attempt_registration_id": "nagasaki-pref-yearbook-1981-183cd3ec5dbad63784c7",
-        "previous_completed_registration_id": "nagasaki-pref-yearbook-1981-183cd3ec5dbad63784c7",
-        "last_confirmed_distribution_url": "https://www.pref.nagasaki.lg.jp/uploads/2013/07/1372643423.xls",
-        "position": "公式一覧から前回の取得済みURLとSHA-256を照合し、未処理分だけ再開"
+        "last_attempt_registration_id": "nagasaki-pref-yearbook-1981-85bd787a0acc123ca79a",
+        "previous_completed_registration_id": "nagasaki-pref-yearbook-1981-85bd787a0acc123ca79a",
+        "last_confirmed_distribution_url": "https://www.pref.nagasaki.lg.jp/uploads/2013/07/1372654821.xls",
+        "position": "公式一覧で最終読戻し済みの配布URLを照合し、次の未処理リンクから再開",
+        "archive_commit": "df526913cf1d8bb6ed6590af70bab418bb20f00a",
+        "evidence_path": "excel-inspection/acquisition/nagasaki-pref-yearbook-1981-recovery-20261211T222049-160.json"
       },
       {
         "route": "oita-city-yearbook-2002",
@@ -69889,51 +69796,29 @@
         "prefecture_code": "44",
         "publisher": "大分市",
         "source_page": "https://www.city.oita.oita.jp/o001/shisejoho/annai/1268984704948.html",
-        "next_source_url": "https://www.city.oita.oita.jp/o001/shisejoho/annai/documents/4ba9cc88013.xls",
-        "last_attempt_registration_id": "oita-city-yearbook-2002-7ff438f36e3b5cc420db",
-        "previous_completed_registration_id": "oita-city-yearbook-2002-7ff438f36e3b5cc420db",
-        "last_confirmed_distribution_url": "https://www.city.oita.oita.jp/o001/shisejoho/annai/documents/4ba9cc88012.xls",
-        "position": "公式一覧から前回の取得済みURLとSHA-256を照合し、未処理分だけ再開"
+        "last_attempt_registration_id": "oita-city-yearbook-2002-c35a5a17b9ad7d0fbf81",
+        "previous_completed_registration_id": "oita-city-yearbook-2002-c35a5a17b9ad7d0fbf81",
+        "last_confirmed_distribution_url": "https://www.city.oita.oita.jp/o001/shisejoho/annai/documents/4ba9cc88145.xls",
+        "position": "公式一覧で最終読戻し済みの配布URLを照合し、次の未処理リンクから再開",
+        "archive_commit": "df526913cf1d8bb6ed6590af70bab418bb20f00a",
+        "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2002-recovery-20261211T222049-143.json"
+      },
+      {
+        "route": "sendai-city-yearbook-2020",
+        "source": "https://www.city.sendai.jp/chosatoke/shise/toke/tokesho/r02-01/23.html",
+        "prefecture_code": "04",
+        "publisher": "仙台市",
+        "source_page": "https://www.city.sendai.jp/chosatoke/shise/toke/tokesho/r02-01/23.html",
+        "last_attempt_registration_id": "sendai-city-yearbook-2020-60a8142cf676248639f1",
+        "previous_completed_registration_id": "sendai-city-yearbook-2020-60a8142cf676248639f1",
+        "last_confirmed_distribution_url": "https://www.city.sendai.jp/chosatoke/shise/toke/tokesho/r02-01/documents/23-8.xlsx",
+        "position": "公式一覧で最終読戻し済みの配布URLを照合し、次の未処理リンクから再開",
+        "archive_commit": "df526913cf1d8bb6ed6590af70bab418bb20f00a",
+        "evidence_path": "excel-inspection/acquisition/sendai-city-yearbook-2020-recovery-20261211T222049-117.json"
       }
     ],
-    "completed_sources": [
-      "sendai-city-yearbook-2019",
-      "nagasaki-pref-yearbook-1980",
-      "oita-city-yearbook-2003",
-      "numazu-census-2020"
-    ],
-    "checked_no_new_sources": [
-      {
-        "route": "chiba-city-yearbook-2018",
-        "source": "https://www.city.chiba.jp/sogoseisaku/sogoseisaku/kikaku/tokei/30toukeisyo.html",
-        "eligible_links": 19,
-        "reason": "公式一覧の19リンクはすべて既存記録または取得保留のURLに一致。当回の未処理取得なし。"
-      },
-      {
-        "route": "niigata-pref-yearbook-2018",
-        "source": "https://www.pref.niigata.lg.jp/sec/tokei/1356914071194.html",
-        "eligible_links": 13,
-        "reason": "確認範囲6章の13リンクは既存の指標・台帳と突合済み。年鑑全範囲の完了は判定していない。"
-      },
-      {
-        "route": "fuji-yearbook-2023",
-        "source": "https://www.city.fuji.shizuoka.jp/1005200000/p005031.html",
-        "eligible_links": 0,
-        "reason": "指定の公式配布ページのExcel直リンクは0。別形式・配布ページの全範囲は未確認。"
-      },
-      {
-        "route": "chiba-city-yearbook-2025",
-        "source": "https://www.city.chiba.jp/sogoseisaku/sogoseisaku/kikaku/tokei/07toukeisyo.html",
-        "eligible_links": 17,
-        "reason": "公式一覧の17リンクは既存URL記録または取得保留に一致。今回新規取得なし。"
-      },
-      {
-        "route": "kakegawa-yearbook-2016",
-        "source": "https://www.city.kakegawa.shizuoka.jp/gyosei/docs/13160.html",
-        "eligible_links": 0,
-        "reason": "用意済みの市公式配布ページにExcel直リンク0。対象年の別配布ページは未確認。"
-      }
-    ]
+    "completed_sources": [],
+    "checked_no_new_sources": []
   },
   "next_sources": [
     {
@@ -69941,12 +69826,52 @@
       "source": "https://www.pref.aichi.jp/soshiki/toukei/0000058698.html",
       "prefecture_code": "23",
       "publisher": "愛知県",
-      "source_page": "https://www.pref.aichi.jp/soshiki/toukei/0000058711.html",
-      "next_source_url": "https://www.pref.aichi.jp/uploaded/attachment/33974.xls",
-      "last_attempt_registration_id": "aichi-pref-yearbook-2011-3ef3d7990dfa30a402c3",
-      "previous_completed_registration_id": "aichi-pref-yearbook-2011-3ef3d7990dfa30a402c3",
-      "last_confirmed_distribution_url": "https://www.pref.aichi.jp/uploaded/attachment/33973.xls",
-      "position": "公式一覧から前回の取得済みURLとSHA-256を照合し、未処理分だけ再開"
+      "source_page": "https://www.pref.aichi.jp/soshiki/toukei/0000058721.html",
+      "last_attempt_registration_id": "aichi-pref-yearbook-2011-0c9d64fbae0b47c55bb5",
+      "previous_completed_registration_id": "aichi-pref-yearbook-2011-0c9d64fbae0b47c55bb5",
+      "last_confirmed_distribution_url": "https://www.pref.aichi.jp/uploaded/attachment/34096.xls",
+      "position": "公式一覧で最終読戻し済みの配布URLを照合し、次の未処理リンクから再開",
+      "archive_commit": "df526913cf1d8bb6ed6590af70bab418bb20f00a",
+      "evidence_path": "excel-inspection/acquisition/aichi-pref-yearbook-2011-recovery-20261211T222049-294.json"
+    },
+    {
+      "route": "nagasaki-pref-yearbook-1981",
+      "source": "https://www.pref.nagasaki.lg.jp/doc/page-53953.html",
+      "prefecture_code": "42",
+      "publisher": "長崎県",
+      "source_page": "https://www.pref.nagasaki.lg.jp/doc/page-53953.html",
+      "last_attempt_registration_id": "nagasaki-pref-yearbook-1981-85bd787a0acc123ca79a",
+      "previous_completed_registration_id": "nagasaki-pref-yearbook-1981-85bd787a0acc123ca79a",
+      "last_confirmed_distribution_url": "https://www.pref.nagasaki.lg.jp/uploads/2013/07/1372654821.xls",
+      "position": "公式一覧で最終読戻し済みの配布URLを照合し、次の未処理リンクから再開",
+      "archive_commit": "df526913cf1d8bb6ed6590af70bab418bb20f00a",
+      "evidence_path": "excel-inspection/acquisition/nagasaki-pref-yearbook-1981-recovery-20261211T222049-160.json"
+    },
+    {
+      "route": "oita-city-yearbook-2002",
+      "source": "https://www.city.oita.oita.jp/o001/shisejoho/annai/1268984704948.html",
+      "prefecture_code": "44",
+      "publisher": "大分市",
+      "source_page": "https://www.city.oita.oita.jp/o001/shisejoho/annai/1268984704948.html",
+      "last_attempt_registration_id": "oita-city-yearbook-2002-c35a5a17b9ad7d0fbf81",
+      "previous_completed_registration_id": "oita-city-yearbook-2002-c35a5a17b9ad7d0fbf81",
+      "last_confirmed_distribution_url": "https://www.city.oita.oita.jp/o001/shisejoho/annai/documents/4ba9cc88145.xls",
+      "position": "公式一覧で最終読戻し済みの配布URLを照合し、次の未処理リンクから再開",
+      "archive_commit": "df526913cf1d8bb6ed6590af70bab418bb20f00a",
+      "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2002-recovery-20261211T222049-143.json"
+    },
+    {
+      "route": "sendai-city-yearbook-2020",
+      "source": "https://www.city.sendai.jp/chosatoke/shise/toke/tokesho/r02-01/23.html",
+      "prefecture_code": "04",
+      "publisher": "仙台市",
+      "source_page": "https://www.city.sendai.jp/chosatoke/shise/toke/tokesho/r02-01/23.html",
+      "last_attempt_registration_id": "sendai-city-yearbook-2020-60a8142cf676248639f1",
+      "previous_completed_registration_id": "sendai-city-yearbook-2020-60a8142cf676248639f1",
+      "last_confirmed_distribution_url": "https://www.city.sendai.jp/chosatoke/shise/toke/tokesho/r02-01/documents/23-8.xlsx",
+      "position": "公式一覧で最終読戻し済みの配布URLを照合し、次の未処理リンクから再開",
+      "archive_commit": "df526913cf1d8bb6ed6590af70bab418bb20f00a",
+      "evidence_path": "excel-inspection/acquisition/sendai-city-yearbook-2020-recovery-20261211T222049-117.json"
     },
     {
       "route": "numazu-yearbook-2021",
@@ -69956,30 +69881,6 @@
       "position": "公式一覧から前回の取得済みURLとSHA-256を照合し、未処理分だけ再開",
       "source_page": "https://www.city.numazu.shizuoka.jp/shisei/profile/tokei/r03data/index.htm",
       "hold_reason": "旧掲載ページがHTTP 404。現行市目次の指定先である県公開カタログの令和3年版・事業所と市民生活はCSV。Excel版の配布先は未確認。次回は県カタログの残りの章を確認。"
-    },
-    {
-      "route": "nagasaki-pref-yearbook-1981",
-      "source": "https://www.pref.nagasaki.lg.jp/doc/page-53953.html",
-      "prefecture_code": "42",
-      "publisher": "長崎県",
-      "source_page": "https://www.pref.nagasaki.lg.jp/doc/page-53953.html",
-      "next_source_url": "https://www.pref.nagasaki.lg.jp/uploads/2013/07/1372643481.xls",
-      "last_attempt_registration_id": "nagasaki-pref-yearbook-1981-183cd3ec5dbad63784c7",
-      "previous_completed_registration_id": "nagasaki-pref-yearbook-1981-183cd3ec5dbad63784c7",
-      "last_confirmed_distribution_url": "https://www.pref.nagasaki.lg.jp/uploads/2013/07/1372643423.xls",
-      "position": "公式一覧から前回の取得済みURLとSHA-256を照合し、未処理分だけ再開"
-    },
-    {
-      "route": "oita-city-yearbook-2002",
-      "source": "https://www.city.oita.oita.jp/o001/shisejoho/annai/1268984704948.html",
-      "prefecture_code": "44",
-      "publisher": "大分市",
-      "source_page": "https://www.city.oita.oita.jp/o001/shisejoho/annai/1268984704948.html",
-      "next_source_url": "https://www.city.oita.oita.jp/o001/shisejoho/annai/documents/4ba9cc88013.xls",
-      "last_attempt_registration_id": "oita-city-yearbook-2002-7ff438f36e3b5cc420db",
-      "previous_completed_registration_id": "oita-city-yearbook-2002-7ff438f36e3b5cc420db",
-      "last_confirmed_distribution_url": "https://www.city.oita.oita.jp/o001/shisejoho/annai/documents/4ba9cc88012.xls",
-      "position": "公式一覧から前回の取得済みURLとSHA-256を照合し、未処理分だけ再開"
     },
     {
       "prefecture_code": "28",
