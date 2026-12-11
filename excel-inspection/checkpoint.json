@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-11T08:05:04.899Z",
-  "archive_parent_commit": "8b663d2846fae0abe4915623356d39fabfd2c890",
+  "checked_at_utc": "2026-12-11T08:05:14.476Z",
+  "archive_parent_commit": "b4978d5b51be530ef564be3ccf9432b5baac35ba",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "a99747f8a270aee7708c34daaed3041546ff90e3",
     "last_processed_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
-    "ready_registration_count": 564,
+    "ready_registration_count": 571,
     "ready_batches": [
       {
         "prefecture_code": "43",
@@ -1794,6 +1794,25 @@
         "evidence_path": "excel-inspection/acquisition/nagasaki-pref-yearbook-2025-recovery-20261211T080502-252.json",
         "archive_commit": "8b663d2846fae0abe4915623356d39fabfd2c890",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "44",
+        "first_ready_at_utc": "2026-12-11T08:05:14.476Z",
+        "count": 7,
+        "registration_ids": [
+          "oita-city-yearbook-2016-0c42f851e523b773822a",
+          "oita-city-yearbook-2016-a52d4cbdcce5f90dfe67",
+          "oita-city-yearbook-2016-34457f4e8dc3fe644fc4",
+          "oita-city-yearbook-2016-c148b17675e53bfa83f3",
+          "oita-city-yearbook-2016-7b4f5ee22fe1889b0ac3",
+          "oita-city-yearbook-2016-905c3b3113b9fbed44df",
+          "oita-city-yearbook-2016-ab5dbe5a11e069644db5"
+        ],
+        "batch_sha256": "66c0f6b2003286e6568faa8442db30d75d640d80e5c596055d167eb7077b0cb7",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2016-recovery-20261211T080512-161.json",
+        "archive_commit": "b4978d5b51be530ef564be3ccf9432b5baac35ba",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1886,9 +1905,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-11T08:05:04.899Z",
+      "checked_at_utc": "2026-12-11T08:05:14.476Z",
       "active_publication_pr": 1256,
-      "ready_registrations": 564,
+      "ready_registrations": 571,
       "status": "main_ci_pending",
       "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
       "held_registrations": 108,
@@ -1908,14 +1927,14 @@
         "31": 90,
         "42": 161,
         "43": 136,
-        "44": 154,
+        "44": 161,
         "45": 23
       },
       "ready_reconciled_main_commit": "6528e1f8e03a7feba130e961918ab2bb3176024b",
       "held_source_page_count": 153,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 504,
-      "ready_not_selected_for_active_publication": 60,
+      "ready_not_selected_for_active_publication": 67,
       "run_started_at_utc": "2026-12-11T08:00:03.016414Z",
       "ci_head": "dd915ef8c4465e4b5bf7162df7fabf4213c71179",
       "ci_status": "completed",
@@ -52970,18 +52989,18 @@
       "last_registration_id": "nagasaki-pref-yearbook-2025-01c85e2fa042f775d794"
     },
     "oita-city-yearbook-2016": {
-      "read": 7,
-      "complete": 7,
-      "readback": 7,
+      "read": 14,
+      "complete": 14,
+      "readback": 14,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 61.847,
+      "acquisition_and_scan_seconds": 122.957,
       "holds": [],
-      "archive_commit": "2c695fe5273c1bbb2d5d56fcf24588cd1bfece07",
-      "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2016-recovery-20261211T080406-154.json",
+      "archive_commit": "b4978d5b51be530ef564be3ccf9432b5baac35ba",
+      "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2016-recovery-20261211T080512-161.json",
       "source_page": "https://www.city.oita.oita.jp/o001/shisejoho/annai/1481525535952.html",
-      "last_source_url": "https://www.city.oita.oita.jp/o001/shisejoho/annai/documents/21-147.xlsx",
-      "last_registration_id": "oita-city-yearbook-2016-eb4f8c8c12afdc1ec9d1"
+      "last_source_url": "https://www.city.oita.oita.jp/o001/shisejoho/annai/documents/99-4.xlsx",
+      "last_registration_id": "oita-city-yearbook-2016-ab5dbe5a11e069644db5"
     },
     "kumamoto-city-yearbook-2016": {
       "read": 7,
