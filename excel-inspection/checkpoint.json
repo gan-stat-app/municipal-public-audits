@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-11T03:54:52.359Z",
-  "archive_parent_commit": "f01e4ea330e7ff36647cec830feda87c08bab97a",
+  "checked_at_utc": "2026-12-11T03:55:04.092Z",
+  "archive_parent_commit": "1dd27be91ef14b44a154fdb95ce8949ddc8c7222",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -1592,13 +1592,13 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-11T03:54:51.989Z",
+      "checked_at_utc": "2026-12-11T03:55:03.749Z",
       "active_publication_pr": null,
       "ready_registrations": 752,
-      "status": "publication_verified",
+      "status": "awaiting_publication_window",
       "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
       "held_registrations": 108,
-      "site_publication_increment": 580,
+      "site_publication_increment": 1127,
       "ci_run": 48708592541,
       "workers_deployment": {
         "id": "58571bba-deae-463f-a44f-b1deac51642f",
@@ -1611,16 +1611,16 @@
       },
       "most_recent_published_pr": 1246,
       "ready_registrations_by_prefecture": {
-        "11": 109,
-        "18": 717,
-        "31": 155,
-        "43": 158,
-        "44": 160
+        "11": 21,
+        "18": 582,
+        "31": 36,
+        "43": 57,
+        "44": 56
       },
       "ready_reconciled_main_commit": "a632a781b9d6166583d33708df028302dd3edaab",
       "held_source_page_count": 153,
-      "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
-      "active_selected_registrations": 547,
+      "next_operation": "Resume the recorded source positions and publish at the applicable threshold.",
+      "active_selected_registrations": 0,
       "ready_not_selected_for_active_publication": 752,
       "run_started_at_utc": "2026-12-11T02:57:51.020298Z",
       "ci_head": "6b9922549799092de35a2720c8dee9f8aa987d77",
@@ -46741,8 +46741,8 @@
   },
   "last_inspection_summary": {
     "run_started_at_utc": "2026-12-11T02:57:51.020298Z",
-    "run_finished_at_utc": "2026-12-11T03:50:27.020Z",
-    "wall_duration_seconds": 3156,
+    "run_finished_at_utc": "2026-12-11T03:55:03.749Z",
+    "wall_duration_seconds": 3433,
     "first_valid_retrieval": "2026-12-11T12:00:29+09:00",
     "last_valid_retrieval": "2026-12-11T12:44:06+09:00",
     "retrieval_span_seconds": 2617,
@@ -46775,7 +46775,7 @@
       "43": 275,
       "44": 295
     },
-    "published_registrations": 580,
+    "published_registrations": 1127,
     "site_publications": [
       {
         "number": 1244,
@@ -46812,6 +46812,25 @@
           "44": 720
         },
         "merge": "465c5cd69eef717129457899619194734fbd1874"
+      },
+      {
+        "number": 1246,
+        "count": 547,
+        "counts": {
+          "11": 88,
+          "18": 135,
+          "31": 119,
+          "43": 101,
+          "44": 104
+        },
+        "totals": {
+          "11": 1376,
+          "18": 474,
+          "31": 4988,
+          "43": 1947,
+          "44": 824
+        },
+        "merge": "a632a781b9d6166583d33708df028302dd3edaab"
       }
     ],
     "carry_in_publication_reconciled": [
@@ -46841,7 +46860,7 @@
     "previous_ready_registrations": 583,
     "new_ready_registrations": 1800,
     "complete_records_with_publication_held": 0,
-    "ready_after_publication": 1299,
+    "ready_after_publication": 752,
     "ready_not_selected_for_active_publication": 752,
     "partial_or_failed_attempts": [
       {
@@ -51360,7 +51379,7 @@
       "duplicate_workbooks_excluded": 8,
       "last_record_commit": "731ab044df11c1a1ca664cf91c01b8be326f5dfb",
       "last_evidence_path": "excel-inspection/acquisition/kumamoto-city-yearbook-2022-recovery-20261211T031359-213.json",
-      "verified_at_utc": "2026-12-11T03:50:27.020Z",
+      "verified_at_utc": "2026-12-11T03:55:03.749Z",
       "scope": "確認した公式掲載範囲のExcel配布URL"
     },
     "oita-city-yearbook-2022": {
@@ -51369,7 +51388,7 @@
       "duplicate_workbooks_excluded": 0,
       "last_record_commit": "6c5eb5373b11672508b0cba5cde8d1b4a24b5ad6",
       "last_evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2022-recovery-20261211T032009-167.json",
-      "verified_at_utc": "2026-12-11T03:50:27.020Z",
+      "verified_at_utc": "2026-12-11T03:55:03.749Z",
       "scope": "確認した公式掲載範囲のExcel配布URL"
     },
     "saitama-city-yearbook-2017": {
@@ -51378,7 +51397,7 @@
       "duplicate_workbooks_excluded": 0,
       "last_record_commit": "9522de9bd0e89c9a0363bbb912abccc8ba28e2c8",
       "last_evidence_path": "excel-inspection/acquisition/saitama-city-yearbook-2017-recovery-20261211T030301-21.json",
-      "verified_at_utc": "2026-12-11T03:50:27.020Z",
+      "verified_at_utc": "2026-12-11T03:55:03.749Z",
       "scope": "確認した公式掲載範囲のExcel配布URL"
     },
     "tottori-yearbook-2005": {
@@ -51387,7 +51406,7 @@
       "duplicate_workbooks_excluded": 0,
       "last_record_commit": "48a0a3157deafb7aa74bb980e324542a0e2d8431",
       "last_evidence_path": "excel-inspection/acquisition/tottori-yearbook-2005-recovery-20261211T034005-266.json",
-      "verified_at_utc": "2026-12-11T03:50:27.020Z",
+      "verified_at_utc": "2026-12-11T03:55:03.749Z",
       "scope": "確認した公式掲載範囲のExcel配布URL"
     },
     "saitama-city-yearbook-2016": {
@@ -51396,7 +51415,7 @@
       "duplicate_workbooks_excluded": 3,
       "last_record_commit": "91697578101cd570676c5c4abea0ce1ab28ffd05",
       "last_evidence_path": "excel-inspection/acquisition/saitama-city-yearbook-2016-recovery-20261211T030935-21.json",
-      "verified_at_utc": "2026-12-11T03:50:27.020Z",
+      "verified_at_utc": "2026-12-11T03:55:03.749Z",
       "scope": "確認した公式掲載範囲のExcel配布URL"
     },
     "fukui-city-yearbook-official-zip": {
@@ -51405,7 +51424,7 @@
       "duplicate_workbooks_excluded": 4,
       "last_record_commit": "14b41244510fc2d318494403edbbaa703114eb62",
       "last_evidence_path": "excel-inspection/acquisition/fukui-city-yearbook-official-zip-recovery-20261211T031325-98.json",
-      "verified_at_utc": "2026-12-11T03:50:27.020Z",
+      "verified_at_utc": "2026-12-11T03:55:03.749Z",
       "scope": "確認した公式掲載範囲のExcel配布URL"
     },
     "oita-city-yearbook-2021": {
@@ -51414,7 +51433,7 @@
       "duplicate_workbooks_excluded": 8,
       "last_record_commit": "c2d20de25981a8f985071401f8cfbe586c28e6ba",
       "last_evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2021-recovery-20261211T034514-161.json",
-      "verified_at_utc": "2026-12-11T03:50:27.020Z",
+      "verified_at_utc": "2026-12-11T03:55:03.749Z",
       "scope": "確認した公式掲載範囲のExcel配布URL"
     },
     "saitama-city-yearbook-2015": {
@@ -51423,7 +51442,7 @@
       "duplicate_workbooks_excluded": 0,
       "last_record_commit": "03b857ca4521a303869e59bc70ca83c7403ed074",
       "last_evidence_path": "excel-inspection/acquisition/saitama-city-yearbook-2015-recovery-20261211T032326-21.json",
-      "verified_at_utc": "2026-12-11T03:50:27.020Z",
+      "verified_at_utc": "2026-12-11T03:55:03.749Z",
       "scope": "確認した公式掲載範囲のExcel配布URL"
     },
     "saitama-city-yearbook-2014": {
@@ -51432,7 +51451,7 @@
       "duplicate_workbooks_excluded": 0,
       "last_record_commit": "ec8f8bd45f6d8a7a148a3afbbbec8cf61cbc995f",
       "last_evidence_path": "excel-inspection/acquisition/saitama-city-yearbook-2014-recovery-20261211T032355-21.json",
-      "verified_at_utc": "2026-12-11T03:50:27.020Z",
+      "verified_at_utc": "2026-12-11T03:55:03.749Z",
       "scope": "確認した公式掲載範囲のExcel配布URL"
     },
     "fukui-city-yearbook-official-zip-earlier": {
@@ -51441,7 +51460,7 @@
       "duplicate_workbooks_excluded": 1,
       "last_record_commit": "49657b50e6546f4220117e98c354cacc2bbf493c",
       "last_evidence_path": "excel-inspection/acquisition/fukui-city-yearbook-official-zip-earlier-recovery-20261211T032515-77.json",
-      "verified_at_utc": "2026-12-11T03:50:27.020Z",
+      "verified_at_utc": "2026-12-11T03:55:03.749Z",
       "scope": "確認した公式掲載範囲のExcel配布URL"
     },
     "saitama-city-yearbook-2013": {
@@ -51450,7 +51469,7 @@
       "duplicate_workbooks_excluded": 0,
       "last_record_commit": "bf9b08d192d9848db82b31b735b2ac9d584647d2",
       "last_evidence_path": "excel-inspection/acquisition/saitama-city-yearbook-2013-recovery-20261211T032917-21.json",
-      "verified_at_utc": "2026-12-11T03:50:27.020Z",
+      "verified_at_utc": "2026-12-11T03:55:03.749Z",
       "scope": "確認した公式掲載範囲のExcel配布URL"
     },
     "saitama-city-yearbook-2012": {
@@ -51459,7 +51478,7 @@
       "duplicate_workbooks_excluded": 0,
       "last_record_commit": "84269795fb2576083022d5ac6b709a017930b569",
       "last_evidence_path": "excel-inspection/acquisition/saitama-city-yearbook-2012-recovery-20261211T033648-14.json",
-      "verified_at_utc": "2026-12-11T03:50:27.020Z",
+      "verified_at_utc": "2026-12-11T03:55:03.749Z",
       "scope": "確認した公式掲載範囲のExcel配布URL"
     },
     "fukui-city-yearbook-official-zip-historic": {
@@ -51468,7 +51487,7 @@
       "duplicate_workbooks_excluded": 0,
       "last_record_commit": "b774948f5af50aeaefd7b526632c590cebccf5c2",
       "last_evidence_path": "excel-inspection/acquisition/fukui-city-yearbook-official-zip-historic-recovery-20261211T034951-630.json",
-      "verified_at_utc": "2026-12-11T03:50:27.020Z",
+      "verified_at_utc": "2026-12-11T03:55:03.749Z",
       "scope": "確認した公式掲載範囲のExcel配布URL"
     },
     "saitama-city-yearbook-2011": {
@@ -51477,7 +51496,7 @@
       "duplicate_workbooks_excluded": 0,
       "last_record_commit": "9d588c7436e95704c980f187ea644ccb79fe6c6b",
       "last_evidence_path": "excel-inspection/acquisition/saitama-city-yearbook-2011-recovery-20261211T034709-14.json",
-      "verified_at_utc": "2026-12-11T03:50:27.020Z",
+      "verified_at_utc": "2026-12-11T03:55:03.749Z",
       "scope": "確認した公式掲載範囲のExcel配布URL"
     }
   },
