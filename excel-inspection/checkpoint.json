@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-11T03:43:37.714Z",
-  "archive_parent_commit": "ff0c8076ea034e588967d896003e59aa2a672a43",
+  "checked_at_utc": "2026-12-11T03:43:44.175Z",
+  "archive_parent_commit": "fbdfd77ab35f38e9a02c756560142368f339073c",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "465c5cd69eef717129457899619194734fbd1874",
     "last_processed_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
-    "ready_registration_count": 823,
+    "ready_registration_count": 830,
     "ready_batches": [
       {
         "prefecture_code": "31",
@@ -2371,6 +2371,25 @@
         "evidence_path": "excel-inspection/acquisition/fukui-city-yearbook-official-zip-historic-recovery-20261211T034334-210.json",
         "archive_commit": "ff0c8076ea034e588967d896003e59aa2a672a43",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "31",
+        "first_ready_at_utc": "2026-12-11T03:43:44.175Z",
+        "count": 7,
+        "registration_ids": [
+          "tottori-yearbook-2004-cf99b65b2ac5b61225d9",
+          "tottori-yearbook-2004-b02789d9a39adcc60168",
+          "tottori-yearbook-2004-971966f07b0cf027806c",
+          "tottori-yearbook-2004-676e36f1d16339969d5d",
+          "tottori-yearbook-2004-81fad6adbcfbea0ba467",
+          "tottori-yearbook-2004-1d87a5f82dc97799f0b1",
+          "tottori-yearbook-2004-0bd30f29e5bc61ccaaae"
+        ],
+        "batch_sha256": "91c5c04e67e9258fe2cba98136f25792dca1206d57bc1837b16e76249d15df8c",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2004-recovery-20261211T034342-0.json",
+        "archive_commit": "fbdfd77ab35f38e9a02c756560142368f339073c",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2411,9 +2430,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-11T03:43:37.714Z",
+      "checked_at_utc": "2026-12-11T03:43:44.175Z",
       "active_publication_pr": 1246,
-      "ready_registrations": 823,
+      "ready_registrations": 830,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
       "held_registrations": 108,
@@ -2432,7 +2451,7 @@
       "ready_registrations_by_prefecture": {
         "11": 88,
         "18": 303,
-        "31": 138,
+        "31": 145,
         "43": 148,
         "44": 146
       },
@@ -2440,7 +2459,7 @@
       "held_source_page_count": 153,
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 547,
-      "ready_not_selected_for_active_publication": 276,
+      "ready_not_selected_for_active_publication": 283,
       "run_started_at_utc": "2026-12-11T02:57:51.020298Z",
       "ci_head": "368342b1ddb214f58877af10e3d31553f6414c87",
       "ci_status": "completed",
@@ -47640,6 +47659,20 @@
       "source_page": "https://www.city.fukui.lg.jp/sisei/tokei/fukuisi/p026881.html",
       "last_source_url": "https://www.city.fukui.lg.jp/sisei/tokei/fukuisi/p026881_d/fil/H24.zip",
       "last_registration_id": "fukui-city-yearbook-official-zip-historic-ee79db20c2d063df9d-162"
+    },
+    "tottori-yearbook-2004": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 61.532,
+      "holds": [],
+      "archive_commit": "fbdfd77ab35f38e9a02c756560142368f339073c",
+      "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2004-recovery-20261211T034342-0.json",
+      "source_page": "https://www.pref.tottori.lg.jp/37101.htm",
+      "last_source_url": "https://www.pref.tottori.lg.jp/secure/104216/00000120041013.xls",
+      "last_registration_id": "tottori-yearbook-2004-0bd30f29e5bc61ccaaae"
     }
   },
   "source_scope_holds": [
