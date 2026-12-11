@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-11T08:04:24.510Z",
-  "archive_parent_commit": "3cc32e398f54be128726992ce9f0be593ba90b36",
+  "checked_at_utc": "2026-12-11T08:05:04.899Z",
+  "archive_parent_commit": "8b663d2846fae0abe4915623356d39fabfd2c890",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "a99747f8a270aee7708c34daaed3041546ff90e3",
     "last_processed_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
-    "ready_registration_count": 557,
+    "ready_registration_count": 564,
     "ready_batches": [
       {
         "prefecture_code": "43",
@@ -1775,6 +1775,25 @@
         "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2001-recovery-20261211T080422-48.json",
         "archive_commit": "3cc32e398f54be128726992ce9f0be593ba90b36",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "42",
+        "first_ready_at_utc": "2026-12-11T08:05:04.899Z",
+        "count": 7,
+        "registration_ids": [
+          "nagasaki-pref-yearbook-2025-4a0ae12331f9b5bb94a1",
+          "nagasaki-pref-yearbook-2025-72502b412f32ca4543ef",
+          "nagasaki-pref-yearbook-2025-390e438d44d8ac31e268",
+          "nagasaki-pref-yearbook-2025-8dd519e8355c47cca504",
+          "nagasaki-pref-yearbook-2025-700c6f2ceaf392c735b9",
+          "nagasaki-pref-yearbook-2025-87ac75d53c155732b9fa",
+          "nagasaki-pref-yearbook-2025-01c85e2fa042f775d794"
+        ],
+        "batch_sha256": "36e493521cbcaea1dbee6a10ade5acc08b611dde5793e600c9d5e89688ef623f",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/nagasaki-pref-yearbook-2025-recovery-20261211T080502-252.json",
+        "archive_commit": "8b663d2846fae0abe4915623356d39fabfd2c890",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1867,9 +1886,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-11T08:04:24.510Z",
+      "checked_at_utc": "2026-12-11T08:05:04.899Z",
       "active_publication_pr": 1256,
-      "ready_registrations": 557,
+      "ready_registrations": 564,
       "status": "main_ci_pending",
       "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
       "held_registrations": 108,
@@ -1887,7 +1906,7 @@
       "most_recent_published_pr": 1255,
       "ready_registrations_by_prefecture": {
         "31": 90,
-        "42": 154,
+        "42": 161,
         "43": 136,
         "44": 154,
         "45": 23
@@ -1896,7 +1915,7 @@
       "held_source_page_count": 153,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 504,
-      "ready_not_selected_for_active_publication": 53,
+      "ready_not_selected_for_active_publication": 60,
       "run_started_at_utc": "2026-12-11T08:00:03.016414Z",
       "ci_head": "dd915ef8c4465e4b5bf7162df7fabf4213c71179",
       "ci_status": "completed",
@@ -52937,18 +52956,18 @@
   ],
   "current_inspection": {
     "nagasaki-pref-yearbook-2025": {
-      "read": 7,
-      "complete": 7,
-      "readback": 7,
+      "read": 14,
+      "complete": 14,
+      "readback": 14,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 61.806,
+      "acquisition_and_scan_seconds": 123.055,
       "holds": [],
-      "archive_commit": "33e3c3eb6413b15d277ae4a42a047d8701019ff4",
-      "evidence_path": "excel-inspection/acquisition/nagasaki-pref-yearbook-2025-recovery-20261211T080357-245.json",
+      "archive_commit": "8b663d2846fae0abe4915623356d39fabfd2c890",
+      "evidence_path": "excel-inspection/acquisition/nagasaki-pref-yearbook-2025-recovery-20261211T080502-252.json",
       "source_page": "https://www.pref.nagasaki.lg.jp/doc/44979.html",
-      "last_source_url": "https://www.pref.nagasaki.lg.jp/fs/7/6/7/8/_/23-1_________________.xlsx",
-      "last_registration_id": "nagasaki-pref-yearbook-2025-79e2c6c87b208539e727"
+      "last_source_url": "https://www.pref.nagasaki.lg.jp/fs/7/6/8/5/_/23-8_____________.xlsx",
+      "last_registration_id": "nagasaki-pref-yearbook-2025-01c85e2fa042f775d794"
     },
     "oita-city-yearbook-2016": {
       "read": 7,
