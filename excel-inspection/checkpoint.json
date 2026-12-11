@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-11T01:12:29.680Z",
-  "archive_parent_commit": "a2d523bfcb8ed8d839d9a42173faa4d1b35202fb",
+  "checked_at_utc": "2026-12-11T01:12:38.385Z",
+  "archive_parent_commit": "d3ccb0e14547daa09d8ee00c84423476e9c9f320",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "7f17bd7e61eef41b4901820688a35ae1ff8c95a7",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 251,
+    "ready_registration_count": 258,
     "ready_batches": [
       {
         "prefecture_code": "11",
@@ -707,6 +707,25 @@
         "evidence_path": "excel-inspection/acquisition/kakogawa-yearbook-2019-recovery-20261211T011227-143.json",
         "archive_commit": "a2d523bfcb8ed8d839d9a42173faa4d1b35202fb",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "31",
+        "first_ready_at_utc": "2026-12-11T01:12:38.385Z",
+        "count": 7,
+        "registration_ids": [
+          "tottori-yearbook-2006-a0b1b24377f06c4e40fc",
+          "tottori-yearbook-2006-c4488f082abdeae88d83",
+          "tottori-yearbook-2006-98746a78636d3a0c59e5",
+          "tottori-yearbook-2006-3975a032408c746cafca",
+          "tottori-yearbook-2006-97aae495d248ed985d86",
+          "tottori-yearbook-2006-246ed0f5448d6d74a52d",
+          "tottori-yearbook-2006-b982caea8dbd67818392"
+        ],
+        "batch_sha256": "df87a8947a3937f70340a40d7d8021c5d4c481ea5d770de79a769864cd0aa56f",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2006-recovery-20261211T011234-0.json",
+        "archive_commit": "d3ccb0e14547daa09d8ee00c84423476e9c9f320",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -719,9 +738,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-11T01:12:29.679Z",
+      "checked_at_utc": "2026-12-11T01:12:38.385Z",
       "active_publication_pr": null,
-      "ready_registrations": 251,
+      "ready_registrations": 258,
       "status": "awaiting_publication_window",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -741,14 +760,14 @@
         "11": 42,
         "26": 42,
         "28": 28,
-        "31": 29,
+        "31": 36,
         "43": 110
       },
       "ready_reconciled_main_commit": "e194e07b20f2dd139e215a5591eeeaedbe5e59f6",
       "held_source_page_count": 153,
       "next_operation": "熊本市統計書の確認済み再開位置と、取得保留の配布元の条件を確認し、公式Excelの検査を継続する。",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 251,
+      "ready_not_selected_for_active_publication": 258,
       "run_started_at_utc": "2026-12-11T01:03:38.360Z",
       "ci_head": "a25a63070f9ff08d791fba2446de6234b1de851e",
       "ci_status": "completed",
@@ -43532,6 +43551,20 @@
       "source_page": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/somubu/somuka/kakogawashitokeijoho/kakogawashitokeisho/r1toukeisho_1/27024.html",
       "last_source_url": "https://www.city.kakogawa.lg.jp/material/files/group/11/r1-13-07.xls",
       "last_registration_id": "kakogawa-yearbook-2019-7cb5cafeb23ea294212b"
+    },
+    "tottori-yearbook-2006": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 61.12,
+      "holds": [],
+      "archive_commit": "d3ccb0e14547daa09d8ee00c84423476e9c9f320",
+      "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2006-recovery-20261211T011234-0.json",
+      "source_page": "https://www.pref.tottori.lg.jp/37105.htm",
+      "last_source_url": "https://www.pref.tottori.lg.jp/secure/104336/00000120061013.xls",
+      "last_registration_id": "tottori-yearbook-2006-b982caea8dbd67818392"
     }
   },
   "source_scope_holds": [
