@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-11T06:37:58.084Z",
-  "archive_parent_commit": "818298f1579acf32fea7f5aaf662657374fac30b",
+  "checked_at_utc": "2026-12-11T06:38:04.911Z",
+  "archive_parent_commit": "e23fcf1bc12e6617a470d622ac3408cd858ae010",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "344255e310f1fdb6281edbef5daca8ed7cf264b1",
     "last_processed_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
-    "ready_registration_count": 846,
+    "ready_registration_count": 853,
     "ready_batches": [
       {
         "prefecture_code": "18",
@@ -2532,6 +2532,25 @@
         "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2018-recovery-20261211T063755-147.json",
         "archive_commit": "818298f1579acf32fea7f5aaf662657374fac30b",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "12",
+        "first_ready_at_utc": "2026-12-11T06:38:04.910Z",
+        "count": 7,
+        "registration_ids": [
+          "matsudo-city-yearbook-2021-fc19053e89b0f47c5fb1",
+          "matsudo-city-yearbook-2021-f119910fef3c00c777bf",
+          "matsudo-city-yearbook-2021-d8cdcfe13717ac5f48b8",
+          "matsudo-city-yearbook-2021-0db9ffef7a7ef763beab",
+          "matsudo-city-yearbook-2021-00ec63d7325f88b6e534",
+          "matsudo-city-yearbook-2021-3e3dfa68bba6888f2ce8",
+          "matsudo-city-yearbook-2021-8ddefa38b07a8f02f78f"
+        ],
+        "batch_sha256": "a33e6e90a9c3666a711d507ee33c7cad6e51977cdc2ad94673d702cd48dfbccf",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/matsudo-city-yearbook-2021-recovery-20261211T063802-0.json",
+        "archive_commit": "e23fcf1bc12e6617a470d622ac3408cd858ae010",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2607,9 +2626,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-11T06:37:58.084Z",
+      "checked_at_utc": "2026-12-11T06:38:04.910Z",
       "active_publication_pr": 1253,
-      "ready_registrations": 846,
+      "ready_registrations": 853,
       "status": "workers_delivery_pending",
       "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
       "held_registrations": 108,
@@ -2627,7 +2646,7 @@
       "most_recent_published_pr": 1250,
       "ready_registrations_by_prefecture": {
         "11": 104,
-        "12": 72,
+        "12": 79,
         "18": 81,
         "31": 151,
         "43": 219,
@@ -2637,7 +2656,7 @@
       "held_source_page_count": 153,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 504,
-      "ready_not_selected_for_active_publication": 342,
+      "ready_not_selected_for_active_publication": 349,
       "run_started_at_utc": "2026-12-11T06:01:51.526383Z",
       "ci_head": "ac659fc979fcdcedfea945a0940d0237750d729b",
       "ci_status": "completed",
@@ -51751,6 +51770,20 @@
       "source_page": "https://www.city.matsudo.chiba.jp/profile/jinkoutoukei/toukeisho/matudositoukeisyoR4.html",
       "last_source_url": "https://www.city.matsudo.chiba.jp/profile/jinkoutoukei/toukeisho/matudositoukeisyoR4.files/R4dai18syou.xlsx",
       "last_registration_id": "matsudo-city-yearbook-2022-aad821fcd72e48f12269"
+    },
+    "matsudo-city-yearbook-2021": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 59.038,
+      "holds": [],
+      "archive_commit": "e23fcf1bc12e6617a470d622ac3408cd858ae010",
+      "evidence_path": "excel-inspection/acquisition/matsudo-city-yearbook-2021-recovery-20261211T063802-0.json",
+      "source_page": "https://www.city.matsudo.chiba.jp/profile/jinkoutoukei/toukeisho/matudositoukeisyoR2.html",
+      "last_source_url": "https://www.city.matsudo.chiba.jp/profile/jinkoutoukei/toukeisho/matudositoukeisyoR2.files/R3_dai07syou.xlsx",
+      "last_registration_id": "matsudo-city-yearbook-2021-8ddefa38b07a8f02f78f"
     }
   },
   "source_scope_holds": [
