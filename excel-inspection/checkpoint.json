@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-11T00:35:53.501Z",
-  "archive_parent_commit": "914a2b7394015ecc2e1fff985c96a951bfdea63c",
+  "checked_at_utc": "2026-12-11T00:37:51.360Z",
+  "archive_parent_commit": "f9b37f30241eda132af650065d5114af7b809b43",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "be129562350c250bbe0eb010ac578b30bfb1a6bb",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 506,
+    "ready_registration_count": 513,
     "ready_batches": [
       {
         "prefecture_code": "26",
@@ -1718,6 +1718,25 @@
         "pr": 1241,
         "pr_head": "a25a63070f9ff08d791fba2446de6234b1de851e",
         "target_commit": "a25a63070f9ff08d791fba2446de6234b1de851e"
+      },
+      {
+        "prefecture_code": "11",
+        "first_ready_at_utc": "2026-12-11T00:37:51.359Z",
+        "count": 7,
+        "registration_ids": [
+          "saitama-city-yearbook-2023-088cb119ad5838755b36",
+          "saitama-city-yearbook-2023-430a78221fd994198382",
+          "saitama-city-yearbook-2023-e26656c2c5fa28574f9c",
+          "saitama-city-yearbook-2023-61cbcb7c30ca7d58424c",
+          "saitama-city-yearbook-2023-dcae3deea9a5dea0b27a",
+          "saitama-city-yearbook-2023-c0b088b87724a4be65cd",
+          "saitama-city-yearbook-2023-b272a2c8341269f37545"
+        ],
+        "batch_sha256": "d649e9db374ea4c0e5f65f01fe2fed489c820a4c64a602090f996d1bf08b0fcb",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/saitama-city-yearbook-2023-recovery-20261211T003749-0.json",
+        "archive_commit": "f9b37f30241eda132af650065d5114af7b809b43",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1760,9 +1779,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-11T00:34:30.105Z",
+      "checked_at_utc": "2026-12-11T00:37:51.359Z",
       "active_publication_pr": 1241,
-      "ready_registrations": 506,
+      "ready_registrations": 513,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -1779,7 +1798,7 @@
       },
       "most_recent_published_pr": 1240,
       "ready_registrations_by_prefecture": {
-        "11": 42,
+        "11": 49,
         "26": 109,
         "28": 93,
         "31": 106,
@@ -1790,8 +1809,8 @@
       "ready_reconciled_main_commit": "be129562350c250bbe0eb010ac578b30bfb1a6bb",
       "held_source_page_count": 150,
       "next_operation": "Follow the fixed PR head through targeted CI.",
-      "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 506,
+      "active_selected_registrations": 506,
+      "ready_not_selected_for_active_publication": 7,
       "run_started_at_utc": "2026-12-10T23:59:16.817Z",
       "ci_head": "deff238d7c71496ec953d16e2ffde015da1014ff",
       "ci_status": "completed",
@@ -43747,6 +43766,20 @@
       "source_page": "https://www.city.ube.yamaguchi.jp/shisei/zaisei/1024742/1024804.html",
       "last_source_url": "https://www.city.ube.yamaguchi.jp/_res/projects/default_project/_page_/001/024/804/06_r4koukeikei_tyuukirenketu.xlsx",
       "last_registration_id": "ube-finance-fy2022-703e6f3973cafb8e87f2"
+    },
+    "saitama-city-yearbook-2023": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 70.155,
+      "holds": [],
+      "archive_commit": "f9b37f30241eda132af650065d5114af7b809b43",
+      "evidence_path": "excel-inspection/acquisition/saitama-city-yearbook-2023-recovery-20261211T003749-0.json",
+      "source_page": "https://www.city.saitama.lg.jp/006/013/001/005/p113458.html",
+      "last_source_url": "https://www.city.saitama.lg.jp/006/013/001/005/p113458_d/fil/7.xlsx",
+      "last_registration_id": "saitama-city-yearbook-2023-b272a2c8341269f37545"
     }
   },
   "source_scope_holds": [
