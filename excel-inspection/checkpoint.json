@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-11T01:08:40.279Z",
-  "archive_parent_commit": "1e395fa05a2279e6dcd7f73cbfb89bd3d22350a7",
+  "checked_at_utc": "2026-12-11T01:09:09.391Z",
+  "archive_parent_commit": "aa3e7224f68220f6bd0a6839311670c1f6236675",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "7f17bd7e61eef41b4901820688a35ae1ff8c95a7",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 180,
+    "ready_registration_count": 187,
     "ready_batches": [
       {
         "prefecture_code": "11",
@@ -504,6 +504,25 @@
         "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2007-recovery-20261211T010837-212.json",
         "archive_commit": "1e395fa05a2279e6dcd7f73cbfb89bd3d22350a7",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "28",
+        "first_ready_at_utc": "2026-12-11T01:09:09.391Z",
+        "count": 7,
+        "registration_ids": [
+          "kakogawa-yearbook-2019-a01cb481fee400f8d8c2",
+          "kakogawa-yearbook-2019-8d75ccf1f133464a0508",
+          "kakogawa-yearbook-2019-27d87910ad407a5d3a1a",
+          "kakogawa-yearbook-2019-fa486db111a409fb3e70",
+          "kakogawa-yearbook-2019-a23d83d71216baf8319f",
+          "kakogawa-yearbook-2019-84ee2754e644b36f14fa",
+          "kakogawa-yearbook-2019-5e3f6796d19f72824847"
+        ],
+        "batch_sha256": "ae6a3315f354e98713b894df0a8f0fa02fe74e042ab94a265710db2c45861376",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/kakogawa-yearbook-2019-recovery-20261211T010906-129.json",
+        "archive_commit": "aa3e7224f68220f6bd0a6839311670c1f6236675",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -516,9 +535,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-11T01:08:40.279Z",
+      "checked_at_utc": "2026-12-11T01:09:09.391Z",
       "active_publication_pr": null,
-      "ready_registrations": 180,
+      "ready_registrations": 187,
       "status": "awaiting_publication_window",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -537,7 +556,7 @@
       "ready_registrations_by_prefecture": {
         "11": 42,
         "26": 21,
-        "28": 7,
+        "28": 14,
         "31": 21,
         "43": 89
       },
@@ -545,7 +564,7 @@
       "held_source_page_count": 153,
       "next_operation": "熊本市統計書の確認済み再開位置と、取得保留の配布元の条件を確認し、公式Excelの検査を継続する。",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 180,
+      "ready_not_selected_for_active_publication": 187,
       "run_started_at_utc": "2026-12-11T01:03:38.360Z",
       "ci_head": "a25a63070f9ff08d791fba2446de6234b1de851e",
       "ci_status": "completed",
@@ -43317,18 +43336,18 @@
       "last_registration_id": "tottori-yearbook-2007-7c6676ea6c521dacf740"
     },
     "kakogawa-yearbook-2019": {
-      "read": 7,
-      "complete": 7,
-      "readback": 7,
+      "read": 14,
+      "complete": 14,
+      "readback": 14,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 61.742,
+      "acquisition_and_scan_seconds": 124.893,
       "holds": [],
-      "archive_commit": "bfd6850bfc188e2246f0d92c91f8293d05ab3114",
-      "evidence_path": "excel-inspection/acquisition/kakogawa-yearbook-2019-recovery-20261211T010802-122.json",
+      "archive_commit": "aa3e7224f68220f6bd0a6839311670c1f6236675",
+      "evidence_path": "excel-inspection/acquisition/kakogawa-yearbook-2019-recovery-20261211T010906-129.json",
       "source_page": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/somubu/somuka/kakogawashitokeijoho/kakogawashitokeisho/r1toukeisho_1/27023.html",
-      "last_source_url": "https://www.city.kakogawa.lg.jp/material/files/group/11/r1-12-09n.xls",
-      "last_registration_id": "kakogawa-yearbook-2019-ca9b0110225de19a33ab"
+      "last_source_url": "https://www.city.kakogawa.lg.jp/material/files/group/11/r1-12-16.xls",
+      "last_registration_id": "kakogawa-yearbook-2019-5e3f6796d19f72824847"
     }
   },
   "source_scope_holds": [
