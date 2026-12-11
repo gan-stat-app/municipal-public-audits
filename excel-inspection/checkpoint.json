@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-11T10:32:11.388Z",
-  "archive_parent_commit": "87d79fbf82cd7449ff3fe211ce345084738fdc2e",
+  "checked_at_utc": "2026-12-11T10:32:21.564Z",
+  "archive_parent_commit": "1f9dc9146c2780645791b7ea2ad415a5f968dc7a",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "315ebd199a065441783e6177d33715de5ff0f1e4",
     "last_processed_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
-    "ready_registration_count": 415,
+    "ready_registration_count": 422,
     "ready_batches": [
       {
         "prefecture_code": "42",
@@ -1195,6 +1195,25 @@
         "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2012-recovery-20261211T103207-112.json",
         "archive_commit": "87d79fbf82cd7449ff3fe211ce345084738fdc2e",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "42",
+        "first_ready_at_utc": "2026-12-11T10:32:21.564Z",
+        "count": 7,
+        "registration_ids": [
+          "nagasaki-pref-yearbook-1969-162a011057aa325eaf9e",
+          "nagasaki-pref-yearbook-1969-e912b3166667d326ade9",
+          "nagasaki-pref-yearbook-1969-9e04fd557b1a569027b7",
+          "nagasaki-pref-yearbook-1969-a323e46399d11c1a2ce4",
+          "nagasaki-pref-yearbook-1969-60b4c8881464ab8544e1",
+          "nagasaki-pref-yearbook-1969-66033571b4ced5333ceb",
+          "nagasaki-pref-yearbook-1969-904291052099cb9038bb"
+        ],
+        "batch_sha256": "93a3025fa2236f46b656dad4a9e5a626e8948654efc2473076afd54c410b2638",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/nagasaki-pref-yearbook-1969-recovery-20261211T103218-35.json",
+        "archive_commit": "1f9dc9146c2780645791b7ea2ad415a5f968dc7a",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -1207,9 +1226,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-11T10:32:11.388Z",
+      "checked_at_utc": "2026-12-11T10:32:21.564Z",
       "active_publication_pr": null,
-      "ready_registrations": 415,
+      "ready_registrations": 422,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
       "held_registrations": 108,
@@ -1227,7 +1246,7 @@
       "most_recent_published_pr": 1260,
       "ready_registrations_by_prefecture": {
         "31": 151,
-        "42": 81,
+        "42": 88,
         "43": 37,
         "44": 145,
         "45": 1
@@ -1236,7 +1255,7 @@
       "held_source_page_count": 153,
       "next_operation": "Verify the targeted main workflow, Workers deployment, and live data for the merged commit.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 415,
+      "ready_not_selected_for_active_publication": 422,
       "run_started_at_utc": "2026-12-11T09:58:39.071159Z",
       "ci_head": "4d4e27cd82cd6033415d31484541b6866ef221e7",
       "ci_status": "completed",
@@ -55950,18 +55969,18 @@
       "last_registration_id": "oita-city-yearbook-2012-88bfc5dc5bf1113dbd7f"
     },
     "nagasaki-pref-yearbook-1969": {
-      "read": 35,
-      "complete": 35,
-      "readback": 35,
+      "read": 42,
+      "complete": 42,
+      "readback": 42,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 307.551,
+      "acquisition_and_scan_seconds": 369.067,
       "holds": [],
-      "archive_commit": "8304dc27bfaa9234b4ffea7100a11f6eedca63ac",
-      "evidence_path": "excel-inspection/acquisition/nagasaki-pref-yearbook-1969-recovery-20261211T103114-28.json",
+      "archive_commit": "1f9dc9146c2780645791b7ea2ad415a5f968dc7a",
+      "evidence_path": "excel-inspection/acquisition/nagasaki-pref-yearbook-1969-recovery-20261211T103218-35.json",
       "source_page": "https://www.pref.nagasaki.lg.jp/doc/page-120133.html",
-      "last_source_url": "https://www.pref.nagasaki.lg.jp/uploads/2013/12/1386292752.xls",
-      "last_registration_id": "nagasaki-pref-yearbook-1969-a16945c13972d214794d"
+      "last_source_url": "https://www.pref.nagasaki.lg.jp/uploads/2013/12/1386292972.xls",
+      "last_registration_id": "nagasaki-pref-yearbook-1969-904291052099cb9038bb"
     }
   },
   "source_scope_holds": [
