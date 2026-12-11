@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-11T21:16:05.759Z",
-  "archive_parent_commit": "79a379f0dcfbff364f0b762c8c5efeeb6c7d6d11",
+  "checked_at_utc": "2026-12-11T21:16:13.834Z",
+  "archive_parent_commit": "cc49da4a6d7178a916dd9da6c839438cfce53107",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "91ebdc55cd44969f09b20b36e745b1ac2d315d52",
     "last_processed_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-12T12:00:00+09:00",
-    "ready_registration_count": 818,
+    "ready_registration_count": 820,
     "ready_batches": [
       {
         "prefecture_code": "04",
@@ -4214,6 +4214,32 @@
         "evidence_path": "excel-inspection/acquisition/nagasaki-pref-yearbook-1980-recovery-20261211T211602-82.json",
         "archive_commit": "79a379f0dcfbff364f0b762c8c5efeeb6c7d6d11",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "23",
+        "first_ready_at_utc": "2026-12-11T21:16:11+00:00",
+        "count": 1,
+        "registration_ids": [
+          "aichi-pref-yearbook-2012-b1a929d207947ff3eced"
+        ],
+        "batch_sha256": "5efa57dbe1dd837a39f8d9ce39d0ba88285cd1856dcb5ff423d2908f3dacf912",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/aichi-pref-yearbook-2012-recovery-20261211T211611-270.json",
+        "archive_commit": "cc49da4a6d7178a916dd9da6c839438cfce53107",
+        "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "42",
+        "first_ready_at_utc": "2026-12-11T21:16:11+00:00",
+        "count": 1,
+        "registration_ids": [
+          "nagasaki-pref-yearbook-1980-c16eb621cb28da38356b"
+        ],
+        "batch_sha256": "f48e6dc28209f3fa5232289da74e278d3e096a1f45ab0ecb6427df70ae28f4ed",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/nagasaki-pref-yearbook-1980-recovery-20261211T211611-83.json",
+        "archive_commit": "cc49da4a6d7178a916dd9da6c839438cfce53107",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -4275,7 +4301,7 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-11T21:16:05.759Z",
+      "checked_at_utc": "2026-12-11T21:16:13.834Z",
       "active_publication_pr": 1274,
       "ready_registrations": 411,
       "status": "main_ci_pending",
@@ -4334,15 +4360,15 @@
       "active_publication_ci_run": 48837193741,
       "active_publication_ci_status": "in_progress",
       "active_publication_ci_conclusion": null,
-      "ready_registration_count": 818,
+      "ready_registration_count": 820,
       "ready_by_prefecture": {
-        "23": 215,
-        "42": 220,
+        "23": 216,
+        "42": 221,
         "44": 206,
         "04": 177
       },
       "selected_registration_count": 520,
-      "waiting_registration_count": 298
+      "waiting_registration_count": 300
     },
     "held_batches": [
       {
@@ -69485,12 +69511,12 @@
       "last_registration_id": "nagasaki-pref-yearbook-1979-296b2a9416fd52411058"
     },
     "aichi-pref-yearbook-2012": {
-      "read": 269,
-      "complete": 268,
-      "readback": 268,
+      "read": 270,
+      "complete": 269,
+      "readback": 269,
       "duplicate_count": 1,
       "duplicate_bytes": 77312,
-      "acquisition_and_scan_seconds": 2307.545,
+      "acquisition_and_scan_seconds": 2316.599,
       "holds": [
         {
           "source_url": "https://www.pref.aichi.jp/uploaded/attachment/41305.xls",
@@ -69501,25 +69527,25 @@
           "elapsed_seconds": 8.938
         }
       ],
-      "archive_commit": "79a379f0dcfbff364f0b762c8c5efeeb6c7d6d11",
-      "evidence_path": "excel-inspection/acquisition/aichi-pref-yearbook-2012-recovery-20261211T211602-269.json",
+      "archive_commit": "cc49da4a6d7178a916dd9da6c839438cfce53107",
+      "evidence_path": "excel-inspection/acquisition/aichi-pref-yearbook-2012-recovery-20261211T211611-270.json",
       "source_page": "https://www.pref.aichi.jp/soshiki/toukei/0000069504.html",
-      "last_source_url": "https://www.pref.aichi.jp/uploaded/attachment/41528.xls",
-      "last_registration_id": "aichi-pref-yearbook-2012-670f56904f29581694a9"
+      "last_source_url": "https://www.pref.aichi.jp/uploaded/attachment/41529.xls",
+      "last_registration_id": "aichi-pref-yearbook-2012-b1a929d207947ff3eced"
     },
     "oita-city-yearbook-2004": {
-      "read": 205,
+      "read": 206,
       "complete": 183,
       "readback": 183,
-      "duplicate_count": 22,
-      "duplicate_bytes": 449024,
-      "acquisition_and_scan_seconds": 1763.974,
+      "duplicate_count": 23,
+      "duplicate_bytes": 464384,
+      "acquisition_and_scan_seconds": 1773.153,
       "holds": [],
-      "archive_commit": "79a379f0dcfbff364f0b762c8c5efeeb6c7d6d11",
-      "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2004-recovery-20261211T211602-204.json",
+      "archive_commit": "cc49da4a6d7178a916dd9da6c839438cfce53107",
+      "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2004-recovery-20261211T211611-205.json",
       "source_page": "https://www.city.oita.oita.jp/o001/shisejoho/annai/1269482279328.html",
-      "last_source_url": "https://www.city.oita.oita.jp/o001/shisejoho/annai/documents/4baaefe0031.xls",
-      "last_registration_id": "oita-city-yearbook-2004-936331e5532aa36c4e44"
+      "last_source_url": "https://www.city.oita.oita.jp/o001/shisejoho/annai/documents/4baaefe0032.xls",
+      "last_registration_id": "oita-city-yearbook-2004-bb481a106b120eb8b9f1"
     },
     "sendai-city-yearbook-2019": {
       "read": 170,
@@ -69536,18 +69562,18 @@
       "last_registration_id": "sendai-city-yearbook-2019-f5f2020bfc832527df37"
     },
     "nagasaki-pref-yearbook-1980": {
-      "read": 83,
-      "complete": 83,
-      "readback": 83,
+      "read": 84,
+      "complete": 84,
+      "readback": 84,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 724.06,
+      "acquisition_and_scan_seconds": 732.972,
       "holds": [],
-      "archive_commit": "79a379f0dcfbff364f0b762c8c5efeeb6c7d6d11",
-      "evidence_path": "excel-inspection/acquisition/nagasaki-pref-yearbook-1980-recovery-20261211T211602-82.json",
+      "archive_commit": "cc49da4a6d7178a916dd9da6c839438cfce53107",
+      "evidence_path": "excel-inspection/acquisition/nagasaki-pref-yearbook-1980-recovery-20261211T211611-83.json",
       "source_page": "https://www.pref.nagasaki.lg.jp/doc/page-97449.html",
-      "last_source_url": "https://www.pref.nagasaki.lg.jp/uploads/2013/08/1375412596.xls",
-      "last_registration_id": "nagasaki-pref-yearbook-1980-e471c94eb7d108bc8004"
+      "last_source_url": "https://www.pref.nagasaki.lg.jp/uploads/2013/08/1375412802.xls",
+      "last_registration_id": "nagasaki-pref-yearbook-1980-c16eb621cb28da38356b"
     }
   },
   "source_scope_holds": [
