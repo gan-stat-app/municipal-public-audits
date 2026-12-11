@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-11T09:34:04.696Z",
-  "archive_parent_commit": "2fa73fb6d57b4d4840433b32c730687a0e403e7b",
+  "checked_at_utc": "2026-12-11T09:34:14.911Z",
+  "archive_parent_commit": "a972610c99d8e6dcd25b5364463b430e474ae17c",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "0c9dda743371785cdae0d898cb125f0c07ecc5ce",
     "last_processed_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
-    "ready_registration_count": 788,
+    "ready_registration_count": 795,
     "ready_batches": [
       {
         "prefecture_code": "42",
@@ -2429,6 +2429,25 @@
         "evidence_path": "excel-inspection/acquisition/kumamoto-city-yearbook-2014-recovery-20261211T093401-28.json",
         "archive_commit": "2fa73fb6d57b4d4840433b32c730687a0e403e7b",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "31",
+        "first_ready_at_utc": "2026-12-11T09:34:14.911Z",
+        "count": 7,
+        "registration_ids": [
+          "tottori-yearbook-1999-ed82c8e609e65822c9f7",
+          "tottori-yearbook-1999-cee6753433dfa540eae0",
+          "tottori-yearbook-1999-2ddf9259ee91fe6d744e",
+          "tottori-yearbook-1999-3eb3ecd31b1b40e050c2",
+          "tottori-yearbook-1999-ed155f3ff5c39692a8e2",
+          "tottori-yearbook-1999-ddbaebd2623c07c4df1f",
+          "tottori-yearbook-1999-e1da45a8a6666dca9470"
+        ],
+        "batch_sha256": "c041a265bfe37226075c8a8545ad36ff52485080f49e61c47104e39aa2d9ef4f",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/tottori-yearbook-1999-recovery-20261211T093411-0.json",
+        "archive_commit": "a972610c99d8e6dcd25b5364463b430e474ae17c",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2469,9 +2488,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-11T09:34:04.696Z",
+      "checked_at_utc": "2026-12-11T09:34:14.911Z",
       "active_publication_pr": 1259,
-      "ready_registrations": 788,
+      "ready_registrations": 795,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
       "held_registrations": 108,
@@ -2488,7 +2507,7 @@
       },
       "most_recent_published_pr": 1258,
       "ready_registrations_by_prefecture": {
-        "31": 182,
+        "31": 189,
         "42": 199,
         "43": 180,
         "44": 202,
@@ -2498,7 +2517,7 @@
       "held_source_page_count": 153,
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 504,
-      "ready_not_selected_for_active_publication": 284,
+      "ready_not_selected_for_active_publication": 291,
       "run_started_at_utc": "2026-12-11T09:03:22.356815Z",
       "ci_head": "13c92d258c1e6a559dc384524899991336cbc3cc",
       "ci_status": "completed",
@@ -55812,6 +55831,20 @@
       "source_page": "https://www.city.kumamoto.jp/kiji0038477/index.html",
       "last_source_url": "https://www.city.kumamoto.jp/kiji0038477/5_8477_89325_up_PGMQTNOX.xls",
       "last_registration_id": "kumamoto-city-yearbook-2014-4a2c6603545224a2f930"
+    },
+    "tottori-yearbook-1999": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 66.175,
+      "holds": [],
+      "archive_commit": "a972610c99d8e6dcd25b5364463b430e474ae17c",
+      "evidence_path": "excel-inspection/acquisition/tottori-yearbook-1999-recovery-20261211T093411-0.json",
+      "source_page": "https://www.pref.tottori.lg.jp/40268.htm",
+      "last_source_url": "https://www.pref.tottori.lg.jp/secure/113835/00000119991013.xls",
+      "last_registration_id": "tottori-yearbook-1999-e1da45a8a6666dca9470"
     }
   },
   "source_scope_holds": [
