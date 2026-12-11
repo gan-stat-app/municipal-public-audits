@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-11T19:00:15.413Z",
-  "archive_parent_commit": "91f870920c1c401ea837fbd5fa269d112832662f",
+  "checked_at_utc": "2026-12-11T19:00:23.328Z",
+  "archive_parent_commit": "6bee393cf64e61313dfe4a4c4fe38be9f8b4dfa7",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "eb7bb3d2784fc21587ae1816fabbd0c60e8d8823",
     "last_processed_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-12T12:00:00+09:00",
-    "ready_registration_count": 596,
+    "ready_registration_count": 598,
     "ready_batches": [
       {
         "prefecture_code": "42",
@@ -2921,6 +2921,32 @@
         "evidence_path": "excel-inspection/acquisition/nagasaki-pref-yearbook-1974-recovery-20261211T190012-11.json",
         "archive_commit": "91f870920c1c401ea837fbd5fa269d112832662f",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "44",
+        "first_ready_at_utc": "2026-12-11T19:00:20+00:00",
+        "count": 1,
+        "registration_ids": [
+          "oita-city-yearbook-2007-3cafc311b8ee46b7545a"
+        ],
+        "batch_sha256": "4b0aa2f1991fad3126e6beefc2ad4d203748dcb3216d1d52ab9af5629c225059",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2007-recovery-20261211T190020-198.json",
+        "archive_commit": "6bee393cf64e61313dfe4a4c4fe38be9f8b4dfa7",
+        "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "42",
+        "first_ready_at_utc": "2026-12-11T19:00:20+00:00",
+        "count": 1,
+        "registration_ids": [
+          "nagasaki-pref-yearbook-1974-008d126ae459178b29f6"
+        ],
+        "batch_sha256": "1abc9742a266142578dce30dc6d819a1e4df106b009f582d2d9c189e9e6959ae",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/nagasaki-pref-yearbook-1974-recovery-20261211T190020-12.json",
+        "archive_commit": "6bee393cf64e61313dfe4a4c4fe38be9f8b4dfa7",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2985,7 +3011,7 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-11T19:00:15.413Z",
+      "checked_at_utc": "2026-12-11T19:00:23.328Z",
       "active_publication_pr": 1270,
       "ready_registrations": 138,
       "status": "main_ci_pending",
@@ -3044,15 +3070,15 @@
       "active_publication_ci_run": 48837193741,
       "active_publication_ci_status": "in_progress",
       "active_publication_ci_conclusion": null,
-      "ready_registration_count": 596,
+      "ready_registration_count": 598,
       "ready_by_prefecture": {
         "23": 149,
-        "42": 141,
-        "44": 163,
+        "42": 142,
+        "44": 164,
         "04": 143
       },
       "selected_registration_count": 503,
-      "waiting_registration_count": 93
+      "waiting_registration_count": 95
     },
     "held_batches": [
       {
@@ -62733,32 +62759,32 @@
       "last_registration_id": "sendai-city-yearbook-2017-0688c941605e8bbc615e"
     },
     "oita-city-yearbook-2007": {
-      "read": 198,
-      "complete": 198,
-      "readback": 198,
+      "read": 199,
+      "complete": 199,
+      "readback": 199,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 1752.28,
+      "acquisition_and_scan_seconds": 1762.67,
       "holds": [],
-      "archive_commit": "91f870920c1c401ea837fbd5fa269d112832662f",
-      "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2007-recovery-20261211T190012-197.json",
+      "archive_commit": "6bee393cf64e61313dfe4a4c4fe38be9f8b4dfa7",
+      "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2007-recovery-20261211T190020-198.json",
       "source_page": "https://www.city.oita.oita.jp/o001/shisejoho/annai/1269510991322.html",
-      "last_source_url": "https://www.city.oita.oita.jp/o001/shisejoho/annai/documents/4bab3e19199.xls",
-      "last_registration_id": "oita-city-yearbook-2007-1026c4c4bb135f481d48"
+      "last_source_url": "https://www.city.oita.oita.jp/o001/shisejoho/annai/documents/4bab3e19200.xls",
+      "last_registration_id": "oita-city-yearbook-2007-3cafc311b8ee46b7545a"
     },
     "nagasaki-pref-yearbook-1974": {
-      "read": 12,
-      "complete": 12,
-      "readback": 12,
+      "read": 13,
+      "complete": 13,
+      "readback": 13,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 108.542,
+      "acquisition_and_scan_seconds": 116.564,
       "holds": [],
-      "archive_commit": "91f870920c1c401ea837fbd5fa269d112832662f",
-      "evidence_path": "excel-inspection/acquisition/nagasaki-pref-yearbook-1974-recovery-20261211T190012-11.json",
+      "archive_commit": "6bee393cf64e61313dfe4a4c4fe38be9f8b4dfa7",
+      "evidence_path": "excel-inspection/acquisition/nagasaki-pref-yearbook-1974-recovery-20261211T190020-12.json",
       "source_page": "https://www.pref.nagasaki.lg.jp/doc/page-114503.html",
-      "last_source_url": "https://www.pref.nagasaki.lg.jp/uploads/2013/11/1384231775.xls",
-      "last_registration_id": "nagasaki-pref-yearbook-1974-ada2a7296a7ce39cfdc3"
+      "last_source_url": "https://www.pref.nagasaki.lg.jp/uploads/2013/11/1384231841.xls",
+      "last_registration_id": "nagasaki-pref-yearbook-1974-008d126ae459178b29f6"
     }
   },
   "source_scope_holds": [
