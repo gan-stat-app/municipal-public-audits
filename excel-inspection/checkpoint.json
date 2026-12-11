@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-11T07:13:54.022Z",
-  "archive_parent_commit": "730c3e625807b7a89e1000717f6b444ba14fe5c3",
+  "checked_at_utc": "2026-12-11T07:14:00.735Z",
+  "archive_parent_commit": "7b28116ea501cd5c202c590fabe376ff873add8c",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "cced30f092b45446b251ceac01ba46a1636a10be",
     "last_processed_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
-    "ready_registration_count": 794,
+    "ready_registration_count": 801,
     "ready_batches": [
       {
         "prefecture_code": "43",
@@ -2555,6 +2555,25 @@
         "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2017-recovery-20261211T071351-113.json",
         "archive_commit": "730c3e625807b7a89e1000717f6b444ba14fe5c3",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "42",
+        "first_ready_at_utc": "2026-12-11T07:14:00.735Z",
+        "count": 7,
+        "registration_ids": [
+          "nagasaki-pref-yearbook-2025-681db99d2ba59d211cf1",
+          "nagasaki-pref-yearbook-2025-2c43a22e6a4fff163c56",
+          "nagasaki-pref-yearbook-2025-d9ca7e1d98bd79859946",
+          "nagasaki-pref-yearbook-2025-e79b58da640fcb6f6f1f",
+          "nagasaki-pref-yearbook-2025-65465d59f5a11fb5028c",
+          "nagasaki-pref-yearbook-2025-5f1de72aade0354b8067",
+          "nagasaki-pref-yearbook-2025-dd2ca04d8a702c32b982"
+        ],
+        "batch_sha256": "f1f14cc9b5be99c5fc2f3322c4d3d6bbfadd05ce61c360e58a8a673e7733db68",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/nagasaki-pref-yearbook-2025-recovery-20261211T071358-0.json",
+        "archive_commit": "7b28116ea501cd5c202c590fabe376ff873add8c",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2630,9 +2649,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-11T07:13:54.022Z",
+      "checked_at_utc": "2026-12-11T07:14:00.735Z",
       "active_publication_pr": 1254,
-      "ready_registrations": 794,
+      "ready_registrations": 801,
       "status": "main_ci_pending",
       "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
       "held_registrations": 108,
@@ -2652,6 +2671,7 @@
         "11": 14,
         "12": 109,
         "31": 194,
+        "42": 7,
         "43": 238,
         "44": 239
       },
@@ -2659,7 +2679,7 @@
       "held_source_page_count": 153,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 502,
-      "ready_not_selected_for_active_publication": 292,
+      "ready_not_selected_for_active_publication": 299,
       "run_started_at_utc": "2026-12-11T06:57:14.903776Z",
       "ci_head": "10d1d6a97e43d37bf4dc136bbb6b67cda52f37c7",
       "ci_status": "completed",
@@ -52299,6 +52319,20 @@
       "source_page": "https://www.city.kashiwa.lg.jp/somukanzai/shiseijoho/toukei/tokeishiryo/excel.html",
       "last_source_url": "https://www.city.kashiwa.lg.jp/documents/3712/chapter_17.xlsx",
       "last_registration_id": "kashiwa-city-yearbook-2025-4bddda254b30d9f6e7e2"
+    },
+    "nagasaki-pref-yearbook-2025": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 66.023,
+      "holds": [],
+      "archive_commit": "7b28116ea501cd5c202c590fabe376ff873add8c",
+      "evidence_path": "excel-inspection/acquisition/nagasaki-pref-yearbook-2025-recovery-20261211T071358-0.json",
+      "source_page": "https://www.pref.nagasaki.lg.jp/doc/44979.html",
+      "last_source_url": "https://www.pref.nagasaki.lg.jp/fs/7/0/4/2/_/1-6_____.xlsx",
+      "last_registration_id": "nagasaki-pref-yearbook-2025-dd2ca04d8a702c32b982"
     }
   },
   "source_scope_holds": [
