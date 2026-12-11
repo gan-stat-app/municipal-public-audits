@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-11T10:04:05.385Z",
-  "archive_parent_commit": "ebc706bbaee12a895c4dab94078b5eaa96addf6f",
+  "checked_at_utc": "2026-12-11T10:04:14.696Z",
+  "archive_parent_commit": "ad16a9c4fa166511c65163c574ba6058e054c980",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "315ebd199a065441783e6177d33715de5ff0f1e4",
     "last_processed_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
-    "ready_registration_count": 616,
+    "ready_registration_count": 623,
     "ready_batches": [
       {
         "prefecture_code": "43",
@@ -1954,6 +1954,25 @@
         "evidence_path": "excel-inspection/acquisition/kumamoto-city-yearbook-2014-recovery-20261211T100402-110.json",
         "archive_commit": "ebc706bbaee12a895c4dab94078b5eaa96addf6f",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "31",
+        "first_ready_at_utc": "2026-12-11T10:04:14.696Z",
+        "count": 7,
+        "registration_ids": [
+          "tottori-yearbook-1999-74d801896a579ff8b8cc",
+          "tottori-yearbook-1999-9f53dd9043f9b2ed5e6d",
+          "tottori-yearbook-1999-821d26a0f5317427211c",
+          "tottori-yearbook-1999-7821a04ce1f550b23870",
+          "tottori-yearbook-1999-a7cbf1fb4d017f95c0ad",
+          "tottori-yearbook-1999-5efe1b41f49562045447",
+          "tottori-yearbook-1999-7517976d0958108cb3f4"
+        ],
+        "batch_sha256": "028f539269676dde2282043987052b87d750dd434543a6602009ca161fa78ff8",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/tottori-yearbook-1999-recovery-20261211T100411-77.json",
+        "archive_commit": "ad16a9c4fa166511c65163c574ba6058e054c980",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2033,9 +2052,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-11T10:04:05.385Z",
+      "checked_at_utc": "2026-12-11T10:04:14.696Z",
       "active_publication_pr": 1260,
-      "ready_registrations": 616,
+      "ready_registrations": 623,
       "status": "main_ci_pending",
       "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
       "held_registrations": 108,
@@ -2052,7 +2071,7 @@
       },
       "most_recent_published_pr": 1259,
       "ready_registrations_by_prefecture": {
-        "31": 140,
+        "31": 147,
         "42": 163,
         "43": 137,
         "44": 172,
@@ -2062,7 +2081,7 @@
       "held_source_page_count": 153,
       "next_operation": "Verify the targeted main workflow, Workers deployment, and live data for the merged commit.",
       "active_selected_registrations": 535,
-      "ready_not_selected_for_active_publication": 81,
+      "ready_not_selected_for_active_publication": 88,
       "run_started_at_utc": "2026-12-11T09:58:39.071159Z",
       "ci_head": "f08e73548c0d06dab3830b2d308f06a8e0cfca8a",
       "ci_status": "completed",
@@ -55974,6 +55993,20 @@
       "source_page": "https://www.city.kumamoto.jp/kiji0038477/index.html",
       "last_source_url": "https://www.city.kumamoto.jp/kiji0038477/5_8477_89422_up_P5TLP5XY.xls",
       "last_registration_id": "kumamoto-city-yearbook-2014-9384f412a018b22c73a0"
+    },
+    "tottori-yearbook-1999": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 59.984,
+      "holds": [],
+      "archive_commit": "ad16a9c4fa166511c65163c574ba6058e054c980",
+      "evidence_path": "excel-inspection/acquisition/tottori-yearbook-1999-recovery-20261211T100411-77.json",
+      "source_page": "https://www.pref.tottori.lg.jp/40268.htm",
+      "last_source_url": "https://www.pref.tottori.lg.jp/secure/113824/00000119991090.xls",
+      "last_registration_id": "tottori-yearbook-1999-7517976d0958108cb3f4"
     }
   },
   "source_scope_holds": [
