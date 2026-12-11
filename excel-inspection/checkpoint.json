@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-11T00:08:59.298Z",
-  "archive_parent_commit": "cc7b5be2df904659c1a2490447aa6b1941cc431b",
+  "checked_at_utc": "2026-12-11T00:09:33.599Z",
+  "archive_parent_commit": "ae03276e8d408daed58126895e25c44183479f05",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "be129562350c250bbe0eb010ac578b30bfb1a6bb",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 772,
+    "ready_registration_count": 779,
     "ready_batches": [
       {
         "prefecture_code": "31",
@@ -2398,6 +2398,25 @@
         "evidence_path": "excel-inspection/acquisition/kakogawa-yearbook-2019-recovery-20261211T000855-85.json",
         "archive_commit": "cc7b5be2df904659c1a2490447aa6b1941cc431b",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "26",
+        "first_ready_at_utc": "2026-12-11T00:09:33.599Z",
+        "count": 7,
+        "registration_ids": [
+          "kyoto-city-current-yearbook-094ac2cf2a722dc283c3",
+          "kyoto-city-current-yearbook-d3ac75a715f283081726",
+          "kyoto-city-current-yearbook-640aef0a44cf0e948a92",
+          "kyoto-city-current-yearbook-76d538c8ed6b23109670",
+          "kyoto-city-current-yearbook-094f8a1bf84ff8c1198d",
+          "kyoto-city-current-yearbook-004dc5b5c55b588a5dbb",
+          "kyoto-city-current-yearbook-deedcb5f16cc419d3945"
+        ],
+        "batch_sha256": "18a59357fe272c9b9d2320212785c595235c00ef1de9faf50c1345abbbd992db",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/kyoto-city-current-yearbook-recovery-20261211T000930-341.json",
+        "archive_commit": "ae03276e8d408daed58126895e25c44183479f05",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2472,9 +2491,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-11T00:08:59.297Z",
+      "checked_at_utc": "2026-12-11T00:09:33.599Z",
       "active_publication_pr": 1240,
-      "ready_registrations": 772,
+      "ready_registrations": 779,
       "status": "main_ci_pending",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -2491,7 +2510,7 @@
       },
       "most_recent_published_pr": 1239,
       "ready_registrations_by_prefecture": {
-        "26": 215,
+        "26": 222,
         "28": 198,
         "31": 188,
         "44": 171
@@ -2500,7 +2519,7 @@
       "held_source_page_count": 150,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 500,
-      "ready_not_selected_for_active_publication": 272,
+      "ready_not_selected_for_active_publication": 279,
       "run_started_at_utc": "2026-12-10T23:59:16.817Z",
       "ci_head": "464acdb5838aeb5fef5667f3829d4ea2bdff2be4",
       "ci_status": "completed",
@@ -43582,18 +43601,18 @@
   ],
   "current_inspection": {
     "kyoto-city-current-yearbook": {
-      "read": 56,
-      "complete": 56,
-      "readback": 56,
+      "read": 63,
+      "complete": 63,
+      "readback": 63,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 506.897,
+      "acquisition_and_scan_seconds": 568.401,
       "holds": [],
-      "archive_commit": "dbb9517b22fba75e36d81dd6288a241ec9124ac6",
-      "evidence_path": "excel-inspection/acquisition/kyoto-city-current-yearbook-recovery-20261211T000840-334.json",
+      "archive_commit": "ae03276e8d408daed58126895e25c44183479f05",
+      "evidence_path": "excel-inspection/acquisition/kyoto-city-current-yearbook-recovery-20261211T000930-341.json",
       "source_page": "https://www2.city.kyoto.lg.jp/sogo/toukei/Publish/YearBook/index.html",
-      "last_source_url": "https://www2.city.kyoto.lg.jp/sogo/toukei/Publish/YearBook/Data/chap10/10_48.xlsx",
-      "last_registration_id": "kyoto-city-current-yearbook-ea4311afb106415e3495"
+      "last_source_url": "https://www2.city.kyoto.lg.jp/sogo/toukei/Publish/YearBook/Data/chap10/10_50_04_xx.xlsx",
+      "last_registration_id": "kyoto-city-current-yearbook-deedcb5f16cc419d3945"
     },
     "tottori-yearbook-2007": {
       "read": 56,
