@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-11T04:03:21.851Z",
-  "archive_parent_commit": "a2bab3b02c268d0e8f825d3850f2c98b98afd3b7",
+  "checked_at_utc": "2026-12-11T04:03:29.099Z",
+  "archive_parent_commit": "3aed757ad60829f47e56210b4b13ea7f3b80ab5c",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "a632a781b9d6166583d33708df028302dd3edaab",
     "last_processed_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
-    "ready_registration_count": 772,
+    "ready_registration_count": 786,
     "ready_batches": [
       {
         "prefecture_code": "31",
@@ -1840,6 +1840,32 @@
         "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2020-recovery-20261211T040319-0.json",
         "archive_commit": "a2bab3b02c268d0e8f825d3850f2c98b98afd3b7",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "18",
+        "first_ready_at_utc": "2026-12-11T04:03:29.099Z",
+        "count": 14,
+        "registration_ids": [
+          "fukui-city-yearbook-official-zip-h21-h19-507e3dd836e1694019-001",
+          "fukui-city-yearbook-official-zip-h21-h19-507e3dd836e1694019-002",
+          "fukui-city-yearbook-official-zip-h21-h19-507e3dd836e1694019-003",
+          "fukui-city-yearbook-official-zip-h21-h19-507e3dd836e1694019-004",
+          "fukui-city-yearbook-official-zip-h21-h19-507e3dd836e1694019-005",
+          "fukui-city-yearbook-official-zip-h21-h19-507e3dd836e1694019-006",
+          "fukui-city-yearbook-official-zip-h21-h19-507e3dd836e1694019-007",
+          "fukui-city-yearbook-official-zip-h21-h19-507e3dd836e1694019-008",
+          "fukui-city-yearbook-official-zip-h21-h19-507e3dd836e1694019-009",
+          "fukui-city-yearbook-official-zip-h21-h19-507e3dd836e1694019-010",
+          "fukui-city-yearbook-official-zip-h21-h19-507e3dd836e1694019-011",
+          "fukui-city-yearbook-official-zip-h21-h19-507e3dd836e1694019-012",
+          "fukui-city-yearbook-official-zip-h21-h19-507e3dd836e1694019-013",
+          "fukui-city-yearbook-official-zip-h21-h19-507e3dd836e1694019-014"
+        ],
+        "batch_sha256": "d7f3dc340bfdcc106ce0267781a809355e4d50bdb64b3e49cb0ef9486d9a11e4",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/fukui-city-yearbook-official-zip-h21-h19-recovery-20261211T040326-0.json",
+        "archive_commit": "3aed757ad60829f47e56210b4b13ea7f3b80ab5c",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1880,9 +1906,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-11T04:03:21.851Z",
+      "checked_at_utc": "2026-12-11T04:03:29.099Z",
       "active_publication_pr": 1247,
-      "ready_registrations": 772,
+      "ready_registrations": 786,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
       "held_registrations": 108,
@@ -1900,7 +1926,7 @@
       "most_recent_published_pr": 1246,
       "ready_registrations_by_prefecture": {
         "11": 21,
-        "18": 582,
+        "18": 596,
         "31": 43,
         "43": 64,
         "44": 62
@@ -1909,7 +1935,7 @@
       "held_source_page_count": 153,
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 752,
-      "ready_not_selected_for_active_publication": 20,
+      "ready_not_selected_for_active_publication": 34,
       "run_started_at_utc": "2026-12-11T04:00:21.433544Z",
       "ci_head": "6b9922549799092de35a2720c8dee9f8aa987d77",
       "ci_status": "completed",
@@ -47734,6 +47760,20 @@
       "source_page": "https://www.city.oita.oita.jp/o001/toukeinenkan2020.html",
       "last_source_url": "https://www.city.oita.oita.jp/o001/documents/r2_01-006taihuu.xlsx",
       "last_registration_id": "oita-city-yearbook-2020-ea219b95a7cbbd08cfad"
+    },
+    "fukui-city-yearbook-official-zip-h21-h19": {
+      "read": 14,
+      "complete": 14,
+      "readback": 14,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 0.052,
+      "holds": [],
+      "archive_commit": "3aed757ad60829f47e56210b4b13ea7f3b80ab5c",
+      "evidence_path": "excel-inspection/acquisition/fukui-city-yearbook-official-zip-h21-h19-recovery-20261211T040326-0.json",
+      "source_page": "https://www.city.fukui.lg.jp/sisei/tokei/fukuisi/p026881.html",
+      "last_source_url": "https://www.city.fukui.lg.jp/sisei/tokei/fukuisi/p026881_d/fil/H21.zip",
+      "last_registration_id": "fukui-city-yearbook-official-zip-h21-h19-507e3dd836e1694019-014"
     }
   },
   "source_scope_holds": [
