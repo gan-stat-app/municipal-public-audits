@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-11T04:26:52.454Z",
-  "archive_parent_commit": "69280e1f83e9584da2c2b27ee50502026461815e",
+  "checked_at_utc": "2026-12-11T04:27:00.068Z",
+  "archive_parent_commit": "818b3abc4cca7c6c0a6b53e2734ea9acaca0ae04",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "6af49f75c68f2955fe7ba3907ab90c2471fb838f",
     "last_processed_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
-    "ready_registration_count": 1534,
+    "ready_registration_count": 1541,
     "ready_batches": [
       {
         "prefecture_code": "43",
@@ -3469,6 +3469,25 @@
         "evidence_path": "excel-inspection/acquisition/fukui-city-yearbook-official-zip-h12-h9-recovery-20261211T042649-154.json",
         "archive_commit": "69280e1f83e9584da2c2b27ee50502026461815e",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "11",
+        "first_ready_at_utc": "2026-12-11T04:27:00.068Z",
+        "count": 7,
+        "registration_ids": [
+          "saitama-city-yearbook-2010-85d9e1b12c096fab54e5",
+          "saitama-city-yearbook-2010-61da6ab46a04bf0750c9",
+          "saitama-city-yearbook-2010-ad59aded32e895cc984b",
+          "saitama-city-yearbook-2010-104364527603cb17fe0b",
+          "saitama-city-yearbook-2010-73ead6bade93e3a58425",
+          "saitama-city-yearbook-2010-c5fae2b4f801da1c43d4",
+          "saitama-city-yearbook-2010-fed3c76c00c367a0ae79"
+        ],
+        "batch_sha256": "100b3c3da8df42874addc5818841759f6ad6a8ef39a41432dd95527a9634ca37",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/saitama-city-yearbook-2010-recovery-20261211T042657-14.json",
+        "archive_commit": "818b3abc4cca7c6c0a6b53e2734ea9acaca0ae04",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -3530,9 +3549,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-11T04:26:52.454Z",
+      "checked_at_utc": "2026-12-11T04:27:00.068Z",
       "active_publication_pr": 1248,
-      "ready_registrations": 1534,
+      "ready_registrations": 1541,
       "status": "main_ci_pending",
       "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
       "held_registrations": 108,
@@ -3549,7 +3568,7 @@
       },
       "most_recent_published_pr": 1247,
       "ready_registrations_by_prefecture": {
-        "11": 14,
+        "11": 21,
         "18": 1073,
         "31": 154,
         "43": 141,
@@ -3559,7 +3578,7 @@
       "held_source_page_count": 153,
       "next_operation": "Verify the targeted main workflow, Workers deployment, and live data for the merged commit.",
       "active_selected_registrations": 624,
-      "ready_not_selected_for_active_publication": 910,
+      "ready_not_selected_for_active_publication": 917,
       "run_started_at_utc": "2026-12-11T04:00:21.433544Z",
       "ci_head": "45e80d5492239e6d1bd640a1a780dbe6581f2274",
       "ci_status": "completed",
@@ -50116,18 +50135,18 @@
       "last_registration_id": "fukui-city-yearbook-official-zip-h12-h9-3e9f9305f9fc1593f7-124"
     },
     "saitama-city-yearbook-2010": {
-      "read": 14,
-      "complete": 14,
-      "readback": 14,
+      "read": 21,
+      "complete": 21,
+      "readback": 21,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 130.934,
+      "acquisition_and_scan_seconds": 198.373,
       "holds": [],
-      "archive_commit": "c640145389267f8d181b1c75361b695e134eb274",
-      "evidence_path": "excel-inspection/acquisition/saitama-city-yearbook-2010-recovery-20261211T042354-7.json",
+      "archive_commit": "818b3abc4cca7c6c0a6b53e2734ea9acaca0ae04",
+      "evidence_path": "excel-inspection/acquisition/saitama-city-yearbook-2010-recovery-20261211T042657-14.json",
       "source_page": "https://www.city.saitama.lg.jp/006/013/001/005/p013279.html",
-      "last_source_url": "https://www.city.saitama.lg.jp/006/013/001/005/p013279_d/fil/14.xls",
-      "last_registration_id": "saitama-city-yearbook-2010-ca6ed8f60243eef663db"
+      "last_source_url": "https://www.city.saitama.lg.jp/006/013/001/005/p013279_d/fil/21.xls",
+      "last_registration_id": "saitama-city-yearbook-2010-fed3c76c00c367a0ae79"
     }
   },
   "source_scope_holds": [
