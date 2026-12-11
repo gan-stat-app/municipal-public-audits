@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-11T17:27:58.348Z",
-  "archive_parent_commit": "7fa49ff5c862bc71263933a47c5276ee6faec752",
+  "checked_at_utc": "2026-12-11T17:28:16.342Z",
+  "archive_parent_commit": "a44ea5aa1a72ef999dbe4b5a8510e89f6b6e7546",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "633411b478c4788a59c51582160c4c9c3b007357",
     "last_processed_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-12T12:00:00+09:00",
-    "ready_registration_count": 475,
+    "ready_registration_count": 480,
     "ready_batches": [
       {
         "prefecture_code": "44",
@@ -1987,6 +1987,47 @@
         "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2007-recovery-20261211T172755-23.json",
         "archive_commit": "7fa49ff5c862bc71263933a47c5276ee6faec752",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "42",
+        "first_ready_at_utc": "2026-12-11T17:28:16.342Z",
+        "count": 1,
+        "registration_ids": [
+          "nagasaki-pref-yearbook-1973-907e0a86be935da52ae6"
+        ],
+        "batch_sha256": "fc0d0fb6735d2216137828b9287b368b518e481328c62d89b8b4d295456a276b",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/nagasaki-pref-yearbook-1973-recovery-20261211T172813-145.json",
+        "archive_commit": "a44ea5aa1a72ef999dbe4b5a8510e89f6b6e7546",
+        "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "23",
+        "first_ready_at_utc": "2026-12-11T17:28:16.342Z",
+        "count": 2,
+        "registration_ids": [
+          "aichi-pref-yearbook-2014-ebc69cb90b3e9ab12700",
+          "aichi-pref-yearbook-2014-d3f02684f9462e94edeb"
+        ],
+        "batch_sha256": "bfd38a47d5b17288ea31c71ce233de79f6e867caf0fec8789761b29212c23d06",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/aichi-pref-yearbook-2014-recovery-20261211T172813-141.json",
+        "archive_commit": "a44ea5aa1a72ef999dbe4b5a8510e89f6b6e7546",
+        "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "44",
+        "first_ready_at_utc": "2026-12-11T17:28:16.342Z",
+        "count": 2,
+        "registration_ids": [
+          "oita-city-yearbook-2007-5fd7102f7f6be6501e55",
+          "oita-city-yearbook-2007-d547fde20f652ce47628"
+        ],
+        "batch_sha256": "476369b4aebc07f4647db43aabae9a5090c1b2e1b468588159f66a416d911c2c",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2007-recovery-20261211T172813-25.json",
+        "archive_commit": "a44ea5aa1a72ef999dbe4b5a8510e89f6b6e7546",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -1999,9 +2040,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-11T17:27:58.348Z",
+      "checked_at_utc": "2026-12-11T17:28:16.342Z",
       "active_publication_pr": null,
-      "ready_registrations": 475,
+      "ready_registrations": 480,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-12T12:00:00+09:00",
       "held_registrations": 108,
@@ -2018,16 +2059,16 @@
       },
       "most_recent_published_pr": 1268,
       "ready_registrations_by_prefecture": {
-        "23": 133,
-        "42": 141,
-        "44": 107,
+        "23": 135,
+        "42": 142,
+        "44": 109,
         "04": 94
       },
       "ready_reconciled_main_commit": "633411b478c4788a59c51582160c4c9c3b007357",
       "held_source_page_count": 155,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 475,
+      "ready_not_selected_for_active_publication": 480,
       "run_started_at_utc": "2026-12-11T15:32:12.404565Z",
       "ci_head": "c4a591ad85f7b0710c85a36483f80292c20852c0",
       "ci_status": "completed",
@@ -60540,32 +60581,32 @@
       "last_registration_id": "oita-city-yearbook-2008-bc01fd74690e17fdbb0d"
     },
     "aichi-pref-yearbook-2014": {
-      "read": 141,
-      "complete": 141,
-      "readback": 141,
+      "read": 143,
+      "complete": 143,
+      "readback": 143,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 1312.181,
+      "acquisition_and_scan_seconds": 1330.49,
       "holds": [],
-      "archive_commit": "7fa49ff5c862bc71263933a47c5276ee6faec752",
-      "evidence_path": "excel-inspection/acquisition/aichi-pref-yearbook-2014-recovery-20261211T172755-139.json",
+      "archive_commit": "a44ea5aa1a72ef999dbe4b5a8510e89f6b6e7546",
+      "evidence_path": "excel-inspection/acquisition/aichi-pref-yearbook-2014-recovery-20261211T172813-141.json",
       "source_page": "https://www.pref.aichi.jp/soshiki/toukei/nenkan-10-2014nd.html",
-      "last_source_url": "https://www.pref.aichi.jp/uploaded/attachment/48389.xls",
-      "last_registration_id": "aichi-pref-yearbook-2014-42f3efa0dc28f8aeb8bd"
+      "last_source_url": "https://www.pref.aichi.jp/uploaded/attachment/48391.xls",
+      "last_registration_id": "aichi-pref-yearbook-2014-d3f02684f9462e94edeb"
     },
     "nagasaki-pref-yearbook-1973": {
-      "read": 145,
-      "complete": 145,
-      "readback": 145,
+      "read": 146,
+      "complete": 146,
+      "readback": 146,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 1373.658,
+      "acquisition_and_scan_seconds": 1382.619,
       "holds": [],
-      "archive_commit": "7fa49ff5c862bc71263933a47c5276ee6faec752",
-      "evidence_path": "excel-inspection/acquisition/nagasaki-pref-yearbook-1973-recovery-20261211T172755-142.json",
+      "archive_commit": "a44ea5aa1a72ef999dbe4b5a8510e89f6b6e7546",
+      "evidence_path": "excel-inspection/acquisition/nagasaki-pref-yearbook-1973-recovery-20261211T172813-145.json",
       "source_page": "https://www.pref.nagasaki.lg.jp/doc/page-115495.html",
-      "last_source_url": "https://www.pref.nagasaki.lg.jp/uploads/2013/11/1384747482.xls",
-      "last_registration_id": "nagasaki-pref-yearbook-1973-6a2cd29587f60a67c816"
+      "last_source_url": "https://www.pref.nagasaki.lg.jp/uploads/2013/11/1384747503.xls",
+      "last_registration_id": "nagasaki-pref-yearbook-1973-907e0a86be935da52ae6"
     },
     "sendai-city-yearbook-2017": {
       "read": 29,
@@ -60590,18 +60631,18 @@
       "last_registration_id": "sendai-city-yearbook-2017-0aa882cbd2801c74c651"
     },
     "oita-city-yearbook-2007": {
-      "read": 25,
-      "complete": 25,
-      "readback": 25,
+      "read": 27,
+      "complete": 27,
+      "readback": 27,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 217.485,
+      "acquisition_and_scan_seconds": 236.072,
       "holds": [],
-      "archive_commit": "7fa49ff5c862bc71263933a47c5276ee6faec752",
-      "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2007-recovery-20261211T172755-23.json",
+      "archive_commit": "a44ea5aa1a72ef999dbe4b5a8510e89f6b6e7546",
+      "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2007-recovery-20261211T172813-25.json",
       "source_page": "https://www.city.oita.oita.jp/o001/shisejoho/annai/1269510991322.html",
-      "last_source_url": "https://www.city.oita.oita.jp/o001/shisejoho/annai/documents/4bab3e19026.xls",
-      "last_registration_id": "oita-city-yearbook-2007-1fe7fb5947b107600147"
+      "last_source_url": "https://www.city.oita.oita.jp/o001/shisejoho/annai/documents/4bab3e19028.xls",
+      "last_registration_id": "oita-city-yearbook-2007-d547fde20f652ce47628"
     }
   },
   "source_scope_holds": [
