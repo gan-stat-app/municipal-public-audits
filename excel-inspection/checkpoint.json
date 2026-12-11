@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-10T23:59:54.836Z",
-  "archive_parent_commit": "af0b8f9d2e3ea9c83460712120d18cc7425a1a80",
+  "checked_at_utc": "2026-12-11T00:02:16.412Z",
+  "archive_parent_commit": "387607a9690363113aaf93c99802f44a95eda2ef",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "a28dafdd3b20805546f850094b7738d660a99c35",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 568,
+    "ready_registration_count": 575,
     "ready_batches": [
       {
         "prefecture_code": "31",
@@ -1834,6 +1834,25 @@
         "evidence_path": "excel-inspection/acquisition/kakogawa-yearbook-2019-recovery-20261210T235023-42.json",
         "archive_commit": "a5b6740b1bfe3673407529dc8341c61dcf988290",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "26",
+        "first_ready_at_utc": "2026-12-11T00:02:16.412Z",
+        "count": 7,
+        "registration_ids": [
+          "kyoto-city-current-yearbook-3a7c7f8d47a3efddb8af",
+          "kyoto-city-current-yearbook-8b1f204198ee417c0a9f",
+          "kyoto-city-current-yearbook-08a796ec1040dc1b888c",
+          "kyoto-city-current-yearbook-a94e6ccc8ef48a3f2319",
+          "kyoto-city-current-yearbook-0669f8a2bb69899b2c8f",
+          "kyoto-city-current-yearbook-f6785666691eba232974",
+          "kyoto-city-current-yearbook-84a95b4470e7ec245150"
+        ],
+        "batch_sha256": "edd73e1c3d44b223a682ebbe19a27d47e3e0572aaf1ecf7d450f1c4388cc857f",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/kyoto-city-current-yearbook-recovery-20261211T000213-285.json",
+        "archive_commit": "387607a9690363113aaf93c99802f44a95eda2ef",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1873,9 +1892,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-10T23:51:02.857Z",
+      "checked_at_utc": "2026-12-11T00:02:16.412Z",
       "active_publication_pr": 1240,
-      "ready_registrations": 568,
+      "ready_registrations": 575,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -1892,7 +1911,7 @@
       },
       "most_recent_published_pr": 1239,
       "ready_registrations_by_prefecture": {
-        "26": 159,
+        "26": 166,
         "28": 149,
         "31": 132,
         "44": 128
@@ -1901,7 +1920,7 @@
       "held_source_page_count": 150,
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 500,
-      "ready_not_selected_for_active_publication": 68,
+      "ready_not_selected_for_active_publication": 75,
       "run_started_at_utc": "2026-12-10T23:59:16.817Z",
       "ci_head": "464acdb5838aeb5fef5667f3829d4ea2bdff2be4",
       "ci_status": "completed",
@@ -42981,7 +43000,22 @@
       "position": "公式176リンクと既往158候補を配布URLで照合し、未処理範囲を確定。原本の再配布条件と構造集計の公開可否は個別に確認。"
     }
   ],
-  "current_inspection": {},
+  "current_inspection": {
+    "kyoto-city-current-yearbook": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 65.574,
+      "holds": [],
+      "archive_commit": "387607a9690363113aaf93c99802f44a95eda2ef",
+      "evidence_path": "excel-inspection/acquisition/kyoto-city-current-yearbook-recovery-20261211T000213-285.json",
+      "source_page": "https://www2.city.kyoto.lg.jp/sogo/toukei/Publish/YearBook/index.html",
+      "last_source_url": "https://www2.city.kyoto.lg.jp/sogo/toukei/Publish/YearBook/Data/chap10/10_11_02.xlsx",
+      "last_registration_id": "kyoto-city-current-yearbook-84a95b4470e7ec245150"
+    }
+  },
   "source_scope_holds": [
     {
       "prefecture_code": "15",
