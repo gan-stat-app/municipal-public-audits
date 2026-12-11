@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-11T00:54:34.071Z",
-  "archive_parent_commit": "95a53de7f9349fef4abbb437be62c43f4d7cb6a2",
+  "checked_at_utc": "2026-12-11T00:54:47.953Z",
+  "archive_parent_commit": "85e17702563974444f1d0ab30d63fd70b720dfb7",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -326,13 +326,13 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-11T00:54:33.723Z",
+      "checked_at_utc": "2026-12-11T00:54:47.213Z",
       "active_publication_pr": null,
       "ready_registrations": 110,
-      "status": "publication_verified",
+      "status": "awaiting_publication_window",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
-      "site_publication_increment": 500,
+      "site_publication_increment": 1006,
       "ci_run": 48684639052,
       "workers_deployment": {
         "id": "87752286-05c7-4928-9e72-002c6d8cf33a",
@@ -345,18 +345,13 @@
       },
       "most_recent_published_pr": 1241,
       "ready_registrations_by_prefecture": {
-        "11": 84,
-        "26": 109,
-        "28": 93,
-        "31": 106,
-        "35": 18,
-        "43": 125,
-        "44": 81
+        "11": 42,
+        "43": 68
       },
       "ready_reconciled_main_commit": "7f17bd7e61eef41b4901820688a35ae1ff8c95a7",
       "held_source_page_count": 153,
-      "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
-      "active_selected_registrations": 506,
+      "next_operation": "Resume the recorded source positions and publish at the applicable threshold.",
+      "active_selected_registrations": 0,
       "ready_not_selected_for_active_publication": 110,
       "run_started_at_utc": "2026-12-10T23:59:16.817Z",
       "ci_head": "a25a63070f9ff08d791fba2446de6234b1de851e",
@@ -42353,8 +42348,8 @@
   },
   "last_inspection_summary": {
     "run_started_at_utc": "2026-12-10T23:59:16.817Z",
-    "run_finished_at_utc": "2026-12-11T00:48:43.424Z",
-    "wall_duration_seconds": 2967,
+    "run_finished_at_utc": "2026-12-11T00:54:47.212Z",
+    "wall_duration_seconds": 3330,
     "first_valid_retrieval": "2026-12-11T09:00:08+09:00",
     "last_valid_retrieval": "2026-12-11T09:48:09+09:00",
     "retrieval_span_seconds": 2881,
@@ -42391,7 +42386,7 @@
       "43": 125,
       "44": 63
     },
-    "published_registrations": 500,
+    "published_registrations": 1006,
     "site_publications": [
       {
         "number": 1240,
@@ -42409,12 +42404,35 @@
           "44": 344
         },
         "merge": "be129562350c250bbe0eb010ac578b30bfb1a6bb"
+      },
+      {
+        "number": 1241,
+        "count": 506,
+        "counts": {
+          "11": 42,
+          "26": 109,
+          "28": 93,
+          "31": 106,
+          "35": 18,
+          "43": 57,
+          "44": 81
+        },
+        "totals": {
+          "11": 1117,
+          "26": 1558,
+          "28": 4105,
+          "31": 4483,
+          "35": 280,
+          "43": 1445,
+          "44": 425
+        },
+        "merge": "7f17bd7e61eef41b4901820688a35ae1ff8c95a7"
       }
     ],
     "previous_ready_registrations": 568,
     "new_ready_registrations": 548,
     "complete_records_with_publication_held": 0,
-    "ready_after_publication": 616,
+    "ready_after_publication": 110,
     "ready_not_selected_for_active_publication": 110,
     "partial_or_failed_attempts": [
       {
