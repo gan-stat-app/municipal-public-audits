@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-11T03:04:37.608Z",
-  "archive_parent_commit": "d1f98edad5a19d340b507feeaaaafeab43c9107b",
+  "checked_at_utc": "2026-12-11T03:04:45.526Z",
+  "archive_parent_commit": "ed5a6979ebfdf3b610020582ec7f573dcac63407",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "59fc0f79200bd47722e5d411fb9abae7d8652c6f",
     "last_processed_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
-    "ready_registration_count": 157,
+    "ready_registration_count": 164,
     "ready_batches": [
       {
         "prefecture_code": "31",
@@ -493,6 +493,25 @@
         "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2022-recovery-20261211T030435-55.json",
         "archive_commit": "d1f98edad5a19d340b507feeaaaafeab43c9107b",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "31",
+        "first_ready_at_utc": "2026-12-11T03:04:45.526Z",
+        "count": 7,
+        "registration_ids": [
+          "tottori-yearbook-2005-0f5700f49767bb2bb3db",
+          "tottori-yearbook-2005-9ce4486d54692b90b203",
+          "tottori-yearbook-2005-b0a928adf306466a2738",
+          "tottori-yearbook-2005-f7c7edfe66121a4995ff",
+          "tottori-yearbook-2005-a1f23f3b9129ea4cd97c",
+          "tottori-yearbook-2005-882796d8a7b26618e317",
+          "tottori-yearbook-2005-8e6168ca2b1586afd686"
+        ],
+        "batch_sha256": "15461b3a462de48742a1e179d88a929b4bc84cfcb396ec744f7f45a04b65fbfe",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2005-recovery-20261211T030441-21.json",
+        "archive_commit": "ed5a6979ebfdf3b610020582ec7f573dcac63407",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -532,9 +551,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-11T03:04:37.608Z",
+      "checked_at_utc": "2026-12-11T03:04:45.526Z",
       "active_publication_pr": 1244,
-      "ready_registrations": 157,
+      "ready_registrations": 164,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
       "held_registrations": 108,
@@ -552,7 +571,7 @@
       "most_recent_published_pr": 1243,
       "ready_registrations_by_prefecture": {
         "11": 22,
-        "31": 35,
+        "31": 42,
         "43": 52,
         "44": 48
       },
@@ -560,7 +579,7 @@
       "held_source_page_count": 153,
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 79,
-      "ready_not_selected_for_active_publication": 78,
+      "ready_not_selected_for_active_publication": 85,
       "run_started_at_utc": "2026-12-11T02:57:51.020298Z",
       "ci_head": "974a52999367945388873f2ef72be254ef294091",
       "ci_status": "completed",
@@ -44640,18 +44659,18 @@
       "last_registration_id": "saitama-city-yearbook-2017-f3fb6dc78c9fd201b224"
     },
     "tottori-yearbook-2005": {
-      "read": 21,
-      "complete": 21,
-      "readback": 21,
+      "read": 28,
+      "complete": 28,
+      "readback": 28,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 180.405,
+      "acquisition_and_scan_seconds": 239.668,
       "holds": [],
-      "archive_commit": "f5189b5436cfef38728084508c9ecd073dd26576",
-      "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2005-recovery-20261211T030347-14.json",
+      "archive_commit": "ed5a6979ebfdf3b610020582ec7f573dcac63407",
+      "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2005-recovery-20261211T030441-21.json",
       "source_page": "https://www.pref.tottori.lg.jp/37229.htm",
-      "last_source_url": "https://www.pref.tottori.lg.jp/secure/104724/00000120051027.xls",
-      "last_registration_id": "tottori-yearbook-2005-61037749673169106d70"
+      "last_source_url": "https://www.pref.tottori.lg.jp/secure/104722/00000120051034.xls",
+      "last_registration_id": "tottori-yearbook-2005-8e6168ca2b1586afd686"
     }
   },
   "source_scope_holds": [
