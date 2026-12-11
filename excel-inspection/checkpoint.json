@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-11T08:39:02.325Z",
-  "archive_parent_commit": "72b77904ba32fd795058d72c65bcd1624b19e3d4",
+  "checked_at_utc": "2026-12-11T08:39:42.006Z",
+  "archive_parent_commit": "b74c55b80901f3ebd82a23cd956f8a45e375406b",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "34c2572a4fad6b08ba6caa2ecd07998b50465b00",
     "last_processed_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
-    "ready_registration_count": 401,
+    "ready_registration_count": 408,
     "ready_batches": [
       {
         "prefecture_code": "43",
@@ -1121,6 +1121,25 @@
         "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2014-recovery-20261211T083813-28.json",
         "archive_commit": "0dfe083f2a5798ed45cb7ab2fee735daff37ae4a",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "42",
+        "first_ready_at_utc": "2026-12-11T08:39:42.006Z",
+        "count": 7,
+        "registration_ids": [
+          "nagasaki-pref-yearbook-2024-34b8df3b5cca4452d0fe",
+          "nagasaki-pref-yearbook-2024-86c146474b1fea49b56f",
+          "nagasaki-pref-yearbook-2024-6f97200908c08311aa76",
+          "nagasaki-pref-yearbook-2024-73d4f1c7fe4bf4b1d5e8",
+          "nagasaki-pref-yearbook-2024-9b8c64b27eb225a73b22",
+          "nagasaki-pref-yearbook-2024-71f7415fb4bf431aaa03",
+          "nagasaki-pref-yearbook-2024-d6747468bea5b2c70e3f"
+        ],
+        "batch_sha256": "149e74018e04e223fb9d90602fc502b934c5205e7c1d079d667c4332387c0737",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/nagasaki-pref-yearbook-2024-recovery-20261211T083939-203.json",
+        "archive_commit": "b74c55b80901f3ebd82a23cd956f8a45e375406b",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -1133,9 +1152,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-11T08:39:01.984Z",
+      "checked_at_utc": "2026-12-11T08:39:42.006Z",
       "active_publication_pr": null,
-      "ready_registrations": 401,
+      "ready_registrations": 408,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
       "held_registrations": 108,
@@ -1152,16 +1171,16 @@
       },
       "most_recent_published_pr": 1257,
       "ready_registrations_by_prefecture": {
-        "31": 220,
-        "42": 234,
-        "43": 225,
-        "44": 230
+        "31": 88,
+        "42": 112,
+        "43": 104,
+        "44": 104
       },
       "ready_reconciled_main_commit": "34c2572a4fad6b08ba6caa2ecd07998b50465b00",
       "held_source_page_count": 153,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
-      "active_selected_registrations": 508,
-      "ready_not_selected_for_active_publication": 401,
+      "active_selected_registrations": 0,
+      "ready_not_selected_for_active_publication": 408,
       "run_started_at_utc": "2026-12-11T08:00:03.016414Z",
       "ci_head": "349592dc3d916408ec1f770e7b547c6dea023fe4",
       "ci_status": "completed",
@@ -53669,18 +53688,18 @@
       "last_registration_id": "oita-city-yearbook-2015-58a7ab4692555dea50ff"
     },
     "nagasaki-pref-yearbook-2024": {
-      "read": 203,
-      "complete": 203,
-      "readback": 203,
+      "read": 210,
+      "complete": 210,
+      "readback": 210,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 1840.312,
+      "acquisition_and_scan_seconds": 1905.554,
       "holds": [],
-      "archive_commit": "45777bc47166bff1d467db3f263b2b1c5b3d6936",
-      "evidence_path": "excel-inspection/acquisition/nagasaki-pref-yearbook-2024-recovery-20261211T083737-196.json",
+      "archive_commit": "b74c55b80901f3ebd82a23cd956f8a45e375406b",
+      "evidence_path": "excel-inspection/acquisition/nagasaki-pref-yearbook-2024-recovery-20261211T083939-203.json",
       "source_page": "https://www.pref.nagasaki.lg.jp/doc/page-724568.html",
-      "last_source_url": "https://www.pref.nagasaki.lg.jp/uploads/2025/05/1746577470.xls",
-      "last_registration_id": "nagasaki-pref-yearbook-2024-0cdd4d5427bdd79be714"
+      "last_source_url": "https://www.pref.nagasaki.lg.jp/uploads/2025/05/1746577460-1.xls",
+      "last_registration_id": "nagasaki-pref-yearbook-2024-d6747468bea5b2c70e3f"
     },
     "kumamoto-city-yearbook-2015": {
       "read": 63,
