@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-11T12:08:13.917Z",
-  "archive_parent_commit": "ca3c261ab03c655847e48195350cfce43ae2402a",
+  "checked_at_utc": "2026-12-11T12:08:31.843Z",
+  "archive_parent_commit": "2bddae95952856ed3483913e3d8346a17b2d9d76",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "ed8c42e1334ec9ad140c55f209ee9dacf3941cbe",
     "last_processed_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
-    "ready_registration_count": 84,
+    "ready_registration_count": 91,
     "ready_batches": [
       {
         "prefecture_code": "44",
@@ -252,6 +252,25 @@
         "evidence_path": "excel-inspection/acquisition/sapporo-yearbook-2022-recovery-20261211T120811-14.json",
         "archive_commit": "ca3c261ab03c655847e48195350cfce43ae2402a",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "44",
+        "first_ready_at_utc": "2026-12-11T12:08:31.843Z",
+        "count": 7,
+        "registration_ids": [
+          "oita-city-yearbook-2011-1a0251ffb848d21afca0",
+          "oita-city-yearbook-2011-053f363c65b2fa17c4b1",
+          "oita-city-yearbook-2011-ec55bcd1e66b2744f17d",
+          "oita-city-yearbook-2011-32ab2f4d4865b69551eb",
+          "oita-city-yearbook-2011-c06521d009ed327e0b39",
+          "oita-city-yearbook-2011-e8424b429c2a94bb22a0",
+          "oita-city-yearbook-2011-181387e98424f038fe09"
+        ],
+        "batch_sha256": "c7c0e143afd992ede9e847f7b0082c4be1fcdc46672c02142dbaa907de426f2c",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2011-recovery-20261211T120829-0.json",
+        "archive_commit": "2bddae95952856ed3483913e3d8346a17b2d9d76",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -264,9 +283,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-11T12:08:13.917Z",
+      "checked_at_utc": "2026-12-11T12:08:31.843Z",
       "active_publication_pr": null,
-      "ready_registrations": 84,
+      "ready_registrations": 91,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
       "held_registrations": 108,
@@ -284,14 +303,14 @@
       "most_recent_published_pr": 1262,
       "ready_registrations_by_prefecture": {
         "42": 40,
-        "44": 23,
+        "44": 30,
         "01": 21
       },
       "ready_reconciled_main_commit": "ed8c42e1334ec9ad140c55f209ee9dacf3941cbe",
       "held_source_page_count": 154,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 84,
+      "ready_not_selected_for_active_publication": 91,
       "run_started_at_utc": "2026-12-11T09:58:39.071159Z",
       "ci_head": "ff5d550ad2c2ec6b7492e566e92780246bdce22f",
       "ci_status": "completed",
@@ -55695,6 +55714,20 @@
       "source_page": "https://www.city.sapporo.jp/s370/183636.html",
       "last_source_url": "https://www.city.sapporo.jp/documents/183636/02-15_r4_1.xls",
       "last_registration_id": "sapporo-yearbook-2022-77b95d972245a83d3eb8"
+    },
+    "oita-city-yearbook-2011": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 53.254,
+      "holds": [],
+      "archive_commit": "2bddae95952856ed3483913e3d8346a17b2d9d76",
+      "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2011-recovery-20261211T120829-0.json",
+      "source_page": "https://www.city.oita.oita.jp/o001/shisejoho/annai/1332839446401.html",
+      "last_source_url": "https://www.city.oita.oita.jp/o001/shisejoho/annai/documents/4f7190a5007.xls",
+      "last_registration_id": "oita-city-yearbook-2011-181387e98424f038fe09"
     }
   },
   "source_scope_holds": [
