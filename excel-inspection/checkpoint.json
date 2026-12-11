@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-11T03:36:50.656Z",
-  "archive_parent_commit": "84269795fb2576083022d5ac6b709a017930b569",
+  "checked_at_utc": "2026-12-11T03:36:57.324Z",
+  "archive_parent_commit": "1f86f8f3cf50ae80d2c3d541ea4f7872a94fbbf4",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "465c5cd69eef717129457899619194734fbd1874",
     "last_processed_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
-    "ready_registration_count": 992,
+    "ready_registration_count": 1006,
     "ready_batches": [
       {
         "prefecture_code": "43",
@@ -3056,6 +3056,32 @@
         "evidence_path": "excel-inspection/acquisition/saitama-city-yearbook-2012-recovery-20261211T033648-14.json",
         "archive_commit": "84269795fb2576083022d5ac6b709a017930b569",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "18",
+        "first_ready_at_utc": "2026-12-11T03:36:57.324Z",
+        "count": 14,
+        "registration_ids": [
+          "fukui-city-yearbook-official-zip-historic-d5c4e3083d00b90b57-001",
+          "fukui-city-yearbook-official-zip-historic-d5c4e3083d00b90b57-002",
+          "fukui-city-yearbook-official-zip-historic-d5c4e3083d00b90b57-003",
+          "fukui-city-yearbook-official-zip-historic-d5c4e3083d00b90b57-004",
+          "fukui-city-yearbook-official-zip-historic-d5c4e3083d00b90b57-005",
+          "fukui-city-yearbook-official-zip-historic-d5c4e3083d00b90b57-006",
+          "fukui-city-yearbook-official-zip-historic-d5c4e3083d00b90b57-007",
+          "fukui-city-yearbook-official-zip-historic-d5c4e3083d00b90b57-008",
+          "fukui-city-yearbook-official-zip-historic-d5c4e3083d00b90b57-009",
+          "fukui-city-yearbook-official-zip-historic-d5c4e3083d00b90b57-010",
+          "fukui-city-yearbook-official-zip-historic-d5c4e3083d00b90b57-011",
+          "fukui-city-yearbook-official-zip-historic-d5c4e3083d00b90b57-012",
+          "fukui-city-yearbook-official-zip-historic-d5c4e3083d00b90b57-013",
+          "fukui-city-yearbook-official-zip-historic-d5c4e3083d00b90b57-014"
+        ],
+        "batch_sha256": "4f04ea1c28f8bc453e12e9a0f6329b3faa09e3bed8c1df395d243cce07c48e41",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/fukui-city-yearbook-official-zip-historic-recovery-20261211T033654-0.json",
+        "archive_commit": "1f86f8f3cf50ae80d2c3d541ea4f7872a94fbbf4",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -3131,9 +3157,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-11T03:36:50.656Z",
+      "checked_at_utc": "2026-12-11T03:36:57.324Z",
       "active_publication_pr": 1245,
-      "ready_registrations": 992,
+      "ready_registrations": 1006,
       "status": "workers_delivery_pending",
       "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
       "held_registrations": 108,
@@ -3151,7 +3177,7 @@
       "most_recent_published_pr": 1244,
       "ready_registrations_by_prefecture": {
         "11": 108,
-        "18": 175,
+        "18": 189,
         "31": 252,
         "43": 218,
         "44": 239
@@ -3160,7 +3186,7 @@
       "held_source_page_count": 153,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 501,
-      "ready_not_selected_for_active_publication": 491,
+      "ready_not_selected_for_active_publication": 505,
       "run_started_at_utc": "2026-12-11T02:57:51.020298Z",
       "ci_head": "22956cc3866a7581e0ea71dd5991e2e69a8bc513",
       "ci_status": "completed",
@@ -47619,6 +47645,20 @@
       "source_page": "https://www.city.saitama.lg.jp/006/013/001/005/p022355.html",
       "last_source_url": "https://www.city.saitama.lg.jp/006/013/001/005/p022355_d/fil/21.xlsx",
       "last_registration_id": "saitama-city-yearbook-2012-4848d005022fe30c955e"
+    },
+    "fukui-city-yearbook-official-zip-historic": {
+      "read": 14,
+      "complete": 14,
+      "readback": 14,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 0.915,
+      "holds": [],
+      "archive_commit": "1f86f8f3cf50ae80d2c3d541ea4f7872a94fbbf4",
+      "evidence_path": "excel-inspection/acquisition/fukui-city-yearbook-official-zip-historic-recovery-20261211T033654-0.json",
+      "source_page": "https://www.city.fukui.lg.jp/sisei/tokei/fukuisi/p026881.html",
+      "last_source_url": "https://www.city.fukui.lg.jp/sisei/tokei/fukuisi/p026881_d/fil/H27.zip",
+      "last_registration_id": "fukui-city-yearbook-official-zip-historic-d5c4e3083d00b90b57-014"
     }
   },
   "source_scope_holds": [
