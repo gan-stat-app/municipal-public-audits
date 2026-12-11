@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-11T10:05:11.608Z",
-  "archive_parent_commit": "a4482cc8cab3ba7eb7238df4760a0702d683298d",
+  "checked_at_utc": "2026-12-11T10:05:30.796Z",
+  "archive_parent_commit": "375b3bd17758cb683994c8593a5cd2156becfc5a",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "315ebd199a065441783e6177d33715de5ff0f1e4",
     "last_processed_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
-    "ready_registration_count": 95,
+    "ready_registration_count": 102,
     "ready_batches": [
       {
         "prefecture_code": "42",
@@ -287,6 +287,25 @@
         "evidence_path": "excel-inspection/acquisition/tottori-yearbook-1999-recovery-20261211T100421-84.json",
         "archive_commit": "ecd02359a501dc6755dc2a187d6d6304dd432553",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "42",
+        "first_ready_at_utc": "2026-12-11T10:05:30.796Z",
+        "count": 7,
+        "registration_ids": [
+          "nagasaki-pref-yearbook-2023-7d40c0cb66bde037ce58",
+          "nagasaki-pref-yearbook-2023-595a874ae62a4e0efd0f",
+          "nagasaki-pref-yearbook-2023-18b1a2e14d0a10e634f3",
+          "nagasaki-pref-yearbook-2023-27a74b1e62a9d35e4552",
+          "nagasaki-pref-yearbook-2023-99526e3121d67bc43d6f",
+          "nagasaki-pref-yearbook-2023-1abd34882446c4ea63a4",
+          "nagasaki-pref-yearbook-2023-54b81349f143628c774b"
+        ],
+        "batch_sha256": "2e674b65eef7847080716edff3092925a5c328ef8ac254990a4c2778e3573a02",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/nagasaki-pref-yearbook-2023-recovery-20261211T100527-247.json",
+        "archive_commit": "375b3bd17758cb683994c8593a5cd2156becfc5a",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -299,9 +318,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-11T10:05:11.099Z",
+      "checked_at_utc": "2026-12-11T10:05:30.796Z",
       "active_publication_pr": null,
-      "ready_registrations": 95,
+      "ready_registrations": 102,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
       "held_registrations": 108,
@@ -318,17 +337,16 @@
       },
       "most_recent_published_pr": 1260,
       "ready_registrations_by_prefecture": {
-        "31": 154,
-        "42": 163,
-        "43": 137,
-        "44": 172,
-        "45": 4
+        "31": 21,
+        "42": 30,
+        "43": 26,
+        "44": 25
       },
       "ready_reconciled_main_commit": "315ebd199a065441783e6177d33715de5ff0f1e4",
       "held_source_page_count": 153,
       "next_operation": "Verify the targeted main workflow, Workers deployment, and live data for the merged commit.",
-      "active_selected_registrations": 535,
-      "ready_not_selected_for_active_publication": 95,
+      "active_selected_registrations": 0,
+      "ready_not_selected_for_active_publication": 102,
       "run_started_at_utc": "2026-12-11T09:58:39.071159Z",
       "ci_head": "4d4e27cd82cd6033415d31484541b6866ef221e7",
       "ci_status": "completed",
@@ -54944,18 +54962,18 @@
   ],
   "current_inspection": {
     "nagasaki-pref-yearbook-2023": {
-      "read": 14,
-      "complete": 14,
-      "readback": 14,
+      "read": 21,
+      "complete": 21,
+      "readback": 21,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 121.806,
+      "acquisition_and_scan_seconds": 187.126,
       "holds": [],
-      "archive_commit": "6a4a21d0dee65e32d8b1c6fe401a6fd15e85b035",
-      "evidence_path": "excel-inspection/acquisition/nagasaki-pref-yearbook-2023-recovery-20261211T100318-240.json",
+      "archive_commit": "375b3bd17758cb683994c8593a5cd2156becfc5a",
+      "evidence_path": "excel-inspection/acquisition/nagasaki-pref-yearbook-2023-recovery-20261211T100527-247.json",
       "source_page": "https://www.pref.nagasaki.lg.jp/doc/page-658688.html",
-      "last_source_url": "https://www.pref.nagasaki.lg.jp/uploads/2024/03/1711424263-8.xls",
-      "last_registration_id": "nagasaki-pref-yearbook-2023-5cc21dfcc9428844ef7d"
+      "last_source_url": "https://www.pref.nagasaki.lg.jp/uploads/2024/03/1711424335-1.xls",
+      "last_registration_id": "nagasaki-pref-yearbook-2023-54b81349f143628c774b"
     },
     "oita-city-yearbook-2013": {
       "read": 14,
