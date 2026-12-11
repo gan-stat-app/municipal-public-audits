@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-11T15:04:39.210Z",
-  "archive_parent_commit": "bf630d2ddb586f3be220c3e1466ff54ab3876778",
+  "checked_at_utc": "2026-12-11T15:04:47.378Z",
+  "archive_parent_commit": "4bd85514bc4c11c7bd70f9c77446830d2aa8f25c",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "7356a3f078b9ac4a2a782c42ad37b528832644e8",
     "last_processed_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-12T12:00:00+09:00",
-    "ready_registration_count": 520,
+    "ready_registration_count": 523,
     "ready_batches": [
       {
         "prefecture_code": "42",
@@ -1765,6 +1765,21 @@
         "evidence_path": "excel-inspection/acquisition/aichi-pref-yearbook-2015-recovery-20261211T150432-66.json",
         "archive_commit": "bf630d2ddb586f3be220c3e1466ff54ab3876778",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "44",
+        "first_ready_at_utc": "2026-12-11T15:04:47.378Z",
+        "count": 3,
+        "registration_ids": [
+          "oita-city-yearbook-2009-cce185e761b597138219",
+          "oita-city-yearbook-2009-8126a65c016af8676692",
+          "oita-city-yearbook-2009-31f510c2b0597c0d5949"
+        ],
+        "batch_sha256": "76e61652ee2c50226de9fd6a307c1cf2f9f254c91e8365774d87e81f18fe322f",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2009-recovery-20261211T150444-20.json",
+        "archive_commit": "4bd85514bc4c11c7bd70f9c77446830d2aa8f25c",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1803,9 +1818,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-11T15:04:39.209Z",
+      "checked_at_utc": "2026-12-11T15:04:47.378Z",
       "active_publication_pr": 1266,
-      "ready_registrations": 520,
+      "ready_registrations": 523,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-12T12:00:00+09:00",
       "held_registrations": 108,
@@ -1824,13 +1839,13 @@
       "ready_registrations_by_prefecture": {
         "23": 71,
         "42": 276,
-        "44": 173
+        "44": 176
       },
       "ready_reconciled_main_commit": "7356a3f078b9ac4a2a782c42ad37b528832644e8",
       "held_source_page_count": 155,
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 498,
-      "ready_not_selected_for_active_publication": 22,
+      "ready_not_selected_for_active_publication": 25,
       "run_started_at_utc": "2026-12-11T14:59:19.144705Z",
       "ci_head": "b2a9f522104a302e0d14cde75f68d29661e848ef",
       "ci_status": "completed",
@@ -57910,18 +57925,18 @@
       "last_registration_id": "aichi-pref-yearbook-2015-7cb092e538ce983ba6fb"
     },
     "oita-city-yearbook-2009": {
-      "read": 20,
-      "complete": 14,
-      "readback": 14,
-      "duplicate_count": 6,
-      "duplicate_bytes": 223232,
-      "acquisition_and_scan_seconds": 188.05,
+      "read": 27,
+      "complete": 17,
+      "readback": 17,
+      "duplicate_count": 10,
+      "duplicate_bytes": 320000,
+      "acquisition_and_scan_seconds": 250.608,
       "holds": [],
-      "archive_commit": "7e4498309196afc5825c10ce6e8d1041eba60713",
-      "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2009-recovery-20261211T150414-13.json",
+      "archive_commit": "4bd85514bc4c11c7bd70f9c77446830d2aa8f25c",
+      "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2009-recovery-20261211T150444-20.json",
       "source_page": "https://www.city.oita.oita.jp/o001/shisejoho/annai/1269570672831.html",
-      "last_source_url": "https://www.city.oita.oita.jp/o001/shisejoho/annai/documents/4bac24b3021.xls",
-      "last_registration_id": "oita-city-yearbook-2009-dd702be7f8d7afcde753"
+      "last_source_url": "https://www.city.oita.oita.jp/o001/shisejoho/annai/documents/4bac24b3028.xls",
+      "last_registration_id": "oita-city-yearbook-2009-31f510c2b0597c0d5949"
     }
   },
   "source_scope_holds": [
