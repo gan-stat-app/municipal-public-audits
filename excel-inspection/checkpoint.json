@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-11T15:29:03.878Z",
-  "archive_parent_commit": "c24024939acc3d5e1d4f407c81d793359d4ed9e6",
+  "checked_at_utc": "2026-12-11T15:36:27.827Z",
+  "archive_parent_commit": "084ff93bb7432d38db6fc55deca27ca507edbf75",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "7c243865cf334bd411d6aedcc7b7901599fb3c52",
     "last_processed_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-12T12:00:00+09:00",
-    "ready_registration_count": 508,
+    "ready_registration_count": 514,
     "ready_batches": [
       {
         "prefecture_code": "23",
@@ -1720,6 +1720,24 @@
         "pr": 1267,
         "pr_head": "d5cf90b66af6dd3818943582c104da5fe68f6bdb",
         "target_commit": "d5cf90b66af6dd3818943582c104da5fe68f6bdb"
+      },
+      {
+        "prefecture_code": "44",
+        "first_ready_at_utc": "2026-12-11T15:36:27.827Z",
+        "count": 6,
+        "registration_ids": [
+          "oita-city-yearbook-2009-d530ffbace3241d5d1a1",
+          "oita-city-yearbook-2009-b9131499712c33aa0a58",
+          "oita-city-yearbook-2009-ee5a8a9cfd8467c5966f",
+          "oita-city-yearbook-2009-426fde871e0a22b10158",
+          "oita-city-yearbook-2009-91256a94851c648f99d0",
+          "oita-city-yearbook-2009-392f7dd23b29e820de85"
+        ],
+        "batch_sha256": "435fd91bc715ab5ccf438e79d19f3bc5aef5d42d0db323b3668d8bd393580583",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2009-recovery-20261211T153624-164.json",
+        "archive_commit": "084ff93bb7432d38db6fc55deca27ca507edbf75",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1759,9 +1777,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-11T15:26:42.040Z",
+      "checked_at_utc": "2026-12-11T15:36:27.827Z",
       "active_publication_pr": 1267,
-      "ready_registrations": 508,
+      "ready_registrations": 514,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-12T12:00:00+09:00",
       "held_registrations": 108,
@@ -1780,14 +1798,14 @@
       "ready_registrations_by_prefecture": {
         "23": 135,
         "42": 141,
-        "44": 140,
+        "44": 146,
         "04": 92
       },
       "ready_reconciled_main_commit": "7c243865cf334bd411d6aedcc7b7901599fb3c52",
       "held_source_page_count": 155,
       "next_operation": "Follow the fixed PR head through targeted CI.",
-      "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 508,
+      "active_selected_registrations": 508,
+      "ready_not_selected_for_active_publication": 6,
       "run_started_at_utc": "2026-12-11T14:59:19.144705Z",
       "ci_head": "07c545406257c78de3eaa2a83e3fda061175afa5",
       "ci_status": "completed",
@@ -58628,18 +58646,18 @@
       "last_registration_id": "aichi-pref-yearbook-2015-3acbd0421fe1e62e969d"
     },
     "oita-city-yearbook-2009": {
-      "read": 164,
-      "complete": 146,
-      "readback": 146,
-      "duplicate_count": 18,
-      "duplicate_bytes": 524800,
-      "acquisition_and_scan_seconds": 1489.345,
+      "read": 171,
+      "complete": 152,
+      "readback": 152,
+      "duplicate_count": 19,
+      "duplicate_bytes": 552448,
+      "acquisition_and_scan_seconds": 1549.572,
       "holds": [],
-      "archive_commit": "de74b556d08f79e0e6f1f96768a8484d8bfcbdf7",
-      "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2009-recovery-20261211T152618-157.json",
+      "archive_commit": "084ff93bb7432d38db6fc55deca27ca507edbf75",
+      "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2009-recovery-20261211T153624-164.json",
       "source_page": "https://www.city.oita.oita.jp/o001/shisejoho/annai/1269570672831.html",
-      "last_source_url": "https://www.city.oita.oita.jp/o001/shisejoho/annai/documents/4bac24b3167.xls",
-      "last_registration_id": "oita-city-yearbook-2009-8a1a73862884519128f6"
+      "last_source_url": "https://www.city.oita.oita.jp/o001/shisejoho/annai/documents/4bac35e8004.xls",
+      "last_registration_id": "oita-city-yearbook-2009-431c559564b6d878f68c"
     },
     "nagasaki-pref-yearbook-1972": {
       "read": 141,
