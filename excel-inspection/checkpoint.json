@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-11T03:02:44.287Z",
-  "archive_parent_commit": "5373a6d982f15ac0b29eb9a43c11e2e25091e0dc",
+  "checked_at_utc": "2026-12-11T03:02:51.141Z",
+  "archive_parent_commit": "38c78a461e33bb31b2bc983548d0c2b132a119e8",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "59fc0f79200bd47722e5d411fb9abae7d8652c6f",
     "last_processed_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
-    "ready_registration_count": 93,
+    "ready_registration_count": 100,
     "ready_batches": [
       {
         "prefecture_code": "31",
@@ -309,6 +309,25 @@
         "evidence_path": "excel-inspection/acquisition/kumamoto-city-yearbook-2022-recovery-20261211T030242-136.json",
         "archive_commit": "5373a6d982f15ac0b29eb9a43c11e2e25091e0dc",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "44",
+        "first_ready_at_utc": "2026-12-11T03:02:51.141Z",
+        "count": 7,
+        "registration_ids": [
+          "oita-city-yearbook-2022-b125160b03cc57e72cb4",
+          "oita-city-yearbook-2022-409c4756f831b6024290",
+          "oita-city-yearbook-2022-64dfbddbf63c2761e1a5",
+          "oita-city-yearbook-2022-f59cbbe4eda50a61a155",
+          "oita-city-yearbook-2022-51c7d579d248319b2561",
+          "oita-city-yearbook-2022-72225ff866e7e5955532",
+          "oita-city-yearbook-2022-4ff5ec0e37cd3c63256c"
+        ],
+        "batch_sha256": "3adc3134e1d33fef927637e20d27ea767ca49e30dd1fdee78fe411ebb5408e41",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2022-recovery-20261211T030248-34.json",
+        "archive_commit": "38c78a461e33bb31b2bc983548d0c2b132a119e8",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -348,9 +367,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-11T03:02:44.287Z",
+      "checked_at_utc": "2026-12-11T03:02:51.141Z",
       "active_publication_pr": 1244,
-      "ready_registrations": 93,
+      "ready_registrations": 100,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
       "held_registrations": 108,
@@ -370,13 +389,13 @@
         "11": 21,
         "31": 14,
         "43": 38,
-        "44": 20
+        "44": 27
       },
       "ready_reconciled_main_commit": "59fc0f79200bd47722e5d411fb9abae7d8652c6f",
       "held_source_page_count": 153,
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 79,
-      "ready_not_selected_for_active_publication": 14,
+      "ready_not_selected_for_active_publication": 21,
       "run_started_at_utc": "2026-12-11T02:57:51.020298Z",
       "ci_head": "974a52999367945388873f2ef72be254ef294091",
       "ci_status": "completed",
@@ -44426,6 +44445,20 @@
       "source_page": "https://www.city.kumamoto.jp/kiji00354241/index.html",
       "last_source_url": "https://www.city.kumamoto.jp/kiji00354241/5_54241_386735_up_0S58ESSY.xlsx",
       "last_registration_id": "kumamoto-city-yearbook-2022-ab00ca91724f9b7a4fa5"
+    },
+    "oita-city-yearbook-2022": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 59.483,
+      "holds": [],
+      "archive_commit": "38c78a461e33bb31b2bc983548d0c2b132a119e8",
+      "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2022-recovery-20261211T030248-34.json",
+      "source_page": "https://www.city.oita.oita.jp/o001/r4toukeinenkan.html",
+      "last_source_url": "https://www.city.oita.oita.jp/o001/documents/r4_08-039.xlsx",
+      "last_registration_id": "oita-city-yearbook-2022-4ff5ec0e37cd3c63256c"
     }
   },
   "source_scope_holds": [
