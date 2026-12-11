@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-11T06:26:05.833Z",
-  "archive_parent_commit": "34ca2dd278b563685e43c062593b2c9290e3fa68",
+  "checked_at_utc": "2026-12-11T06:26:12.806Z",
+  "archive_parent_commit": "a0efdda0f0aa69191ab1e3df6e229f341d4e8662",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "9363897600490b1bed75e12b1333d421b871af59",
     "last_processed_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
-    "ready_registration_count": 546,
+    "ready_registration_count": 553,
     "ready_batches": [
       {
         "prefecture_code": "18",
@@ -1620,6 +1620,25 @@
         "evidence_path": "excel-inspection/acquisition/saitama-city-yearbook-2001-recovery-20261211T062603-14.json",
         "archive_commit": "34ca2dd278b563685e43c062593b2c9290e3fa68",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "12",
+        "first_ready_at_utc": "2026-12-11T06:26:12.806Z",
+        "count": 7,
+        "registration_ids": [
+          "matsudo-city-yearbook-2025-77acd97fc3ca613ef008",
+          "matsudo-city-yearbook-2025-b5cb1eeb6b7085d5ac39",
+          "matsudo-city-yearbook-2025-b8b502cdf8b4e10a1043",
+          "matsudo-city-yearbook-2025-ac1bd56807c0f4a56134",
+          "matsudo-city-yearbook-2025-fd9aca82eb47a555eec1",
+          "matsudo-city-yearbook-2025-ccbeff9e79bd49236da3",
+          "matsudo-city-yearbook-2025-c7e6f978ee4f142e94df"
+        ],
+        "batch_sha256": "9fcf908ab2c132cb2c8c044ef5158f3fb284a7fecfbc693bfbcb25937ef2fffd",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/matsudo-city-yearbook-2025-recovery-20261211T062610-0.json",
+        "archive_commit": "a0efdda0f0aa69191ab1e3df6e229f341d4e8662",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1660,9 +1679,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-11T06:26:05.833Z",
+      "checked_at_utc": "2026-12-11T06:26:12.806Z",
       "active_publication_pr": 1253,
-      "ready_registrations": 546,
+      "ready_registrations": 553,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
       "held_registrations": 108,
@@ -1680,6 +1699,7 @@
       "most_recent_published_pr": 1250,
       "ready_registrations_by_prefecture": {
         "11": 104,
+        "12": 7,
         "18": 81,
         "31": 100,
         "43": 133,
@@ -1689,7 +1709,7 @@
       "held_source_page_count": 153,
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 504,
-      "ready_not_selected_for_active_publication": 42,
+      "ready_not_selected_for_active_publication": 49,
       "run_started_at_utc": "2026-12-11T06:01:51.526383Z",
       "ci_head": "ac659fc979fcdcedfea945a0940d0237750d729b",
       "ci_status": "completed",
@@ -50747,6 +50767,20 @@
       "source_page": "https://www.city.saitama.lg.jp/006/013/001/005/p003078.html",
       "last_source_url": "https://www.city.saitama.lg.jp/006/013/001/005/p003078_d/fil/21.xls",
       "last_registration_id": "saitama-city-yearbook-2001-1e876dab279607bc5a6b"
+    },
+    "matsudo-city-yearbook-2025": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 56.25,
+      "holds": [],
+      "archive_commit": "a0efdda0f0aa69191ab1e3df6e229f341d4e8662",
+      "evidence_path": "excel-inspection/acquisition/matsudo-city-yearbook-2025-recovery-20261211T062610-0.json",
+      "source_page": "https://www.city.matsudo.chiba.jp/profile/jinkoutoukei/toukeisho/R7toukeisyo.html",
+      "last_source_url": "https://www.city.matsudo.chiba.jp/profile/jinkoutoukei/toukeisho/R7toukeisyo.files/R7dai7shou.xlsx",
+      "last_registration_id": "matsudo-city-yearbook-2025-c7e6f978ee4f142e94df"
     }
   },
   "source_scope_holds": [
