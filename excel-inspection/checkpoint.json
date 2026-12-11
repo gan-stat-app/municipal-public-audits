@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-11T09:21:26.833Z",
-  "archive_parent_commit": "8e728ab5bec038ae6ab8098f45f68f8f8bb39920",
+  "checked_at_utc": "2026-12-11T09:22:07.412Z",
+  "archive_parent_commit": "9f10f0d31fce876121c5f8bc1c8d1e073834d75f",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "0c9dda743371785cdae0d898cb125f0c07ecc5ce",
     "last_processed_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
-    "ready_registration_count": 483,
+    "ready_registration_count": 490,
     "ready_batches": [
       {
         "prefecture_code": "42",
@@ -1359,6 +1359,25 @@
         "evidence_path": "excel-inspection/acquisition/nagasaki-pref-yearbook-2023-recovery-20261211T092123-70.json",
         "archive_commit": "8e728ab5bec038ae6ab8098f45f68f8f8bb39920",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "43",
+        "first_ready_at_utc": "2026-12-11T09:22:07.412Z",
+        "count": 7,
+        "registration_ids": [
+          "kumamoto-city-yearbook-2015-3b536e6021bc6f6d77be",
+          "kumamoto-city-yearbook-2015-d2473402cb2ef7c064de",
+          "kumamoto-city-yearbook-2015-04a2bcb569cc0f43ba4e",
+          "kumamoto-city-yearbook-2015-5985ba715f2f29e5a72e",
+          "kumamoto-city-yearbook-2015-b7735e14eb225ba5e9c0",
+          "kumamoto-city-yearbook-2015-1e1456ec50e24b144cef",
+          "kumamoto-city-yearbook-2015-db0dd7542f2c4a54d770"
+        ],
+        "batch_sha256": "8b00d96bd875409b35b874883fe4bf45a540c7605b7ab4cdf5b3fa998b89f1be",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/kumamoto-city-yearbook-2015-recovery-20261211T092204-208.json",
+        "archive_commit": "9f10f0d31fce876121c5f8bc1c8d1e073834d75f",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -1371,9 +1390,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-11T09:21:26.832Z",
+      "checked_at_utc": "2026-12-11T09:22:07.412Z",
       "active_publication_pr": null,
-      "ready_registrations": 483,
+      "ready_registrations": 490,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
       "held_registrations": 108,
@@ -1392,7 +1411,7 @@
       "ready_registrations_by_prefecture": {
         "31": 112,
         "42": 115,
-        "43": 117,
+        "43": 124,
         "44": 118,
         "45": 21
       },
@@ -1400,7 +1419,7 @@
       "held_source_page_count": 153,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 483,
+      "ready_not_selected_for_active_publication": 490,
       "run_started_at_utc": "2026-12-11T09:03:22.356815Z",
       "ci_head": "13c92d258c1e6a559dc384524899991336cbc3cc",
       "ci_status": "completed",
@@ -54646,18 +54665,18 @@
       "last_registration_id": "oita-city-yearbook-2014-237ba9f7a396a89e3287"
     },
     "kumamoto-city-yearbook-2015": {
-      "read": 105,
-      "complete": 105,
-      "readback": 105,
+      "read": 112,
+      "complete": 112,
+      "readback": 112,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 950.283,
+      "acquisition_and_scan_seconds": 1016.23,
       "holds": [],
-      "archive_commit": "c97348d1ecbe8f0040fee5493515adc03b03c9e0",
-      "evidence_path": "excel-inspection/acquisition/kumamoto-city-yearbook-2015-recovery-20261211T092054-201.json",
+      "archive_commit": "9f10f0d31fce876121c5f8bc1c8d1e073834d75f",
+      "evidence_path": "excel-inspection/acquisition/kumamoto-city-yearbook-2015-recovery-20261211T092204-208.json",
       "source_page": "https://www.city.kumamoto.jp/kiji00313538/index.html",
-      "last_source_url": "https://www.city.kumamoto.jp/kiji00313538/5_13538_89942_up_U25H3ZTC.xls",
-      "last_registration_id": "kumamoto-city-yearbook-2015-db45c948547f9acc8a38"
+      "last_source_url": "https://www.city.kumamoto.jp/kiji00313538/5_13538_89951_up_1W826J64.xls",
+      "last_registration_id": "kumamoto-city-yearbook-2015-db0dd7542f2c4a54d770"
     },
     "nagasaki-pref-yearbook-2023": {
       "read": 77,
