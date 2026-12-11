@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-11T01:44:31.663Z",
-  "archive_parent_commit": "58b19dd935c6b291c4e8223917a587fd193a0c4c",
+  "checked_at_utc": "2026-12-11T01:44:38.150Z",
+  "archive_parent_commit": "ae54ab6fbff71ca8973a294d2f5b951d0e0d052f",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "254e69960dce47d85fb6b76cf623cbdd0a329a27",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 476,
+    "ready_registration_count": 483,
     "ready_batches": [
       {
         "prefecture_code": "26",
@@ -1364,6 +1364,25 @@
         "evidence_path": "excel-inspection/acquisition/saitama-city-yearbook-2018-recovery-20261211T014429-21.json",
         "archive_commit": "58b19dd935c6b291c4e8223917a587fd193a0c4c",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "44",
+        "first_ready_at_utc": "2026-12-11T01:44:38.150Z",
+        "count": 7,
+        "registration_ids": [
+          "oita-city-yearbook-2022-8996498c45e6f55d28f0",
+          "oita-city-yearbook-2022-59817c6811462890e811",
+          "oita-city-yearbook-2022-cbe947de4dd1b3b08861",
+          "oita-city-yearbook-2022-3234c5bfdb8aab872672",
+          "oita-city-yearbook-2022-719aaa473b968adf87bf",
+          "oita-city-yearbook-2022-7b0cdcdfde128774341a",
+          "oita-city-yearbook-2022-8ed5cb4e5aff26f403f2"
+        ],
+        "batch_sha256": "deeb5b7aaed91ddcfd0c72b40eb83f06ab235a5f70cac4a9454683b704afdfdd",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2022-recovery-20261211T014436-0.json",
+        "archive_commit": "ae54ab6fbff71ca8973a294d2f5b951d0e0d052f",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -1376,9 +1395,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-11T01:44:31.663Z",
+      "checked_at_utc": "2026-12-11T01:44:38.150Z",
       "active_publication_pr": null,
-      "ready_registrations": 476,
+      "ready_registrations": 483,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -1400,13 +1419,13 @@
         "28": 26,
         "31": 133,
         "43": 90,
-        "44": 126
+        "44": 133
       },
       "ready_reconciled_main_commit": "254e69960dce47d85fb6b76cf623cbdd0a329a27",
       "held_source_page_count": 153,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 476,
+      "ready_not_selected_for_active_publication": 483,
       "run_started_at_utc": "2026-12-11T01:03:38.360Z",
       "ci_head": "d43f0bbb25a7076ad9f7f5e81d665781dd2201e4",
       "ci_status": "completed",
@@ -44961,6 +44980,20 @@
       "source_page": "https://www.city.saitama.lg.jp/006/013/001/005/p064884.html",
       "last_source_url": "https://www.city.saitama.lg.jp/006/013/001/005/p064884_d/fil/22.xlsx",
       "last_registration_id": "saitama-city-yearbook-2018-f694119dab876954511b"
+    },
+    "oita-city-yearbook-2022": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 61.873,
+      "holds": [],
+      "archive_commit": "ae54ab6fbff71ca8973a294d2f5b951d0e0d052f",
+      "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2022-recovery-20261211T014436-0.json",
+      "source_page": "https://www.city.oita.oita.jp/o001/r4toukeinenkan.html",
+      "last_source_url": "https://www.city.oita.oita.jp/o001/documents/r4_01-006.xlsx",
+      "last_registration_id": "oita-city-yearbook-2022-8ed5cb4e5aff26f403f2"
     }
   },
   "source_scope_holds": [
