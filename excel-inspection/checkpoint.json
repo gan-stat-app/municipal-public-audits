@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-11T07:37:28.098Z",
-  "archive_parent_commit": "8d7f34b17347055b8bbd1c89489bb6e2ffdf0f67",
+  "checked_at_utc": "2026-12-11T07:37:36.378Z",
+  "archive_parent_commit": "063c6a62ef5ef225ac781dc6c39787e410230ca3",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "6528e1f8e03a7feba130e961918ab2bb3176024b",
     "last_processed_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
-    "ready_registration_count": 862,
+    "ready_registration_count": 869,
     "ready_batches": [
       {
         "prefecture_code": "43",
@@ -2626,6 +2626,25 @@
         "evidence_path": "excel-inspection/acquisition/kumamoto-city-yearbook-2016-recovery-20261211T073724-14.json",
         "archive_commit": "8d7f34b17347055b8bbd1c89489bb6e2ffdf0f67",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "45",
+        "first_ready_at_utc": "2026-12-11T07:37:36.378Z",
+        "count": 7,
+        "registration_ids": [
+          "miyazaki-city-yearbook-2025-29f821fd73fce4d3fab1",
+          "miyazaki-city-yearbook-2025-28c9c9bd04979d80e77d",
+          "miyazaki-city-yearbook-2025-15c51d2bf815dab13b36",
+          "miyazaki-city-yearbook-2025-5df20a4b34d29a941874",
+          "miyazaki-city-yearbook-2025-e88c08e42be4a2e7b7c1",
+          "miyazaki-city-yearbook-2025-a7cc11071b2cb378d9f5",
+          "miyazaki-city-yearbook-2025-0b90de8254455d4827d4"
+        ],
+        "batch_sha256": "87f8724b9c16df95e728807f1574c6244b143759beef700fa2076703028d50e0",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/miyazaki-city-yearbook-2025-recovery-20261211T073733-0.json",
+        "archive_commit": "063c6a62ef5ef225ac781dc6c39787e410230ca3",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2701,9 +2720,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-11T07:37:28.098Z",
+      "checked_at_utc": "2026-12-11T07:37:36.378Z",
       "active_publication_pr": 1255,
-      "ready_registrations": 862,
+      "ready_registrations": 869,
       "status": "workers_delivery_pending",
       "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
       "held_registrations": 108,
@@ -2724,13 +2743,14 @@
         "31": 182,
         "42": 196,
         "43": 222,
-        "44": 243
+        "44": 243,
+        "45": 7
       },
       "ready_reconciled_main_commit": "cced30f092b45446b251ceac01ba46a1636a10be",
       "held_source_page_count": 153,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 549,
-      "ready_not_selected_for_active_publication": 313,
+      "ready_not_selected_for_active_publication": 320,
       "run_started_at_utc": "2026-12-11T06:57:14.903776Z",
       "ci_head": "2ff672933c1c82030d9d2423efd8ebf11cd5d534",
       "ci_status": "completed",
@@ -53191,6 +53211,20 @@
       "source_page": "https://www.city.kumamoto.jp/kiji00315673/index.html",
       "last_source_url": "https://www.city.kumamoto.jp/kiji00315673/5_15673_105774_up_TSRRRB6Q.xls",
       "last_registration_id": "kumamoto-city-yearbook-2016-88b8e156be7446b0904a"
+    },
+    "miyazaki-city-yearbook-2025": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 66.178,
+      "holds": [],
+      "archive_commit": "063c6a62ef5ef225ac781dc6c39787e410230ca3",
+      "evidence_path": "excel-inspection/acquisition/miyazaki-city-yearbook-2025-recovery-20261211T073733-0.json",
+      "source_page": "https://www.city.miyazaki.miyazaki.jp/city/statistics/publications/410945.html",
+      "last_source_url": "https://www.city.miyazaki.miyazaki.jp/fs/8/8/3/1/2/8/_/05.__.xlsx",
+      "last_registration_id": "miyazaki-city-yearbook-2025-0b90de8254455d4827d4"
     }
   },
   "source_scope_holds": [
