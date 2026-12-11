@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-11T01:24:25.126Z",
-  "archive_parent_commit": "e5ab2d48b86349f981d30a61253491bb9f5d5ada",
+  "checked_at_utc": "2026-12-11T01:24:32.032Z",
+  "archive_parent_commit": "cc6fd01c603ca2ff28636811c143df33f829a205",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "e194e07b20f2dd139e215a5591eeeaedbe5e59f6",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 534,
+    "ready_registration_count": 541,
     "ready_batches": [
       {
         "prefecture_code": "11",
@@ -1701,6 +1701,25 @@
         "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2006-recovery-20261211T012422-77.json",
         "archive_commit": "e5ab2d48b86349f981d30a61253491bb9f5d5ada",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "44",
+        "first_ready_at_utc": "2026-12-11T01:24:32.032Z",
+        "count": 7,
+        "registration_ids": [
+          "oita-city-yearbook-2023-2127fc304815dbad8d87",
+          "oita-city-yearbook-2023-f521e02942fce3e3c101",
+          "oita-city-yearbook-2023-abddbf13745e0d45aaa1",
+          "oita-city-yearbook-2023-3005c22af67b5cc7452a",
+          "oita-city-yearbook-2023-22671c9f9f6a1249b91c",
+          "oita-city-yearbook-2023-cb9efdb9b9174d49baa4",
+          "oita-city-yearbook-2023-4223d33acbde5f945532"
+        ],
+        "batch_sha256": "4182ce191360dc9d55b26c1d0f231386122056458b7d82a384c3e928b8d39890",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2023-recovery-20261211T012429-43.json",
+        "archive_commit": "cc6fd01c603ca2ff28636811c143df33f829a205",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1741,9 +1760,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-11T01:24:25.126Z",
+      "checked_at_utc": "2026-12-11T01:24:32.032Z",
       "active_publication_pr": 1242,
-      "ready_registrations": 534,
+      "ready_registrations": 541,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -1764,13 +1783,14 @@
         "26": 118,
         "28": 98,
         "31": 113,
-        "43": 163
+        "43": 163,
+        "44": 7
       },
       "ready_reconciled_main_commit": "e194e07b20f2dd139e215a5591eeeaedbe5e59f6",
       "held_source_page_count": 153,
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 500,
-      "ready_not_selected_for_active_publication": 34,
+      "ready_not_selected_for_active_publication": 41,
       "run_started_at_utc": "2026-12-11T01:03:38.360Z",
       "ci_head": "a25a63070f9ff08d791fba2446de6234b1de851e",
       "ci_status": "completed",
@@ -44568,6 +44588,20 @@
       "source_page": "https://www.pref.tottori.lg.jp/37105.htm",
       "last_source_url": "https://www.pref.tottori.lg.jp/secure/104325/00000120061090.xls",
       "last_registration_id": "tottori-yearbook-2006-0aa0ce26faabea8ab14d"
+    },
+    "oita-city-yearbook-2023": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 65.289,
+      "holds": [],
+      "archive_commit": "cc6fd01c603ca2ff28636811c143df33f829a205",
+      "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2023-recovery-20261211T012429-43.json",
+      "source_page": "https://www.city.oita.oita.jp/o001/r5toukeinenkan.html",
+      "last_source_url": "https://www.city.oita.oita.jp/o001/documents/r5_09-047.xlsx",
+      "last_registration_id": "oita-city-yearbook-2023-4223d33acbde5f945532"
     }
   },
   "source_scope_holds": [
