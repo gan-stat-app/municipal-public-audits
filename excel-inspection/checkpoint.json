@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-11T00:31:35.424Z",
-  "archive_parent_commit": "0323d9024a25d8a8c91a842282d29db094fcc583",
+  "checked_at_utc": "2026-12-11T00:32:45.552Z",
+  "archive_parent_commit": "656601c4ac43238de76f417172d107f180260731",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "be129562350c250bbe0eb010ac578b30bfb1a6bb",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 494,
+    "ready_registration_count": 500,
     "ready_batches": [
       {
         "prefecture_code": "26",
@@ -1442,6 +1442,24 @@
         "evidence_path": "excel-inspection/acquisition/kumamoto-city-yearbook-2024-recovery-20261211T003131-28.json",
         "archive_commit": "0323d9024a25d8a8c91a842282d29db094fcc583",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "35",
+        "first_ready_at_utc": "2026-12-11T00:32:45.552Z",
+        "count": 6,
+        "registration_ids": [
+          "ube-finance-fy2023-2a1ad812b3a8bfc58d4a",
+          "ube-finance-fy2023-3c6c5467f29030f3a15e",
+          "ube-finance-fy2023-be4dbd167733c10cde4f",
+          "ube-finance-fy2023-aff874ff3bc0a3daef51",
+          "ube-finance-fy2023-3de48eff78055e338912",
+          "ube-finance-fy2023-e59977c2f2c106404c2f"
+        ],
+        "batch_sha256": "eb45ac76b96ca44501ef590194e1a88118c92bb11cf91bcfbff6ef5f5bd9be25",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/ube-finance-fy2023-recovery-20261211T003242-0.json",
+        "archive_commit": "656601c4ac43238de76f417172d107f180260731",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -1454,9 +1472,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-11T00:31:35.424Z",
+      "checked_at_utc": "2026-12-11T00:32:45.552Z",
       "active_publication_pr": null,
-      "ready_registrations": 494,
+      "ready_registrations": 500,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -1477,7 +1495,7 @@
         "26": 109,
         "28": 93,
         "31": 106,
-        "35": 6,
+        "35": 12,
         "43": 57,
         "44": 81
       },
@@ -1485,7 +1503,7 @@
       "held_source_page_count": 150,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 494,
+      "ready_not_selected_for_active_publication": 500,
       "run_started_at_utc": "2026-12-10T23:59:16.817Z",
       "ci_head": "deff238d7c71496ec953d16e2ffde015da1014ff",
       "ci_status": "completed",
@@ -43413,6 +43431,20 @@
       "source_page": "https://www.city.kumamoto.jp/kiji00369388/index.html",
       "last_source_url": "https://www.city.kumamoto.jp/kiji00369388/3_69388_493391_up_xuajs7o5.xlsx",
       "last_registration_id": "kumamoto-city-yearbook-2024-8e22c004e521c1825fb5"
+    },
+    "ube-finance-fy2023": {
+      "read": 6,
+      "complete": 6,
+      "readback": 6,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 61.601,
+      "holds": [],
+      "archive_commit": "656601c4ac43238de76f417172d107f180260731",
+      "evidence_path": "excel-inspection/acquisition/ube-finance-fy2023-recovery-20261211T003242-0.json",
+      "source_page": "https://www.city.ube.yamaguchi.jp/shisei/zaisei/1024742/1024806.html",
+      "last_source_url": "https://www.city.ube.yamaguchi.jp/_res/projects/default_project/_page_/001/024/806/06_r5koukaikei_tyuukirenketu.xlsx",
+      "last_registration_id": "ube-finance-fy2023-e59977c2f2c106404c2f"
     }
   },
   "source_scope_holds": [
