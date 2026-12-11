@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-11T00:28:56.796Z",
-  "archive_parent_commit": "0e63cf3fe882a109a85b96338b39e9d12d6cb4f1",
+  "checked_at_utc": "2026-12-11T00:29:36.562Z",
+  "archive_parent_commit": "05655b5182b97bf2c0e5f6488251db51b9327b5d",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "be129562350c250bbe0eb010ac578b30bfb1a6bb",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 479,
+    "ready_registration_count": 486,
     "ready_batches": [
       {
         "prefecture_code": "26",
@@ -1391,6 +1391,25 @@
         "evidence_path": "excel-inspection/acquisition/saitama-city-yearbook-2025-recovery-20261211T002853-14.json",
         "archive_commit": "0e63cf3fe882a109a85b96338b39e9d12d6cb4f1",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "43",
+        "first_ready_at_utc": "2026-12-11T00:29:36.562Z",
+        "count": 7,
+        "registration_ids": [
+          "kumamoto-city-yearbook-2024-2d441a7dbe093e445bf0",
+          "kumamoto-city-yearbook-2024-c5a2160d7b20fe37aee6",
+          "kumamoto-city-yearbook-2024-eb2ef7e23201868e8fed",
+          "kumamoto-city-yearbook-2024-dd206eaaf3ecbc50ccf1",
+          "kumamoto-city-yearbook-2024-862fe3cb4da9e57a111a",
+          "kumamoto-city-yearbook-2024-5a0ca77e4594445504bf",
+          "kumamoto-city-yearbook-2024-27aa8c3a07b08f8bd08c"
+        ],
+        "batch_sha256": "d74764db19c0edf5c4bc548a5c21612e4715315005c03f5be924d1501dfce83c",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/kumamoto-city-yearbook-2024-recovery-20261211T002933-14.json",
+        "archive_commit": "05655b5182b97bf2c0e5f6488251db51b9327b5d",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -1403,9 +1422,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-11T00:28:56.796Z",
+      "checked_at_utc": "2026-12-11T00:29:36.562Z",
       "active_publication_pr": null,
-      "ready_registrations": 479,
+      "ready_registrations": 486,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -1427,14 +1446,14 @@
         "28": 93,
         "31": 106,
         "35": 6,
-        "43": 42,
+        "43": 49,
         "44": 81
       },
       "ready_reconciled_main_commit": "be129562350c250bbe0eb010ac578b30bfb1a6bb",
       "held_source_page_count": 150,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 479,
+      "ready_not_selected_for_active_publication": 486,
       "run_started_at_utc": "2026-12-10T23:59:16.817Z",
       "ci_head": "deff238d7c71496ec953d16e2ffde015da1014ff",
       "ci_status": "completed",
@@ -43350,18 +43369,18 @@
       "last_registration_id": "saitama-city-yearbook-2025-63896088121e37f01ea0"
     },
     "kumamoto-city-yearbook-2024": {
-      "read": 14,
-      "complete": 14,
-      "readback": 14,
+      "read": 21,
+      "complete": 21,
+      "readback": 21,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 138.834,
+      "acquisition_and_scan_seconds": 211.66,
       "holds": [],
-      "archive_commit": "908ebc73c40d4f8ead415ae0dd54ad126dcf7a78",
-      "evidence_path": "excel-inspection/acquisition/kumamoto-city-yearbook-2024-recovery-20261211T002826-7.json",
+      "archive_commit": "05655b5182b97bf2c0e5f6488251db51b9327b5d",
+      "evidence_path": "excel-inspection/acquisition/kumamoto-city-yearbook-2024-recovery-20261211T002933-14.json",
       "source_page": "https://www.city.kumamoto.jp/kiji00369388/index.html",
-      "last_source_url": "https://www.city.kumamoto.jp/kiji00369388/3_69388_493375_up_d7pnx6ym.xlsx",
-      "last_registration_id": "kumamoto-city-yearbook-2024-7aa705a782609161ded3"
+      "last_source_url": "https://www.city.kumamoto.jp/kiji00369388/3_69388_493382_up_prrkmdht.xlsx",
+      "last_registration_id": "kumamoto-city-yearbook-2024-27aa8c3a07b08f8bd08c"
     }
   },
   "source_scope_holds": [
