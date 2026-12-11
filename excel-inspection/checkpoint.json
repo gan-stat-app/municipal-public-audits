@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-11T03:22:53.048Z",
-  "archive_parent_commit": "0905fa7da27cd3c84dfa10991532d4490354af1c",
+  "checked_at_utc": "2026-12-11T03:23:00.440Z",
+  "archive_parent_commit": "f0f4730f82437df1648dde30db9a93eb2074204c",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "87e7b9409faf5b5ddb300cb7395e921d62b30118",
     "last_processed_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
-    "ready_registration_count": 529,
+    "ready_registration_count": 536,
     "ready_batches": [
       {
         "prefecture_code": "43",
@@ -1741,6 +1741,25 @@
         "evidence_path": "excel-inspection/acquisition/kumamoto-city-yearbook-2021-recovery-20261211T032250-42.json",
         "archive_commit": "0905fa7da27cd3c84dfa10991532d4490354af1c",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "44",
+        "first_ready_at_utc": "2026-12-11T03:23:00.440Z",
+        "count": 7,
+        "registration_ids": [
+          "oita-city-yearbook-2021-0df8eef245498744962d",
+          "oita-city-yearbook-2021-48c0f55c517e6a5ee5e0",
+          "oita-city-yearbook-2021-1d3132e182e83e81347c",
+          "oita-city-yearbook-2021-df07055210ea28fae19f",
+          "oita-city-yearbook-2021-fa9a208a28386246fb74",
+          "oita-city-yearbook-2021-19dcfc402b2dbd29fc4a",
+          "oita-city-yearbook-2021-69bf2581cdb37553bc95"
+        ],
+        "batch_sha256": "553cd0cd480dab416174efbf5bf8e4a9e4783940ddbb4ac794bd888b8903af06",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2021-recovery-20261211T032258-0.json",
+        "archive_commit": "f0f4730f82437df1648dde30db9a93eb2074204c",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1781,9 +1800,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-11T03:22:53.048Z",
+      "checked_at_utc": "2026-12-11T03:23:00.440Z",
       "active_publication_pr": 1245,
-      "ready_registrations": 529,
+      "ready_registrations": 536,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
       "held_registrations": 108,
@@ -1804,13 +1823,13 @@
         "18": 96,
         "31": 147,
         "43": 131,
-        "44": 135
+        "44": 142
       },
       "ready_reconciled_main_commit": "87e7b9409faf5b5ddb300cb7395e921d62b30118",
       "held_source_page_count": 153,
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 501,
-      "ready_not_selected_for_active_publication": 28,
+      "ready_not_selected_for_active_publication": 35,
       "run_started_at_utc": "2026-12-11T02:57:51.020298Z",
       "ci_head": "22956cc3866a7581e0ea71dd5991e2e69a8bc513",
       "ci_status": "completed",
@@ -46185,6 +46204,20 @@
       "source_page": "https://www.city.kumamoto.jp/kiji00341417/index.html",
       "last_source_url": "https://www.city.kumamoto.jp/kiji00341417/5_41417_294583_up_Q733NDRN.xlsx",
       "last_registration_id": "kumamoto-city-yearbook-2021-daff281776b030b27b1a"
+    },
+    "oita-city-yearbook-2021": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 62.129,
+      "holds": [],
+      "archive_commit": "f0f4730f82437df1648dde30db9a93eb2074204c",
+      "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2021-recovery-20261211T032258-0.json",
+      "source_page": "https://www.city.oita.oita.jp/o001/toukeinenkan2022.html",
+      "last_source_url": "https://www.city.oita.oita.jp/o001/documents/r3_01-006taihuu.xlsx",
+      "last_registration_id": "oita-city-yearbook-2021-69bf2581cdb37553bc95"
     }
   },
   "source_scope_holds": [
