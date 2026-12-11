@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-11T08:31:08.892Z",
-  "archive_parent_commit": "3ad0df4e4a521afdd1b9973766c684cd2c8bc00c",
+  "checked_at_utc": "2026-12-11T08:31:16.304Z",
+  "archive_parent_commit": "6b2c63a604fabe663121cf831378b273f359b1e4",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "a99747f8a270aee7708c34daaed3041546ff90e3",
     "last_processed_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
-    "ready_registration_count": 732,
+    "ready_registration_count": 739,
     "ready_batches": [
       {
         "prefecture_code": "42",
@@ -2250,6 +2250,25 @@
         "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2015-recovery-20261211T083105-161.json",
         "archive_commit": "3ad0df4e4a521afdd1b9973766c684cd2c8bc00c",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "31",
+        "first_ready_at_utc": "2026-12-11T08:31:16.304Z",
+        "count": 7,
+        "registration_ids": [
+          "tottori-yearbook-2000-3ca878ebffd4dda4ed6b",
+          "tottori-yearbook-2000-60ad2ec03a1004065d35",
+          "tottori-yearbook-2000-d494bf96d7b20e82baa9",
+          "tottori-yearbook-2000-016d0a3308eb5c112e89",
+          "tottori-yearbook-2000-5da1078fd7f0ec9e7cd1",
+          "tottori-yearbook-2000-dc4cf08342a800f0cb58",
+          "tottori-yearbook-2000-7a29cc7f99a8dc6ea72c"
+        ],
+        "batch_sha256": "2ff850d533352c1801ae7025274a13266f797fe125d8e226950eeef7b8ca7aa1",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2000-recovery-20261211T083113-0.json",
+        "archive_commit": "6b2c63a604fabe663121cf831378b273f359b1e4",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2289,9 +2308,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-11T08:31:08.892Z",
+      "checked_at_utc": "2026-12-11T08:31:16.304Z",
       "active_publication_pr": 1257,
-      "ready_registrations": 732,
+      "ready_registrations": 739,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
       "held_registrations": 108,
@@ -2308,7 +2327,7 @@
       },
       "most_recent_published_pr": 1256,
       "ready_registrations_by_prefecture": {
-        "31": 180,
+        "31": 187,
         "42": 185,
         "43": 178,
         "44": 189
@@ -2317,7 +2336,7 @@
       "held_source_page_count": 153,
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 508,
-      "ready_not_selected_for_active_publication": 224,
+      "ready_not_selected_for_active_publication": 231,
       "run_started_at_utc": "2026-12-11T08:00:03.016414Z",
       "ci_head": "545f1c59e047cf3b398dcf140f4578a948dd1cb8",
       "ci_status": "completed",
@@ -54173,6 +54192,20 @@
       "source_page": "https://www.city.kumamoto.jp/kiji00313538/index.html",
       "last_source_url": "https://www.city.kumamoto.jp/kiji00313538/5_13538_89631_up_17I66MUR.xls",
       "last_registration_id": "kumamoto-city-yearbook-2015-34ee83c1f9720840d703"
+    },
+    "tottori-yearbook-2000": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 62.058,
+      "holds": [],
+      "archive_commit": "6b2c63a604fabe663121cf831378b273f359b1e4",
+      "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2000-recovery-20261211T083113-0.json",
+      "source_page": "https://www.pref.tottori.lg.jp/40267.htm",
+      "last_source_url": "https://www.pref.tottori.lg.jp/secure/113805/00000120001013.xls",
+      "last_registration_id": "tottori-yearbook-2000-7a29cc7f99a8dc6ea72c"
     }
   },
   "source_scope_holds": [
