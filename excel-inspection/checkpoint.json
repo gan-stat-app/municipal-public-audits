@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-11T12:08:05.488Z",
-  "archive_parent_commit": "e19203018b17d64435676df11ddb04f24e482504",
+  "checked_at_utc": "2026-12-11T12:08:13.917Z",
+  "archive_parent_commit": "ca3c261ab03c655847e48195350cfce43ae2402a",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "ed8c42e1334ec9ad140c55f209ee9dacf3941cbe",
     "last_processed_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
-    "ready_registration_count": 77,
+    "ready_registration_count": 84,
     "ready_batches": [
       {
         "prefecture_code": "44",
@@ -233,6 +233,25 @@
         "evidence_path": "excel-inspection/acquisition/sapporo-yearbook-2022-recovery-20261211T120801-7.json",
         "archive_commit": "e19203018b17d64435676df11ddb04f24e482504",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "01",
+        "first_ready_at_utc": "2026-12-11T12:08:13.917Z",
+        "count": 7,
+        "registration_ids": [
+          "sapporo-yearbook-2022-ffd8fb401fb3d13be310",
+          "sapporo-yearbook-2022-5b7cf0b2b67c1c4647f8",
+          "sapporo-yearbook-2022-ced04658fb960bb6d57a",
+          "sapporo-yearbook-2022-29cacb48e926bbd9978d",
+          "sapporo-yearbook-2022-c0c850466e030195039b",
+          "sapporo-yearbook-2022-fdefc8d4bda29355c0bd",
+          "sapporo-yearbook-2022-77b95d972245a83d3eb8"
+        ],
+        "batch_sha256": "a518d60219881bad00106dd3ce836db704c93f6b5d9006dd8d0c7cecb9b1a649",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/sapporo-yearbook-2022-recovery-20261211T120811-14.json",
+        "archive_commit": "ca3c261ab03c655847e48195350cfce43ae2402a",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -245,9 +264,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-11T12:08:05.488Z",
+      "checked_at_utc": "2026-12-11T12:08:13.917Z",
       "active_publication_pr": null,
-      "ready_registrations": 77,
+      "ready_registrations": 84,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
       "held_registrations": 108,
@@ -266,13 +285,13 @@
       "ready_registrations_by_prefecture": {
         "42": 40,
         "44": 23,
-        "01": 14
+        "01": 21
       },
       "ready_reconciled_main_commit": "ed8c42e1334ec9ad140c55f209ee9dacf3941cbe",
       "held_source_page_count": 154,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 77,
+      "ready_not_selected_for_active_publication": 84,
       "run_started_at_utc": "2026-12-11T09:58:39.071159Z",
       "ci_head": "ff5d550ad2c2ec6b7492e566e92780246bdce22f",
       "ci_status": "completed",
@@ -55664,18 +55683,18 @@
       "last_registration_id": "kure-city-yearbook-2024-4377fdb1bd8372cafcf4"
     },
     "sapporo-yearbook-2022": {
-      "read": 14,
-      "complete": 14,
-      "readback": 14,
+      "read": 21,
+      "complete": 21,
+      "readback": 21,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 110.495,
+      "acquisition_and_scan_seconds": 160.641,
       "holds": [],
-      "archive_commit": "e19203018b17d64435676df11ddb04f24e482504",
-      "evidence_path": "excel-inspection/acquisition/sapporo-yearbook-2022-recovery-20261211T120801-7.json",
+      "archive_commit": "ca3c261ab03c655847e48195350cfce43ae2402a",
+      "evidence_path": "excel-inspection/acquisition/sapporo-yearbook-2022-recovery-20261211T120811-14.json",
       "source_page": "https://www.city.sapporo.jp/s370/183636.html",
-      "last_source_url": "https://www.city.sapporo.jp/documents/183636/02-08_r4_1.xls",
-      "last_registration_id": "sapporo-yearbook-2022-ec841174f177c70f2d8a"
+      "last_source_url": "https://www.city.sapporo.jp/documents/183636/02-15_r4_1.xls",
+      "last_registration_id": "sapporo-yearbook-2022-77b95d972245a83d3eb8"
     }
   },
   "source_scope_holds": [
