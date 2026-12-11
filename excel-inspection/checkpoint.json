@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-11T00:34:20.677Z",
-  "archive_parent_commit": "cd31c94f4965cf5f641c4b7cf113a024b3efb7a3",
+  "checked_at_utc": "2026-12-11T00:34:30.105Z",
+  "archive_parent_commit": "d491b8d57b780ddf7a139c62212198eaee1337c1",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "be129562350c250bbe0eb010ac578b30bfb1a6bb",
     "last_processed_scheduled_slot_jst": "2026-12-11T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
-    "ready_registration_count": 500,
+    "ready_registration_count": 506,
     "ready_batches": [
       {
         "prefecture_code": "26",
@@ -1460,6 +1460,24 @@
         "evidence_path": "excel-inspection/acquisition/ube-finance-fy2023-recovery-20261211T003242-0.json",
         "archive_commit": "cd31c94f4965cf5f641c4b7cf113a024b3efb7a3",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "35",
+        "first_ready_at_utc": "2026-12-11T00:34:30.105Z",
+        "count": 6,
+        "registration_ids": [
+          "ube-finance-fy2022-bf25ea92392d911b2e5b",
+          "ube-finance-fy2022-f5e644330c2b51e45643",
+          "ube-finance-fy2022-f0dcf766de6efd939476",
+          "ube-finance-fy2022-274e894a148681ea2a0f",
+          "ube-finance-fy2022-94cda685dc2756f16a3b",
+          "ube-finance-fy2022-703e6f3973cafb8e87f2"
+        ],
+        "batch_sha256": "8463fdd8bb73fba0834c3e6cfb8f22ed563389d433f0e9184504c365a313ce93",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/ube-finance-fy2022-recovery-20261211T003427-0.json",
+        "archive_commit": "d491b8d57b780ddf7a139c62212198eaee1337c1",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -1472,9 +1490,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-11T00:32:45.552Z",
+      "checked_at_utc": "2026-12-11T00:34:30.105Z",
       "active_publication_pr": null,
-      "ready_registrations": 500,
+      "ready_registrations": 506,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
       "held_registrations": 108,
@@ -1495,7 +1513,7 @@
         "26": 109,
         "28": 93,
         "31": 106,
-        "35": 12,
+        "35": 18,
         "43": 57,
         "44": 81
       },
@@ -1503,7 +1521,7 @@
       "held_source_page_count": 150,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 500,
+      "ready_not_selected_for_active_publication": 506,
       "run_started_at_utc": "2026-12-10T23:59:16.817Z",
       "ci_head": "deff238d7c71496ec953d16e2ffde015da1014ff",
       "ci_status": "completed",
@@ -43445,6 +43463,20 @@
       "source_page": "https://www.city.ube.yamaguchi.jp/shisei/zaisei/1024742/1024806.html",
       "last_source_url": "https://www.city.ube.yamaguchi.jp/_res/projects/default_project/_page_/001/024/806/06_r5koukaikei_tyuukirenketu.xlsx",
       "last_registration_id": "ube-finance-fy2023-e59977c2f2c106404c2f"
+    },
+    "ube-finance-fy2022": {
+      "read": 6,
+      "complete": 6,
+      "readback": 6,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 54.678,
+      "holds": [],
+      "archive_commit": "d491b8d57b780ddf7a139c62212198eaee1337c1",
+      "evidence_path": "excel-inspection/acquisition/ube-finance-fy2022-recovery-20261211T003427-0.json",
+      "source_page": "https://www.city.ube.yamaguchi.jp/shisei/zaisei/1024742/1024804.html",
+      "last_source_url": "https://www.city.ube.yamaguchi.jp/_res/projects/default_project/_page_/001/024/804/06_r4koukeikei_tyuukirenketu.xlsx",
+      "last_registration_id": "ube-finance-fy2022-703e6f3973cafb8e87f2"
     }
   },
   "source_scope_holds": [
