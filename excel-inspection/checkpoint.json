@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-11T07:03:10.768Z",
-  "archive_parent_commit": "d00a6d86d21666a597f98ecf4ccac53256a79be0",
+  "checked_at_utc": "2026-12-11T07:03:20.218Z",
+  "archive_parent_commit": "a95d5de1ffef0856394ec536f9e16e91502b050f",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "344255e310f1fdb6281edbef5daca8ed7cf264b1",
     "last_processed_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
-    "ready_registration_count": 544,
+    "ready_registration_count": 551,
     "ready_batches": [
       {
         "prefecture_code": "43",
@@ -1873,6 +1873,25 @@
         "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2017-recovery-20261211T070307-36.json",
         "archive_commit": "d00a6d86d21666a597f98ecf4ccac53256a79be0",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "12",
+        "first_ready_at_utc": "2026-12-11T07:03:20.218Z",
+        "count": 7,
+        "registration_ids": [
+          "kashiwa-city-yearbook-2025-57f6d935251a574819a0",
+          "kashiwa-city-yearbook-2025-ce6a6d713a297242943b",
+          "kashiwa-city-yearbook-2025-a4e1611ae18b323eba25",
+          "kashiwa-city-yearbook-2025-724d221ddb18ceda854d",
+          "kashiwa-city-yearbook-2025-1ffe181252602009de45",
+          "kashiwa-city-yearbook-2025-ecd5fc87ea5459445fee",
+          "kashiwa-city-yearbook-2025-de223104429ede261704"
+        ],
+        "batch_sha256": "f16a6fe8d4f76e161c4e6027e1f497eab8ccd96200fd59a5d7c0184b8c4f328c",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/kashiwa-city-yearbook-2025-recovery-20261211T070315-0.json",
+        "archive_commit": "a95d5de1ffef0856394ec536f9e16e91502b050f",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1913,9 +1932,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-11T07:03:10.767Z",
+      "checked_at_utc": "2026-12-11T07:03:20.218Z",
       "active_publication_pr": 1254,
-      "ready_registrations": 544,
+      "ready_registrations": 551,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
       "held_registrations": 108,
@@ -1933,7 +1952,7 @@
       "most_recent_published_pr": 1253,
       "ready_registrations_by_prefecture": {
         "11": 14,
-        "12": 90,
+        "12": 97,
         "31": 117,
         "43": 161,
         "44": 162
@@ -1942,7 +1961,7 @@
       "held_source_page_count": 153,
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 502,
-      "ready_not_selected_for_active_publication": 42,
+      "ready_not_selected_for_active_publication": 49,
       "run_started_at_utc": "2026-12-11T06:57:14.903776Z",
       "ci_head": "10d1d6a97e43d37bf4dc136bbb6b67cda52f37c7",
       "ci_status": "completed",
@@ -51568,6 +51587,20 @@
       "source_page": "https://www.city.oita.oita.jp/o001/shisejoho/annai/tokei-nenkan-h29.html",
       "last_source_url": "https://www.city.oita.oita.jp/o001/shisejoho/annai/documents/08-041h29.xls",
       "last_registration_id": "oita-city-yearbook-2017-5fdd9b6b08605389f26e"
+    },
+    "kashiwa-city-yearbook-2025": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 65.676,
+      "holds": [],
+      "archive_commit": "a95d5de1ffef0856394ec536f9e16e91502b050f",
+      "evidence_path": "excel-inspection/acquisition/kashiwa-city-yearbook-2025-recovery-20261211T070315-0.json",
+      "source_page": "https://www.city.kashiwa.lg.jp/somukanzai/shiseijoho/toukei/tokeishiryo/excel.html",
+      "last_source_url": "https://www.city.kashiwa.lg.jp/documents/3712/chapter_5.xlsx",
+      "last_registration_id": "kashiwa-city-yearbook-2025-de223104429ede261704"
     }
   },
   "source_scope_holds": [
