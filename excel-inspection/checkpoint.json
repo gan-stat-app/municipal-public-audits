@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-11T13:51:15.694Z",
-  "archive_parent_commit": "77c1c7ac595ab65a611b77a8b572f763180afbc8",
+  "checked_at_utc": "2026-12-11T13:51:23.357Z",
+  "archive_parent_commit": "da3f617d3eb3e5fbd762b725fe4bf16b569d7abb",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "59c3e2902aed24d4a6ca2c77c7b473b685b00106",
     "last_processed_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
-    "ready_registration_count": 403,
+    "ready_registration_count": 410,
     "ready_batches": [
       {
         "prefecture_code": "42",
@@ -1147,6 +1147,25 @@
         "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2010-recovery-20261211T135113-167.json",
         "archive_commit": "77c1c7ac595ab65a611b77a8b572f763180afbc8",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "23",
+        "first_ready_at_utc": "2026-12-11T13:51:23.357Z",
+        "count": 7,
+        "registration_ids": [
+          "aichi-pref-yearbook-2015-817f0d8406751f0ba2a6",
+          "aichi-pref-yearbook-2015-2f41ee5a7a957f3c6ade",
+          "aichi-pref-yearbook-2015-df9a5a3740e276eb8233",
+          "aichi-pref-yearbook-2015-29562d874da2955df5bd",
+          "aichi-pref-yearbook-2015-5f69c5fe1a9866ac49a7",
+          "aichi-pref-yearbook-2015-738f4371688a30204bf8",
+          "aichi-pref-yearbook-2015-db032c1c8e8a384d269f"
+        ],
+        "batch_sha256": "0301a32868810a8d46fb273db48de440828e49867ca51f12cefe023f06f898ad",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/aichi-pref-yearbook-2015-recovery-20261211T135121-14.json",
+        "archive_commit": "da3f617d3eb3e5fbd762b725fe4bf16b569d7abb",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -1159,9 +1178,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-11T13:51:15.694Z",
+      "checked_at_utc": "2026-12-11T13:51:23.357Z",
       "active_publication_pr": null,
-      "ready_registrations": 403,
+      "ready_registrations": 410,
       "status": "publication_verified",
       "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
       "held_registrations": 108,
@@ -1178,7 +1197,7 @@
       },
       "most_recent_published_pr": 1264,
       "ready_registrations_by_prefecture": {
-        "23": 13,
+        "23": 20,
         "42": 233,
         "44": 157
       },
@@ -1186,7 +1205,7 @@
       "held_source_page_count": 155,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 0,
-      "ready_not_selected_for_active_publication": 403,
+      "ready_not_selected_for_active_publication": 410,
       "run_started_at_utc": "2026-12-11T13:31:27.720883Z",
       "ci_head": "b2a9f522104a302e0d14cde75f68d29661e848ef",
       "ci_status": "completed",
@@ -57236,12 +57255,12 @@
       "last_registration_id": "oita-city-yearbook-2010-f3dab71c6130e9c1e95f"
     },
     "aichi-pref-yearbook-2015": {
-      "read": 13,
-      "complete": 13,
-      "readback": 13,
+      "read": 20,
+      "complete": 20,
+      "readback": 20,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 132.614,
+      "acquisition_and_scan_seconds": 196.207,
       "holds": [
         {
           "registration_id": "aichi-pref-yearbook-2015-e06307ee382aa0cc4ff8",
@@ -57251,11 +57270,11 @@
           "http_status": 302
         }
       ],
-      "archive_commit": "f1fb85301c28223b5862bbf9c2fd7053d1b14550",
-      "evidence_path": "excel-inspection/acquisition/aichi-pref-yearbook-2015-recovery-20261211T134838-7.json",
-      "source_page": "https://www.pref.aichi.jp/soshiki/toukei/nenkan2015nd-1.html",
-      "last_source_url": "https://www.pref.aichi.jp/uploaded/attachment/207122.xls",
-      "last_registration_id": "aichi-pref-yearbook-2015-1c691bd4589605b8d3ed"
+      "archive_commit": "da3f617d3eb3e5fbd762b725fe4bf16b569d7abb",
+      "evidence_path": "excel-inspection/acquisition/aichi-pref-yearbook-2015-recovery-20261211T135121-14.json",
+      "source_page": "https://www.pref.aichi.jp/soshiki/toukei/nenkan2015nd-2.html",
+      "last_source_url": "https://www.pref.aichi.jp/uploaded/attachment/207130.xls",
+      "last_registration_id": "aichi-pref-yearbook-2015-db032c1c8e8a384d269f"
     }
   },
   "source_scope_holds": [
