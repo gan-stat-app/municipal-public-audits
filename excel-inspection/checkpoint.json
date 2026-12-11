@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-11T19:53:11.366Z",
-  "archive_parent_commit": "5b2a15a72c895113ee8779ff42d16a837a7d4668",
+  "checked_at_utc": "2026-12-11T19:53:19.901Z",
+  "archive_parent_commit": "3db9b9071cb15e9aaa5d38f85be21377886b249a",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "41cb812fb7bd3d81229f03363ddf5efb6b73bd5f",
     "last_processed_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-12T12:00:00+09:00",
-    "ready_registration_count": 708,
+    "ready_registration_count": 710,
     "ready_batches": [
       {
         "prefecture_code": "42",
@@ -4152,6 +4152,32 @@
         "evidence_path": "excel-inspection/acquisition/nagasaki-pref-yearbook-1979-recovery-20261211T195308-50.json",
         "archive_commit": "5b2a15a72c895113ee8779ff42d16a837a7d4668",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "04",
+        "first_ready_at_utc": "2026-12-11T19:53:17+00:00",
+        "count": 1,
+        "registration_ids": [
+          "sendai-city-yearbook-2018-7fab913b0114f35ecb8f"
+        ],
+        "batch_sha256": "40bb908b2cc7482c3fddd1d5a1a6b1d981e0b4c807e6242322d27385928502a5",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/sendai-city-yearbook-2018-recovery-20261211T195317-159.json",
+        "archive_commit": "3db9b9071cb15e9aaa5d38f85be21377886b249a",
+        "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "44",
+        "first_ready_at_utc": "2026-12-11T19:53:17+00:00",
+        "count": 1,
+        "registration_ids": [
+          "oita-city-yearbook-2005-7eabe6d89326afcec909"
+        ],
+        "batch_sha256": "aae9939ac0779f64de6af255373ecf7ef78025e3315f5e697ac9aaef34c5983a",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2005-recovery-20261211T195317-98.json",
+        "archive_commit": "3db9b9071cb15e9aaa5d38f85be21377886b249a",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -4191,7 +4217,7 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-11T19:53:11.366Z",
+      "checked_at_utc": "2026-12-11T19:53:19.901Z",
       "active_publication_pr": 1272,
       "ready_registrations": 375,
       "status": "ci_pending",
@@ -4250,15 +4276,15 @@
       "active_publication_ci_run": 48837193741,
       "active_publication_ci_status": "in_progress",
       "active_publication_ci_conclusion": null,
-      "ready_registration_count": 708,
+      "ready_registration_count": 710,
       "ready_by_prefecture": {
         "23": 178,
         "42": 188,
-        "44": 191,
-        "04": 151
+        "44": 192,
+        "04": 152
       },
       "selected_registration_count": 507,
-      "waiting_registration_count": 201
+      "waiting_registration_count": 203
     },
     "held_batches": [
       {
@@ -66541,32 +66567,32 @@
       "last_registration_id": "aichi-pref-yearbook-2013-e9fdea41d95fd6e6c85e"
     },
     "sendai-city-yearbook-2018": {
-      "read": 159,
-      "complete": 151,
-      "readback": 151,
+      "read": 160,
+      "complete": 152,
+      "readback": 152,
       "duplicate_count": 8,
       "duplicate_bytes": 145987,
-      "acquisition_and_scan_seconds": 1341.601,
+      "acquisition_and_scan_seconds": 1352.17,
       "holds": [],
-      "archive_commit": "5b2a15a72c895113ee8779ff42d16a837a7d4668",
-      "evidence_path": "excel-inspection/acquisition/sendai-city-yearbook-2018-recovery-20261211T195308-158.json",
+      "archive_commit": "3db9b9071cb15e9aaa5d38f85be21377886b249a",
+      "evidence_path": "excel-inspection/acquisition/sendai-city-yearbook-2018-recovery-20261211T195317-159.json",
       "source_page": "https://www.city.sendai.jp/chosatoke/shise/toke/tokesho/h30-01/16.html",
-      "last_source_url": "https://www.city.sendai.jp/chosatoke/shise/toke/tokesho/h30-01/documents/16-9.xlsx",
-      "last_registration_id": "sendai-city-yearbook-2018-f128d943759dab1a4b66"
+      "last_source_url": "https://www.city.sendai.jp/chosatoke/shise/toke/tokesho/h30-01/documents/16-10.xlsx",
+      "last_registration_id": "sendai-city-yearbook-2018-7fab913b0114f35ecb8f"
     },
     "oita-city-yearbook-2005": {
-      "read": 98,
-      "complete": 98,
-      "readback": 98,
+      "read": 99,
+      "complete": 99,
+      "readback": 99,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 818.432,
+      "acquisition_and_scan_seconds": 827.516,
       "holds": [],
-      "archive_commit": "5b2a15a72c895113ee8779ff42d16a837a7d4668",
-      "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2005-recovery-20261211T195308-97.json",
+      "archive_commit": "3db9b9071cb15e9aaa5d38f85be21377886b249a",
+      "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2005-recovery-20261211T195317-98.json",
       "source_page": "https://www.city.oita.oita.jp/o001/shisejoho/annai/1269495601200.html",
-      "last_source_url": "https://www.city.oita.oita.jp/o001/shisejoho/annai/documents/4bab026f099.xls",
-      "last_registration_id": "oita-city-yearbook-2005-e7dfba71d78ef45326e6"
+      "last_source_url": "https://www.city.oita.oita.jp/o001/shisejoho/annai/documents/4bab026f100.xls",
+      "last_registration_id": "oita-city-yearbook-2005-7eabe6d89326afcec909"
     },
     "nagasaki-pref-yearbook-1979": {
       "read": 51,
