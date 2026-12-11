@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-11T15:24:45.687Z",
-  "archive_parent_commit": "912375ccbd09bc23051d4ddcf2ef1fee6d2fc6c7",
+  "checked_at_utc": "2026-12-11T15:25:02.212Z",
+  "archive_parent_commit": "c5737d5d6b7ca111cb897eebcc97c41f38eed407",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -1422,13 +1422,13 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-11T15:24:45.687Z",
+      "checked_at_utc": "2026-12-11T15:25:01.770Z",
       "active_publication_pr": null,
       "ready_registrations": 486,
-      "status": "publication_verified",
+      "status": "awaiting_publication_window",
       "next_scheduled_slot_jst": "2026-12-12T12:00:00+09:00",
       "held_registrations": 108,
-      "site_publication_increment": 519,
+      "site_publication_increment": 498,
       "ci_run": 48811156953,
       "workers_deployment": {
         "id": "9c202c45-f94d-4c1c-a40f-8a4df834740d",
@@ -1448,7 +1448,7 @@
       },
       "ready_reconciled_main_commit": "7c243865cf334bd411d6aedcc7b7901599fb3c52",
       "held_source_page_count": 155,
-      "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
+      "next_operation": "Resume the recorded source positions and publish at the applicable threshold.",
       "active_selected_registrations": 0,
       "ready_not_selected_for_active_publication": 486,
       "run_started_at_utc": "2026-12-11T14:59:19.144705Z",
@@ -57622,135 +57622,79 @@
     "next_chapter_page": null
   },
   "last_inspection_summary": {
-    "run_started_at_utc": "2026-12-11T13:31:27.720883Z",
-    "run_finished_at_utc": "2026-12-11T13:59:49.864Z",
-    "wall_duration_seconds": 1702,
-    "first_valid_retrieval": "2026-12-11T22:34:01+09:00",
-    "last_valid_retrieval": "2026-12-11T22:59:21+09:00",
-    "retrieval_span_seconds": 1520,
-    "original_workbooks_read": 351,
-    "complete_16_item_records": 304,
+    "run_started_at_utc": "2026-12-11T14:59:19.144705Z",
+    "run_finished_at_utc": "2026-12-11T15:25:01.770Z",
+    "wall_duration_seconds": 1543,
+    "first_valid_retrieval": "2026-12-12T00:01:10+09:00",
+    "last_valid_retrieval": "2026-12-12T00:24:18+09:00",
+    "retrieval_span_seconds": 1388,
+    "original_workbooks_read": 504,
+    "complete_16_item_records": 486,
     "prior_inspection_records_saved_and_readback": 0,
-    "inspection_records_readback_verified": 304,
-    "duplicate_workbooks_excluded": 47,
-    "duplicate_bytes_excluded_from_records": 1136640,
+    "inspection_records_readback_verified": 486,
+    "duplicate_workbooks_excluded": 18,
+    "duplicate_bytes_excluded_from_records": 524800,
     "new_originals_archived": 0,
     "new_original_archive_bytes": 0,
-    "acquisition_and_scan_seconds": 3280.69,
+    "acquisition_and_scan_seconds": 4537.591,
     "official_zip_workbooks_read": 0,
     "official_zip_requests": 0,
     "official_zip_request_seconds": 0,
     "official_zip_member_scan_seconds": 0,
-    "direct_workbooks_read": 351,
-    "direct_acquisition_and_scan_seconds": 3280.69,
+    "direct_workbooks_read": 504,
+    "direct_acquisition_and_scan_seconds": 4537.591,
     "prefecture_record_counts": {
-      "23": 57,
-      "42": 148,
-      "44": 99
+      "23": 131,
+      "42": 135,
+      "44": 133,
+      "04": 87
     },
     "prefecture_new_16_item_counts": {
-      "23": 57,
-      "42": 148,
-      "44": 99
+      "23": 131,
+      "42": 135,
+      "44": 133,
+      "04": 87
     },
-    "published_registrations": 519,
+    "published_registrations": 498,
     "site_publications": [
       {
-        "number": 1264,
-        "count": 519,
+        "number": 1266,
+        "count": 498,
         "counts": {
-          "42": 229,
-          "44": 223,
-          "01": 67
+          "23": 57,
+          "42": 276,
+          "44": 165
         },
         "totals": {
-          "42": 1218,
-          "44": 2610,
-          "01": 835
+          "23": 1573,
+          "42": 1494,
+          "44": 2775
         },
-        "merge": "59c3e2902aed24d4a6ca2c77c7b473b685b00106"
+        "merge": "7c243865cf334bd411d6aedcc7b7901599fb3c52"
       }
     ],
     "carry_in_publication_reconciled": [],
     "carry_in_publication_registrations": 0,
-    "previous_ready_registrations": 713,
-    "new_ready_registrations": 304,
+    "previous_ready_registrations": 498,
+    "new_ready_registrations": 486,
     "complete_records_with_publication_held": 0,
-    "ready_after_publication": 498,
-    "ready_not_selected_for_active_publication": 498,
-    "partial_or_failed_attempts": [
-      {
-        "registration_id": "aichi-pref-yearbook-2015-e06307ee382aa0cc4ff8",
-        "source_url": "https://www.pref.aichi.jp/uploaded/attachment/207099.xls",
-        "source_page": "https://www.pref.aichi.jp/soshiki/toukei/nenkan2015nd-1.html",
-        "outcome": "http_error",
-        "http_status": 302
-      },
-      {
-        "registration_id": "aichi-pref-yearbook-2015-749dc0542a779609e708",
-        "source_url": "https://www.pref.aichi.jp/uploaded/attachment/207208.xls",
-        "source_page": "https://www.pref.aichi.jp/soshiki/toukei/nenkan2015nd-4.html",
-        "outcome": "http_error",
-        "http_status": 302
-      }
-    ],
-    "unresolved_attempts": [
-      {
-        "registration_id": "aichi-pref-yearbook-2015-e06307ee382aa0cc4ff8",
-        "source_url": "https://www.pref.aichi.jp/uploaded/attachment/207099.xls",
-        "source_page": "https://www.pref.aichi.jp/soshiki/toukei/nenkan2015nd-1.html",
-        "outcome": "http_error",
-        "http_status": 302
-      },
-      {
-        "registration_id": "aichi-pref-yearbook-2015-749dc0542a779609e708",
-        "source_url": "https://www.pref.aichi.jp/uploaded/attachment/207208.xls",
-        "source_page": "https://www.pref.aichi.jp/soshiki/toukei/nenkan2015nd-4.html",
-        "outcome": "http_error",
-        "http_status": 302
-      }
-    ],
+    "ready_after_publication": 486,
+    "ready_not_selected_for_active_publication": 486,
+    "partial_or_failed_attempts": [],
+    "unresolved_attempts": [],
     "resolved_attempts": [],
     "recovered_prior_acquisition": [],
     "source_results": [
       {
-        "source": "https://www.pref.nagasaki.lg.jp/doc/page-118914.html",
-        "publisher": "長崎県",
-        "prefecture_code": "42",
-        "original_workbooks_read": 148,
-        "complete_16_item_records": 148,
-        "inspection_records_readback": 148,
-        "last_registration_id": "nagasaki-pref-yearbook-1970-265d421b3f47ac69748c",
-        "evidence_path": "excel-inspection/acquisition/nagasaki-pref-yearbook-1970-recovery-20261211T135921-294.json",
-        "archive_commit": "3dfd10cca8c0ee0f1909c14688e722b5e8f1f6e1",
-        "stop_status": "",
-        "source_pages_with_scope_holds": 0,
-        "stream_complete": true
-      },
-      {
-        "source": "大分市統計年鑑 平成22年版の公式Excel",
-        "publisher": "大分市",
-        "prefecture_code": "44",
-        "original_workbooks_read": 140,
-        "complete_16_item_records": 93,
-        "inspection_records_readback": 93,
-        "last_registration_id": "oita-city-yearbook-2010-fa52bc8d80ab1381671f",
-        "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2010-recovery-20261211T135653-207.json",
-        "archive_commit": "8f93228f504689b32757fc236dd3b0b2a69ce8c9",
-        "stop_status": "",
-        "source_pages_with_scope_holds": 0,
-        "stream_complete": true
-      },
-      {
         "source": "https://www.pref.aichi.jp/soshiki/toukei/nenkan-2015nd.html",
         "publisher": "愛知県",
         "prefecture_code": "23",
-        "original_workbooks_read": 57,
-        "complete_16_item_records": 57,
-        "inspection_records_readback": 57,
-        "last_registration_id": "aichi-pref-yearbook-2015-df2369419ee7b491b21d",
-        "evidence_path": "excel-inspection/acquisition/aichi-pref-yearbook-2015-recovery-20261211T135740-57.json",
-        "archive_commit": "9a8ecd1142f16ce31791b0295c962a00f5e844d6",
+        "original_workbooks_read": 131,
+        "complete_16_item_records": 131,
+        "inspection_records_readback": 131,
+        "last_registration_id": "aichi-pref-yearbook-2015-be4ed824826b851d49b9",
+        "evidence_path": "excel-inspection/acquisition/aichi-pref-yearbook-2015-recovery-20261211T152259-185.json",
+        "archive_commit": "1d3d82d57acbef1355e7212d137022ee44b6be8c",
         "stop_status": "checkpoint_cutoff",
         "source_pages_with_scope_holds": 0,
         "stream_complete": false
@@ -57759,12 +57703,68 @@
         "source": "https://www.city.oita.oita.jp/o001/shisejoho/annai/1269570672831.html",
         "publisher": "大分市",
         "prefecture_code": "44",
-        "original_workbooks_read": 6,
-        "complete_16_item_records": 6,
-        "inspection_records_readback": 6,
-        "last_registration_id": "oita-city-yearbook-2009-05453fc239cebdb57f23",
-        "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2009-recovery-20261211T135930-2.json",
-        "archive_commit": "ecfaf1ff62be01afd844b0fd4d56ddbf53eebbdc",
+        "original_workbooks_read": 151,
+        "complete_16_item_records": 133,
+        "inspection_records_readback": 133,
+        "last_registration_id": "oita-city-yearbook-2009-d77c1a89aee730365937",
+        "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2009-recovery-20261211T152421-150.json",
+        "archive_commit": "ea131e1a105a20571e0185f343039c615b27c2ee",
+        "stop_status": "checkpoint_cutoff",
+        "source_pages_with_scope_holds": 0,
+        "stream_complete": false
+      },
+      {
+        "source": "https://www.pref.nagasaki.lg.jp/doc/page-116502.html",
+        "publisher": "長崎県",
+        "prefecture_code": "42",
+        "original_workbooks_read": 135,
+        "complete_16_item_records": 135,
+        "inspection_records_readback": 135,
+        "last_registration_id": "nagasaki-pref-yearbook-1972-f57a42caa636a7f01407",
+        "evidence_path": "excel-inspection/acquisition/nagasaki-pref-yearbook-1972-recovery-20261211T152431-128.json",
+        "archive_commit": "c5a6e620c1065e2a90f1f2a29d567309dd81d9ea",
+        "stop_status": "checkpoint_cutoff",
+        "source_pages_with_scope_holds": 0,
+        "stream_complete": false
+      },
+      {
+        "source": "https://www.city.sendai.jp/chosatoke/shise/toke/tokesho/h26-01/index.html",
+        "publisher": "仙台市",
+        "prefecture_code": "04",
+        "original_workbooks_read": 23,
+        "complete_16_item_records": 23,
+        "inspection_records_readback": 23,
+        "last_registration_id": "sendai-city-yearbook-2014-7a08fd1f97aa43d2da01",
+        "evidence_path": "excel-inspection/acquisition/sendai-city-yearbook-2014-recovery-20261211T151020-21.json",
+        "archive_commit": "16b3eddd3d9a972475854f85cdcf15947977a61f",
+        "stop_status": "",
+        "source_pages_with_scope_holds": 0,
+        "stream_complete": true
+      },
+      {
+        "source": "https://www.city.sendai.jp/chosatoke/shise/toke/tokesho/h27-01/index.html",
+        "publisher": "仙台市",
+        "prefecture_code": "04",
+        "original_workbooks_read": 23,
+        "complete_16_item_records": 23,
+        "inspection_records_readback": 23,
+        "last_registration_id": "sendai-city-yearbook-2015-a509697d903bc635ebe6",
+        "evidence_path": "excel-inspection/acquisition/sendai-city-yearbook-2015-recovery-20261211T151538-21.json",
+        "archive_commit": "962281a8d41b583a9f882389c67ea1d1075597bf",
+        "stop_status": "",
+        "source_pages_with_scope_holds": 0,
+        "stream_complete": true
+      },
+      {
+        "source": "https://www.city.sendai.jp/chosatoke/shise/toke/tokesho/h28-01/index.html",
+        "publisher": "仙台市",
+        "prefecture_code": "04",
+        "original_workbooks_read": 41,
+        "complete_16_item_records": 41,
+        "inspection_records_readback": 41,
+        "last_registration_id": "sendai-city-yearbook-2016-85122cb4ef6e8a3a4ea9",
+        "evidence_path": "excel-inspection/acquisition/sendai-city-yearbook-2016-recovery-20261211T152443-37.json",
+        "archive_commit": "912375ccbd09bc23051d4ddcf2ef1fee6d2fc6c7",
         "stop_status": "checkpoint_cutoff",
         "source_pages_with_scope_holds": 0,
         "stream_complete": false
@@ -57777,10 +57777,10 @@
         "publisher": "愛知県",
         "source": "https://www.pref.aichi.jp/soshiki/toukei/nenkan-2015nd.html",
         "route": "aichi-pref-yearbook-2015",
-        "source_page": "https://www.pref.aichi.jp/soshiki/toukei/nenkan2015nd-5.html",
-        "previous_completed_registration_id": "aichi-pref-yearbook-2015-df2369419ee7b491b21d",
-        "last_attempt_registration_id": "aichi-pref-yearbook-2015-df2369419ee7b491b21d",
-        "last_confirmed_distribution_url": "https://www.pref.aichi.jp/uploaded/attachment/207232.xls",
+        "source_page": "https://www.pref.aichi.jp/soshiki/toukei/nenkan2015nd-9.html",
+        "previous_completed_registration_id": "aichi-pref-yearbook-2015-be4ed824826b851d49b9",
+        "last_attempt_registration_id": "aichi-pref-yearbook-2015-be4ed824826b851d49b9",
+        "last_confirmed_distribution_url": "https://www.pref.aichi.jp/uploaded/attachment/207415.xls",
         "position": "記録済み配布URLとSHAを照合し、指定位置から再開"
       },
       {
@@ -57789,10 +57789,34 @@
         "source": "https://www.city.oita.oita.jp/o001/shisejoho/annai/1269570672831.html",
         "route": "oita-city-yearbook-2009",
         "source_page": "https://www.city.oita.oita.jp/o001/shisejoho/annai/1269570672831.html",
-        "next_source_url": "https://www.city.oita.oita.jp/o001/shisejoho/annai/documents/4bac24b3008.xls",
-        "previous_completed_registration_id": "oita-city-yearbook-2009-05453fc239cebdb57f23",
-        "last_attempt_registration_id": "oita-city-yearbook-2009-05453fc239cebdb57f23",
-        "last_confirmed_distribution_url": "https://www.city.oita.oita.jp/o001/shisejoho/annai/documents/4bac24b3007.xls",
+        "next_source_url": "https://www.city.oita.oita.jp/o001/shisejoho/annai/documents/4d7eb076002.xls",
+        "previous_completed_registration_id": "oita-city-yearbook-2009-d77c1a89aee730365937",
+        "last_attempt_registration_id": "oita-city-yearbook-2009-d77c1a89aee730365937",
+        "last_confirmed_distribution_url": "https://www.city.oita.oita.jp/o001/shisejoho/annai/documents/4bac24b3160.xls",
+        "position": "記録済み配布URLとSHAを照合し、指定位置から再開"
+      },
+      {
+        "prefecture_code": "42",
+        "publisher": "長崎県",
+        "source": "https://www.pref.nagasaki.lg.jp/doc/page-116502.html",
+        "route": "nagasaki-pref-yearbook-1972",
+        "source_page": "https://www.pref.nagasaki.lg.jp/doc/page-116502.html",
+        "next_source_url": "https://www.pref.nagasaki.lg.jp/uploads/2013/11/1384828140.xls",
+        "previous_completed_registration_id": "nagasaki-pref-yearbook-1972-f57a42caa636a7f01407",
+        "last_attempt_registration_id": "nagasaki-pref-yearbook-1972-f57a42caa636a7f01407",
+        "last_confirmed_distribution_url": "https://www.pref.nagasaki.lg.jp/uploads/2013/11/1384828115.xls",
+        "position": "記録済み配布URLとSHAを照合し、指定位置から再開"
+      },
+      {
+        "prefecture_code": "04",
+        "publisher": "仙台市",
+        "source": "https://www.city.sendai.jp/chosatoke/shise/toke/tokesho/h28-01/index.html",
+        "route": "sendai-city-yearbook-2016",
+        "source_page": "https://www.city.sendai.jp/chosatoke/shise/toke/tokesho/h28-01/03.html",
+        "next_source_url": "https://www.city.sendai.jp/chosatoke/shise/toke/tokesho/h28-01/documents/41.xlsx",
+        "previous_completed_registration_id": "sendai-city-yearbook-2016-85122cb4ef6e8a3a4ea9",
+        "last_attempt_registration_id": "sendai-city-yearbook-2016-85122cb4ef6e8a3a4ea9",
+        "last_confirmed_distribution_url": "https://www.city.sendai.jp/chosatoke/shise/toke/tokesho/h28-01/documents/40.xlsx",
         "position": "記録済み配布URLとSHAを照合し、指定位置から再開"
       },
       {
@@ -57906,10 +57930,10 @@
       "publisher": "愛知県",
       "source": "https://www.pref.aichi.jp/soshiki/toukei/nenkan-2015nd.html",
       "route": "aichi-pref-yearbook-2015",
-      "source_page": "https://www.pref.aichi.jp/soshiki/toukei/nenkan2015nd-5.html",
-      "previous_completed_registration_id": "aichi-pref-yearbook-2015-df2369419ee7b491b21d",
-      "last_attempt_registration_id": "aichi-pref-yearbook-2015-df2369419ee7b491b21d",
-      "last_confirmed_distribution_url": "https://www.pref.aichi.jp/uploaded/attachment/207232.xls",
+      "source_page": "https://www.pref.aichi.jp/soshiki/toukei/nenkan2015nd-9.html",
+      "previous_completed_registration_id": "aichi-pref-yearbook-2015-be4ed824826b851d49b9",
+      "last_attempt_registration_id": "aichi-pref-yearbook-2015-be4ed824826b851d49b9",
+      "last_confirmed_distribution_url": "https://www.pref.aichi.jp/uploaded/attachment/207415.xls",
       "position": "記録済み配布URLとSHAを照合し、指定位置から再開"
     },
     {
@@ -57918,10 +57942,34 @@
       "source": "https://www.city.oita.oita.jp/o001/shisejoho/annai/1269570672831.html",
       "route": "oita-city-yearbook-2009",
       "source_page": "https://www.city.oita.oita.jp/o001/shisejoho/annai/1269570672831.html",
-      "next_source_url": "https://www.city.oita.oita.jp/o001/shisejoho/annai/documents/4bac24b3008.xls",
-      "previous_completed_registration_id": "oita-city-yearbook-2009-05453fc239cebdb57f23",
-      "last_attempt_registration_id": "oita-city-yearbook-2009-05453fc239cebdb57f23",
-      "last_confirmed_distribution_url": "https://www.city.oita.oita.jp/o001/shisejoho/annai/documents/4bac24b3007.xls",
+      "next_source_url": "https://www.city.oita.oita.jp/o001/shisejoho/annai/documents/4d7eb076002.xls",
+      "previous_completed_registration_id": "oita-city-yearbook-2009-d77c1a89aee730365937",
+      "last_attempt_registration_id": "oita-city-yearbook-2009-d77c1a89aee730365937",
+      "last_confirmed_distribution_url": "https://www.city.oita.oita.jp/o001/shisejoho/annai/documents/4bac24b3160.xls",
+      "position": "記録済み配布URLとSHAを照合し、指定位置から再開"
+    },
+    {
+      "prefecture_code": "42",
+      "publisher": "長崎県",
+      "source": "https://www.pref.nagasaki.lg.jp/doc/page-116502.html",
+      "route": "nagasaki-pref-yearbook-1972",
+      "source_page": "https://www.pref.nagasaki.lg.jp/doc/page-116502.html",
+      "next_source_url": "https://www.pref.nagasaki.lg.jp/uploads/2013/11/1384828140.xls",
+      "previous_completed_registration_id": "nagasaki-pref-yearbook-1972-f57a42caa636a7f01407",
+      "last_attempt_registration_id": "nagasaki-pref-yearbook-1972-f57a42caa636a7f01407",
+      "last_confirmed_distribution_url": "https://www.pref.nagasaki.lg.jp/uploads/2013/11/1384828115.xls",
+      "position": "記録済み配布URLとSHAを照合し、指定位置から再開"
+    },
+    {
+      "prefecture_code": "04",
+      "publisher": "仙台市",
+      "source": "https://www.city.sendai.jp/chosatoke/shise/toke/tokesho/h28-01/index.html",
+      "route": "sendai-city-yearbook-2016",
+      "source_page": "https://www.city.sendai.jp/chosatoke/shise/toke/tokesho/h28-01/03.html",
+      "next_source_url": "https://www.city.sendai.jp/chosatoke/shise/toke/tokesho/h28-01/documents/41.xlsx",
+      "previous_completed_registration_id": "sendai-city-yearbook-2016-85122cb4ef6e8a3a4ea9",
+      "last_attempt_registration_id": "sendai-city-yearbook-2016-85122cb4ef6e8a3a4ea9",
+      "last_confirmed_distribution_url": "https://www.city.sendai.jp/chosatoke/shise/toke/tokesho/h28-01/documents/40.xlsx",
       "position": "記録済み配布URLとSHAを照合し、指定位置から再開"
     },
     {
@@ -62651,6 +62699,24 @@
       "last_record_commit": "dbe1ac9dfdc3b7ec8ec6968611a6defdbfea4942",
       "last_evidence_path": "excel-inspection/acquisition/kure-city-yearbook-2024-recovery-20261211T103816-7.json",
       "verified_at_utc": "2026-12-11T10:55:03.150Z",
+      "scope": "確認した公式掲載範囲のExcel配布URL"
+    },
+    "sendai-city-yearbook-2014": {
+      "source_page": "https://www.city.sendai.jp/chosatoke/shise/toke/tokesho/h26-01/index.html",
+      "complete_16_item_records": 23,
+      "duplicate_workbooks_excluded": 0,
+      "last_record_commit": "16b3eddd3d9a972475854f85cdcf15947977a61f",
+      "last_evidence_path": "excel-inspection/acquisition/sendai-city-yearbook-2014-recovery-20261211T151020-21.json",
+      "verified_at_utc": "2026-12-11T15:25:01.770Z",
+      "scope": "確認した公式掲載範囲のExcel配布URL"
+    },
+    "sendai-city-yearbook-2015": {
+      "source_page": "https://www.city.sendai.jp/chosatoke/shise/toke/tokesho/h27-01/index.html",
+      "complete_16_item_records": 23,
+      "duplicate_workbooks_excluded": 0,
+      "last_record_commit": "962281a8d41b583a9f882389c67ea1d1075597bf",
+      "last_evidence_path": "excel-inspection/acquisition/sendai-city-yearbook-2015-recovery-20261211T151538-21.json",
+      "verified_at_utc": "2026-12-11T15:25:01.770Z",
       "scope": "確認した公式掲載範囲のExcel配布URL"
     }
   },
