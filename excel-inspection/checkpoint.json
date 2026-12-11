@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-11T06:07:32.223Z",
-  "archive_parent_commit": "705fc6b3d26fc44e66e1af456df2b24b15cf474c",
+  "checked_at_utc": "2026-12-11T06:07:41.792Z",
+  "archive_parent_commit": "50d275c8f50273610802b49767a62c480d17a410",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "9363897600490b1bed75e12b1333d421b871af59",
     "last_processed_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
-    "ready_registration_count": 1645,
+    "ready_registration_count": 1652,
     "ready_batches": [
       {
         "prefecture_code": "31",
@@ -3472,6 +3472,25 @@
         "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2019-recovery-20261211T060730-99.json",
         "archive_commit": "705fc6b3d26fc44e66e1af456df2b24b15cf474c",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "31",
+        "first_ready_at_utc": "2026-12-11T06:07:41.792Z",
+        "count": 7,
+        "registration_ids": [
+          "tottori-yearbook-2003-679eb6b36cfc84dc266c",
+          "tottori-yearbook-2003-5fe0aa73077abc087fa1",
+          "tottori-yearbook-2003-0a67411afc468a23019f",
+          "tottori-yearbook-2003-8769dc57e66a567fa708",
+          "tottori-yearbook-2003-07b07cace7875bb86ad3",
+          "tottori-yearbook-2003-710bd0f255ba01087a34",
+          "tottori-yearbook-2003-34d57c4b48fbb2a874ff"
+        ],
+        "batch_sha256": "c4ffe25ad7384ece0dc856722ff33fe321c787d880da6a5de378ab1d5ff0a90e",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2003-recovery-20261211T060739-59.json",
+        "archive_commit": "50d275c8f50273610802b49767a62c480d17a410",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -3547,9 +3566,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-11T06:07:32.222Z",
+      "checked_at_utc": "2026-12-11T06:07:41.792Z",
       "active_publication_pr": 1250,
-      "ready_registrations": 1645,
+      "ready_registrations": 1652,
       "status": "main_ci_pending",
       "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
       "held_registrations": 108,
@@ -3568,7 +3587,7 @@
       "ready_registrations_by_prefecture": {
         "11": 84,
         "18": 1267,
-        "31": 92,
+        "31": 99,
         "43": 96,
         "44": 106
       },
@@ -3576,7 +3595,7 @@
       "held_source_page_count": 153,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 1557,
-      "ready_not_selected_for_active_publication": 88,
+      "ready_not_selected_for_active_publication": 95,
       "run_started_at_utc": "2026-12-11T06:01:51.526383Z",
       "ci_head": "5315dd1532be1a91c3523d009319ed551fa86e62",
       "ci_status": "completed",
@@ -51513,6 +51532,20 @@
       "source_page": "https://www.city.oita.oita.jp/o001/shisejoho/annai/toukei-nenkan-r1.html",
       "last_source_url": "https://www.city.oita.oita.jp/o001/shisejoho/annai/documents/r1_14-093.xlsx",
       "last_registration_id": "oita-city-yearbook-2019-d91b97019e85e2125204"
+    },
+    "tottori-yearbook-2003": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 56.453,
+      "holds": [],
+      "archive_commit": "50d275c8f50273610802b49767a62c480d17a410",
+      "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2003-recovery-20261211T060739-59.json",
+      "source_page": "https://www.pref.tottori.lg.jp/37102.htm",
+      "last_source_url": "https://www.pref.tottori.lg.jp/secure/104238/00000120031072.xls",
+      "last_registration_id": "tottori-yearbook-2003-34d57c4b48fbb2a874ff"
     }
   },
   "source_scope_holds": [
