@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-11T03:22:39.343Z",
-  "archive_parent_commit": "355bcd57a2833e7725d2127a72d3fd2d5a805e8f",
+  "checked_at_utc": "2026-12-11T03:22:46.543Z",
+  "archive_parent_commit": "2f4232ba1b657517758245634b275b49e658076d",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "87e7b9409faf5b5ddb300cb7395e921d62b30118",
     "last_processed_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
-    "ready_registration_count": 522,
+    "ready_registration_count": 523,
     "ready_batches": [
       {
         "prefecture_code": "43",
@@ -1710,6 +1710,19 @@
         "evidence_path": "excel-inspection/acquisition/kumamoto-city-yearbook-2021-recovery-20261211T032237-28.json",
         "archive_commit": "355bcd57a2833e7725d2127a72d3fd2d5a805e8f",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "43",
+        "first_ready_at_utc": "2026-12-11T03:22:46.543Z",
+        "count": 1,
+        "registration_ids": [
+          "kumamoto-city-yearbook-2021-e55c55bffad7fdb01c3a"
+        ],
+        "batch_sha256": "612a10b908af512111e07f43bec2a209e3617a66297c1d88d843260735ef064e",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/kumamoto-city-yearbook-2021-recovery-20261211T032244-35.json",
+        "archive_commit": "2f4232ba1b657517758245634b275b49e658076d",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1750,9 +1763,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-11T03:22:39.343Z",
+      "checked_at_utc": "2026-12-11T03:22:46.543Z",
       "active_publication_pr": 1245,
-      "ready_registrations": 522,
+      "ready_registrations": 523,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
       "held_registrations": 108,
@@ -1772,14 +1785,14 @@
         "11": 20,
         "18": 96,
         "31": 147,
-        "43": 124,
+        "43": 125,
         "44": 135
       },
       "ready_reconciled_main_commit": "87e7b9409faf5b5ddb300cb7395e921d62b30118",
       "held_source_page_count": 153,
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 501,
-      "ready_not_selected_for_active_publication": 21,
+      "ready_not_selected_for_active_publication": 22,
       "run_started_at_utc": "2026-12-11T02:57:51.020298Z",
       "ci_head": "22956cc3866a7581e0ea71dd5991e2e69a8bc513",
       "ci_status": "completed",
@@ -46134,18 +46147,18 @@
       "last_registration_id": "fukui-city-yearbook-official-zip-108e935b82293ea722-020"
     },
     "kumamoto-city-yearbook-2021": {
-      "read": 35,
-      "complete": 35,
-      "readback": 35,
-      "duplicate_count": 0,
-      "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 321.347,
+      "read": 42,
+      "complete": 36,
+      "readback": 36,
+      "duplicate_count": 6,
+      "duplicate_bytes": 114105,
+      "acquisition_and_scan_seconds": 385.787,
       "holds": [],
-      "archive_commit": "355bcd57a2833e7725d2127a72d3fd2d5a805e8f",
-      "evidence_path": "excel-inspection/acquisition/kumamoto-city-yearbook-2021-recovery-20261211T032237-28.json",
+      "archive_commit": "2f4232ba1b657517758245634b275b49e658076d",
+      "evidence_path": "excel-inspection/acquisition/kumamoto-city-yearbook-2021-recovery-20261211T032244-35.json",
       "source_page": "https://www.city.kumamoto.jp/kiji00341417/index.html",
-      "last_source_url": "https://www.city.kumamoto.jp/kiji00341417/5_41417_294569_up_H0R1S8K5.xls",
-      "last_registration_id": "kumamoto-city-yearbook-2021-bd22a5ce4e61610edcd8"
+      "last_source_url": "https://www.city.kumamoto.jp/kiji00341417/3_41417_472667_up_1tkmn6c2.xlsx",
+      "last_registration_id": "kumamoto-city-yearbook-2021-1b98c3fc9045f26344e3"
     }
   },
   "source_scope_holds": [
