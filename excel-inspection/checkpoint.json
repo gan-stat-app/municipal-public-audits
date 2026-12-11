@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-11T08:45:19.244Z",
-  "archive_parent_commit": "30a7464c4b16769ae112c84216d4c79490decb47",
+  "checked_at_utc": "2026-12-11T08:45:26.618Z",
+  "archive_parent_commit": "53fe59b6b547f3acb340657cdc363da6a07e2e33",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "34c2572a4fad6b08ba6caa2ecd07998b50465b00",
     "last_processed_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
-    "ready_registration_count": 545,
+    "ready_registration_count": 552,
     "ready_batches": [
       {
         "prefecture_code": "43",
@@ -1763,6 +1763,25 @@
         "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2014-recovery-20261211T084516-70.json",
         "archive_commit": "30a7464c4b16769ae112c84216d4c79490decb47",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "45",
+        "first_ready_at_utc": "2026-12-11T08:45:26.618Z",
+        "count": 7,
+        "registration_ids": [
+          "miyazaki-city-yearbook-2023-aa30fdabea7f90b2f466",
+          "miyazaki-city-yearbook-2023-673ac4f19ab0ced526f0",
+          "miyazaki-city-yearbook-2023-88c4e51f2d6affa61865",
+          "miyazaki-city-yearbook-2023-bf7fd1380989d5fdfe1e",
+          "miyazaki-city-yearbook-2023-79b515e592a3468a97ff",
+          "miyazaki-city-yearbook-2023-4c6808b304bc8b253673",
+          "miyazaki-city-yearbook-2023-cfbd5d5431dd764383b7"
+        ],
+        "batch_sha256": "d70263e6b93c00156d3160fcae25ded485429b086595384c60710eb036e44dec",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/miyazaki-city-yearbook-2023-recovery-20261211T084523-0.json",
+        "archive_commit": "53fe59b6b547f3acb340657cdc363da6a07e2e33",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -1803,9 +1822,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-11T08:45:19.244Z",
+      "checked_at_utc": "2026-12-11T08:45:26.618Z",
       "active_publication_pr": 1258,
-      "ready_registrations": 545,
+      "ready_registrations": 552,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
       "held_registrations": 108,
@@ -1826,13 +1845,13 @@
         "42": 148,
         "43": 143,
         "44": 143,
-        "45": 23
+        "45": 30
       },
       "ready_reconciled_main_commit": "34c2572a4fad6b08ba6caa2ecd07998b50465b00",
       "held_source_page_count": 153,
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 500,
-      "ready_not_selected_for_active_publication": 45,
+      "ready_not_selected_for_active_publication": 52,
       "run_started_at_utc": "2026-12-11T08:00:03.016414Z",
       "ci_head": "349592dc3d916408ec1f770e7b547c6dea023fe4",
       "ci_status": "completed",
@@ -54416,6 +54435,20 @@
       "source_page": "https://www.city.miyazaki.miyazaki.jp/city/statistics/publications/400360.html",
       "last_source_url": "https://www.city.miyazaki.miyazaki.jp/fs/8/4/7/0/3/0/_/847030.xls",
       "last_registration_id": "miyazaki-city-yearbook-2024-7cb37a7115678b399c53"
+    },
+    "miyazaki-city-yearbook-2023": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 73.263,
+      "holds": [],
+      "archive_commit": "53fe59b6b547f3acb340657cdc363da6a07e2e33",
+      "evidence_path": "excel-inspection/acquisition/miyazaki-city-yearbook-2023-recovery-20261211T084523-0.json",
+      "source_page": "https://www.city.miyazaki.miyazaki.jp/city/statistics/publications/383536.html",
+      "last_source_url": "https://www.city.miyazaki.miyazaki.jp/fs/8/0/2/3/0/7/_/802307.xls",
+      "last_registration_id": "miyazaki-city-yearbook-2023-cfbd5d5431dd764383b7"
     }
   },
   "source_scope_holds": [
