@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-11T06:07:13.372Z",
-  "archive_parent_commit": "175d93e6f2265ee1652edd0725a54c27d0e4f746",
+  "checked_at_utc": "2026-12-11T06:07:32.223Z",
+  "archive_parent_commit": "705fc6b3d26fc44e66e1af456df2b24b15cf474c",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "9363897600490b1bed75e12b1333d421b871af59",
     "last_processed_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
-    "ready_registration_count": 1638,
+    "ready_registration_count": 1645,
     "ready_batches": [
       {
         "prefecture_code": "31",
@@ -3453,6 +3453,25 @@
         "evidence_path": "excel-inspection/acquisition/fukui-city-yearbook-official-zip-h16-h13-recovery-20261211T045214-847.json",
         "archive_commit": "590879dd4e05303edbe75cda38fd0400bafa574a",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "44",
+        "first_ready_at_utc": "2026-12-11T06:07:32.222Z",
+        "count": 7,
+        "registration_ids": [
+          "oita-city-yearbook-2019-41d042185ee13971d842",
+          "oita-city-yearbook-2019-7326874817e040b4f3cf",
+          "oita-city-yearbook-2019-d4ade0da27712e611ab6",
+          "oita-city-yearbook-2019-77cc6313749d91c5d41f",
+          "oita-city-yearbook-2019-247bb5b286c31a62930d",
+          "oita-city-yearbook-2019-701aeaf655060aa29fb3",
+          "oita-city-yearbook-2019-d91b97019e85e2125204"
+        ],
+        "batch_sha256": "da8fd6f7fa1d3397a27fd3118693015e92d7a00feba76f12f38c513cd77ef00c",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2019-recovery-20261211T060730-99.json",
+        "archive_commit": "705fc6b3d26fc44e66e1af456df2b24b15cf474c",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -3528,9 +3547,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-11T04:52:43.226Z",
+      "checked_at_utc": "2026-12-11T06:07:32.222Z",
       "active_publication_pr": 1250,
-      "ready_registrations": 1638,
+      "ready_registrations": 1645,
       "status": "main_ci_pending",
       "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
       "held_registrations": 108,
@@ -3551,13 +3570,13 @@
         "18": 1267,
         "31": 92,
         "43": 96,
-        "44": 99
+        "44": 106
       },
       "ready_reconciled_main_commit": "d669d302702c85d13e8aa2992058ef0e231d1155",
       "held_source_page_count": 153,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 1557,
-      "ready_not_selected_for_active_publication": 81,
+      "ready_not_selected_for_active_publication": 88,
       "run_started_at_utc": "2026-12-11T06:01:51.526383Z",
       "ci_head": "5315dd1532be1a91c3523d009319ed551fa86e62",
       "ci_status": "completed",
@@ -51480,7 +51499,22 @@
       "position": "公式176リンクと既往158候補を配布URLで照合し、未処理範囲を確定。原本の再配布条件と構造集計の公開可否は個別に確認。"
     }
   ],
-  "current_inspection": {},
+  "current_inspection": {
+    "oita-city-yearbook-2019": {
+      "read": 7,
+      "complete": 7,
+      "readback": 7,
+      "duplicate_count": 0,
+      "duplicate_bytes": 0,
+      "acquisition_and_scan_seconds": 62.343,
+      "holds": [],
+      "archive_commit": "705fc6b3d26fc44e66e1af456df2b24b15cf474c",
+      "evidence_path": "excel-inspection/acquisition/oita-city-yearbook-2019-recovery-20261211T060730-99.json",
+      "source_page": "https://www.city.oita.oita.jp/o001/shisejoho/annai/toukei-nenkan-r1.html",
+      "last_source_url": "https://www.city.oita.oita.jp/o001/shisejoho/annai/documents/r1_14-093.xlsx",
+      "last_registration_id": "oita-city-yearbook-2019-d91b97019e85e2125204"
+    }
+  },
   "source_scope_holds": [
     {
       "prefecture_code": "15",
