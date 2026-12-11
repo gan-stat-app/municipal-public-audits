@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-11T03:09:07.125Z",
-  "archive_parent_commit": "d279360eb22d75fcb5c2d0ce71da61853287bac9",
+  "checked_at_utc": "2026-12-11T03:09:14.079Z",
+  "archive_parent_commit": "035ed2f20d5043c4184e5e97b3a6d1bf30e532c3",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "59fc0f79200bd47722e5d411fb9abae7d8652c6f",
     "last_processed_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
-    "ready_registration_count": 248,
+    "ready_registration_count": 254,
     "ready_batches": [
       {
         "prefecture_code": "31",
@@ -740,6 +740,24 @@
         "evidence_path": "excel-inspection/acquisition/kumamoto-city-yearbook-2022-recovery-20261211T030903-178.json",
         "archive_commit": "d279360eb22d75fcb5c2d0ce71da61853287bac9",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "11",
+        "first_ready_at_utc": "2026-12-11T03:09:14.079Z",
+        "count": 6,
+        "registration_ids": [
+          "saitama-city-yearbook-2016-356b090430762f8db516",
+          "saitama-city-yearbook-2016-e2ad9d55337d69e61e49",
+          "saitama-city-yearbook-2016-a2730e8df7e9e27ecc49",
+          "saitama-city-yearbook-2016-60cf03d5310db8d9e603",
+          "saitama-city-yearbook-2016-6ba0d140dbd6f54cce56",
+          "saitama-city-yearbook-2016-0f0988269b8144bf6273"
+        ],
+        "batch_sha256": "9ca4e12765f84b88c3dfaccf732d0198b35e16c6a57de8e33e96b193bcb2ce5b",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/saitama-city-yearbook-2016-recovery-20261211T030911-0.json",
+        "archive_commit": "035ed2f20d5043c4184e5e97b3a6d1bf30e532c3",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -779,9 +797,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-11T03:09:07.125Z",
+      "checked_at_utc": "2026-12-11T03:09:14.079Z",
       "active_publication_pr": 1244,
-      "ready_registrations": 248,
+      "ready_registrations": 254,
       "status": "ci_pending",
       "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
       "held_registrations": 108,
@@ -798,7 +816,7 @@
       },
       "most_recent_published_pr": 1243,
       "ready_registrations_by_prefecture": {
-        "11": 22,
+        "11": 28,
         "31": 70,
         "43": 80,
         "44": 76
@@ -807,7 +825,7 @@
       "held_source_page_count": 153,
       "next_operation": "Follow the fixed PR head through targeted CI.",
       "active_selected_registrations": 79,
-      "ready_not_selected_for_active_publication": 169,
+      "ready_not_selected_for_active_publication": 175,
       "run_started_at_utc": "2026-12-11T02:57:51.020298Z",
       "ci_head": "974a52999367945388873f2ef72be254ef294091",
       "ci_status": "completed",
@@ -44899,6 +44917,20 @@
       "source_page": "https://www.pref.tottori.lg.jp/37229.htm",
       "last_source_url": "https://www.pref.tottori.lg.jp/secure/104720/00000120051062.xls",
       "last_registration_id": "tottori-yearbook-2005-ca3b07294c19b2bafa87"
+    },
+    "saitama-city-yearbook-2016": {
+      "read": 7,
+      "complete": 6,
+      "readback": 6,
+      "duplicate_count": 1,
+      "duplicate_bytes": 65034,
+      "acquisition_and_scan_seconds": 65.261,
+      "holds": [],
+      "archive_commit": "035ed2f20d5043c4184e5e97b3a6d1bf30e532c3",
+      "evidence_path": "excel-inspection/acquisition/saitama-city-yearbook-2016-recovery-20261211T030911-0.json",
+      "source_page": "https://www.city.saitama.lg.jp/006/013/001/005/p053342.html",
+      "last_source_url": "https://www.city.saitama.lg.jp/006/013/001/005/p053342_d/fil/7.xlsx",
+      "last_registration_id": "saitama-city-yearbook-2016-0f0988269b8144bf6273"
     }
   },
   "source_scope_holds": [
