@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-11T07:14:49.074Z",
-  "archive_parent_commit": "3a91755ef11fedb630fcea1d1d4117b43f2c47a9",
+  "checked_at_utc": "2026-12-11T07:14:56.419Z",
+  "archive_parent_commit": "02ea7598cb948ddf074057f2d7ab3be2672f2553",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "cced30f092b45446b251ceac01ba46a1636a10be",
     "last_processed_scheduled_slot_jst": "2026-12-11T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
-    "ready_registration_count": 828,
+    "ready_registration_count": 835,
     "ready_batches": [
       {
         "prefecture_code": "43",
@@ -2649,6 +2649,25 @@
         "evidence_path": "excel-inspection/acquisition/kumamoto-city-yearbook-2018-recovery-20261211T071446-146.json",
         "archive_commit": "3a91755ef11fedb630fcea1d1d4117b43f2c47a9",
         "status": "awaiting_publication_window"
+      },
+      {
+        "prefecture_code": "31",
+        "first_ready_at_utc": "2026-12-11T07:14:56.419Z",
+        "count": 7,
+        "registration_ids": [
+          "tottori-yearbook-2002-2b0995065a51996a5751",
+          "tottori-yearbook-2002-2c403d0eda2c3c243041",
+          "tottori-yearbook-2002-bbac0df7b718aa14e1bc",
+          "tottori-yearbook-2002-2cee257e217714390742",
+          "tottori-yearbook-2002-e3fd5bb08259e9f31d61",
+          "tottori-yearbook-2002-9f1d8b95964a3ad0848a",
+          "tottori-yearbook-2002-14da299f35e43d9ebfd5"
+        ],
+        "batch_sha256": "246147d810c64375d1b04f4cb8dc0514a8a238a80d36a1c053b974864e394b03",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line",
+        "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2002-recovery-20261211T071454-131.json",
+        "archive_commit": "02ea7598cb948ddf074057f2d7ab3be2672f2553",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2724,9 +2743,9 @@
       "susono_source_present": true
     },
     "last_check": {
-      "checked_at_utc": "2026-12-11T07:14:49.074Z",
+      "checked_at_utc": "2026-12-11T07:14:56.419Z",
       "active_publication_pr": 1254,
-      "ready_registrations": 828,
+      "ready_registrations": 835,
       "status": "workers_delivery_pending",
       "next_scheduled_slot_jst": "2026-12-12T00:00:00+09:00",
       "held_registrations": 108,
@@ -2745,7 +2764,7 @@
       "ready_registrations_by_prefecture": {
         "11": 14,
         "12": 109,
-        "31": 194,
+        "31": 201,
         "42": 28,
         "43": 244,
         "44": 239
@@ -2754,7 +2773,7 @@
       "held_source_page_count": 153,
       "next_operation": "Complete exact main CI, Workers delivery, and live HTML, CSV, JSON and catalogue verification.",
       "active_selected_registrations": 502,
-      "ready_not_selected_for_active_publication": 326,
+      "ready_not_selected_for_active_publication": 333,
       "run_started_at_utc": "2026-12-11T06:57:14.903776Z",
       "ci_head": "10d1d6a97e43d37bf4dc136bbb6b67cda52f37c7",
       "ci_status": "completed",
@@ -52354,18 +52373,18 @@
       "last_registration_id": "kumamoto-city-yearbook-2018-e52cfa690f71bb22adc4"
     },
     "tottori-yearbook-2002": {
-      "read": 98,
-      "complete": 98,
-      "readback": 98,
+      "read": 105,
+      "complete": 105,
+      "readback": 105,
       "duplicate_count": 0,
       "duplicate_bytes": 0,
-      "acquisition_and_scan_seconds": 869.914,
+      "acquisition_and_scan_seconds": 929.708,
       "holds": [],
-      "archive_commit": "6303ebf9869565b8ff0fdcbf591c90afd9e654d5",
-      "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2002-recovery-20261211T071344-124.json",
+      "archive_commit": "02ea7598cb948ddf074057f2d7ab3be2672f2553",
+      "evidence_path": "excel-inspection/acquisition/tottori-yearbook-2002-recovery-20261211T071454-131.json",
       "source_page": "https://www.pref.tottori.lg.jp/40265.htm",
-      "last_source_url": "https://www.pref.tottori.lg.jp/secure/113726/00000120021137.xls",
-      "last_registration_id": "tottori-yearbook-2002-ee6c0d1ae8f89b23364b"
+      "last_source_url": "https://www.pref.tottori.lg.jp/secure/113725/00000120021144.xls",
+      "last_registration_id": "tottori-yearbook-2002-14da299f35e43d9ebfd5"
     },
     "oita-city-yearbook-2017": {
       "read": 98,
