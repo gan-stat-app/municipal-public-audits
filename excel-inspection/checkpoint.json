@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-12T11:04:13.208Z",
-  "archive_parent_commit": "190833108b9dcab11df1b45ecbffc68a062d8d66",
+  "checked_at_utc": "2026-12-12T11:04:33.188Z",
+  "archive_parent_commit": "46692ba40189cf0b70a483b23440038bca787afc",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "9b3e9c95ade17451c18d5b89e9e0d1333e754fbb",
     "last_processed_scheduled_slot_jst": "2026-12-12T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-13T00:00:00+09:00",
-    "ready_registration_count": 906,
+    "ready_registration_count": 920,
     "ready_batches": [
       {
         "count": 28,
@@ -1540,6 +1540,32 @@
           "saitama-pref-yearbook-2011-85993d4ced611f8ad5c0",
           "saitama-pref-yearbook-2011-fc156aeaa45f0d90462d",
           "saitama-pref-yearbook-2011-56eb808571cde0b97c8d"
+        ],
+        "status": "awaiting_publication_window"
+      },
+      {
+        "count": 14,
+        "evidence_path": "excel-inspection/acquisition/yamagata-pref-yearbook-1998-2007-verified-20261212T110340346271-complete-0000.json",
+        "archive_commit": "46692ba40189cf0b70a483b23440038bca787afc",
+        "first_ready_at_utc": "2026-12-12T11:04:33.188Z",
+        "prefecture_code": "06",
+        "batch_sha256": "8db5c85db2539251a6a309cf0fbedb44dd61be8358256cfaf04a98a6f97be86b",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line (complete registrations)",
+        "registration_ids": [
+          "yamagata-pref-yearbook-1998-2007-4f52e75cb6678901eb67",
+          "yamagata-pref-yearbook-1998-2007-4bbf9d7229eb433000d4",
+          "yamagata-pref-yearbook-1998-2007-92d8768d6298cbffccd4",
+          "yamagata-pref-yearbook-1998-2007-86d0fa95219b4785acca",
+          "yamagata-pref-yearbook-1998-2007-427ccbfa90657015a42f",
+          "yamagata-pref-yearbook-1998-2007-866fe0a676680e31ba86",
+          "yamagata-pref-yearbook-1998-2007-a31065f0243928593a75",
+          "yamagata-pref-yearbook-1998-2007-9507219e8904b165a2c9",
+          "yamagata-pref-yearbook-1998-2007-bb579d080b11a3d8e56c",
+          "yamagata-pref-yearbook-1998-2007-ee7fed2ce7dfa3fc21e2",
+          "yamagata-pref-yearbook-1998-2007-ccb884399fee62146639",
+          "yamagata-pref-yearbook-1998-2007-a2295a4d789240a22917",
+          "yamagata-pref-yearbook-1998-2007-c40b47761045d283ae7e",
+          "yamagata-pref-yearbook-1998-2007-5aadf6bdf04ac0af89b4"
         ],
         "status": "awaiting_publication_window"
       }
@@ -78367,9 +78393,9 @@
     },
     "latest_readiness_reconciliation": {
       "status": "archive_record_readback_verified",
-      "checked_at_utc": "2026-12-12T11:04:13.208Z",
+      "checked_at_utc": "2026-12-12T11:04:33.188Z",
       "latest_pinned_site_main": "9b3e9c95ade17451c18d5b89e9e0d1333e754fbb",
-      "awaiting_production": 906
+      "awaiting_production": 920
     }
   },
   "original_storage": {
@@ -78684,22 +78710,33 @@
   "last_inspection_summary": {
     "run_started_at_utc": "2026-12-12T10:56:13.325358543Z",
     "acquired": 0,
-    "new_16_item_complete": 175,
-    "complete_record_readback": 175,
-    "record_readback_including_partial": 176,
+    "new_16_item_complete": 189,
+    "complete_record_readback": 189,
+    "record_readback_including_partial": 190,
     "duplicates": 0,
     "unresolved_attempts": 1,
     "originals_archived": 0,
     "site_published": 0,
     "site_published_prs": [],
     "reused_complete_record_readback": 0,
-    "observed_at_utc": "2026-12-12T11:04:13.208Z",
-    "ready_registrations": 906,
+    "observed_at_utc": "2026-12-12T11:04:33.188Z",
+    "ready_registrations": 920,
     "active_publication_pr": 1301,
-    "ready_not_selected": 405,
-    "elapsed_wall_seconds": 480
+    "ready_not_selected": 419,
+    "elapsed_wall_seconds": 500
   },
   "next_sources": [
+    {
+      "route": "yamagata-pref-yearbook-1998-2007",
+      "source_page": "https://www.pref.yamagata.jp/020052/kensei/shoukai/toukeijouhou/nenkan/nenkan10-19.html",
+      "publisher": "山形県",
+      "prefecture_code": "06",
+      "last_confirmed_distribution_url": "https://www.pref.yamagata.jp/documents/1630/07-h19.xls",
+      "last_attempt_registration_id": "yamagata-pref-yearbook-1998-2007-5aadf6bdf04ac0af89b4",
+      "evidence_path": "excel-inspection/acquisition/yamagata-pref-yearbook-1998-2007-verified-20261212T110340346271-complete-0000.json",
+      "archive_commit": "46692ba40189cf0b70a483b23440038bca787afc",
+      "position": "公式一覧と既存SHA・URLを突合し、次の未処理資料から再開"
+    },
     {
       "route": "saitama-pref-yearbook-2011",
       "source_page": "https://www.pref.saitama.lg.jp/a0206/a310/a310a201111.html",
@@ -78731,17 +78768,6 @@
       "last_attempt_registration_id": "aichi-pref-yearbook-2005-b2d1d7b8c2b9d1312a14",
       "evidence_path": "excel-inspection/acquisition/aichi-pref-yearbook-2005-verified-20261212T110340332555-complete-0000.json",
       "archive_commit": "190833108b9dcab11df1b45ecbffc68a062d8d66",
-      "position": "公式一覧と既存SHA・URLを突合し、次の未処理資料から再開"
-    },
-    {
-      "route": "yamagata-pref-yearbook-1998-2007",
-      "source_page": "https://www.pref.yamagata.jp/020052/kensei/shoukai/toukeijouhou/nenkan/nenkan10-19.html",
-      "publisher": "山形県",
-      "prefecture_code": "06",
-      "last_confirmed_distribution_url": "https://www.pref.yamagata.jp/documents/1630/06-h15.xls",
-      "last_attempt_registration_id": "yamagata-pref-yearbook-1998-2007-3c2b706072a481cec307",
-      "evidence_path": "excel-inspection/acquisition/yamagata-pref-yearbook-1998-2007-verified-20261212T110148247676-complete-0000.json",
-      "archive_commit": "34100936b9b2867f87982c7b2f3da904a725d8c6",
       "position": "公式一覧と既存SHA・URLを突合し、次の未処理資料から再開"
     },
     {
@@ -79311,14 +79337,14 @@
     }
   ],
   "current_inspection": {
-    "route": "saitama-pref-yearbook-2011",
-    "source_page": "https://www.pref.saitama.lg.jp/a0206/a310/a310a201111.html",
-    "publisher": "埼玉県",
-    "prefecture_code": "11",
-    "last_confirmed_distribution_url": "https://www.pref.saitama.lg.jp/documents/9336/483095.xls",
-    "last_attempt_registration_id": "saitama-pref-yearbook-2011-56eb808571cde0b97c8d",
-    "evidence_path": "excel-inspection/acquisition/saitama-pref-yearbook-2011-verified-20261212T110340343379-complete-0000.json",
-    "archive_commit": "190833108b9dcab11df1b45ecbffc68a062d8d66",
+    "route": "yamagata-pref-yearbook-1998-2007",
+    "source_page": "https://www.pref.yamagata.jp/020052/kensei/shoukai/toukeijouhou/nenkan/nenkan10-19.html",
+    "publisher": "山形県",
+    "prefecture_code": "06",
+    "last_confirmed_distribution_url": "https://www.pref.yamagata.jp/documents/1630/07-h19.xls",
+    "last_attempt_registration_id": "yamagata-pref-yearbook-1998-2007-5aadf6bdf04ac0af89b4",
+    "evidence_path": "excel-inspection/acquisition/yamagata-pref-yearbook-1998-2007-verified-20261212T110340346271-complete-0000.json",
+    "archive_commit": "46692ba40189cf0b70a483b23440038bca787afc",
     "position": "公式一覧と既存SHA・URLを突合し、次の未処理資料から再開"
   },
   "source_scope_holds": [
