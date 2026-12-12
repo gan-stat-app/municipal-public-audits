@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-12T06:19:57.831Z",
-  "archive_parent_commit": "f4194522d2870194ee641e1ca0bf0638a9212ef1",
+  "checked_at_utc": "2026-12-12T06:20:23.474Z",
+  "archive_parent_commit": "18bcdb69c3f045653399977bb1642fbf72af6953",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
     "prefectures": 47
   },
   "site_publication": {
-    "main_commit": "96a08ce053649c4d0521a4cb6dcb13ceb661822a",
+    "main_commit": "e649d440cb5037cf577bdd2e9143ff2d01c5dd03",
     "last_processed_scheduled_slot_jst": "2026-12-12T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-13T00:00:00+09:00",
     "ready_registration_count": 890,
@@ -1268,7 +1268,7 @@
         "04": 92
       },
       "archive_commit": "177e5101e030950d1649c92cd3f341a85b67bdb2",
-      "status": "review_pending",
+      "status": "merged_awaiting_production",
       "publication_trigger": "500_registrations",
       "publication_trigger_at_utc": "2026-12-12T06:07:30.817Z",
       "created_at_utc": "2026-12-12T06:10:28Z",
@@ -2054,7 +2054,30 @@
         "42": 4260,
         "04": 1671
       },
-      "public_ledger_selection": "87af3c1140ab11ff1317bdf0e65e142ea84fc0c6"
+      "public_ledger_selection": "87af3c1140ab11ff1317bdf0e65e142ea84fc0c6",
+      "pr_ci": {
+        "id": 48940132677,
+        "attempt": 1,
+        "jobs": [
+          {
+            "name": "scope",
+            "id": 150522816165,
+            "status": "completed",
+            "conclusion": "success",
+            "completed_at": "2026-12-12T06:12:36Z"
+          },
+          {
+            "name": "feature-review (national-inspection-table)",
+            "id": 150523423562,
+            "status": "completed",
+            "conclusion": "success",
+            "completed_at": "2026-12-12T06:19:21Z"
+          }
+        ]
+      },
+      "merge_commit": "e649d440cb5037cf577bdd2e9143ff2d01c5dd03",
+      "merge_base": "96a08ce053649c4d0521a4cb6dcb13ceb661822a",
+      "merged_at": "2026-12-12T06:20:08Z"
     },
     "checked_prs_url": "https://github.com/gan-stat-app/municipal-smr-site/pulls",
     "issue_url": "https://github.com/gan-stat-app/municipal-smr-site/issues/671",
