@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-12T16:29:35.852Z",
-  "archive_parent_commit": "6d1a99dd8ee395fdcc4b708ea5db8e2efce61f47",
+  "checked_at_utc": "2026-12-12T16:31:49.748Z",
+  "archive_parent_commit": "ffe11a818ec73bf12e16f5166ccb38788630f7d1",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -976,8 +976,8 @@
       "checked_at_utc": "2026-12-12T16:28:15.253988+00:00"
     },
     "last_check": {
-      "checked_at_utc": "2026-12-12T16:29:35.852Z",
-      "condition": "hourly_threshold_due",
+      "checked_at_utc": "2026-12-12T16:31:49.748Z",
+      "condition": "hourly_threshold_due_baseline_reconstruction_recovery",
       "register_count": 514,
       "next_scheduled_slot_jst": "2026-12-13T12:00:00+09:00",
       "oldest_ready_at_utc": "2026-12-12T16:10:03.740Z"
@@ -84459,28 +84459,60 @@
       "premerge_ci_run": 48995681589
     },
     "recovery_publication_pending": {
-      "status": "production_verified",
-      "eligible_registrations": 350,
-      "conditions": [
+      "checked_at_utc": "2026-12-12T16:31:49.748Z",
+      "status": "baseline_reconstruction_recovery_in_progress",
+      "main_commit": "294ef8876005547ceda4854225c2e939c63cfa37",
+      "published_pr": 1309,
+      "ready_registration_count": 514,
+      "duplicate_blob_pairs": [
         {
-          "kind": "500_registrations",
-          "first_reached_at_utc": "2026-12-11T22:20:23+00:00"
+          "keep": "source/analysis/akita-website-quality/publication-batches/20261213T010733000000-348e7b3354013bf1.json",
+          "duplicate": "source/analysis/akita-website-quality/publication-batches/20261213T010759000000-348e7b3354013bf1.json",
+          "blob": "e9d6e817e78f264541f60adff8470fdf43afbc83"
+        },
+        {
+          "keep": "source/analysis/akita-website-quality/publication-batches/20261213T010733000060-348e7b3354013bf1.json",
+          "duplicate": "source/analysis/akita-website-quality/publication-batches/20261213T010759000060-348e7b3354013bf1.json",
+          "blob": "d8414bc6dae7e70cae4f225537f66c9a52873cd6"
+        },
+        {
+          "keep": "source/analysis/akita-website-quality/publication-batches/20261213T010733000120-348e7b3354013bf1.json",
+          "duplicate": "source/analysis/akita-website-quality/publication-batches/20261213T010759000120-348e7b3354013bf1.json",
+          "blob": "d8c77e7f27237322751b08253d85865bf6f2467f"
+        },
+        {
+          "keep": "source/analysis/akita-website-quality/publication-batches/20261213T010733000180-348e7b3354013bf1.json",
+          "duplicate": "source/analysis/akita-website-quality/publication-batches/20261213T010759000180-348e7b3354013bf1.json",
+          "blob": "662bf5286a9889f81e0126e0fe2790315d722136"
+        },
+        {
+          "keep": "source/analysis/akita-website-quality/publication-batches/20261213T010733000240-348e7b3354013bf1.json",
+          "duplicate": "source/analysis/akita-website-quality/publication-batches/20261213T010759000240-348e7b3354013bf1.json",
+          "blob": "ace84debb051d769bcbec8c3de2254b6e08e3aa7"
+        },
+        {
+          "keep": "source/analysis/akita-website-quality/publication-batches/20261213T010733000300-348e7b3354013bf1.json",
+          "duplicate": "source/analysis/akita-website-quality/publication-batches/20261213T010759000300-348e7b3354013bf1.json",
+          "blob": "f12b2cc5faebff071abe0f8d0b8bae48fbadcec9"
+        },
+        {
+          "keep": "source/analysis/akita-website-quality/publication-batches/20261213T010733000360-348e7b3354013bf1.json",
+          "duplicate": "source/analysis/akita-website-quality/publication-batches/20261213T010759000360-348e7b3354013bf1.json",
+          "blob": "6a7446f01190ed9506f0d7335d7c4957652698ad"
+        },
+        {
+          "keep": "source/analysis/akita-website-quality/publication-batches/20261213T010733000420-348e7b3354013bf1.json",
+          "duplicate": "source/analysis/akita-website-quality/publication-batches/20261213T010759000420-348e7b3354013bf1.json",
+          "blob": "703e1450b227ac8b5ccbe775c671e51d3b7a7cc1"
+        },
+        {
+          "keep": "source/analysis/akita-website-quality/publication-batches/20261213T010733000480-348e7b3354013bf1.json",
+          "duplicate": "source/analysis/akita-website-quality/publication-batches/20261213T010759000480-348e7b3354013bf1.json",
+          "blob": "2f9676c1c53d68082f938ccdbe191a8f9c99cd79"
         }
       ],
-      "checked_at_utc": "2026-12-12T01:43:40.413Z",
-      "main_commit": "406f1403f765413bad1cba259b50655a3f899ee2",
-      "preflight": {
-        "checked_records": 522,
-        "passed_common_import": 522,
-        "holds": 0,
-        "scope": "固定コミットの検査記録。全国集計の再生成・限定CI・本番反映は未完。"
-      },
-      "number": 1282,
-      "selected_registrations": 2035,
-      "merge_commit": "f2e975f3135106f7d474882b2f676ae58df081eb",
-      "pr": 1282,
-      "verified_at_utc": "2026-12-12T02:00:46.098Z",
-      "published_registrations": 2035
+      "blocker": "The public site output matches PR 1309, but a clean rebuild rejects duplicate byte-identical generated publication batches from that PR.",
+      "next_check": "Verify all reconstructed baseline outputs with one equivalent generated file per pair before opening the next nationwide Excel publication PR."
     },
     "publication_generation_recovery_resolved": {
       "recorded_at_utc": "2026-12-12T01:43:40.413Z",
@@ -84492,7 +84524,7 @@
     },
     "latest_readiness_reconciliation": {
       "status": "archive_record_readback_verified",
-      "checked_at_utc": "2026-12-12T16:29:35.852Z",
+      "checked_at_utc": "2026-12-12T16:31:49.748Z",
       "latest_pinned_site_main": "294ef8876005547ceda4854225c2e939c63cfa37",
       "awaiting_production": 514
     }
@@ -84808,7 +84840,7 @@
   },
   "last_inspection_summary": {
     "run_started_at_utc": "2026-12-12T16:03:37.023859Z",
-    "observed_at_utc": "2026-12-12T16:29:35.852Z",
+    "observed_at_utc": "2026-12-12T16:31:49.748Z",
     "acquired": 510,
     "new_16_item_complete": 575,
     "complete_record_readback": 575,
@@ -84824,7 +84856,7 @@
     "ready_registrations": 514,
     "active_publication_pr": null,
     "ready_not_selected": 514,
-    "elapsed_wall_seconds": 1559,
+    "elapsed_wall_seconds": 1693,
     "prior_acquired_records_newly_registered": 73,
     "acquisition_hold_count": 0,
     "inspection_seconds_including_source_wait": 4377.51
