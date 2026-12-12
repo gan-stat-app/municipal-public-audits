@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-12T22:39:29.907576+00:00",
-  "archive_parent_commit": "ab5129cefcfb6ba31684a82d3d44227b1e5dff4f",
+  "checked_at_utc": "2026-12-12T22:39:56.122259+00:00",
+  "archive_parent_commit": "0e7418ec77c6b4be1634ec74be25011c70bf3d70",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -1473,7 +1473,7 @@
       "publication_group": "0c006532fd52ec1f",
       "archive_commit": "f3232b84719ac983d415ba41b28d65229e00639e",
       "reason": "hourly_500",
-      "status": "limited_ci_pending",
+      "status": "merged_awaiting_production",
       "selected_at_utc": "2026-12-12T22:27:07.217Z",
       "created_at_utc": "2026-12-12T22:27:06Z",
       "registration_batches": [
@@ -2288,7 +2288,144 @@
           ],
           "status": "awaiting_publication_window"
         }
-      ]
+      ],
+      "merge_commit": "3c709ad048d2eaa7f6455b9e884e9eec529787ab",
+      "merged_at_utc": "2026-12-12T22:36:52Z",
+      "limited_ci": {
+        "id": 49034359708,
+        "status": "completed",
+        "conclusion": "success",
+        "attempt": 1,
+        "url": "https://github.com/gan-stat-app/municipal-smr-site/actions/runs/49034359708",
+        "jobs": [
+          {
+            "id": 150825560077,
+            "name": "scope",
+            "status": "completed",
+            "conclusion": "success",
+            "url": "https://github.com/gan-stat-app/municipal-smr-site/actions/runs/49034359708/job/150825560077",
+            "steps": [
+              {
+                "name": "Set up job",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1",
+                "conclusion": "success"
+              },
+              {
+                "name": "Verify CI routing and common security policy",
+                "conclusion": "success"
+              },
+              {
+                "name": "Verify static header mirrors, Cloudflare limits and cache/CSP parity",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run python source/scripts/ci-scope.py",
+                "conclusion": "success"
+              },
+              {
+                "name": "Check merged Excel review evidence",
+                "conclusion": "skipped"
+              },
+              {
+                "name": "Post Run actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+                "conclusion": "success"
+              },
+              {
+                "name": "Complete job",
+                "conclusion": "success"
+              }
+            ]
+          },
+          {
+            "id": 150826211886,
+            "name": "feature-review (national-inspection-table)",
+            "status": "completed",
+            "conclusion": "success",
+            "url": "https://github.com/gan-stat-app/municipal-smr-site/actions/runs/49034359708/job/150826211886",
+            "steps": [
+              {
+                "name": "Set up job",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1",
+                "conclusion": "success"
+              },
+              {
+                "name": "Install locked feature test dependencies",
+                "conclusion": "success"
+              },
+              {
+                "name": "Install original-table readers",
+                "conclusion": "success"
+              },
+              {
+                "name": "Install Japanese fonts for display review",
+                "conclusion": "success"
+              },
+              {
+                "name": "Check publication boundary without rebuilding unrelated data",
+                "conclusion": "success"
+              },
+              {
+                "name": "Reproduce FY2024 insurer and area benefits from the pinned annual tables",
+                "conclusion": "skipped"
+              },
+              {
+                "name": "Restore immutable item-7 verification baseline",
+                "conclusion": "skipped"
+              },
+              {
+                "name": "Verify changed feature and source mirrors",
+                "conclusion": "success"
+              },
+              {
+                "name": "Identify tested Excel checkout",
+                "conclusion": "success"
+              },
+              {
+                "name": "Excel proof 1323 59c1179f41b11595ddc95eaac0fe903526954d20 fdb8b44db8b5f9f7298dcd9379684b886305ccc1 343f2674a47b1b82f8e0fcb915b14a0ae5c46b21",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Run actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Run actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+                "conclusion": "success"
+              },
+              {
+                "name": "Complete job",
+                "conclusion": "success"
+              }
+            ]
+          }
+        ]
+      }
     },
     "checked_prs_url": "https://github.com/gan-stat-app/municipal-smr-site/pulls",
     "issue_url": "https://github.com/gan-stat-app/municipal-smr-site/issues/671",
@@ -2305,8 +2442,8 @@
       "checked_at_utc": "2026-12-12T22:25:35.279726+00:00"
     },
     "last_check": {
-      "checked_at_utc": "2026-12-12T22:39:29.907576+00:00",
-      "condition": "limited_ci_pending",
+      "checked_at_utc": "2026-12-12T22:39:56.122259+00:00",
+      "condition": "merged_awaiting_production",
       "register_count": 985,
       "next_scheduled_slot_jst": "2026-12-13T12:00:00+09:00",
       "oldest_ready_at_utc": "2026-12-12T22:15:50.623772+00:00"
@@ -99999,11 +100136,11 @@
     ],
     "reused_complete_record_readback": 0,
     "acquisition_hold_count": 0,
-    "observed_at_utc": "2026-12-12T22:39:29.907576+00:00",
+    "observed_at_utc": "2026-12-12T22:39:56.122259+00:00",
     "ready_registrations": 985,
     "active_publication_pr": 1323,
     "ready_not_selected": 438,
-    "elapsed_wall_seconds": 2449
+    "elapsed_wall_seconds": 2475
   },
   "next_sources": [
     {
