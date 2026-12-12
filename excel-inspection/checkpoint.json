@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-12T23:35:59.239921+00:00",
-  "archive_parent_commit": "8eba901c1cc8bb398d9526c7b2c4f5dc4466775a",
+  "checked_at_utc": "2026-12-12T23:36:41.033154+00:00",
+  "archive_parent_commit": "a7bd5610e1afedec3c834bb227c6d46f0788b613",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -1874,14 +1874,14 @@
       "age_limit_seconds": 43200,
       "n": 1216,
       "due": false,
-      "age_seconds": 2729,
+      "age_seconds": 2771,
       "active": null,
       "condition": "awaiting_next_scheduled_slot",
       "release": false,
       "reason": null,
       "latest_scheduled_slot_jst": "2026-12-13T00:00:00+09:00",
       "oldest_ready_at_utc": "2026-12-12T22:50:29.989031+00:00",
-      "checked_at_utc": "2026-12-12T23:35:59.239921+00:00",
+      "checked_at_utc": "2026-12-12T23:36:41.033154+00:00",
       "register_count": 1216,
       "next_scheduled_slot_jst": "2026-12-13T12:00:00+09:00"
     },
@@ -101910,12 +101910,12 @@
   },
   "last_inspection_summary": {
     "run_started_at_utc": "2026-12-12T23:00:56Z",
-    "acquired": 0,
+    "acquired": 979,
     "new_16_item_complete": 964,
     "complete_record_readback": 964,
     "record_readback_including_partial": 964,
     "prior_acquired_records_newly_registered": 61,
-    "duplicates": 0,
+    "duplicates": 76,
     "unresolved_attempts": 0,
     "originals_archived": 0,
     "site_published": 605,
@@ -101924,11 +101924,12 @@
     ],
     "reused_complete_record_readback": 0,
     "acquisition_hold_count": 0,
-    "observed_at_utc": "2026-12-12T23:35:59.239921+00:00",
+    "observed_at_utc": "2026-12-12T23:36:41.033154+00:00",
     "ready_registrations": 1216,
     "active_publication_pr": null,
     "ready_not_selected": 1216,
-    "elapsed_wall_seconds": 2103
+    "elapsed_wall_seconds": 2145,
+    "inspection_seconds_including_source_wait": 7218.15
   },
   "next_sources": [
     {
@@ -103320,12 +103321,12 @@
         "detected_remaining": 0
       },
       "nagasaki-pref-yearbook-2000": {
-        "last_confirmed_source_url": "https://www.pref.nagasaki.jp/uploads/2013/06/1370824691.xls",
+        "last_confirmed_source_url": "https://www.pref.nagasaki.jp/uploads/2013/06/1370918528.xls",
         "next_candidate": [
           "https://www.pref.nagasaki.jp/doc/page-33937.html",
-          "https://www.pref.nagasaki.jp/uploads/2013/06/1370824893.xls"
+          "https://www.pref.nagasaki.jp/uploads/2013/06/1370918622.xls"
         ],
-        "detected_remaining": 264
+        "detected_remaining": 17
       },
       "kyoto-pref-yearbook-2022": {
         "last_confirmed_source_url": "https://www.pref.kyoto.jp/tokei/yearly/tokeisyo/ts2022/documents/tokeisyo2022a2026.xlsx",
@@ -103333,12 +103334,12 @@
         "detected_remaining": 0
       },
       "kyoto-pref-yearbook-2021": {
-        "last_confirmed_source_url": "https://www.pref.kyoto.jp/tokei/yearly/tokeisyo/ts2021/documents/tokeisyo2021a0211.xlsx",
+        "last_confirmed_source_url": "https://www.pref.kyoto.jp/tokei/yearly/tokeisyo/ts2021/documents/tokeisyo2021a1432.xlsx",
         "next_candidate": [
-          "https://www.pref.kyoto.jp/tokei/yearly/tokeisyo/ts2021/tokeisyo202102.html",
-          "https://www.pref.kyoto.jp/tokei/yearly/tokeisyo/ts2021/documents/tokeisyo2021a0212.xlsx"
+          "https://www.pref.kyoto.jp/tokei/yearly/tokeisyo/ts2021/tokeisyo202114.html",
+          "https://www.pref.kyoto.jp/tokei/yearly/tokeisyo/ts2021/documents/tokeisyo2021a1433.xlsx"
         ],
-        "detected_remaining": 398
+        "detected_remaining": 143
       },
       "mie-pref-yearbook-2021": {
         "last_confirmed_source_url": "https://www.pref.mie.lg.jp/common/content/001078173.xlsx",
@@ -103349,6 +103350,14 @@
         "last_confirmed_source_url": "https://www.pref.mie.lg.jp/common/content/001003375.xlsx",
         "next_candidate": null,
         "detected_remaining": 0
+      },
+      "mie-pref-yearbook-2019": {
+        "last_confirmed_source_url": "https://www.pref.mie.lg.jp/common/content/000944337.xlsx",
+        "next_candidate": [
+          "https://www.pref.mie.lg.jp/DATABOX/000223628_00003.htm",
+          "https://www.pref.mie.lg.jp/common/content/000944338.xlsx"
+        ],
+        "detected_remaining": 14
       },
       "wakayama-pref-long-series": {
         "last_confirmed_source_url": "https://www.pref.wakayama.lg.jp/prefg/020300/jikeiretu/index_d/fil/noringyo.xls",
@@ -103366,12 +103375,17 @@
         "detected_remaining": 0
       },
       "saitama-pref-yearbook-2001": {
-        "last_confirmed_source_url": "https://www.pref.saitama.lg.jp/documents/9193/28702.xls",
+        "last_confirmed_source_url": "https://www.pref.saitama.lg.jp/documents/9383/28624.xls",
+        "next_candidate": null,
+        "detected_remaining": 0
+      },
+      "saitama-pref-yearbook-2000": {
+        "last_confirmed_source_url": "https://www.pref.saitama.lg.jp/documents/9204/28266.xls",
         "next_candidate": [
-          "https://www.pref.saitama.lg.jp/a0206/a310/911-20100105-840.html",
-          "https://www.pref.saitama.lg.jp/documents/9193/28703.xls"
+          "https://www.pref.saitama.lg.jp/a0206/a310/911-20091230-812.html",
+          "https://www.pref.saitama.lg.jp/documents/9204/28267.xls"
         ],
-        "detected_remaining": 234
+        "detected_remaining": 251
       }
     }
   },
