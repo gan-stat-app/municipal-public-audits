@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-12T10:10:24.100Z",
-  "archive_parent_commit": "ef7362b722dc2da089ab164d3abaa25f9439b589",
+  "checked_at_utc": "2026-12-12T10:10:42.940Z",
+  "archive_parent_commit": "e9ce7b99f490ea0cf8abd0b2ef8c11e8047e2134",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "71c7ff78e06a852f2c7259181c35cefa13b6c251",
     "last_processed_scheduled_slot_jst": "2026-12-12T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-13T00:00:00+09:00",
-    "ready_registration_count": 317,
+    "ready_registration_count": 329,
     "ready_batches": [
       {
         "count": 28,
@@ -555,6 +555,30 @@
           "aichi-pref-yearbook-2006-2245d7eb37053e741cdf",
           "aichi-pref-yearbook-2006-96097336cd350483582b",
           "aichi-pref-yearbook-2006-c5a097486d7bf05fd597"
+        ],
+        "status": "awaiting_publication_window"
+      },
+      {
+        "count": 12,
+        "evidence_path": "excel-inspection/acquisition/nagasaki-pref-yearbook-1987-verified-20261212T101011157535-complete-0000.json",
+        "archive_commit": "e9ce7b99f490ea0cf8abd0b2ef8c11e8047e2134",
+        "first_ready_at_utc": "2026-12-12T10:10:42.940Z",
+        "prefecture_code": "42",
+        "batch_sha256": "7b3fce00ac1027b6d499dd64464a40f02632c9ebe9413cc11f40d267dfa9b20a",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line (complete registrations)",
+        "registration_ids": [
+          "nagasaki-pref-yearbook-1987-56ac97d33732818e1230",
+          "nagasaki-pref-yearbook-1987-aa34b9b0e43df066093b",
+          "nagasaki-pref-yearbook-1987-c5ac8dd1b188ebb9ad3c",
+          "nagasaki-pref-yearbook-1987-f613eb0bdd480d3dd998",
+          "nagasaki-pref-yearbook-1987-64b91fc43f59cec59138",
+          "nagasaki-pref-yearbook-1987-5e0e75ef8a1bac93ca1e",
+          "nagasaki-pref-yearbook-1987-27e7b66f01eb83c8c036",
+          "nagasaki-pref-yearbook-1987-89af6adb0874efb8a1e1",
+          "nagasaki-pref-yearbook-1987-598f75ad81eeb306ff4a",
+          "nagasaki-pref-yearbook-1987-ea3242af9686a8fbb30e",
+          "nagasaki-pref-yearbook-1987-3394c81563cbc81b3640",
+          "nagasaki-pref-yearbook-1987-354af9e6ccd59cd04d8f"
         ],
         "status": "awaiting_publication_window"
       }
@@ -76493,9 +76517,9 @@
     },
     "latest_readiness_reconciliation": {
       "status": "archive_record_readback_verified",
-      "checked_at_utc": "2026-12-12T10:10:24.100Z",
+      "checked_at_utc": "2026-12-12T10:10:42.940Z",
       "latest_pinned_site_main": "71c7ff78e06a852f2c7259181c35cefa13b6c251",
-      "awaiting_production": 317
+      "awaiting_production": 329
     }
   },
   "original_storage": {
@@ -76809,10 +76833,10 @@
   },
   "last_inspection_summary": {
     "run_started_at_utc": "2026-12-12T09:56:40.409038Z",
-    "acquired": 209,
-    "new_16_item_complete": 209,
-    "complete_record_readback": 209,
-    "record_readback_including_partial": 209,
+    "acquired": 221,
+    "new_16_item_complete": 221,
+    "complete_record_readback": 221,
+    "record_readback_including_partial": 221,
     "duplicates": 0,
     "unresolved_attempts": 0,
     "originals_archived": 0,
@@ -76821,13 +76845,24 @@
       1299
     ],
     "reused_complete_record_readback": 0,
-    "ready_registrations": 317,
+    "ready_registrations": 329,
     "active_publication_pr": null,
-    "ready_not_selected": 317,
-    "observed_at_utc": "2026-12-12T10:10:24.100Z",
-    "elapsed_wall_seconds": 824
+    "ready_not_selected": 329,
+    "observed_at_utc": "2026-12-12T10:10:42.940Z",
+    "elapsed_wall_seconds": 843
   },
   "next_sources": [
+    {
+      "route": "nagasaki-pref-yearbook-1987",
+      "source_page": "https://www.pref.nagasaki.jp/doc/page-18219.html",
+      "last_confirmed_distribution_url": "https://www.pref.nagasaki.jp/uploads/2013/05/1368595232.xls",
+      "publisher": "長崎県",
+      "prefecture_code": "42",
+      "last_attempt_registration_id": "nagasaki-pref-yearbook-1987-354af9e6ccd59cd04d8f",
+      "evidence_path": "excel-inspection/acquisition/nagasaki-pref-yearbook-1987-verified-20261212T101011157535-complete-0000.json",
+      "archive_commit": "e9ce7b99f490ea0cf8abd0b2ef8c11e8047e2134",
+      "position": "公式一覧と既存SHA・URLを照合し、次の未処理資料から再開"
+    },
     {
       "route": "aichi-pref-yearbook-2006",
       "source_page": "https://www.pref.aichi.jp/soshiki/toukei/0000007874.html",
@@ -76859,17 +76894,6 @@
       "last_attempt_registration_id": "saitama-pref-yearbook-2011-829cc410e14022a89d74",
       "evidence_path": "excel-inspection/acquisition/saitama-pref-yearbook-2011-verified-20261212T100834661137-complete-0000.json",
       "archive_commit": "1e3e76b4d1f5006eec19b77d17ee1a717138e76f",
-      "position": "公式一覧と既存SHA・URLを照合し、次の未処理資料から再開"
-    },
-    {
-      "route": "nagasaki-pref-yearbook-1987",
-      "source_page": "https://www.pref.nagasaki.jp/doc/page-18219.html",
-      "last_confirmed_distribution_url": "https://www.pref.nagasaki.jp/uploads/2013/05/1368594688.xls",
-      "publisher": "長崎県",
-      "prefecture_code": "42",
-      "last_attempt_registration_id": "nagasaki-pref-yearbook-1987-82826424bfdac024b1fc",
-      "evidence_path": "excel-inspection/acquisition/nagasaki-pref-yearbook-1987-verified-20261212T100834657500-complete-0000.json",
-      "archive_commit": "2baeddbe2cfec2206a28402a8853b25c1c12e63f",
       "position": "公式一覧と既存SHA・URLを照合し、次の未処理資料から再開"
     },
     {
@@ -77406,14 +77430,14 @@
     }
   ],
   "current_inspection": {
-    "route": "aichi-pref-yearbook-2006",
-    "source_page": "https://www.pref.aichi.jp/soshiki/toukei/0000007874.html",
-    "last_confirmed_distribution_url": "https://www.pref.aichi.jp/uploaded/attachment/3539.xls",
-    "publisher": "愛知県",
-    "prefecture_code": "23",
-    "last_attempt_registration_id": "aichi-pref-yearbook-2006-c5a097486d7bf05fd597",
-    "evidence_path": "excel-inspection/acquisition/aichi-pref-yearbook-2006-verified-20261212T101011150945-complete-0000.json",
-    "archive_commit": "ef7362b722dc2da089ab164d3abaa25f9439b589",
+    "route": "nagasaki-pref-yearbook-1987",
+    "source_page": "https://www.pref.nagasaki.jp/doc/page-18219.html",
+    "last_confirmed_distribution_url": "https://www.pref.nagasaki.jp/uploads/2013/05/1368595232.xls",
+    "publisher": "長崎県",
+    "prefecture_code": "42",
+    "last_attempt_registration_id": "nagasaki-pref-yearbook-1987-354af9e6ccd59cd04d8f",
+    "evidence_path": "excel-inspection/acquisition/nagasaki-pref-yearbook-1987-verified-20261212T101011157535-complete-0000.json",
+    "archive_commit": "e9ce7b99f490ea0cf8abd0b2ef8c11e8047e2134",
     "position": "公式一覧と既存SHA・URLを照合し、次の未処理資料から再開"
   },
   "source_scope_holds": [
