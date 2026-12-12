@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-12T06:07:54.352Z",
-  "archive_parent_commit": "177e5101e030950d1649c92cd3f341a85b67bdb2",
+  "checked_at_utc": "2026-12-12T06:08:57.886Z",
+  "archive_parent_commit": "f61b0b1091b2e5184a69a142cb2d330ee04df09f",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "96a08ce053649c4d0521a4cb6dcb13ceb661822a",
     "last_processed_scheduled_slot_jst": "2026-12-12T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-13T00:00:00+09:00",
-    "ready_registration_count": 526,
+    "ready_registration_count": 525,
     "ready_batches": [
       {
         "count": 16,
@@ -143,7 +143,7 @@
         "status": "awaiting_publication_window"
       },
       {
-        "count": 16,
+        "count": 15,
         "evidence_path": "excel-inspection/acquisition/aichi-pref-yearbook-2008-verified-20261212T045018354869.json",
         "archive_commit": "816db64df54a27970db2837ddb6746e5bc4bcc84",
         "first_ready_at_utc": "2026-12-12T04:50:25.264Z",
@@ -160,7 +160,6 @@
           "aichi-pref-yearbook-2008-16120dd0c6fb0ad80f30",
           "aichi-pref-yearbook-2008-224094be84d825cff1fe",
           "aichi-pref-yearbook-2008-989b0b7557ededd804db",
-          "aichi-pref-yearbook-2008-da0c61f2c62f3b48727a",
           "aichi-pref-yearbook-2008-848e76c66c1e383b20b2",
           "aichi-pref-yearbook-2008-e69a429ef720ab61fd1f",
           "aichi-pref-yearbook-2008-4d7df3458b2f65de007d",
@@ -168,7 +167,10 @@
           "aichi-pref-yearbook-2008-c9c04ebc4fe087f0f4f6",
           "aichi-pref-yearbook-2008-30bfd7e5186d3de847c6"
         ],
-        "status": "awaiting_publication_window"
+        "status": "awaiting_publication_window",
+        "selection_exclusions": [
+          "aichi-pref-yearbook-2008-da0c61f2c62f3b48727a"
+        ]
       },
       {
         "count": 15,
@@ -784,10 +786,10 @@
       "number": null,
       "head": null,
       "base": "96a08ce053649c4d0521a4cb6dcb13ceb661822a",
-      "count": 526,
+      "count": 525,
       "counts": {
         "11": 127,
-        "23": 118,
+        "23": 117,
         "25": 78,
         "42": 111,
         "04": 92
@@ -928,7 +930,7 @@
           "status": "awaiting_publication_window"
         },
         {
-          "count": 16,
+          "count": 15,
           "evidence_path": "excel-inspection/acquisition/aichi-pref-yearbook-2008-verified-20261212T045018354869.json",
           "archive_commit": "816db64df54a27970db2837ddb6746e5bc4bcc84",
           "first_ready_at_utc": "2026-12-12T04:50:25.264Z",
@@ -945,7 +947,6 @@
             "aichi-pref-yearbook-2008-16120dd0c6fb0ad80f30",
             "aichi-pref-yearbook-2008-224094be84d825cff1fe",
             "aichi-pref-yearbook-2008-989b0b7557ededd804db",
-            "aichi-pref-yearbook-2008-da0c61f2c62f3b48727a",
             "aichi-pref-yearbook-2008-848e76c66c1e383b20b2",
             "aichi-pref-yearbook-2008-e69a429ef720ab61fd1f",
             "aichi-pref-yearbook-2008-4d7df3458b2f65de007d",
@@ -953,7 +954,10 @@
             "aichi-pref-yearbook-2008-c9c04ebc4fe087f0f4f6",
             "aichi-pref-yearbook-2008-30bfd7e5186d3de847c6"
           ],
-          "status": "awaiting_publication_window"
+          "status": "awaiting_publication_window",
+          "selection_exclusions": [
+            "aichi-pref-yearbook-2008-da0c61f2c62f3b48727a"
+          ]
         },
         {
           "count": 15,
@@ -1564,7 +1568,8 @@
           ],
           "status": "awaiting_publication_window"
         }
-      ]
+      ],
+      "excluded_identical_published_originals": 1
     },
     "checked_prs_url": "https://github.com/gan-stat-app/municipal-smr-site/pulls",
     "issue_url": "https://github.com/gan-stat-app/municipal-smr-site/issues/671",
@@ -1857,6 +1862,19 @@
         "archive_commit": "e626c50757cf8610e67b623d641ab92e275ff87d",
         "status": "held",
         "reason": "配布元の取得条件との照合待ち"
+      },
+      {
+        "status": "already_published_original",
+        "reason": "duplicate_original_for_publisher",
+        "registration_ids": [
+          "aichi-pref-yearbook-2008-da0c61f2c62f3b48727a"
+        ],
+        "count": 1,
+        "archive_commit": "816db64df54a27970db2837ddb6746e5bc4bcc84",
+        "evidence_path": "excel-inspection/acquisition/aichi-pref-yearbook-2008-verified-20261212T045018354869.json",
+        "prefecture_code": "23",
+        "confirmed_against_main": "96a08ce053649c4d0521a4cb6dcb13ceb661822a",
+        "checked_at_utc": "2026-12-12T06:08:57.886Z"
       }
     ],
     "production_readback": {
@@ -73614,12 +73632,12 @@
     "new_16_item_complete": 56,
     "complete_record_readback": 56,
     "record_readback_including_partial": 261,
-    "duplicates": 0,
+    "duplicates": 1,
     "unresolved_attempts": 0,
     "originals_archived": 0,
     "site_published": 0,
     "site_published_prs": [],
-    "ready_registrations": 526,
+    "ready_registrations": 525,
     "ready_not_selected": 0,
     "active_publication_pr": null,
     "reused_complete_record_readback": 205,
