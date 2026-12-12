@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-12T12:42:15.092Z",
-  "archive_parent_commit": "a7a1b6f1dc2b9cbfcbc83c636a6d237f8b9491d5",
+  "checked_at_utc": "2026-12-12T12:42:42.882Z",
+  "archive_parent_commit": "b569fa9440241a452f3a391be8de818459feac8f",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "51119f50d319bdfd2fa2a5df6892c8628269a412",
     "last_processed_scheduled_slot_jst": "2026-12-12T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-13T00:00:00+09:00",
-    "ready_registration_count": 942,
+    "ready_registration_count": 961,
     "ready_batches": [
       {
         "count": 31,
@@ -1540,6 +1540,37 @@
           "yamagata-pref-yearbook-2023-642aaf14c394829ed231",
           "yamagata-pref-yearbook-2023-5fba367e15e346181bee",
           "yamagata-pref-yearbook-2023-d088aa82c1c51ee23c45"
+        ],
+        "status": "awaiting_publication_window"
+      },
+      {
+        "count": 19,
+        "evidence_path": "excel-inspection/acquisition/yamagata-pref-yearbook-2024-verified-20261212T124120930832-complete-0000.json",
+        "archive_commit": "b569fa9440241a452f3a391be8de818459feac8f",
+        "first_ready_at_utc": "2026-12-12T12:42:42.882Z",
+        "prefecture_code": "06",
+        "batch_sha256": "9fe51cc07713d30f8704a81b194eacbca7c3997a47c58814966d3582416762dd",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line (complete registrations)",
+        "registration_ids": [
+          "yamagata-pref-yearbook-2024-6d0cc818a19576b87fa0",
+          "yamagata-pref-yearbook-2024-13b07a14afe81b4c7337",
+          "yamagata-pref-yearbook-2024-aa2b123995bb13c7e5b0",
+          "yamagata-pref-yearbook-2024-8b1a83e8b3be8f3ed407",
+          "yamagata-pref-yearbook-2024-d4c2b28f5c2741d35ff4",
+          "yamagata-pref-yearbook-2024-88b17315a2d9f98565e0",
+          "yamagata-pref-yearbook-2024-98b2d731a0625b9579a1",
+          "yamagata-pref-yearbook-2024-7b64f38d0f50ec3332ba",
+          "yamagata-pref-yearbook-2024-8ebdc747e7842edeed54",
+          "yamagata-pref-yearbook-2024-39a866856b1fc957fced",
+          "yamagata-pref-yearbook-2024-4708afb66c110671bc47",
+          "yamagata-pref-yearbook-2024-7a2dea14b4ea3f4a9ca3",
+          "yamagata-pref-yearbook-2024-73c3a7f9e353d8feebaa",
+          "yamagata-pref-yearbook-2024-6ca977936124d9670e5c",
+          "yamagata-pref-yearbook-2024-79a812b1cf003d054029",
+          "yamagata-pref-yearbook-2024-de81b4d35948e9e48a44",
+          "yamagata-pref-yearbook-2024-f9a82031d8c0bf845883",
+          "yamagata-pref-yearbook-2024-705a52cce5973d85b011",
+          "yamagata-pref-yearbook-2024-634cc850aebeaefbafdd"
         ],
         "status": "awaiting_publication_window"
       }
@@ -81784,9 +81815,9 @@
     },
     "latest_readiness_reconciliation": {
       "status": "archive_record_readback_verified",
-      "checked_at_utc": "2026-12-12T12:42:15.092Z",
+      "checked_at_utc": "2026-12-12T12:42:42.882Z",
       "latest_pinned_site_main": "51119f50d319bdfd2fa2a5df6892c8628269a412",
-      "awaiting_production": 942
+      "awaiting_production": 961
     }
   },
   "original_storage": {
@@ -82100,11 +82131,11 @@
   },
   "last_inspection_summary": {
     "run_started_at_utc": "2026-12-12T11:59:52.211801554Z",
-    "observed_at_utc": "2026-12-12T12:42:15.092Z",
+    "observed_at_utc": "2026-12-12T12:42:42.882Z",
     "acquired": 744,
-    "new_16_item_complete": 942,
-    "complete_record_readback": 942,
-    "record_readback_including_partial": 943,
+    "new_16_item_complete": 961,
+    "complete_record_readback": 961,
+    "record_readback_including_partial": 962,
     "duplicates": 2,
     "unresolved_attempts": 1,
     "originals_archived": 0,
@@ -82114,14 +82145,25 @@
       1303
     ],
     "reused_complete_record_readback": 0,
-    "ready_registrations": 942,
+    "ready_registrations": 961,
     "active_publication_pr": 1305,
-    "ready_not_selected": 315,
-    "elapsed_wall_seconds": 2543,
+    "ready_not_selected": 334,
+    "elapsed_wall_seconds": 2571,
     "acquisition_hold_count": 0,
     "inspection_seconds_including_source_wait": 5848.75
   },
   "next_sources": [
+    {
+      "route": "yamagata-pref-yearbook-2024",
+      "source_page": "https://www.pref.yamagata.jp/020052/kensei/shoukai/toukeijouhou/nenkan/nenkan-r6.html",
+      "publisher": "山形県",
+      "prefecture_code": "06",
+      "last_confirmed_distribution_url": "https://www.pref.yamagata.jp/documents/51971/r6-19.xls",
+      "last_attempt_registration_id": "yamagata-pref-yearbook-2024-634cc850aebeaefbafdd",
+      "evidence_path": "excel-inspection/acquisition/yamagata-pref-yearbook-2024-verified-20261212T124120930832-complete-0000.json",
+      "archive_commit": "b569fa9440241a452f3a391be8de818459feac8f",
+      "position": "公式一覧と既存SHA・URLを照合し次の未処理資料から再開"
+    },
     {
       "route": "yamagata-pref-yearbook-2023",
       "source_page": "https://www.pref.yamagata.jp/020052/kensei/shoukai/toukeijouhou/nenkan/nenkan-r5.html",
@@ -82832,14 +82874,14 @@
     }
   ],
   "current_inspection": {
-    "route": "yamagata-pref-yearbook-2023",
-    "source_page": "https://www.pref.yamagata.jp/020052/kensei/shoukai/toukeijouhou/nenkan/nenkan-r5.html",
+    "route": "yamagata-pref-yearbook-2024",
+    "source_page": "https://www.pref.yamagata.jp/020052/kensei/shoukai/toukeijouhou/nenkan/nenkan-r6.html",
     "publisher": "山形県",
     "prefecture_code": "06",
-    "last_confirmed_distribution_url": "https://www.pref.yamagata.jp/documents/45774/r5-sakuinn.xlsx",
-    "last_attempt_registration_id": "yamagata-pref-yearbook-2023-d088aa82c1c51ee23c45",
-    "evidence_path": "excel-inspection/acquisition/yamagata-pref-yearbook-2023-verified-20261212T124120928995-complete-0000.json",
-    "archive_commit": "a7a1b6f1dc2b9cbfcbc83c636a6d237f8b9491d5",
+    "last_confirmed_distribution_url": "https://www.pref.yamagata.jp/documents/51971/r6-19.xls",
+    "last_attempt_registration_id": "yamagata-pref-yearbook-2024-634cc850aebeaefbafdd",
+    "evidence_path": "excel-inspection/acquisition/yamagata-pref-yearbook-2024-verified-20261212T124120930832-complete-0000.json",
+    "archive_commit": "b569fa9440241a452f3a391be8de818459feac8f",
     "position": "公式一覧と既存SHA・URLを照合し次の未処理資料から再開"
   },
   "source_scope_holds": [
