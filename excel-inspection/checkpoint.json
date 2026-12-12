@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-12T12:21:12.475Z",
-  "archive_parent_commit": "1faa2a69a10f9013d1245154d72c59d6114b3777",
+  "checked_at_utc": "2026-12-12T12:21:28.703Z",
+  "archive_parent_commit": "1ace071c1d33c47dd813a7d9209eaf78799b184e",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "87c6eaabe0f6d7e3feb73f265600580eea3f99d2",
     "last_processed_scheduled_slot_jst": "2026-12-12T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-13T00:00:00+09:00",
-    "ready_registration_count": 1062,
+    "ready_registration_count": 1069,
     "ready_batches": [
       {
         "count": 22,
@@ -1756,6 +1756,25 @@
           "yamagata-pref-yearbook-2018-2019-7c147e0e9d1133364fb2",
           "yamagata-pref-yearbook-2018-2019-055111c37da148a2a6b9",
           "yamagata-pref-yearbook-2018-2019-56df2877b4cfe73d544c"
+        ],
+        "status": "awaiting_publication_window"
+      },
+      {
+        "count": 7,
+        "evidence_path": "excel-inspection/acquisition/yamagata-pref-yearbook-2020-2021-verified-20261212T122005525930-complete-0000.json",
+        "archive_commit": "1ace071c1d33c47dd813a7d9209eaf78799b184e",
+        "first_ready_at_utc": "2026-12-12T12:21:28.703Z",
+        "prefecture_code": "06",
+        "batch_sha256": "2335d4469ba4e2e6a3d8713a5bde93be7e947ac7b438ee408c201926670e0f08",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line (complete registrations)",
+        "registration_ids": [
+          "yamagata-pref-yearbook-2020-2021-3cea46c8f3aa8d20b7e7",
+          "yamagata-pref-yearbook-2020-2021-a1cf6ffe28613161b64a",
+          "yamagata-pref-yearbook-2020-2021-0a2f2a643f523bf70442",
+          "yamagata-pref-yearbook-2020-2021-efafcab613bd61bac0de",
+          "yamagata-pref-yearbook-2020-2021-6428e47df120e42a0995",
+          "yamagata-pref-yearbook-2020-2021-96531ffcddf19b435bb0",
+          "yamagata-pref-yearbook-2020-2021-ae1f762d13dddb75b9ce"
         ],
         "status": "awaiting_publication_window"
       }
@@ -80786,9 +80805,9 @@
     },
     "latest_readiness_reconciliation": {
       "status": "archive_record_readback_verified",
-      "checked_at_utc": "2026-12-12T12:21:12.475Z",
+      "checked_at_utc": "2026-12-12T12:21:28.703Z",
       "latest_pinned_site_main": "87c6eaabe0f6d7e3feb73f265600580eea3f99d2",
-      "awaiting_production": 1062
+      "awaiting_production": 1069
     }
   },
   "original_storage": {
@@ -81102,11 +81121,11 @@
   },
   "last_inspection_summary": {
     "run_started_at_utc": "2026-12-12T11:59:52.211801554Z",
-    "observed_at_utc": "2026-12-12T12:21:12.475Z",
+    "observed_at_utc": "2026-12-12T12:21:28.703Z",
     "acquired": 0,
-    "new_16_item_complete": 559,
-    "complete_record_readback": 559,
-    "record_readback_including_partial": 560,
+    "new_16_item_complete": 566,
+    "complete_record_readback": 566,
+    "record_readback_including_partial": 567,
     "duplicates": 0,
     "unresolved_attempts": 1,
     "originals_archived": 0,
@@ -81115,12 +81134,23 @@
       1302
     ],
     "reused_complete_record_readback": 0,
-    "ready_registrations": 1062,
+    "ready_registrations": 1069,
     "active_publication_pr": 1303,
-    "ready_not_selected": 559,
-    "elapsed_wall_seconds": 1280
+    "ready_not_selected": 566,
+    "elapsed_wall_seconds": 1296
   },
   "next_sources": [
+    {
+      "route": "yamagata-pref-yearbook-2020-2021",
+      "source_page": "https://www.pref.yamagata.jp/020052/kensei/shoukai/toukeijouhou/nenkan/nenkan-28.html",
+      "publisher": "山形県",
+      "prefecture_code": "06",
+      "last_confirmed_distribution_url": "https://www.pref.yamagata.jp/documents/1629/r2-4.xls",
+      "last_attempt_registration_id": "yamagata-pref-yearbook-2020-2021-ae1f762d13dddb75b9ce",
+      "evidence_path": "excel-inspection/acquisition/yamagata-pref-yearbook-2020-2021-verified-20261212T122005525930-complete-0000.json",
+      "archive_commit": "1ace071c1d33c47dd813a7d9209eaf78799b184e",
+      "position": "公式一覧と既存SHA・URLを照合し次の未処理資料から再開"
+    },
     {
       "route": "yamagata-pref-yearbook-2018-2019",
       "source_page": "https://www.pref.yamagata.jp/020052/kensei/shoukai/toukeijouhou/nenkan/nennkan30-1/nennkan30-1.html",
@@ -81787,14 +81817,14 @@
     }
   ],
   "current_inspection": {
-    "route": "yamagata-pref-yearbook-2018-2019",
-    "source_page": "https://www.pref.yamagata.jp/020052/kensei/shoukai/toukeijouhou/nenkan/nennkan30-1/nennkan30-1.html",
+    "route": "yamagata-pref-yearbook-2020-2021",
+    "source_page": "https://www.pref.yamagata.jp/020052/kensei/shoukai/toukeijouhou/nenkan/nenkan-28.html",
     "publisher": "山形県",
     "prefecture_code": "06",
-    "last_confirmed_distribution_url": "https://www.pref.yamagata.jp/documents/27552/r1sakuin.xls",
-    "last_attempt_registration_id": "yamagata-pref-yearbook-2018-2019-56df2877b4cfe73d544c",
-    "evidence_path": "excel-inspection/acquisition/yamagata-pref-yearbook-2018-2019-verified-20261212T122005525089-complete-0000.json",
-    "archive_commit": "1faa2a69a10f9013d1245154d72c59d6114b3777",
+    "last_confirmed_distribution_url": "https://www.pref.yamagata.jp/documents/1629/r2-4.xls",
+    "last_attempt_registration_id": "yamagata-pref-yearbook-2020-2021-ae1f762d13dddb75b9ce",
+    "evidence_path": "excel-inspection/acquisition/yamagata-pref-yearbook-2020-2021-verified-20261212T122005525930-complete-0000.json",
+    "archive_commit": "1ace071c1d33c47dd813a7d9209eaf78799b184e",
     "position": "公式一覧と既存SHA・URLを照合し次の未処理資料から再開"
   },
   "source_scope_holds": [
