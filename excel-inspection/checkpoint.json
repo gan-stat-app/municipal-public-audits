@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-12T14:26:13.360Z",
-  "archive_parent_commit": "5af0dceb03ec3958436a68a254d9a7e38322bd7d",
+  "checked_at_utc": "2026-12-12T14:26:25.705Z",
+  "archive_parent_commit": "5fc84a92226df50c73ceb2f0823d6c63fc387594",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -754,7 +754,13 @@
       "prefecture_rows": 47,
       "checked_at_utc": "2026-12-12T14:20:03.849774+00:00"
     },
-    "last_check": "2026-12-12T12:45:54.131Z",
+    "last_check": {
+      "checked_at_utc": "2026-12-12T14:26:25.705Z",
+      "condition": "awaiting_next_scheduled_slot",
+      "next_scheduled_slot_jst": "2026-12-13T00:00:00+09:00",
+      "register_count": 389,
+      "oldest_ready_at_utc": "2026-12-12T12:53:45.145Z"
+    },
     "held_batches": [
       {
         "prefecture_code": "22",
@@ -82174,7 +82180,7 @@
     },
     "latest_readiness_reconciliation": {
       "status": "archive_record_readback_verified",
-      "checked_at_utc": "2026-12-12T14:26:13.360Z",
+      "checked_at_utc": "2026-12-12T14:26:25.705Z",
       "latest_pinned_site_main": "bd20fce9dfd896f9352efa4895e749e2578422fe",
       "awaiting_production": 389
     }
@@ -82490,12 +82496,12 @@
   },
   "last_inspection_summary": {
     "run_started_at_utc": "2026-12-12T13:58:44.882694Z",
-    "observed_at_utc": "2026-12-12T14:26:13.360Z",
-    "acquired": 0,
+    "observed_at_utc": "2026-12-12T14:26:25.705Z",
+    "acquired": 212,
     "new_16_item_complete": 179,
     "complete_record_readback": 179,
     "record_readback_including_partial": 180,
-    "duplicates": 0,
+    "duplicates": 26,
     "unresolved_attempts": 1,
     "originals_archived": 0,
     "site_published": 507,
@@ -82506,7 +82512,9 @@
     "ready_registrations": 389,
     "active_publication_pr": null,
     "ready_not_selected": 389,
-    "elapsed_wall_seconds": 1648
+    "elapsed_wall_seconds": 1661,
+    "acquisition_hold_count": 0,
+    "inspection_seconds_including_source_wait": 1720.92
   },
   "next_sources": [
     {
@@ -85721,77 +85729,11 @@
     }
   ],
   "interrupted_inspection": {
-    "started_at_utc": "2026-12-09T19:01:38.831Z",
-    "reconciled_at_utc": "2026-12-09T20:06:43.311Z",
-    "evidence_commit": "3165375f2c22557ca92ee7a75560421c1130770a",
-    "original_workbooks_read": 723,
-    "complete_16_item_records": 719,
-    "inspection_records_readback": 719,
-    "new_originals_archived": 0,
-    "source_positions": [
-      {
-        "route": "osaka-resident-register",
-        "source_page": "https://www.city.osaka.lg.jp/shimin/page/0000006893.html",
-        "last_source_url": "https://www.city.osaka.lg.jp/shimin/cmsfiles/contents/0000006/6893/(26.03)02-24_jyu-ki(nisinari).xls",
-        "last_registration_id": "osaka-resident-register-a7f834518d35d2dba5df",
-        "evidence_path": "excel-inspection/acquisition/osaka-resident-register-2026-12-10-806.json",
-        "archive_commit": "7c1d0d00e0be50b25007b0fb670bf286a683f27b"
-      },
-      {
-        "route": "yokohama-resident-neighborhoods",
-        "source_page": "https://www.city.yokohama.lg.jp/city-info/yokohamashi/tokei-chosa/portal/jinko/chocho/juki/h10cho.html",
-        "last_source_url": "https://www.city.yokohama.lg.jp/city-info/yokohamashi/tokei-chosa/portal/jinko/chocho/juki/h10cho.files/cp9801.xlsx",
-        "last_registration_id": "yokohama-resident-neighborhoods-ea69344e3a46d4b87015",
-        "evidence_path": "excel-inspection/acquisition/yokohama-resident-neighborhoods-2026-12-10-340.json",
-        "archive_commit": "7294c285cf863c7215b4bcbc98267fca51eb7ae1"
-      },
-      {
-        "route": "niigata-monthly-archive",
-        "source_page": "https://www.pref.niigata.lg.jp/site/tokei/jinkou20230401.html",
-        "last_source_url": "https://www.pref.niigata.lg.jp/uploaded/attachment/362414.xlsx",
-        "last_registration_id": "niigata-monthly-archive-bf2277c9ede4c77c0e6f",
-        "evidence_path": "excel-inspection/acquisition/niigata-monthly-archive-2026-12-10-173.json",
-        "archive_commit": "491fb08f64bdd6b9db93f5f4d672761772cec5b9"
-      },
-      {
-        "route": "kawasaki-population-2013-2017",
-        "source_page": "https://www.city.kawasaki.jp/170/page/0000047486.html",
-        "last_source_url": "https://www.city.kawasaki.jp/170/cmsfiles/contents/0000047/47486/chouchou.xls",
-        "last_registration_id": "kawasaki-population-2013-2017-013a81e700362eeed04f",
-        "evidence_path": "excel-inspection/acquisition/kawasaki-population-2013-2017-2026-12-10-016.json",
-        "archive_commit": "e15298446f1eb5def4185060e4bd8b9b1da5bcf1"
-      },
-      {
-        "route": "fukuoka-bodik-population",
-        "source_page": "https://data.bodik.jp/dataset/401307_tourokujinnkoukoukubetsu2",
-        "last_source_url": "https://www.city.fukuoka.lg.jp/soki/tokeichosa/shisei/toukei/jinkou/tourokujinkou/documents/koukubetu201512.xlsx",
-        "last_registration_id": "efddd799-da78-4361-bf5a-500d8e81ac70",
-        "evidence_path": "excel-inspection/acquisition/fukuoka-bodik-population-2026-12-10-117.json",
-        "archive_commit": "0bfcf1c8c98e173ec682db1dce5d6e4b0f6f1f99"
-      },
-      {
-        "route": "yokohama-foreign-population",
-        "source_page": "https://www.city.yokohama.lg.jp/city-info/yokohamashi/tokei-chosa/portal/jinko/gaikokujin/r3gaikokujin.html",
-        "last_source_url": "https://www.city.yokohama.lg.jp/city-info/yokohamashi/tokei-chosa/portal/jinko/gaikokujin/r3gaikokujin.files/g202101.xlsx",
-        "last_registration_id": "yokohama-foreign-population-df49b522716ef082f59e",
-        "evidence_path": "excel-inspection/acquisition/yokohama-foreign-population-2026-12-10-065.json",
-        "archive_commit": "18bed2ab1d822905a991b44d0b9d08197e0f2790"
-      },
-      {
-        "route": "kawasaki-population-2008-2012",
-        "source_page": "https://www.city.kawasaki.jp/170/page/0000041596.html",
-        "last_source_url": "https://www.city.kawasaki.jp/170/cmsfiles/contents/0000041/41596/chouchou.xls",
-        "last_registration_id": "kawasaki-population-2008-2012-778650846a0c6dd1003c",
-        "evidence_path": "excel-inspection/acquisition/kawasaki-population-2008-2012-2026-12-10-001.json",
-        "archive_commit": "9c218605afcf9b6200901615c86c9482c6644209"
-      }
-    ],
-    "latest_partial_batch": {
-      "acquisition": "excel-inspection/acquisition/nagasaki-pref-yearbook-1986-verified-20261212T081228351077-unresolved-0000.json",
-      "archive_commit": "8253fe652e39d78262c4f138db1f28c842e9f3fa",
-      "count": 1,
-      "checked_at_utc": "2026-12-12T08:14:12.297Z"
-    }
+    "route": "saitama-pref-yearbook-2009",
+    "status": "HTTP 503",
+    "last_checked_at_utc": "2026-12-12T14:14:17.656672+00:00",
+    "retry_after_utc": "2026-12-12T14:24:17.654789+00:00",
+    "next": "配布元が指定した待機時間を経過してから、公式一覧と既存登録を照合する。"
   },
   "latest_throughput_observation": {
     "period_start": "2026-12-09T12:00:00+09:00",
