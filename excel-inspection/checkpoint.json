@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-12T17:10:45.500Z",
-  "archive_parent_commit": "418f31039104c8bfeb3dd2071c5e75f2d4e7bb9a",
+  "checked_at_utc": "2026-12-12T17:11:26.097Z",
+  "archive_parent_commit": "9b5adb03ad731db1afed8d30f9ae36bdbe9ab57e",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "294ef8876005547ceda4854225c2e939c63cfa37",
     "last_processed_scheduled_slot_jst": "2026-12-13T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-13T12:00:00+09:00",
-    "ready_registration_count": 546,
+    "ready_registration_count": 562,
     "ready_batches": [
       {
         "count": 32,
@@ -1012,6 +1012,46 @@
           "saitama-pref-yearbook-2008-609dd76b4fefe947e646",
           "saitama-pref-yearbook-2008-6e9fa02bf58d4ec214c9",
           "saitama-pref-yearbook-2008-1428ee86a87e80e9dac5"
+        ],
+        "status": "awaiting_publication_window"
+      },
+      {
+        "count": 4,
+        "evidence_path": "excel-inspection/acquisition/fukuoka-pref-resident-register-monthly-2015-verified-20261212T171110063944-complete-0000.json",
+        "archive_commit": "9b5adb03ad731db1afed8d30f9ae36bdbe9ab57e",
+        "first_ready_at_utc": "2026-12-12T17:11:26.097Z",
+        "prefecture_code": "40",
+        "batch_sha256": "c90f33bd6df1d00fa5f0ba3c72d11d11de7da8bf5956a14302fcc2ebff226a4f",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line (complete registrations)",
+        "registration_ids": [
+          "fukuoka-pref-resident-register-monthly-2015-fdb1de3f04ed9eeca307",
+          "fukuoka-pref-resident-register-monthly-2015-ae6428c97f82eb1e2e24",
+          "fukuoka-pref-resident-register-monthly-2015-9b7831adbe34bcade03c",
+          "fukuoka-pref-resident-register-monthly-2015-e087f3a8f76812bac8e9"
+        ],
+        "status": "awaiting_publication_window"
+      },
+      {
+        "count": 12,
+        "evidence_path": "excel-inspection/acquisition/nagasaki-pref-yearbook-1992-verified-20261212T171110065926-complete-0000.json",
+        "archive_commit": "9b5adb03ad731db1afed8d30f9ae36bdbe9ab57e",
+        "first_ready_at_utc": "2026-12-12T17:11:26.097Z",
+        "prefecture_code": "42",
+        "batch_sha256": "ac0c5b8f758c6f241872ea2441047cd95cc7933be2ace82607d509a91b1a3a12",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line (complete registrations)",
+        "registration_ids": [
+          "nagasaki-pref-yearbook-1992-638342e29460000d1fc0",
+          "nagasaki-pref-yearbook-1992-a6380c4a25e7ac08a3e9",
+          "nagasaki-pref-yearbook-1992-fe49f8a7a14f30873b40",
+          "nagasaki-pref-yearbook-1992-7564661fce51bf100b92",
+          "nagasaki-pref-yearbook-1992-44f51a7ab5e3ab70a1c0",
+          "nagasaki-pref-yearbook-1992-85809641de12720c935d",
+          "nagasaki-pref-yearbook-1992-f637c8e1ad7c1a52e924",
+          "nagasaki-pref-yearbook-1992-842e333a158b86189bf6",
+          "nagasaki-pref-yearbook-1992-6dc254b12f7ed2d1f0ba",
+          "nagasaki-pref-yearbook-1992-387d9725c3749397b1a1",
+          "nagasaki-pref-yearbook-1992-8ce11ebe504b19fcea30",
+          "nagasaki-pref-yearbook-1992-a7875d478602521a3948"
         ],
         "status": "awaiting_publication_window"
       }
@@ -85809,11 +85849,11 @@
   },
   "last_inspection_summary": {
     "run_started_at_utc": "2026-12-12T17:06:54.052804861Z",
-    "observed_at_utc": "2026-12-12T17:10:45.500Z",
+    "observed_at_utc": "2026-12-12T17:11:26.097Z",
     "acquired": 0,
-    "new_16_item_complete": 32,
-    "complete_record_readback": 32,
-    "record_readback_including_partial": 32,
+    "new_16_item_complete": 48,
+    "complete_record_readback": 48,
+    "record_readback_including_partial": 48,
     "prior_acquired_records_newly_registered": 29,
     "duplicates": 0,
     "unresolved_attempts": 0,
@@ -85821,12 +85861,34 @@
     "site_published": 0,
     "site_published_prs": [],
     "reused_complete_record_readback": 0,
-    "ready_registrations": 546,
+    "ready_registrations": 562,
     "active_publication_pr": 1310,
-    "ready_not_selected": 32,
-    "elapsed_wall_seconds": 231
+    "ready_not_selected": 48,
+    "elapsed_wall_seconds": 272
   },
   "next_sources": [
+    {
+      "route": "nagasaki-pref-yearbook-1992",
+      "source_page": "https://www.pref.nagasaki.jp/doc/page-14252.html",
+      "publisher": "長崎県",
+      "prefecture_code": "42",
+      "last_confirmed_distribution_url": "https://www.pref.nagasaki.jp/uploads/2013/05/1367888309.xls",
+      "last_attempt_registration_id": "nagasaki-pref-yearbook-1992-a7875d478602521a3948",
+      "evidence_path": "excel-inspection/acquisition/nagasaki-pref-yearbook-1992-verified-20261212T171110065926-complete-0000.json",
+      "archive_commit": "9b5adb03ad731db1afed8d30f9ae36bdbe9ab57e",
+      "position": "公式一覧と既存SHA・URLを照合し次の未処理資料から再開"
+    },
+    {
+      "route": "fukuoka-pref-resident-register-monthly-2015",
+      "source_page": "https://www.pref.fukuoka.lg.jp/contents/juki-geppou27nendo-exl.html",
+      "publisher": "福岡県",
+      "prefecture_code": "40",
+      "last_confirmed_distribution_url": "https://www.pref.fukuoka.lg.jp/uploaded/life/641857_61343051_misc.xls",
+      "last_attempt_registration_id": "fukuoka-pref-resident-register-monthly-2015-e087f3a8f76812bac8e9",
+      "evidence_path": "excel-inspection/acquisition/fukuoka-pref-resident-register-monthly-2015-verified-20261212T171110063944-complete-0000.json",
+      "archive_commit": "9b5adb03ad731db1afed8d30f9ae36bdbe9ab57e",
+      "position": "公式一覧と既存SHA・URLを照合し次の未処理資料から再開"
+    },
     {
       "route": "saitama-pref-yearbook-2008",
       "source_page": "https://www.pref.saitama.lg.jp/a0206/a310/911-20100108-990.html",
@@ -85835,17 +85897,6 @@
       "last_confirmed_distribution_url": "https://www.pref.saitama.lg.jp/documents/9258/29772.xls",
       "last_attempt_registration_id": "saitama-pref-yearbook-2008-1428ee86a87e80e9dac5",
       "evidence_path": "excel-inspection/acquisition/saitama-pref-yearbook-2008-verified-20261212T170831919074-complete-0000.json",
-      "archive_commit": "bd1cfbab5c308ec0028a749fb2b8b935e0d4dff9",
-      "position": "公式一覧と既存SHA・URLを照合し次の未処理資料から再開"
-    },
-    {
-      "route": "nagasaki-pref-yearbook-1992",
-      "source_page": "https://www.pref.nagasaki.jp/doc/page-14252.html",
-      "publisher": "長崎県",
-      "prefecture_code": "42",
-      "last_confirmed_distribution_url": "https://www.pref.nagasaki.jp/uploads/2013/05/1367887934.xls",
-      "last_attempt_registration_id": "nagasaki-pref-yearbook-1992-6fcee4dd32250bd2233c",
-      "evidence_path": "excel-inspection/acquisition/nagasaki-pref-yearbook-1992-verified-20261212T170831911039-complete-0000.json",
       "archive_commit": "bd1cfbab5c308ec0028a749fb2b8b935e0d4dff9",
       "position": "公式一覧と既存SHA・URLを照合し次の未処理資料から再開"
     },
@@ -86757,14 +86808,14 @@
     }
   ],
   "current_inspection": {
-    "route": "saitama-pref-yearbook-2008",
-    "source_page": "https://www.pref.saitama.lg.jp/a0206/a310/911-20100108-990.html",
-    "publisher": "埼玉県",
-    "prefecture_code": "11",
-    "last_confirmed_distribution_url": "https://www.pref.saitama.lg.jp/documents/9258/29772.xls",
-    "last_attempt_registration_id": "saitama-pref-yearbook-2008-1428ee86a87e80e9dac5",
-    "evidence_path": "excel-inspection/acquisition/saitama-pref-yearbook-2008-verified-20261212T170831919074-complete-0000.json",
-    "archive_commit": "bd1cfbab5c308ec0028a749fb2b8b935e0d4dff9",
+    "route": "nagasaki-pref-yearbook-1992",
+    "source_page": "https://www.pref.nagasaki.jp/doc/page-14252.html",
+    "publisher": "長崎県",
+    "prefecture_code": "42",
+    "last_confirmed_distribution_url": "https://www.pref.nagasaki.jp/uploads/2013/05/1367888309.xls",
+    "last_attempt_registration_id": "nagasaki-pref-yearbook-1992-a7875d478602521a3948",
+    "evidence_path": "excel-inspection/acquisition/nagasaki-pref-yearbook-1992-verified-20261212T171110065926-complete-0000.json",
+    "archive_commit": "9b5adb03ad731db1afed8d30f9ae36bdbe9ab57e",
     "position": "公式一覧と既存SHA・URLを照合し次の未処理資料から再開"
   },
   "source_scope_holds": [
