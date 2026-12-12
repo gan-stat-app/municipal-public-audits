@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-12T09:13:19.963Z",
-  "archive_parent_commit": "a2a65234766b97938c772675695250177eed3f8d",
+  "checked_at_utc": "2026-12-12T09:13:44.663Z",
+  "archive_parent_commit": "ace2a95e12ab2bedbf32752e7646338c99f9b86b",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "d084895bf9ea5c9d79c81ef656ca4ae7cecc168d",
     "last_processed_scheduled_slot_jst": "2026-12-12T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-13T00:00:00+09:00",
-    "ready_registration_count": 442,
+    "ready_registration_count": 463,
     "ready_batches": [
       {
         "count": 28,
@@ -752,6 +752,39 @@
           "aichi-pref-yearbook-2006-bfd894c4997b475b0234",
           "aichi-pref-yearbook-2006-fabbbbfda255287fbed4",
           "aichi-pref-yearbook-2006-deb057805bf6adb4fa4d"
+        ],
+        "status": "awaiting_publication_window"
+      },
+      {
+        "count": 21,
+        "evidence_path": "excel-inspection/acquisition/nagasaki-pref-yearbook-1987-verified-20261212T091301981744-complete-0000.json",
+        "archive_commit": "ace2a95e12ab2bedbf32752e7646338c99f9b86b",
+        "first_ready_at_utc": "2026-12-12T09:13:01.981744+00:00",
+        "prefecture_code": "42",
+        "batch_sha256": "a138c392b422e1e5c51fee06b398c11fec06cf9811b43c92895a9e0068358595",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line (complete registrations)",
+        "registration_ids": [
+          "nagasaki-pref-yearbook-1987-9f4345e1d10869275861",
+          "nagasaki-pref-yearbook-1987-439bc47a28519429976e",
+          "nagasaki-pref-yearbook-1987-963c4414c4e43439f94d",
+          "nagasaki-pref-yearbook-1987-d7399fcb3b0db1913478",
+          "nagasaki-pref-yearbook-1987-010f79683b2d3696344f",
+          "nagasaki-pref-yearbook-1987-603ab1ab22e42437f266",
+          "nagasaki-pref-yearbook-1987-f78515e0455225d0a3a6",
+          "nagasaki-pref-yearbook-1987-888a06f5497eb833588c",
+          "nagasaki-pref-yearbook-1987-3e72499fcceb3243ea47",
+          "nagasaki-pref-yearbook-1987-259a518e15c662892fb1",
+          "nagasaki-pref-yearbook-1987-42485b7bdfb09bbabe56",
+          "nagasaki-pref-yearbook-1987-d6316920d277d4c7686b",
+          "nagasaki-pref-yearbook-1987-bfb687f904f3e5d0d440",
+          "nagasaki-pref-yearbook-1987-a245091891411da91ca0",
+          "nagasaki-pref-yearbook-1987-73805915f83fe3039121",
+          "nagasaki-pref-yearbook-1987-1bd196644fdb153bbcc2",
+          "nagasaki-pref-yearbook-1987-b15632ce4710c7962db0",
+          "nagasaki-pref-yearbook-1987-dee6217d95393c8ca25e",
+          "nagasaki-pref-yearbook-1987-c203fb77d4c076945d76",
+          "nagasaki-pref-yearbook-1987-ebc8b66729fb7a451b37",
+          "nagasaki-pref-yearbook-1987-ce6dee6df0a94f6fcf8d"
         ],
         "status": "awaiting_publication_window"
       }
@@ -75700,9 +75733,9 @@
     },
     "latest_readiness_reconciliation": {
       "status": "archive_record_readback_verified",
-      "checked_at_utc": "2026-12-12T09:13:19.963Z",
+      "checked_at_utc": "2026-12-12T09:13:44.663Z",
       "latest_pinned_site_main": "d084895bf9ea5c9d79c81ef656ca4ae7cecc168d",
-      "awaiting_production": 442
+      "awaiting_production": 463
     }
   },
   "original_storage": {
@@ -76016,23 +76049,34 @@
   },
   "last_inspection_summary": {
     "run_started_at_utc": "2026-12-12T08:57:17Z",
-    "acquired": 164,
-    "new_16_item_complete": 164,
-    "complete_record_readback": 164,
-    "record_readback_including_partial": 164,
+    "acquired": 185,
+    "new_16_item_complete": 185,
+    "complete_record_readback": 185,
+    "record_readback_including_partial": 185,
     "duplicates": 0,
     "unresolved_attempts": 0,
     "originals_archived": 0,
     "site_published": 0,
     "site_published_prs": [],
     "reused_complete_record_readback": 0,
-    "ready_registrations": 442,
+    "ready_registrations": 463,
     "active_publication_pr": null,
-    "ready_not_selected": 442,
-    "observed_at_utc": "2026-12-12T09:13:19.963Z",
-    "elapsed_wall_seconds": 963
+    "ready_not_selected": 463,
+    "observed_at_utc": "2026-12-12T09:13:44.663Z",
+    "elapsed_wall_seconds": 988
   },
   "next_sources": [
+    {
+      "route": "nagasaki-pref-yearbook-1987",
+      "source_page": "https://www.pref.nagasaki.jp/doc/page-18219.html",
+      "last_confirmed_distribution_url": "https://www.pref.nagasaki.jp/uploads/2013/05/1368507600.xls",
+      "publisher": "長崎県",
+      "prefecture_code": "42",
+      "last_attempt_registration_id": "nagasaki-pref-yearbook-1987-ce6dee6df0a94f6fcf8d",
+      "evidence_path": "excel-inspection/acquisition/nagasaki-pref-yearbook-1987-verified-20261212T091301981744-complete-0000.json",
+      "archive_commit": "ace2a95e12ab2bedbf32752e7646338c99f9b86b",
+      "position": "公式一覧と既存SHA・URLを照合し、次の未処理資料から再開"
+    },
     {
       "route": "aichi-pref-yearbook-2006",
       "source_page": "https://www.pref.aichi.jp/soshiki/toukei/0000007862.html",
@@ -76042,17 +76086,6 @@
       "last_attempt_registration_id": "aichi-pref-yearbook-2006-deb057805bf6adb4fa4d",
       "evidence_path": "excel-inspection/acquisition/aichi-pref-yearbook-2006-verified-20261212T091301971880-complete-0000.json",
       "archive_commit": "a2a65234766b97938c772675695250177eed3f8d",
-      "position": "公式一覧と既存SHA・URLを照合し、次の未処理資料から再開"
-    },
-    {
-      "route": "nagasaki-pref-yearbook-1987",
-      "source_page": "https://www.pref.nagasaki.jp/doc/page-18219.html",
-      "last_confirmed_distribution_url": "https://www.pref.nagasaki.jp/uploads/2013/05/1368506280.xls",
-      "publisher": "長崎県",
-      "prefecture_code": "42",
-      "last_attempt_registration_id": "nagasaki-pref-yearbook-1987-dd40e24fe6d126d154b7",
-      "evidence_path": "excel-inspection/acquisition/nagasaki-pref-yearbook-1987-verified-20261212T091020924454-complete-0000.json",
-      "archive_commit": "af024121efa3ef48ac86042270f16358bfa61d77",
       "position": "公式一覧と既存SHA・URLを照合し、次の未処理資料から再開"
     },
     {
@@ -76589,14 +76622,14 @@
     }
   ],
   "current_inspection": {
-    "route": "aichi-pref-yearbook-2006",
-    "source_page": "https://www.pref.aichi.jp/soshiki/toukei/0000007862.html",
-    "last_confirmed_distribution_url": "https://www.pref.aichi.jp/uploaded/attachment/3384.xls",
-    "publisher": "愛知県",
-    "prefecture_code": "23",
-    "last_attempt_registration_id": "aichi-pref-yearbook-2006-deb057805bf6adb4fa4d",
-    "evidence_path": "excel-inspection/acquisition/aichi-pref-yearbook-2006-verified-20261212T091301971880-complete-0000.json",
-    "archive_commit": "a2a65234766b97938c772675695250177eed3f8d",
+    "route": "nagasaki-pref-yearbook-1987",
+    "source_page": "https://www.pref.nagasaki.jp/doc/page-18219.html",
+    "last_confirmed_distribution_url": "https://www.pref.nagasaki.jp/uploads/2013/05/1368507600.xls",
+    "publisher": "長崎県",
+    "prefecture_code": "42",
+    "last_attempt_registration_id": "nagasaki-pref-yearbook-1987-ce6dee6df0a94f6fcf8d",
+    "evidence_path": "excel-inspection/acquisition/nagasaki-pref-yearbook-1987-verified-20261212T091301981744-complete-0000.json",
+    "archive_commit": "ace2a95e12ab2bedbf32752e7646338c99f9b86b",
     "position": "公式一覧と既存SHA・URLを照合し、次の未処理資料から再開"
   },
   "source_scope_holds": [
