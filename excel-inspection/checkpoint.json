@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-12T17:28:22.609Z",
-  "archive_parent_commit": "7e9b35d2d8b4c899be4e1b4ccc44516598016bc4",
+  "checked_at_utc": "2026-12-12T17:29:33.024Z",
+  "archive_parent_commit": "702f7e3418ed697e14fd83d932e64c5531b42b3e",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "6121a74ed4d44f742ad04e944871f5b5336f0e20",
     "last_processed_scheduled_slot_jst": "2026-12-13T00:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-13T12:00:00+09:00",
-    "ready_registration_count": 341,
+    "ready_registration_count": 358,
     "ready_batches": [
       {
         "count": 3,
@@ -735,6 +735,47 @@
           "saitama-pref-yearbook-2007-0734b8dd70ae2c7321ba",
           "saitama-pref-yearbook-2007-1536e20d15c8b02ff490",
           "saitama-pref-yearbook-2007-dd0b57bf8494d6126548"
+        ],
+        "status": "awaiting_publication_window"
+      },
+      {
+        "count": 8,
+        "evidence_path": "excel-inspection/acquisition/nagasaki-pref-yearbook-1992-verified-20261212T172915250522-complete-0000.json",
+        "archive_commit": "702f7e3418ed697e14fd83d932e64c5531b42b3e",
+        "first_ready_at_utc": "2026-12-12T17:29:33.024Z",
+        "prefecture_code": "42",
+        "batch_sha256": "18655b3dc280ceba27c9277abab46f4785d16f6501abbd2339a3d8c225d5557b",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line (complete registrations)",
+        "registration_ids": [
+          "nagasaki-pref-yearbook-1992-a772c3b599ed6d4f2628",
+          "nagasaki-pref-yearbook-1992-4d65c878e0a9fea419a6",
+          "nagasaki-pref-yearbook-1992-992f74e828223ebdb474",
+          "nagasaki-pref-yearbook-1992-f5769153ea24edf12b21",
+          "nagasaki-pref-yearbook-1992-467fdf7f3e4c4da79a33",
+          "nagasaki-pref-yearbook-1992-7339364271be5bbf1aff",
+          "nagasaki-pref-yearbook-1992-97fb0d56926d705ead3a",
+          "nagasaki-pref-yearbook-1992-fe0c280837c226a59f8e"
+        ],
+        "status": "awaiting_publication_window"
+      },
+      {
+        "count": 9,
+        "evidence_path": "excel-inspection/acquisition/saitama-pref-yearbook-2007-verified-20261212T172915255511-complete-0000.json",
+        "archive_commit": "702f7e3418ed697e14fd83d932e64c5531b42b3e",
+        "first_ready_at_utc": "2026-12-12T17:29:33.024Z",
+        "prefecture_code": "11",
+        "batch_sha256": "4e166e32207ae2b8a836843f0f8f07255b046e1c0daa43ad735eb44a2decb59d",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line (complete registrations)",
+        "registration_ids": [
+          "saitama-pref-yearbook-2007-ed756690cff243fc5197",
+          "saitama-pref-yearbook-2007-eec946b0ce604697719c",
+          "saitama-pref-yearbook-2007-19f915b8d93c027f83a0",
+          "saitama-pref-yearbook-2007-d435d4f569ebe3092810",
+          "saitama-pref-yearbook-2007-d95cee2ba6ca4368adc3",
+          "saitama-pref-yearbook-2007-ab4bcfae719aadcafc6d",
+          "saitama-pref-yearbook-2007-a076e078864a578a0e6a",
+          "saitama-pref-yearbook-2007-9c9384b1f30ffe535457",
+          "saitama-pref-yearbook-2007-c4bce514ba40758f67f3"
         ],
         "status": "awaiting_publication_window"
       }
@@ -85724,37 +85765,48 @@
   },
   "last_inspection_summary": {
     "run_started_at_utc": "2026-12-12T17:06:54.052804861Z",
-    "observed_at_utc": "2026-12-12T17:28:22.609Z",
+    "observed_at_utc": "2026-12-12T17:29:33.024Z",
     "acquired": 337,
-    "new_16_item_complete": 341,
-    "complete_record_readback": 341,
-    "record_readback_including_partial": 341,
+    "new_16_item_complete": 358,
+    "complete_record_readback": 358,
+    "record_readback_including_partial": 359,
     "prior_acquired_records_newly_registered": 29,
     "duplicates": 30,
-    "unresolved_attempts": 0,
+    "unresolved_attempts": 1,
     "originals_archived": 0,
     "site_published": 514,
     "site_published_prs": [
       1310
     ],
     "reused_complete_record_readback": 0,
-    "ready_registrations": 341,
+    "ready_registrations": 358,
     "active_publication_pr": null,
-    "ready_not_selected": 341,
-    "elapsed_wall_seconds": 1289,
+    "ready_not_selected": 358,
+    "elapsed_wall_seconds": 1359,
     "acquisition_hold_count": 0,
     "inspection_seconds_including_source_wait": 2783.67
   },
   "next_sources": [
     {
       "route": "saitama-pref-yearbook-2007",
-      "source_page": "https://www.pref.saitama.lg.jp/a0206/a310/911-20100107-956.html",
+      "source_page": "https://www.pref.saitama.lg.jp/a0206/a310/911-20100107-957.html",
       "publisher": "埼玉県",
       "prefecture_code": "11",
-      "last_confirmed_distribution_url": "https://www.pref.saitama.lg.jp/documents/9377/29366.xls",
-      "last_attempt_registration_id": "saitama-pref-yearbook-2007-dd0b57bf8494d6126548",
-      "evidence_path": "excel-inspection/acquisition/saitama-pref-yearbook-2007-verified-20261212T172749679610-complete-0000.json",
-      "archive_commit": "7e9b35d2d8b4c899be4e1b4ccc44516598016bc4",
+      "last_confirmed_distribution_url": "https://www.pref.saitama.lg.jp/documents/9315/29375.xls",
+      "last_attempt_registration_id": "saitama-pref-yearbook-2007-c4bce514ba40758f67f3",
+      "evidence_path": "excel-inspection/acquisition/saitama-pref-yearbook-2007-verified-20261212T172915255511-complete-0000.json",
+      "archive_commit": "702f7e3418ed697e14fd83d932e64c5531b42b3e",
+      "position": "公式一覧と既存SHA・URLを照合し次の未処理資料から再開"
+    },
+    {
+      "route": "nagasaki-pref-yearbook-1992",
+      "source_page": "https://www.pref.nagasaki.jp/doc/page-14252.html",
+      "publisher": "長崎県",
+      "prefecture_code": "42",
+      "last_confirmed_distribution_url": "https://www.pref.nagasaki.jp/uploads/2013/05/1367893277.xls",
+      "last_attempt_registration_id": "nagasaki-pref-yearbook-1992-9e130eb3ad29888a6a3b",
+      "evidence_path": "excel-inspection/acquisition/nagasaki-pref-yearbook-1992-verified-20261212T172915250522-partial-0000.json",
+      "archive_commit": "702f7e3418ed697e14fd83d932e64c5531b42b3e",
       "position": "公式一覧と既存SHA・URLを照合し次の未処理資料から再開"
     },
     {
@@ -85765,17 +85817,6 @@
       "last_confirmed_distribution_url": "https://www.pref.okayama.lg.jp/uploaded/attachment/426840.xlsx",
       "last_attempt_registration_id": "okayama-pref-yearbook-2014-86198c20433cdf42970b",
       "evidence_path": "excel-inspection/acquisition/okayama-pref-yearbook-2014-verified-20261212T172749676298-complete-0000.json",
-      "archive_commit": "7e9b35d2d8b4c899be4e1b4ccc44516598016bc4",
-      "position": "公式一覧と既存SHA・URLを照合し次の未処理資料から再開"
-    },
-    {
-      "route": "nagasaki-pref-yearbook-1992",
-      "source_page": "https://www.pref.nagasaki.jp/doc/page-14252.html",
-      "publisher": "長崎県",
-      "prefecture_code": "42",
-      "last_confirmed_distribution_url": "https://www.pref.nagasaki.jp/uploads/2013/05/1367892802.xls",
-      "last_attempt_registration_id": "nagasaki-pref-yearbook-1992-b4b7fca50e67dfc69f5f",
-      "evidence_path": "excel-inspection/acquisition/nagasaki-pref-yearbook-1992-verified-20261212T172749673294-complete-0000.json",
       "archive_commit": "7e9b35d2d8b4c899be4e1b4ccc44516598016bc4",
       "position": "公式一覧と既存SHA・URLを照合し次の未処理資料から再開"
     },
@@ -86754,13 +86795,13 @@
   ],
   "current_inspection": {
     "route": "saitama-pref-yearbook-2007",
-    "source_page": "https://www.pref.saitama.lg.jp/a0206/a310/911-20100107-956.html",
+    "source_page": "https://www.pref.saitama.lg.jp/a0206/a310/911-20100107-957.html",
     "publisher": "埼玉県",
     "prefecture_code": "11",
-    "last_confirmed_distribution_url": "https://www.pref.saitama.lg.jp/documents/9377/29366.xls",
-    "last_attempt_registration_id": "saitama-pref-yearbook-2007-dd0b57bf8494d6126548",
-    "evidence_path": "excel-inspection/acquisition/saitama-pref-yearbook-2007-verified-20261212T172749679610-complete-0000.json",
-    "archive_commit": "7e9b35d2d8b4c899be4e1b4ccc44516598016bc4",
+    "last_confirmed_distribution_url": "https://www.pref.saitama.lg.jp/documents/9315/29375.xls",
+    "last_attempt_registration_id": "saitama-pref-yearbook-2007-c4bce514ba40758f67f3",
+    "evidence_path": "excel-inspection/acquisition/saitama-pref-yearbook-2007-verified-20261212T172915255511-complete-0000.json",
+    "archive_commit": "702f7e3418ed697e14fd83d932e64c5531b42b3e",
     "position": "公式一覧と既存SHA・URLを照合し次の未処理資料から再開"
   },
   "source_scope_holds": [
