@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-12T09:16:07.743Z",
-  "archive_parent_commit": "fd90ed2c5f455ffdb65360ed475c23af0b719b46",
+  "checked_at_utc": "2026-12-12T09:16:28.644Z",
+  "archive_parent_commit": "79ddd3eff126061b7594d4df025b49226a6c8441",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "d084895bf9ea5c9d79c81ef656ca4ae7cecc168d",
     "last_processed_scheduled_slot_jst": "2026-12-12T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-13T00:00:00+09:00",
-    "ready_registration_count": 500,
+    "ready_registration_count": 496,
     "ready_batches": [
       {
         "count": 28,
@@ -573,22 +573,6 @@
           "nagasaki-pref-yearbook-1987-875eb7aa00f3a0a2c1a2",
           "nagasaki-pref-yearbook-1987-a81e6c2755dbbadc290b",
           "nagasaki-pref-yearbook-1987-95ed64b2e518e3869386"
-        ],
-        "status": "awaiting_publication_window"
-      },
-      {
-        "count": 4,
-        "evidence_path": "excel-inspection/acquisition/tottori-pref-yearbook-2013-verified-20261212T090450576002-complete-0000.json",
-        "archive_commit": "09cf18447b587e53ea7b57f33e63fe7d5504956c",
-        "first_ready_at_utc": "2026-12-12T09:04:50.576002+00:00",
-        "prefecture_code": "31",
-        "batch_sha256": "607d0f9f3f9bf1114edf496550a68981970dee357df27f0fc030045a5f7078d9",
-        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line (complete registrations)",
-        "registration_ids": [
-          "tottori-pref-yearbook-2013-3aab4c125a767b3e0b11",
-          "tottori-pref-yearbook-2013-6eb8d07ca5ea53ab11b7",
-          "tottori-pref-yearbook-2013-4372bd6cf4f825a4d5e7",
-          "tottori-pref-yearbook-2013-23a5ca72c94fb09b98c6"
         ],
         "status": "awaiting_publication_window"
       },
@@ -1180,6 +1164,24 @@
         "prefecture_code": "23",
         "confirmed_against_main": "96a08ce053649c4d0521a4cb6dcb13ceb661822a",
         "checked_at_utc": "2026-12-12T06:08:57.886Z"
+      },
+      {
+        "count": 4,
+        "evidence_path": "excel-inspection/acquisition/tottori-pref-yearbook-2013-verified-20261212T090450576002-complete-0000.json",
+        "archive_commit": "09cf18447b587e53ea7b57f33e63fe7d5504956c",
+        "first_ready_at_utc": "2026-12-12T09:04:50.576002+00:00",
+        "prefecture_code": "31",
+        "batch_sha256": "607d0f9f3f9bf1114edf496550a68981970dee357df27f0fc030045a5f7078d9",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line (complete registrations)",
+        "registration_ids": [
+          "tottori-pref-yearbook-2013-3aab4c125a767b3e0b11",
+          "tottori-pref-yearbook-2013-6eb8d07ca5ea53ab11b7",
+          "tottori-pref-yearbook-2013-4372bd6cf4f825a4d5e7",
+          "tottori-pref-yearbook-2013-23a5ca72c94fb09b98c6"
+        ],
+        "status": "duplicate_original_for_publisher",
+        "hold_reason": "Publisher and original SHA-256 already published",
+        "verified_at_utc": "2026-12-12T09:16:28.644Z"
       }
     ],
     "production_readback": {
@@ -76135,20 +76137,21 @@
   "last_inspection_summary": {
     "run_started_at_utc": "2026-12-12T08:57:17Z",
     "acquired": 222,
-    "new_16_item_complete": 222,
+    "new_16_item_complete": 218,
     "complete_record_readback": 222,
     "record_readback_including_partial": 222,
-    "duplicates": 0,
+    "duplicates": 4,
     "unresolved_attempts": 0,
     "originals_archived": 0,
     "site_published": 0,
     "site_published_prs": [],
     "reused_complete_record_readback": 0,
-    "ready_registrations": 500,
+    "ready_registrations": 496,
     "active_publication_pr": null,
-    "ready_not_selected": 500,
+    "ready_not_selected": 496,
     "observed_at_utc": "2026-12-12T09:16:07.743Z",
-    "elapsed_wall_seconds": 1131
+    "elapsed_wall_seconds": 1131,
+    "prior_published_sha_readbacks": 4
   },
   "next_sources": [
     {
