@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-12T06:20:23.474Z",
-  "archive_parent_commit": "18bcdb69c3f045653399977bb1642fbf72af6953",
+  "checked_at_utc": "2026-12-12T06:20:51.641Z",
+  "archive_parent_commit": "37bbb78b48de6503fa21b112194141e4d60ce783",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "e649d440cb5037cf577bdd2e9143ff2d01c5dd03",
     "last_processed_scheduled_slot_jst": "2026-12-12T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-13T00:00:00+09:00",
-    "ready_registration_count": 890,
+    "ready_registration_count": 901,
     "ready_batches": [
       {
         "count": 16,
@@ -1253,6 +1253,29 @@
           "saitama-pref-yearbook-2025-record-reuse-5b98bd0d9fef34c1cb16"
         ],
         "status": "awaiting_publication_window"
+      },
+      {
+        "count": 11,
+        "evidence_path": "excel-inspection/acquisition/aichi-pref-yearbook-2007-verified-20261212T062029274098-complete-0000.json",
+        "archive_commit": "37bbb78b48de6503fa21b112194141e4d60ce783",
+        "first_ready_at_utc": "2026-12-12T06:20:51.641Z",
+        "prefecture_code": "23",
+        "batch_sha256": "b5db6c8bfce6031a690b51bc80628483a33f92177af9c0af2c9fd221cf7c7605",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line (complete registrations)",
+        "registration_ids": [
+          "aichi-pref-yearbook-2007-bdf847ce2400cc8d234e",
+          "aichi-pref-yearbook-2007-c37cc71a288860a41285",
+          "aichi-pref-yearbook-2007-fa0edc43489a35d58c17",
+          "aichi-pref-yearbook-2007-3d4bea0265c4c1db3483",
+          "aichi-pref-yearbook-2007-56d9bae94ec146248d4a",
+          "aichi-pref-yearbook-2007-c3f568ec08b3ff0fd33d",
+          "aichi-pref-yearbook-2007-bb4e8b62d396bb661f1c",
+          "aichi-pref-yearbook-2007-a2bde0e8781fce03d270",
+          "aichi-pref-yearbook-2007-bf1a1a9863bc6e6bcd80",
+          "aichi-pref-yearbook-2007-b540137d843830681d88",
+          "aichi-pref-yearbook-2007-599120daf766b35bbc0a"
+        ],
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": {
@@ -2087,7 +2110,7 @@
       "checked_at_utc": "2026-12-12T05:01:55.224Z",
       "matched": true
     },
-    "last_check": "2026-12-12T06:19:57.831Z",
+    "last_check": "2026-12-12T06:20:51.641Z",
     "held_batches": [
       {
         "prefecture_code": "22",
@@ -74136,22 +74159,22 @@
   },
   "last_inspection_summary": {
     "run_started_at_utc": "2026-12-12T05:59:11.490790Z",
-    "acquired": 182,
-    "new_16_item_complete": 181,
-    "complete_record_readback": 181,
-    "record_readback_including_partial": 627,
+    "acquired": 193,
+    "new_16_item_complete": 192,
+    "complete_record_readback": 192,
+    "record_readback_including_partial": 638,
     "duplicates": 1,
     "unresolved_attempts": 1,
     "originals_archived": 0,
     "site_published": 0,
     "site_published_prs": [],
-    "ready_registrations": 890,
-    "ready_not_selected": 365,
+    "ready_registrations": 901,
+    "ready_not_selected": 376,
     "active_publication_pr": 1293,
     "reused_complete_record_readback": 445,
     "retained_original_new_complete": 0,
-    "observed_at_utc": "2026-12-12T06:19:57.831Z",
-    "elapsed_wall_seconds": 1246
+    "observed_at_utc": "2026-12-12T06:20:51.641Z",
+    "elapsed_wall_seconds": 1300
   },
   "next_sources": [
     {
@@ -76538,6 +76561,20 @@
       "source_page": "https://www.pref.saitama.lg.jp/a0206/a310/a2025_18_saigai.html",
       "last_source_url": "https://www.pref.saitama.lg.jp/documents/278827/n25-18-10.xlsx",
       "last_registration_id": "saitama-pref-yearbook-2025-record-reuse-5b98bd0d9fef34c1cb16"
+    },
+    "aichi-pref-yearbook-2007": {
+      "read": 11,
+      "complete": 11,
+      "reused": 0,
+      "readback": 11,
+      "duplicate_count": 0,
+      "acquisition_and_scan_seconds": 93.231,
+      "holds": [],
+      "archive_commit": "37bbb78b48de6503fa21b112194141e4d60ce783",
+      "evidence_path": "excel-inspection/acquisition/aichi-pref-yearbook-2007-verified-20261212T062029274098-complete-0000.json",
+      "source_page": "https://www.pref.aichi.jp/soshiki/toukei/0000008501.html",
+      "last_source_url": "https://www.pref.aichi.jp/uploaded/attachment/5328.xls",
+      "last_registration_id": "aichi-pref-yearbook-2007-599120daf766b35bbc0a"
     }
   },
   "source_scope_holds": [
