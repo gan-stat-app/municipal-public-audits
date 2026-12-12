@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-12T06:12:10.744Z",
-  "archive_parent_commit": "83ad8e79225e54ba4363537fc8d0c3039648b739",
+  "checked_at_utc": "2026-12-12T06:12:25.515Z",
+  "archive_parent_commit": "c5dd576d7052cfeca076d0a2dd030d171edfcd6d",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -73742,12 +73742,12 @@
   },
   "last_inspection_summary": {
     "run_started_at_utc": "2026-12-12T05:59:11.490790Z",
-    "acquired": 134,
+    "acquired": 135,
     "new_16_item_complete": 134,
     "complete_record_readback": 134,
-    "record_readback_including_partial": 339,
+    "record_readback_including_partial": 340,
     "duplicates": 1,
-    "unresolved_attempts": 0,
+    "unresolved_attempts": 1,
     "originals_archived": 0,
     "site_published": 0,
     "site_published_prs": [],
@@ -76030,12 +76030,31 @@
     },
     "nagasaki-pref-yearbook-1985": {
       "complete": 133,
-      "read": 133,
+      "read": 134,
       "reused": 0,
       "readback": 133,
       "duplicate_count": 0,
       "acquisition_and_scan_seconds": 1116.2930000000001,
-      "holds": [],
+      "holds": [
+        {
+          "source_url": "https://www.pref.nagasaki.jp/uploads/2013/05/1369280837.xls",
+          "source_page": "https://www.pref.nagasaki.jp/doc/page-24397.html",
+          "size": 13824,
+          "sha256": "5b671e9a094ab074c8e150376c452717a5d3129060c428458a12f57f677e8804",
+          "scanner_version": "akita-document-inspection-1.1",
+          "elapsed_seconds": 7.079,
+          "registration_id": "nagasaki-pref-yearbook-1985-a46af7f00c4f5eae4f0a",
+          "outcome": "partial",
+          "reasons": [
+            "16項目中に未判定あり"
+          ],
+          "evidence_path": "excel-inspection/records/42/nagasaki-pref-yearbook-1985-a46af7f00c4f5eae4f0a.json",
+          "evidence_sha256": "5aa6558b3dafc6adb83c39c8b16708df99fb42b46d27408d92c8fef1261b8f8f",
+          "archive_commit": "c5dd576d7052cfeca076d0a2dd030d171edfcd6d",
+          "checked_at_utc": "2026-12-12T06:12:25.515Z",
+          "acquisition_path": "excel-inspection/acquisition/nagasaki-pref-yearbook-1985-verified-20261212T061058255929-partial.json"
+        }
+      ],
       "archive_commit": "83ad8e79225e54ba4363537fc8d0c3039648b739",
       "evidence_path": "excel-inspection/acquisition/nagasaki-pref-yearbook-1985-verified-20261212T061058255929.json",
       "source_page": "https://www.pref.nagasaki.jp/doc/page-24397.html",
