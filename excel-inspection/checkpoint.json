@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-12T10:18:12.624Z",
-  "archive_parent_commit": "419f0da2b7ed2f7faa27bf378cf97bf4562605a1",
+  "checked_at_utc": "2026-12-12T10:18:34.353Z",
+  "archive_parent_commit": "ea01d78f8f1dfb76df488aa101ebe53bf4c62396",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "8039b18f7975aef24b4c9475e74afb7ac3d0d0d5",
     "last_processed_scheduled_slot_jst": "2026-12-12T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-13T00:00:00+09:00",
-    "ready_registration_count": 538,
+    "ready_registration_count": 556,
     "ready_batches": [
       {
         "count": 28,
@@ -932,6 +932,36 @@
           "nagasaki-pref-yearbook-1988-f3c7b0a3ece68a4ee4da",
           "nagasaki-pref-yearbook-1988-1500681cda95e99bcdd0",
           "nagasaki-pref-yearbook-1988-6531ab3b174d4cbbba91"
+        ],
+        "status": "awaiting_publication_window"
+      },
+      {
+        "count": 18,
+        "evidence_path": "excel-inspection/acquisition/saitama-pref-yearbook-2011-verified-20261212T101734419758-complete-0000.json",
+        "archive_commit": "ea01d78f8f1dfb76df488aa101ebe53bf4c62396",
+        "first_ready_at_utc": "2026-12-12T10:18:34.353Z",
+        "prefecture_code": "11",
+        "batch_sha256": "5401c5f36351895db192b7faa67a8bd2cae4be52fa681ff5c1af70b14889edfc",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line (complete registrations)",
+        "registration_ids": [
+          "saitama-pref-yearbook-2011-415df469de5841862c3c",
+          "saitama-pref-yearbook-2011-5e277d21d7e72954e832",
+          "saitama-pref-yearbook-2011-b2b93ddeded4459013cc",
+          "saitama-pref-yearbook-2011-8982e46f59cf867d7c4c",
+          "saitama-pref-yearbook-2011-8713fef789f32e6f8769",
+          "saitama-pref-yearbook-2011-6fee8aba7c09cd3d98e8",
+          "saitama-pref-yearbook-2011-54155fb4b16391870551",
+          "saitama-pref-yearbook-2011-7dfefc9d2670631b4309",
+          "saitama-pref-yearbook-2011-b07f2b64662dc50e1d56",
+          "saitama-pref-yearbook-2011-1cc293e971d826d25337",
+          "saitama-pref-yearbook-2011-1915392a4e94bbb13fa2",
+          "saitama-pref-yearbook-2011-19737cc97ff8f82734e1",
+          "saitama-pref-yearbook-2011-975d10e1a0c114239b6b",
+          "saitama-pref-yearbook-2011-a99935a01371a5a0d123",
+          "saitama-pref-yearbook-2011-d03430984bcb27705150",
+          "saitama-pref-yearbook-2011-ca4cfd7cff9e19a61a0c",
+          "saitama-pref-yearbook-2011-224f511bfbc2ff700ef8",
+          "saitama-pref-yearbook-2011-9686e952d87e5ef007ae"
         ],
         "status": "awaiting_publication_window"
       }
@@ -76870,9 +76900,9 @@
     },
     "latest_readiness_reconciliation": {
       "status": "archive_record_readback_verified",
-      "checked_at_utc": "2026-12-12T10:18:12.624Z",
+      "checked_at_utc": "2026-12-12T10:18:34.353Z",
       "latest_pinned_site_main": "8039b18f7975aef24b4c9475e74afb7ac3d0d0d5",
-      "awaiting_production": 538
+      "awaiting_production": 556
     },
     "frozen_selection": {
       "count": 501,
@@ -77225,10 +77255,10 @@
   },
   "last_inspection_summary": {
     "run_started_at_utc": "2026-12-12T09:56:40.409038Z",
-    "acquired": 430,
-    "new_16_item_complete": 430,
-    "complete_record_readback": 430,
-    "record_readback_including_partial": 430,
+    "acquired": 448,
+    "new_16_item_complete": 448,
+    "complete_record_readback": 448,
+    "record_readback_including_partial": 448,
     "duplicates": 0,
     "unresolved_attempts": 0,
     "originals_archived": 0,
@@ -77237,13 +77267,24 @@
       1299
     ],
     "reused_complete_record_readback": 0,
-    "ready_registrations": 538,
+    "ready_registrations": 556,
     "active_publication_pr": null,
-    "ready_not_selected": 538,
-    "observed_at_utc": "2026-12-12T10:18:12.624Z",
-    "elapsed_wall_seconds": 1292
+    "ready_not_selected": 556,
+    "observed_at_utc": "2026-12-12T10:18:34.353Z",
+    "elapsed_wall_seconds": 1314
   },
   "next_sources": [
+    {
+      "route": "saitama-pref-yearbook-2011",
+      "source_page": "https://www.pref.saitama.lg.jp/a0206/a310/a310a201113.html",
+      "last_confirmed_distribution_url": "https://www.pref.saitama.lg.jp/documents/9256/483120.xls",
+      "publisher": "埼玉県",
+      "prefecture_code": "11",
+      "last_attempt_registration_id": "saitama-pref-yearbook-2011-9686e952d87e5ef007ae",
+      "evidence_path": "excel-inspection/acquisition/saitama-pref-yearbook-2011-verified-20261212T101734419758-complete-0000.json",
+      "archive_commit": "ea01d78f8f1dfb76df488aa101ebe53bf4c62396",
+      "position": "公式一覧と既存SHA・URLを照合し、次の未処理資料から再開"
+    },
     {
       "route": "nagasaki-pref-yearbook-1988",
       "source_page": "https://www.pref.nagasaki.jp/doc/page-17040.html",
@@ -77275,17 +77316,6 @@
       "last_attempt_registration_id": "yamagata-pref-yearbook-2008-2012-6bd20f8abc76bc0bcf25",
       "evidence_path": "excel-inspection/acquisition/yamagata-pref-yearbook-2008-2012-verified-20261212T101515073186-complete-0000.json",
       "archive_commit": "d4e3f8cfdda58c8b19b1c6a62fb28156ec10e78e",
-      "position": "公式一覧と既存SHA・URLを照合し、次の未処理資料から再開"
-    },
-    {
-      "route": "saitama-pref-yearbook-2011",
-      "source_page": "https://www.pref.saitama.lg.jp/a0206/a310/a310a201115.html",
-      "last_confirmed_distribution_url": "https://www.pref.saitama.lg.jp/documents/9246/484233.xls",
-      "publisher": "埼玉県",
-      "prefecture_code": "11",
-      "last_attempt_registration_id": "saitama-pref-yearbook-2011-d26ee8806793b975e37a",
-      "evidence_path": "excel-inspection/acquisition/saitama-pref-yearbook-2011-verified-20261212T101515068693-complete-0000.json",
-      "archive_commit": "3249bdccd23c0cdb9f3cba53738ace959fbab2df",
       "position": "公式一覧と既存SHA・URLを照合し、次の未処理資料から再開"
     },
     {
@@ -77833,14 +77863,14 @@
     }
   ],
   "current_inspection": {
-    "route": "nagasaki-pref-yearbook-1988",
-    "source_page": "https://www.pref.nagasaki.jp/doc/page-17040.html",
-    "last_confirmed_distribution_url": "https://www.pref.nagasaki.jp/uploads/2013/05/1368159986.xls",
-    "publisher": "長崎県",
-    "prefecture_code": "42",
-    "last_attempt_registration_id": "nagasaki-pref-yearbook-1988-6531ab3b174d4cbbba91",
-    "evidence_path": "excel-inspection/acquisition/nagasaki-pref-yearbook-1988-verified-20261212T101734413496-complete-0000.json",
-    "archive_commit": "419f0da2b7ed2f7faa27bf378cf97bf4562605a1",
+    "route": "saitama-pref-yearbook-2011",
+    "source_page": "https://www.pref.saitama.lg.jp/a0206/a310/a310a201113.html",
+    "last_confirmed_distribution_url": "https://www.pref.saitama.lg.jp/documents/9256/483120.xls",
+    "publisher": "埼玉県",
+    "prefecture_code": "11",
+    "last_attempt_registration_id": "saitama-pref-yearbook-2011-9686e952d87e5ef007ae",
+    "evidence_path": "excel-inspection/acquisition/saitama-pref-yearbook-2011-verified-20261212T101734419758-complete-0000.json",
+    "archive_commit": "ea01d78f8f1dfb76df488aa101ebe53bf4c62396",
     "position": "公式一覧と既存SHA・URLを照合し、次の未処理資料から再開"
   },
   "source_scope_holds": [
