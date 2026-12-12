@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-12T12:17:09.177Z",
-  "archive_parent_commit": "dd3d0ae7223db2cd80b06e8bc2d67d720e67c388",
+  "checked_at_utc": "2026-12-12T12:17:34.032Z",
+  "archive_parent_commit": "a053f255cd47a58fa37b252c1bd320c00a2d4d8d",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -11,7 +11,7 @@
     "main_commit": "87c6eaabe0f6d7e3feb73f265600580eea3f99d2",
     "last_processed_scheduled_slot_jst": "2026-12-12T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-13T00:00:00+09:00",
-    "ready_registration_count": 931,
+    "ready_registration_count": 952,
     "ready_batches": [
       {
         "count": 22,
@@ -1565,6 +1565,39 @@
           "saitama-pref-yearbook-2010-2df14db25cd6ef70939a",
           "saitama-pref-yearbook-2010-d59b3d339c3aece468ca",
           "saitama-pref-yearbook-2010-e48678a539a73ecaa421"
+        ],
+        "status": "awaiting_publication_window"
+      },
+      {
+        "count": 21,
+        "evidence_path": "excel-inspection/acquisition/yamagata-pref-yearbook-2018-2019-verified-20261212T121616848230-complete-0000.json",
+        "archive_commit": "a053f255cd47a58fa37b252c1bd320c00a2d4d8d",
+        "first_ready_at_utc": "2026-12-12T12:17:34.032Z",
+        "prefecture_code": "06",
+        "batch_sha256": "4801435edd5d3ef73bee3ac7dfd697ce2f71b1d701cde73f52a841c78eb41305",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line (complete registrations)",
+        "registration_ids": [
+          "yamagata-pref-yearbook-2018-2019-97653b73c3ca58bb4119",
+          "yamagata-pref-yearbook-2018-2019-6a7959510cf7cc9179fc",
+          "yamagata-pref-yearbook-2018-2019-43711d9ff8ce7e9ea1c1",
+          "yamagata-pref-yearbook-2018-2019-b403a6c96b6d9f58a16d",
+          "yamagata-pref-yearbook-2018-2019-36d03d8087b4006105f8",
+          "yamagata-pref-yearbook-2018-2019-ee2e7a8cb8fd0b49601f",
+          "yamagata-pref-yearbook-2018-2019-a57fc8a279202a7d15ac",
+          "yamagata-pref-yearbook-2018-2019-b5f55a95c36546bf765b",
+          "yamagata-pref-yearbook-2018-2019-5079588f610f8a0afa25",
+          "yamagata-pref-yearbook-2018-2019-a16b2a708401be29d442",
+          "yamagata-pref-yearbook-2018-2019-cb301601154f78422cc5",
+          "yamagata-pref-yearbook-2018-2019-ad21165d1a4e20185c17",
+          "yamagata-pref-yearbook-2018-2019-4024f36c04f9a6bf09e0",
+          "yamagata-pref-yearbook-2018-2019-cfebb30ff819a145a619",
+          "yamagata-pref-yearbook-2018-2019-a20f4320afce74dc4a5b",
+          "yamagata-pref-yearbook-2018-2019-3eea79cdde10ab31e499",
+          "yamagata-pref-yearbook-2018-2019-c13641e7126f95b817b8",
+          "yamagata-pref-yearbook-2018-2019-4f25d0807fc2b3382c2a",
+          "yamagata-pref-yearbook-2018-2019-7ee020244d6e5922c4be",
+          "yamagata-pref-yearbook-2018-2019-a6adc00491fb3096d28f",
+          "yamagata-pref-yearbook-2018-2019-45cf7e6206bc4b9e70c6"
         ],
         "status": "awaiting_publication_window"
       }
@@ -80595,9 +80628,9 @@
     },
     "latest_readiness_reconciliation": {
       "status": "archive_record_readback_verified",
-      "checked_at_utc": "2026-12-12T12:17:09.177Z",
+      "checked_at_utc": "2026-12-12T12:17:34.032Z",
       "latest_pinned_site_main": "87c6eaabe0f6d7e3feb73f265600580eea3f99d2",
-      "awaiting_production": 931
+      "awaiting_production": 952
     }
   },
   "original_storage": {
@@ -80911,11 +80944,11 @@
   },
   "last_inspection_summary": {
     "run_started_at_utc": "2026-12-12T11:59:52.211801554Z",
-    "observed_at_utc": "2026-12-12T12:17:09.177Z",
+    "observed_at_utc": "2026-12-12T12:17:34.032Z",
     "acquired": 0,
-    "new_16_item_complete": 428,
-    "complete_record_readback": 428,
-    "record_readback_including_partial": 429,
+    "new_16_item_complete": 449,
+    "complete_record_readback": 449,
+    "record_readback_including_partial": 450,
     "duplicates": 0,
     "unresolved_attempts": 1,
     "originals_archived": 0,
@@ -80924,12 +80957,23 @@
       1302
     ],
     "reused_complete_record_readback": 0,
-    "ready_registrations": 931,
+    "ready_registrations": 952,
     "active_publication_pr": 1303,
-    "ready_not_selected": 428,
-    "elapsed_wall_seconds": 1037
+    "ready_not_selected": 449,
+    "elapsed_wall_seconds": 1062
   },
   "next_sources": [
+    {
+      "route": "yamagata-pref-yearbook-2018-2019",
+      "source_page": "https://www.pref.yamagata.jp/020052/kensei/shoukai/toukeijouhou/nenkan/nennkan30-1/nennkan30-1.html",
+      "publisher": "山形県",
+      "prefecture_code": "06",
+      "last_confirmed_distribution_url": "https://www.pref.yamagata.jp/documents/27552/h30dai11syou.xls",
+      "last_attempt_registration_id": "yamagata-pref-yearbook-2018-2019-45cf7e6206bc4b9e70c6",
+      "evidence_path": "excel-inspection/acquisition/yamagata-pref-yearbook-2018-2019-verified-20261212T121616848230-complete-0000.json",
+      "archive_commit": "a053f255cd47a58fa37b252c1bd320c00a2d4d8d",
+      "position": "公式一覧と既存SHA・URLを照合し次の未処理資料から再開"
+    },
     {
       "route": "saitama-pref-yearbook-2010",
       "source_page": "https://www.pref.saitama.lg.jp/a0206/a310/a310a201002.html",
@@ -81585,14 +81629,14 @@
     }
   ],
   "current_inspection": {
-    "route": "saitama-pref-yearbook-2010",
-    "source_page": "https://www.pref.saitama.lg.jp/a0206/a310/a310a201002.html",
-    "publisher": "埼玉県",
-    "prefecture_code": "11",
-    "last_confirmed_distribution_url": "https://www.pref.saitama.lg.jp/documents/9362/427856.xls",
-    "last_attempt_registration_id": "saitama-pref-yearbook-2010-e48678a539a73ecaa421",
-    "evidence_path": "excel-inspection/acquisition/saitama-pref-yearbook-2010-verified-20261212T121616843188-complete-0000.json",
-    "archive_commit": "dd3d0ae7223db2cd80b06e8bc2d67d720e67c388",
+    "route": "yamagata-pref-yearbook-2018-2019",
+    "source_page": "https://www.pref.yamagata.jp/020052/kensei/shoukai/toukeijouhou/nenkan/nennkan30-1/nennkan30-1.html",
+    "publisher": "山形県",
+    "prefecture_code": "06",
+    "last_confirmed_distribution_url": "https://www.pref.yamagata.jp/documents/27552/h30dai11syou.xls",
+    "last_attempt_registration_id": "yamagata-pref-yearbook-2018-2019-45cf7e6206bc4b9e70c6",
+    "evidence_path": "excel-inspection/acquisition/yamagata-pref-yearbook-2018-2019-verified-20261212T121616848230-complete-0000.json",
+    "archive_commit": "a053f255cd47a58fa37b252c1bd320c00a2d4d8d",
     "position": "公式一覧と既存SHA・URLを照合し次の未処理資料から再開"
   },
   "source_scope_holds": [
