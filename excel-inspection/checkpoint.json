@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-12T12:14:42.328Z",
-  "archive_parent_commit": "b8b22271ab5c0615126ed9a4416237fa26cd4bb1",
+  "checked_at_utc": "2026-12-12T12:15:40.954Z",
+  "archive_parent_commit": "2559f32aea848f490a290067f3c4dd41e8283dd0",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
     "prefectures": 47
   },
   "site_publication": {
-    "main_commit": "51ee29818700c1ed03409a9820dad5591ca6557d",
+    "main_commit": "87c6eaabe0f6d7e3feb73f265600580eea3f99d2",
     "last_processed_scheduled_slot_jst": "2026-12-12T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-13T00:00:00+09:00",
     "ready_registration_count": 856,
@@ -1477,7 +1477,7 @@
       "reason": "hourly_500",
       "created_at_utc": "2026-12-12T12:06:06Z",
       "selected_at_utc": "2026-12-12T12:03:29.081Z",
-      "status": "awaiting_limited_ci",
+      "status": "merged_awaiting_production",
       "registration_batches": [
         {
           "count": 22,
@@ -2390,7 +2390,39 @@
           ],
           "status": "awaiting_publication_window"
         }
-      ]
+      ],
+      "merge_commit": "87c6eaabe0f6d7e3feb73f265600580eea3f99d2",
+      "merged_at_utc": "2026-12-12T12:15:39Z",
+      "limited_ci": {
+        "number": 1303,
+        "head": "435b44e7f52623c8faea6026e78479003c8f32de",
+        "main": "51ee29818700c1ed03409a9820dad5591ca6557d",
+        "base": "51ee29818700c1ed03409a9820dad5591ca6557d",
+        "state": "open",
+        "merged": false,
+        "mergeable": "clean",
+        "run_id": 48972187016,
+        "attempt": 1,
+        "status": "completed",
+        "conclusion": "success",
+        "jobs": [
+          {
+            "id": 150625295478,
+            "name": "scope",
+            "status": "completed",
+            "conclusion": "success",
+            "failed_steps": []
+          },
+          {
+            "id": 150625789767,
+            "name": "feature-review (national-inspection-table)",
+            "status": "completed",
+            "conclusion": "success",
+            "failed_steps": []
+          }
+        ],
+        "checked_at": "2026-12-12T12:15:35.936Z"
+      }
     },
     "checked_prs_url": "https://github.com/gan-stat-app/municipal-smr-site/pulls",
     "issue_url": "https://github.com/gan-stat-app/municipal-smr-site/issues/671",
@@ -80452,8 +80484,8 @@
     },
     "latest_readiness_reconciliation": {
       "status": "archive_record_readback_verified",
-      "checked_at_utc": "2026-12-12T12:14:42.328Z",
-      "latest_pinned_site_main": "51ee29818700c1ed03409a9820dad5591ca6557d",
+      "checked_at_utc": "2026-12-12T12:15:40.954Z",
+      "latest_pinned_site_main": "87c6eaabe0f6d7e3feb73f265600580eea3f99d2",
       "awaiting_production": 856
     }
   },
@@ -80768,7 +80800,7 @@
   },
   "last_inspection_summary": {
     "run_started_at_utc": "2026-12-12T11:59:52.211801554Z",
-    "observed_at_utc": "2026-12-12T12:14:42.328Z",
+    "observed_at_utc": "2026-12-12T12:15:40.954Z",
     "acquired": 0,
     "new_16_item_complete": 353,
     "complete_record_readback": 353,
@@ -80784,7 +80816,7 @@
     "ready_registrations": 856,
     "active_publication_pr": 1303,
     "ready_not_selected": 353,
-    "elapsed_wall_seconds": 890
+    "elapsed_wall_seconds": 949
   },
   "next_sources": [
     {
