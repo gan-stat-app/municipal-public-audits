@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-12T09:24:18.834Z",
-  "archive_parent_commit": "7e33753ae137a626bbdd980d5e0b6d3d7764ee16",
+  "checked_at_utc": "2026-12-12T09:24:28.102Z",
+  "archive_parent_commit": "163eda89b41db1a7e2ad7dd2a3d95f0c6ff70bc5",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -1974,7 +1974,36 @@
           ],
           "status": "awaiting_publication_window"
         }
-      ]
+      ],
+      "pr_ci": {
+        "number": 1299,
+        "run": 48957066768,
+        "attempt": 1,
+        "status": "in_progress",
+        "conclusion": null,
+        "attempts": [
+          {
+            "attempt": 1,
+            "jobs": [
+              {
+                "id": 150577451535,
+                "name": "scope",
+                "status": "completed",
+                "conclusion": "success",
+                "failed": []
+              },
+              {
+                "id": 150578084379,
+                "name": "feature-review (national-inspection-table)",
+                "status": "in_progress",
+                "conclusion": null,
+                "failed": []
+              }
+            ]
+          }
+        ],
+        "green": false
+      }
     },
     "checked_prs_url": "https://github.com/gan-stat-app/municipal-smr-site/pulls",
     "issue_url": "https://github.com/gan-stat-app/municipal-smr-site/issues/671",
@@ -77252,12 +77281,12 @@
     "next_chapter_page": null
   },
   "last_inspection_summary": {
-    "run_started_at_utc": "2026-12-12T08:57:17Z",
-    "acquired": 345,
+    "run_started_at_utc": "2026-12-12T08:57:16.437014Z",
+    "acquired": 483,
     "new_16_item_complete": 340,
     "complete_record_readback": 344,
     "record_readback_including_partial": 345,
-    "duplicates": 4,
+    "duplicates": 142,
     "unresolved_attempts": 1,
     "originals_archived": 0,
     "site_published": 0,
@@ -77266,9 +77295,10 @@
     "ready_registrations": 618,
     "active_publication_pr": 1299,
     "ready_not_selected": 108,
-    "observed_at_utc": "2026-12-12T09:24:18.834Z",
-    "elapsed_wall_seconds": 1622,
-    "prior_published_sha_readbacks": 4
+    "observed_at_utc": "2026-12-12T09:24:28.102Z",
+    "elapsed_wall_seconds": 1632,
+    "prior_published_sha_readbacks": 4,
+    "acquisition_hold_count": 1
   },
   "next_sources": [
     {
