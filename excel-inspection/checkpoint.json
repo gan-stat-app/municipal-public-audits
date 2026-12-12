@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-12T17:20:57.434Z",
-  "archive_parent_commit": "823c029b60fdd20e91c5ab8aebd9718a014c3e06",
+  "checked_at_utc": "2026-12-12T17:21:36.698Z",
+  "archive_parent_commit": "8216cef6527365831e6183c42709d71c98235e5b",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "9f7e31068ee718f3d2c2d963142207ba85dac19b",
@@ -2323,10 +2323,11 @@
       "premerge_ci_run": 49002083486,
       "premerge_ci_attempt": 1,
       "limited_ci": {
-        "run_id": 49002083486,
+        "id": 49002083486,
+        "status": "completed",
+        "conclusion": "success",
         "attempt": 1,
         "head": "3dc3edfec633f51a20a3ec5067f18f8c78fac470",
-        "conclusion": "success",
         "jobs": [
           {
             "id": 150720965960,
@@ -2343,7 +2344,18 @@
             "log": "https://github.com/gan-stat-app/municipal-smr-site/actions/runs/49002083486/job/150721876919"
           }
         ]
-      }
+      },
+      "main_ci_run": 49003052580,
+      "main_ci_conclusion": null,
+      "workers_attempts": [
+        {
+          "id": 150724208638,
+          "status": "in_progress",
+          "conclusion": null,
+          "completed_at": null,
+          "url": "https://github.com/gan-stat-app/municipal-smr-site/runs/150724208638"
+        }
+      ]
     },
     "checked_prs_url": "https://github.com/gan-stat-app/municipal-smr-site/pulls",
     "issue_url": "https://github.com/gan-stat-app/municipal-smr-site/issues/671",
@@ -2360,10 +2372,11 @@
       "checked_at_utc": "2026-12-12T16:28:15.253988+00:00"
     },
     "last_check": {
-      "checked_at_utc": "2026-12-12T17:10:45.500Z",
-      "condition": "active_pr_limited_ci",
-      "register_count": 546,
-      "next_scheduled_slot_jst": "2026-12-13T12:00:00+09:00"
+      "checked_at_utc": "2026-12-12T17:21:36.698Z",
+      "condition": "merged_awaiting_production",
+      "register_count": 701,
+      "next_scheduled_slot_jst": "2026-12-13T12:00:00+09:00",
+      "oldest_ready_at_utc": "2026-12-12T16:10:03.740Z"
     },
     "held_batches": [
       {
@@ -86170,13 +86183,13 @@
   },
   "last_inspection_summary": {
     "run_started_at_utc": "2026-12-12T17:06:54.052804861Z",
-    "observed_at_utc": "2026-12-12T17:20:57.434Z",
-    "acquired": 0,
+    "observed_at_utc": "2026-12-12T17:21:36.698Z",
+    "acquired": 191,
     "new_16_item_complete": 187,
     "complete_record_readback": 187,
     "record_readback_including_partial": 187,
     "prior_acquired_records_newly_registered": 29,
-    "duplicates": 0,
+    "duplicates": 19,
     "unresolved_attempts": 0,
     "originals_archived": 0,
     "site_published": 0,
@@ -86185,7 +86198,9 @@
     "ready_registrations": 701,
     "active_publication_pr": 1310,
     "ready_not_selected": 187,
-    "elapsed_wall_seconds": 843
+    "elapsed_wall_seconds": 883,
+    "acquisition_hold_count": 0,
+    "inspection_seconds_including_source_wait": 1570.91
   },
   "next_sources": [
     {
