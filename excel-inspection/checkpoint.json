@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-13T09:06:12.098Z",
-  "archive_parent_commit": "194869468bf77796860f21954a898f0ca9c1d60d",
+  "checked_at_utc": "2026-12-13T09:06:47.435Z",
+  "archive_parent_commit": "73c1a42aa583258d50f2012faecf762dba79128c",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "c33d61f27fd8ebb3bfe14a66996c8d166e1280af",
@@ -11,7 +11,7 @@
     "main_commit": "d2fd84870f83148b9cbabd3dca2a33e7eadbf8c5",
     "last_processed_scheduled_slot_jst": "2026-12-13T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-14T00:00:00+09:00",
-    "ready_registration_count": 535,
+    "ready_registration_count": 547,
     "ready_batches": [
       {
         "count": 21,
@@ -991,6 +991,30 @@
         "first_ready_at_utc": "2026-12-13T08:55:14.147Z",
         "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line (complete registrations)",
         "status": "awaiting_publication_window"
+      },
+      {
+        "count": 12,
+        "evidence_path": "excel-inspection/acquisition/kyoto-pref-yearbook-2015-verified-20261213T090623309665-complete-0000.json",
+        "prefecture_code": "26",
+        "batch_sha256": "e4a79dfcaa43554bfc3dad4bdccdb1f10c9375d7639a6f16960f9ab1fc6e328d",
+        "registration_ids": [
+          "kyoto-pref-yearbook-2015-1928918844fa544b7edd",
+          "kyoto-pref-yearbook-2015-011213f0ea09cea7a4dd",
+          "kyoto-pref-yearbook-2015-c16212cfcee8f53f7213",
+          "kyoto-pref-yearbook-2015-214d7f1f9856ce1a0054",
+          "kyoto-pref-yearbook-2015-abdb6ea54e4418d66f9b",
+          "kyoto-pref-yearbook-2015-5e862714a3b82a00f0ac",
+          "kyoto-pref-yearbook-2015-d595ef58f9c5101ff0f1",
+          "kyoto-pref-yearbook-2015-d36d3a61ffbf4060d3ae",
+          "kyoto-pref-yearbook-2015-c5fc925fc276e237c6dd",
+          "kyoto-pref-yearbook-2015-49382a27c80d4baa0e99",
+          "kyoto-pref-yearbook-2015-9df0f5320cb498956148",
+          "kyoto-pref-yearbook-2015-45b0ae8c1efcca52cc26"
+        ],
+        "archive_commit": "73c1a42aa583258d50f2012faecf762dba79128c",
+        "first_ready_at_utc": "2026-12-13T09:06:42.078Z",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line (complete registrations)",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -1053,22 +1077,22 @@
     "last_check": {
       "threshold": 2000,
       "age_limit_seconds": 43200,
-      "n": 535,
+      "n": 547,
       "due": false,
-      "age_seconds": 1928,
+      "age_seconds": 1964,
       "active": null,
       "condition": "awaiting_next_scheduled_slot",
       "release": false,
       "reason": null,
       "latest_scheduled_slot_jst": "2026-12-13T12:00:00+09:00",
       "oldest_ready_at_utc": "2026-12-13T08:34:02.683Z",
-      "checked_at_utc": "2026-12-13T09:06:11.862Z",
-      "register_count": 535,
+      "checked_at_utc": "2026-12-13T09:06:47.198Z",
+      "register_count": 547,
       "next_scheduled_slot_jst": "2026-12-14T00:00:00+09:00",
       "pinned_main": "d2fd84870f83148b9cbabd3dca2a33e7eadbf8c5",
       "catalogue_sha256": "41d86247c0114a1befd733da7b2b5a2146962c8c091748bdd754f5294c465003",
       "open": [],
-      "archive_parent": "194869468bf77796860f21954a898f0ca9c1d60d"
+      "archive_parent": "73c1a42aa583258d50f2012faecf762dba79128c"
     },
     "held_batches": [
       {
@@ -116742,9 +116766,9 @@
     },
     "latest_readiness_reconciliation": {
       "status": "archive_record_readback_verified",
-      "checked_at_utc": "2026-12-13T09:06:12.098Z",
+      "checked_at_utc": "2026-12-13T09:06:47.435Z",
       "latest_pinned_site_main": "d2fd84870f83148b9cbabd3dca2a33e7eadbf8c5",
-      "awaiting_production": 535
+      "awaiting_production": 547
     },
     "last_production_registration_reconciliation": {
       "main": "78537e3b2fc258dd79325813a8e0bb33279cecf8",
@@ -118969,10 +118993,10 @@
   },
   "last_inspection_summary": {
     "run_started_at_utc": "2026-12-13T09:00:00Z",
-    "acquired": 9,
-    "new_16_item_complete": 0,
-    "complete_record_readback": 0,
-    "record_readback_including_partial": 7,
+    "acquired": 21,
+    "new_16_item_complete": 12,
+    "complete_record_readback": 12,
+    "record_readback_including_partial": 19,
     "prior_acquired_records_newly_registered": 0,
     "duplicates": 0,
     "unresolved_attempts": 7,
@@ -118981,11 +119005,11 @@
     "site_published_prs": [],
     "reused_complete_record_readback": 0,
     "acquisition_hold_count": 2,
-    "elapsed_wall_seconds": 227,
-    "ready_registrations": 535,
-    "ready_not_selected": 535,
+    "elapsed_wall_seconds": 262,
+    "ready_registrations": 547,
+    "ready_not_selected": 547,
     "active_publication_pr": null,
-    "observed_at_utc": "2026-12-13T09:06:12.098Z"
+    "observed_at_utc": "2026-12-13T09:06:47.435Z"
   },
   "next_sources": [
     {
@@ -120081,8 +120105,8 @@
     "evidence_path": "excel-inspection/acquisition/saitama-pref-yearbook-2006-verified-20261212T175356683475-complete-0000.json",
     "archive_commit": "612baf64097612691f1126ce68bf28b1d0c1ecd3",
     "position": "公式一覧と既存SHA・URLを照合し次の未処理資料から再開",
-    "last_verified_commit": "194869468bf77796860f21954a898f0ca9c1d60d",
-    "last_verified_at_utc": "2026-12-13T09:06:06.078Z",
+    "last_verified_commit": "73c1a42aa583258d50f2012faecf762dba79128c",
+    "last_verified_at_utc": "2026-12-13T09:06:42.078Z",
     "registration_count": 151,
     "scanner_git_blob": "ea6bfaf0d9e35a5d5bfee6c8b2a9843e9dd3856c",
     "source_resume": {
@@ -120710,13 +120734,10 @@
         "already_recorded_incomplete": 229
       },
       "kyoto-pref-yearbook-2015": {
-        "last_confirmed_source_url": "https://www.pref.kyoto.jp/tokei/yearly/tokeisyo/ts2015/documents/tokeisyo2015a1508.xls",
+        "last_confirmed_source_url": "https://www.pref.kyoto.jp/tokei/yearly/tokeisyo/ts2015/documents/tokeisyo2015a1601.xls",
         "source_page": "https://www.pref.kyoto.jp/tokei/yearly/tokeisyo/ts2015/tokeisyo201516.html",
-        "next_candidate": {
-          "source_page": "https://www.pref.kyoto.jp/tokei/yearly/tokeisyo/ts2015/tokeisyo201516.html",
-          "source_url": "https://www.pref.kyoto.jp/tokei/yearly/tokeisyo/ts2015/documents/tokeisyo2015a1601.xls"
-        },
-        "detected_remaining": 12,
+        "next_candidate": null,
+        "detected_remaining": null,
         "listed_unopened_chapters": 4,
         "already_recorded_incomplete": 0
       },
