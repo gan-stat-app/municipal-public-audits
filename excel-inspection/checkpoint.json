@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-13T06:56:36.850Z",
-  "archive_parent_commit": "189b83601343aa1fc9ca38b1125ec1661cea749d",
+  "checked_at_utc": "2026-12-13T06:59:00.730Z",
+  "archive_parent_commit": "0487996c22172691a6d7d5319e9db9b90b1c8163",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "c33d61f27fd8ebb3bfe14a66996c8d166e1280af",
@@ -3995,9 +3995,9 @@
     ],
     "active_pr": {
       "base": "78537e3b2fc258dd79325813a8e0bb33279cecf8",
-      "head": "0fc66259a15a6960a12e6f1ad0bf6fc05d4ae13b",
+      "head": "69df431085173f63ba941601e382e90e3e0cf408",
       "branch": "excel/verification-6c576549811f7079",
-      "tree": "870c632219df182c3a3884584490ba2903749f49",
+      "tree": "5f80ce6f2cc0d6cf113f8e881d3d3828f198bf70",
       "checked": 48,
       "approved": 2025,
       "counts": {
@@ -7564,11 +7564,30 @@
       "previous_head": "b63d8ae48a01bf1b629621c263ab2e2b0b9c90db",
       "previous_scope_run": 49078390182,
       "scope_fix": {
-        "file": "source/scripts/ci-scope.py",
-        "blob": "877a0ee4f0d0bafb5998f6ffc1d2f30ba5e55b40",
+        "files": [
+          {
+            "path": "source/scripts/ci-scope.py",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "ca5a6c533e3e37a6905e948c6b2c8b9756972a99"
+          },
+          {
+            "path": "source/scripts/test-ci-scope.py",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "727190d20faf9fafe5c48e4662281f7687730ba8"
+          }
+        ],
         "code": "37",
-        "reason": "Kagawa’s two public mirrors were outside the national table allowlist"
-      }
+        "predicate": "validated national publication batch path plus both Kagawa mirrors; existing single/unpaired path exclusions retained",
+        "case_checked": true
+      },
+      "latest_previous_head": "0fc66259a15a6960a12e6f1ad0bf6fc05d4ae13b",
+      "scope_failed_run": 49078684893,
+      "scope_failed_jobs": [
+        150968631716,
+        150968685852
+      ]
     },
     "checked_prs_url": "https://github.com/gan-stat-app/municipal-smr-site/pulls",
     "issue_url": "https://github.com/gan-stat-app/municipal-smr-site/issues/671",
@@ -7631,14 +7650,14 @@
       "age_limit_seconds": 43200,
       "n": 2285,
       "due": false,
-      "age_seconds": 10506,
+      "age_seconds": 10650,
       "active": 1336,
       "condition": "existing_pr",
       "release": false,
       "reason": null,
       "latest_scheduled_slot_jst": "2026-12-13T12:00:00+09:00",
       "oldest_ready_at_utc": "2026-12-13T04:01:30.377Z",
-      "checked_at_utc": "2026-12-13T06:56:36.734Z",
+      "checked_at_utc": "2026-12-13T06:59:00.730Z",
       "register_count": 2285,
       "next_scheduled_slot_jst": "2026-12-14T00:00:00+09:00",
       "pinned_main": "78537e3b2fc258dd79325813a8e0bb33279cecf8",
@@ -7646,7 +7665,7 @@
       "open": [
         1336
       ],
-      "archive_parent": "189b83601343aa1fc9ca38b1125ec1661cea749d"
+      "archive_parent": "0487996c22172691a6d7d5319e9db9b90b1c8163"
     },
     "held_batches": [
       {
@@ -115682,7 +115701,7 @@
     },
     "latest_readiness_reconciliation": {
       "status": "archive_record_readback_verified",
-      "checked_at_utc": "2026-12-13T06:56:36.850Z",
+      "checked_at_utc": "2026-12-13T06:59:00.730Z",
       "latest_pinned_site_main": "78537e3b2fc258dd79325813a8e0bb33279cecf8",
       "awaiting_production": 2285
     },
@@ -117921,11 +117940,11 @@
     "site_published_prs": [],
     "reused_complete_record_readback": 0,
     "acquisition_hold_count": 3,
-    "elapsed_wall_seconds": 3566,
+    "elapsed_wall_seconds": 3710,
     "ready_registrations": 2285,
     "ready_not_selected": 260,
     "active_publication_pr": 1336,
-    "observed_at_utc": "2026-12-13T06:56:36.850Z",
+    "observed_at_utc": "2026-12-13T06:59:00.730Z",
     "already_published_duplicates": 190
   },
   "next_sources": [
@@ -119098,10 +119117,14 @@
         "detected_remaining": 0
       },
       "saitama-pref-yearbook-2004": {
-        "last_confirmed_source_url": "https://www.pref.saitama.lg.jp/documents/9189/30631.xls",
-        "next_candidate": null,
-        "detected_remaining": null,
-        "source_page": "https://www.pref.saitama.lg.jp/a0206/a310/911-20100106-888.html"
+        "last_confirmed_source_url": "https://www.pref.saitama.lg.jp/documents/9189/30653.xls",
+        "next_candidate": {
+          "source_page": "https://www.pref.saitama.lg.jp/a0206/a310/911-20100106-889.html",
+          "source_url": "https://www.pref.saitama.lg.jp/documents/9206/30654.xls"
+        },
+        "detected_remaining": 3,
+        "source_page": "https://www.pref.saitama.lg.jp/a0206/a310/911-20100106-889.html",
+        "listed_unopened_chapters": 13
       },
       "nagasaki-pref-yearbook-1995": {
         "last_confirmed_source_url": "https://www.pref.nagasaki.jp/uploads/2013/04/1366605771.xls",
@@ -119109,10 +119132,11 @@
         "detected_remaining": 0
       },
       "saitama-pref-yearbook-2003": {
-        "last_confirmed_source_url": "https://www.pref.saitama.lg.jp/documents/9308/383070.xls",
+        "last_confirmed_source_url": "https://www.pref.saitama.lg.jp/documents/9308/383084.xls",
         "next_candidate": null,
-        "detected_remaining": null,
-        "source_page": "https://www.pref.saitama.lg.jp/a0206/a310/911-20100106-873.html"
+        "detected_remaining": 0,
+        "source_page": "https://www.pref.saitama.lg.jp/a0206/a310/911-20100106-873.html",
+        "listed_unopened_chapters": 0
       },
       "kochi-pref-yearbook-h30": {
         "last_confirmed_source_url": "https://www.pref.kochi.lg.jp/doc/toukeisho-h30-18/file_contents/henkou-h30t.xls",
@@ -119550,46 +119574,76 @@
         "detected_remaining": 0
       },
       "kyoto-pref-yearbook-2017": {
-        "last_confirmed_source_url": "https://www.pref.kyoto.jp/tokei/yearly/tokeisyo/ts2017/documents/tokeisyo2017a1901.xlsx",
+        "last_confirmed_source_url": "https://www.pref.kyoto.jp/tokei/yearly/tokeisyo/ts2017/documents/tokeisyo2017a1925.xlsx",
         "source_page": "https://www.pref.kyoto.jp/tokei/yearly/tokeisyo/ts2017/tokeisyo201719.html",
-        "next_candidate": null,
-        "detected_remaining": null
+        "next_candidate": {
+          "source_page": "https://www.pref.kyoto.jp/tokei/yearly/tokeisyo/ts2017/tokeisyo201719.html",
+          "source_url": "https://www.pref.kyoto.jp/tokei/yearly/tokeisyo/ts2017/documents/tokeisyo2017a1926.xlsx"
+        },
+        "detected_remaining": 22,
+        "listed_unopened_chapters": 1
       },
       "mie-pref-yearbook-2014": {
-        "last_confirmed_source_url": "https://www.pref.mie.lg.jp/common/content/000044404.xls",
+        "last_confirmed_source_url": "https://www.pref.mie.lg.jp/common/content/000044409.xls",
         "source_page": "https://www.pref.mie.lg.jp/DATABOX/84024004536.htm",
         "next_candidate": null,
-        "detected_remaining": null
+        "detected_remaining": 0,
+        "listed_unopened_chapters": 0
       },
       "nagasaki-pref-yearbook-2005": {
-        "last_confirmed_source_url": "https://www.pref.nagasaki.jp/uploads/2013/06/1370478951.xls",
+        "last_confirmed_source_url": "https://www.pref.nagasaki.jp/uploads/2013/06/1370477274.xls",
         "source_page": "https://www.pref.nagasaki.jp/doc/page-31273.html",
         "next_candidate": null,
-        "detected_remaining": null
+        "detected_remaining": 0,
+        "listed_unopened_chapters": 0
       },
       "kagawa-pref-yearbook-2025": {
-        "last_confirmed_source_url": "https://www.pref.kagawa.lg.jp/documents/6963/202501.xlsx",
+        "last_confirmed_source_url": "https://www.pref.kagawa.lg.jp/documents/6963/202523.xlsx",
         "source_page": "https://www.pref.kagawa.lg.jp/tokei/sogo/nenkan.html",
         "next_candidate": null,
-        "detected_remaining": null
+        "detected_remaining": 0,
+        "listed_unopened_chapters": 0
       },
       "kyoto-pref-yearbook-2016": {
-        "last_confirmed_source_url": "https://www.pref.kyoto.jp/tokei/yearly/tokeisyo/ts2016/documents/tokeisyo2016a0201.xlsx",
-        "source_page": "https://www.pref.kyoto.jp/tokei/yearly/tokeisyo/ts2016/tokeisyo201602.html",
-        "next_candidate": null,
-        "detected_remaining": null
+        "last_confirmed_source_url": "https://www.pref.kyoto.jp/tokei/yearly/tokeisyo/ts2016/documents/tokeisyo2016a0220.xlsx",
+        "source_page": "https://www.pref.kyoto.jp/tokei/yearly/tokeisyo/ts2016/tokeisyo201603.html",
+        "next_candidate": {
+          "source_page": "https://www.pref.kyoto.jp/tokei/yearly/tokeisyo/ts2016/tokeisyo201603.html",
+          "source_url": "https://www.pref.kyoto.jp/tokei/yearly/tokeisyo/ts2016/documents/tokeisyo2016a0301.xlsx"
+        },
+        "detected_remaining": 8,
+        "listed_unopened_chapters": 17
       },
       "mie-pref-yearbook-2013": {
-        "last_confirmed_source_url": "https://www.pref.mie.lg.jp/common/content/000044011.xls",
-        "source_page": "https://www.pref.mie.lg.jp/DATABOX/76563004499.htm",
-        "next_candidate": null,
-        "detected_remaining": null
+        "last_confirmed_source_url": "https://www.pref.mie.lg.jp/common/content/000044026.xls",
+        "source_page": "https://www.pref.mie.lg.jp/DATABOX/76561004498.htm",
+        "next_candidate": {
+          "source_page": "https://www.pref.mie.lg.jp/DATABOX/76561004498.htm"
+        },
+        "detected_remaining": 0,
+        "listed_unopened_chapters": 9
       },
       "nagasaki-pref-yearbook-2006": {
-        "last_confirmed_source_url": "https://www.pref.nagasaki.jp/uploads/2013/06/1370324455.xls",
+        "last_confirmed_source_url": "https://www.pref.nagasaki.jp/uploads/2013/06/1370326404.xls",
         "source_page": "https://www.pref.nagasaki.jp/doc/page-30353.html",
+        "next_candidate": {
+          "source_page": "https://www.pref.nagasaki.jp/doc/page-30353.html",
+          "source_url": "https://www.pref.nagasaki.jp/uploads/2013/06/1370326425.xls"
+        },
+        "detected_remaining": 106,
+        "listed_unopened_chapters": 0
+      },
+      "saitama-pref-yearbook-2008": {
+        "source_page": "https://www.pref.saitama.lg.jp/kense/toke/nenkan/h20/index.html",
         "next_candidate": null,
-        "detected_remaining": null
+        "detected_remaining": 0,
+        "listed_unopened_chapters": 0
+      },
+      "niigata-pref-yearbook-2025": {
+        "source_page": "https://www.pref.niigata.lg.jp/site/tokei/nenkanr7top.html",
+        "next_candidate": null,
+        "detected_remaining": 0,
+        "listed_unopened_chapters": 0
       }
     }
   },
