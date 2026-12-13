@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-13T13:26:15.588Z",
-  "archive_parent_commit": "31fccac22805d8eebdd3a55bc7e59fc50df8b1be",
+  "checked_at_utc": "2026-12-13T13:26:57.521Z",
+  "archive_parent_commit": "0e3313a2e31e55d2f3f0a4a287fbe87e15bb28ba",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "c33d61f27fd8ebb3bfe14a66996c8d166e1280af",
@@ -617,20 +617,20 @@
       "age_limit_seconds": 43200,
       "n": 361,
       "due": false,
-      "age_seconds": 1958,
+      "age_seconds": 2001,
       "active": null,
       "condition": "awaiting_next_scheduled_slot",
       "release": false,
       "reason": null,
       "latest_scheduled_slot_jst": "2026-12-13T12:00:00+09:00",
       "oldest_ready_at_utc": "2026-12-13T12:53:36.244Z",
-      "checked_at_utc": "2026-12-13T13:26:15.271Z",
+      "checked_at_utc": "2026-12-13T13:26:57.521Z",
       "register_count": 361,
       "next_scheduled_slot_jst": "2026-12-14T00:00:00+09:00",
       "pinned_main": "5af5cff6fa089bd51839a1f02c70e9e5bd4774c0",
       "catalogue_sha256": "4cffea9be80129a85734702e08e46a2a0ae0c4a22e006fc3ff044fd8fa5c39db",
       "open": [],
-      "archive_parent": "31fccac22805d8eebdd3a55bc7e59fc50df8b1be"
+      "archive_parent": "0e3313a2e31e55d2f3f0a4a287fbe87e15bb28ba"
     },
     "held_batches": [
       {
@@ -123115,7 +123115,7 @@
     },
     "latest_readiness_reconciliation": {
       "status": "archive_record_readback_verified",
-      "checked_at_utc": "2026-12-13T13:26:15.588Z",
+      "checked_at_utc": "2026-12-13T13:26:57.521Z",
       "latest_pinned_site_main": "5af5cff6fa089bd51839a1f02c70e9e5bd4774c0",
       "awaiting_production": 361
     },
@@ -125370,11 +125370,11 @@
     ],
     "reused_complete_record_readback": 0,
     "acquisition_hold_count": 1,
-    "elapsed_wall_seconds": 1645,
+    "elapsed_wall_seconds": 1687,
     "ready_registrations": 361,
     "ready_not_selected": 361,
     "active_publication_pr": null,
-    "observed_at_utc": "2026-12-13T13:26:15.588Z"
+    "observed_at_utc": "2026-12-13T13:26:57.521Z"
   },
   "next_sources": [
     {
@@ -126490,7 +126490,8 @@
         "next_candidate": null,
         "detected_remaining": 0,
         "source_page": "https://www.pref.saitama.lg.jp/a0206/a310/911-20100107-940.html",
-        "listed_unopened_chapters": 0
+        "listed_unopened_chapters": 0,
+        "already_recorded_incomplete": 0
       },
       "okayama-pref-yearbook-2018": {
         "last_confirmed_source_url": "https://www.pref.okayama.lg.jp/uploaded/attachment/268260.xlsx",
@@ -126515,7 +126516,8 @@
         "next_candidate": null,
         "detected_remaining": 0,
         "source_page": "https://www.pref.saitama.lg.jp/a0206/a310/911-20100107-922.html",
-        "listed_unopened_chapters": 0
+        "listed_unopened_chapters": 0,
+        "already_recorded_incomplete": 0
       },
       "okayama-pref-yearbook-2020": {
         "last_confirmed_source_url": "https://www.pref.okayama.lg.jp/uploaded/attachment/323078.xlsx",
@@ -127270,13 +127272,10 @@
       },
       "tokyo-pref-yearbook-2013": {
         "last_confirmed_source_url": null,
-        "source_page": "https://www.toukei.metro.tokyo.lg.jp/tnenkan/2013/tn13q3i021.htm",
-        "next_candidate": {
-          "source_page": "https://www.toukei.metro.tokyo.lg.jp/tnenkan/2013/tn13q3i021.htm",
-          "source_url": "https://www.toukei.metro.tokyo.lg.jp/tnenkan/2013/tn13qa210100.xls"
-        },
-        "detected_remaining": 12,
-        "listed_unopened_chapters": 1,
+        "source_page": "https://www.toukei.metro.tokyo.lg.jp/tnenkan/2013/tn13q3i022.htm",
+        "next_candidate": null,
+        "detected_remaining": 0,
+        "listed_unopened_chapters": 0,
         "already_recorded_incomplete": 0
       },
       "wakayama-pref-yearbook-2016": {
@@ -127430,10 +127429,10 @@
         "already_recorded_incomplete": 0
       },
       "gifu-pref-yearbook-2017": {
-        "last_confirmed_source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/270728.xls",
+        "last_confirmed_source_url": "https://www.pref.gifu.lg.jp/uploaded/attachment/270777.xls",
         "source_page": "https://www.pref.gifu.lg.jp/page/18590.html",
         "next_candidate": null,
-        "detected_remaining": null,
+        "detected_remaining": 0,
         "listed_unopened_chapters": 0,
         "already_recorded_incomplete": 0
       },
@@ -127473,12 +127472,15 @@
         "last_confirmed_source_url": null
       },
       "mie-pref-yearbook-2008": {
-        "source_page": "https://www.pref.mie.lg.jp/DATABOX/26244004389.htm",
-        "next_candidate": null,
-        "detected_remaining": null,
-        "listed_unopened_chapters": 16,
-        "already_recorded_incomplete": 84,
-        "last_confirmed_source_url": "https://www.pref.mie.lg.jp/common/content/000042858.xls"
+        "source_page": "https://www.pref.mie.lg.jp/DATABOX/26245004390.htm",
+        "next_candidate": {
+          "source_page": "https://www.pref.mie.lg.jp/DATABOX/26245004390.htm",
+          "source_url": "https://www.pref.mie.lg.jp/common/content/000042868.xls"
+        },
+        "detected_remaining": 10,
+        "listed_unopened_chapters": 2,
+        "already_recorded_incomplete": 145,
+        "last_confirmed_source_url": "https://www.pref.mie.lg.jp/common/content/000042867.xls"
       },
       "niigata-pref-yearbook-2021": {
         "source_page": "https://www.pref.niigata.lg.jp/sec/tokei/nenkan3syou8.html",
@@ -127489,18 +127491,21 @@
         "last_confirmed_source_url": "https://www.pref.niigata.lg.jp/uploaded/attachment/309818.xlsx"
       },
       "kitakyushu-bodik-2026-12-13": {
-        "last_confirmed_source_url": "https://data.bodik.jp/dataset/a113d553-0b2b-4ed7-bcc0-fe6bcf552dae/resource/008df36d-8122-4f64-a8a1-4651ccc7f020/download/401005_miriyoshiyuchi_chusyokibo_tobata_20220331.xlsx",
-        "source_page": "https://data.bodik.jp/dataset/401005_miriyoshiyuchi_chusyokibo",
-        "next_candidate": null,
-        "detected_remaining": null,
+        "last_confirmed_source_url": "https://data.bodik.jp/dataset/a113d553-0b2b-4ed7-bcc0-fe6bcf552dae/resource/51278476-f292-40a8-b2f6-c2d1c8eb9c5f/download/401005_miriyoshiyuchi_chusyokibo_kokurakita_20220331.xlsx",
+        "source_page": "https://data.bodik.jp/dataset/401005_kotsujikohasseikensusuii",
+        "next_candidate": {
+          "source_page": "https://data.bodik.jp/dataset/401005_kotsujikohasseikensusuii",
+          "source_url": "https://data.bodik.jp/ja/dataset/8f587c24-5004-4219-a7ff-f332a3a1864d/resource/75079691-fea6-4812-b354-b06fdcdca783/download/401005_kotsujikohasseikensusuii_2015-2017.xlsx"
+        },
+        "detected_remaining": 2815,
         "listed_unopened_chapters": 0,
         "already_recorded_incomplete": 0
       },
       "fukushima-pref-handbook-2018": {
-        "last_confirmed_source_url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/305700.xlsx",
+        "last_confirmed_source_url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/305710.xlsx",
         "source_page": "https://www.pref.fukushima.lg.jp/sec/11045b/30youran.html",
         "next_candidate": null,
-        "detected_remaining": null,
+        "detected_remaining": 0,
         "listed_unopened_chapters": 0,
         "already_recorded_incomplete": 0
       },
@@ -127508,6 +127513,17 @@
         "source_page": "https://www.toukei.metro.tokyo.lg.jp/tnenkan/tn-index.htm",
         "next_candidate": null,
         "detected_remaining": 0,
+        "listed_unopened_chapters": 0,
+        "already_recorded_incomplete": 0
+      },
+      "fukuoka-city-yearbook-2022": {
+        "last_confirmed_source_url": null,
+        "source_page": "https://www.city.fukuoka.lg.jp/soki/tokeichosa/shisei/toukei/toukeisyo/2022/toukeisyo2022-3.html",
+        "next_candidate": {
+          "source_page": "https://www.city.fukuoka.lg.jp/soki/tokeichosa/shisei/toukei/toukeisyo/2022/toukeisyo2022-3.html",
+          "source_url": "https://www.city.fukuoka.lg.jp/soki/tokeichosa/shisei/toukei/toukeisyo/2022/documents/0314.xls"
+        },
+        "detected_remaining": 227,
         "listed_unopened_chapters": 0,
         "already_recorded_incomplete": 0
       }
