@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-13T04:14:50.953Z",
-  "archive_parent_commit": "a9ee2e93f504ceae515ef9f1fcc59a01f977adbb",
+  "checked_at_utc": "2026-12-13T04:15:37.530Z",
+  "archive_parent_commit": "9c10977f9e86479cd67a26b132bd26ce205cf907",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "c33d61f27fd8ebb3bfe14a66996c8d166e1280af",
@@ -5506,7 +5506,7 @@
       "archive_commit": "4758f7ca31d2293dff746bbfaa307a812b3c4f76",
       "reason": "scheduled",
       "scheduled_slot_jst": "2026-12-13T12:00:00+09:00",
-      "status": "limited_ci_pending",
+      "status": "merged_awaiting_production",
       "selected_at_utc": "2026-12-13T04:07:29.001Z",
       "created_at_utc": "2026-12-13T04:08:17Z",
       "expected_catalogue_sha256": "101f75ae1dc640f619c928d220eb36a43058e8c7b1dc43b5bc06b283c3219bca",
@@ -9959,7 +9959,32 @@
             "nagasaki-pref-yearbook-2003-84ef4ca6df02f5d154b2"
           ]
         }
-      ]
+      ],
+      "merge_commit": "726f97f47f679bbadc81dd721a8099fb4237177d",
+      "limited_ci": {
+        "id": 49065075822,
+        "attempt": 1,
+        "status": "completed",
+        "conclusion": "success",
+        "jobs": [
+          {
+            "id": 150925367267,
+            "name": "scope",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 150925478252,
+            "name": "feature-review (national-inspection-table)",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "all_jobs": 24,
+        "returned": 24,
+        "head": "c2c38b28737ecb5301611ca41298ff94ff822b2e"
+      },
+      "merged_at_utc": "2026-12-13T04:15:11.747Z"
     },
     "checked_prs_url": "https://github.com/gan-stat-app/municipal-smr-site/pulls",
     "issue_url": "https://github.com/gan-stat-app/municipal-smr-site/issues/671",
@@ -9974,22 +9999,20 @@
       "age_limit_seconds": 43200,
       "n": 2198,
       "due": true,
-      "age_seconds": 10660,
+      "age_seconds": 10707,
       "active": 1334,
       "condition": "existing_pr",
       "release": false,
       "reason": null,
       "latest_scheduled_slot_jst": "2026-12-13T12:00:00+09:00",
       "oldest_ready_at_utc": "2026-12-13T01:17:09.802989+00:00",
-      "checked_at_utc": "2026-12-13T04:14:50.828Z",
+      "checked_at_utc": "2026-12-13T04:15:37.530Z",
       "register_count": 2198,
       "next_scheduled_slot_jst": "2026-12-13T12:00:00+09:00",
-      "pinned_main": "fec96d3378ff470dd46629ceca8b710584d3967b",
+      "pinned_main": "726f97f47f679bbadc81dd721a8099fb4237177d",
       "catalogue_sha256": "ebd0a19efe84d78c3b831f9eb1ff186c50b7bce67626b6d6965b5ef83d67ce45",
-      "open": [
-        1334
-      ],
-      "archive_parent": "a9ee2e93f504ceae515ef9f1fcc59a01f977adbb"
+      "open": [],
+      "archive_parent": "9c10977f9e86479cd67a26b132bd26ce205cf907"
     },
     "held_batches": [
       {
@@ -113190,8 +113213,8 @@
     },
     "latest_readiness_reconciliation": {
       "status": "archive_record_readback_verified",
-      "checked_at_utc": "2026-12-13T04:14:50.953Z",
-      "latest_pinned_site_main": "fec96d3378ff470dd46629ceca8b710584d3967b",
+      "checked_at_utc": "2026-12-13T04:15:37.530Z",
+      "latest_pinned_site_main": "726f97f47f679bbadc81dd721a8099fb4237177d",
       "awaiting_production": 2198
     }
   },
@@ -113518,11 +113541,11 @@
     "site_published_prs": [],
     "reused_complete_record_readback": 0,
     "acquisition_hold_count": 1,
-    "elapsed_wall_seconds": 1089,
+    "elapsed_wall_seconds": 1135,
     "ready_registrations": 2198,
     "ready_not_selected": 144,
     "active_publication_pr": 1334,
-    "observed_at_utc": "2026-12-13T04:14:50.953Z"
+    "observed_at_utc": "2026-12-13T04:15:37.530Z"
   },
   "next_sources": [
     {
