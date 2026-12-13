@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-13T09:06:47.435Z",
-  "archive_parent_commit": "73c1a42aa583258d50f2012faecf762dba79128c",
+  "checked_at_utc": "2026-12-13T09:07:44.355Z",
+  "archive_parent_commit": "43715f7967ea1d848eb864e0431edcf9c9ac16ba",
   "production_catalogue": {
     "url": "https://municipal-smr.jp/analysis/document-inspection/catalogue.json",
     "git_blob_sha1": "c33d61f27fd8ebb3bfe14a66996c8d166e1280af",
@@ -11,7 +11,7 @@
     "main_commit": "d2fd84870f83148b9cbabd3dca2a33e7eadbf8c5",
     "last_processed_scheduled_slot_jst": "2026-12-13T12:00:00+09:00",
     "next_scheduled_slot_jst": "2026-12-14T00:00:00+09:00",
-    "ready_registration_count": 547,
+    "ready_registration_count": 549,
     "ready_batches": [
       {
         "count": 21,
@@ -1015,6 +1015,20 @@
         "first_ready_at_utc": "2026-12-13T09:06:42.078Z",
         "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line (complete registrations)",
         "status": "awaiting_publication_window"
+      },
+      {
+        "count": 2,
+        "evidence_path": "excel-inspection/acquisition/mie-pref-yearbook-2010-verified-20261213T090721270757-complete-0000.json",
+        "prefecture_code": "24",
+        "batch_sha256": "6c693e06cf11f0025d3a32fcbeb81949c68a244868a0eb21f54323cd1b24f337",
+        "registration_ids": [
+          "mie-pref-yearbook-2010-91ba3e5f00474699ff14",
+          "mie-pref-yearbook-2010-b6d6adf2969d14579aec"
+        ],
+        "archive_commit": "43715f7967ea1d848eb864e0431edcf9c9ac16ba",
+        "first_ready_at_utc": "2026-12-13T09:07:38.771Z",
+        "batch_digest_basis": "SHA-256 of sorted original SHA-256 digests, one per line (complete registrations)",
+        "status": "awaiting_publication_window"
       }
     ],
     "active_pr": null,
@@ -1077,22 +1091,22 @@
     "last_check": {
       "threshold": 2000,
       "age_limit_seconds": 43200,
-      "n": 547,
+      "n": 549,
       "due": false,
-      "age_seconds": 1964,
+      "age_seconds": 2021,
       "active": null,
       "condition": "awaiting_next_scheduled_slot",
       "release": false,
       "reason": null,
       "latest_scheduled_slot_jst": "2026-12-13T12:00:00+09:00",
       "oldest_ready_at_utc": "2026-12-13T08:34:02.683Z",
-      "checked_at_utc": "2026-12-13T09:06:47.198Z",
-      "register_count": 547,
+      "checked_at_utc": "2026-12-13T09:07:44.120Z",
+      "register_count": 549,
       "next_scheduled_slot_jst": "2026-12-14T00:00:00+09:00",
       "pinned_main": "d2fd84870f83148b9cbabd3dca2a33e7eadbf8c5",
       "catalogue_sha256": "41d86247c0114a1befd733da7b2b5a2146962c8c091748bdd754f5294c465003",
       "open": [],
-      "archive_parent": "73c1a42aa583258d50f2012faecf762dba79128c"
+      "archive_parent": "43715f7967ea1d848eb864e0431edcf9c9ac16ba"
     },
     "held_batches": [
       {
@@ -116766,9 +116780,9 @@
     },
     "latest_readiness_reconciliation": {
       "status": "archive_record_readback_verified",
-      "checked_at_utc": "2026-12-13T09:06:47.435Z",
+      "checked_at_utc": "2026-12-13T09:07:44.355Z",
       "latest_pinned_site_main": "d2fd84870f83148b9cbabd3dca2a33e7eadbf8c5",
-      "awaiting_production": 547
+      "awaiting_production": 549
     },
     "last_production_registration_reconciliation": {
       "main": "78537e3b2fc258dd79325813a8e0bb33279cecf8",
@@ -118993,23 +119007,23 @@
   },
   "last_inspection_summary": {
     "run_started_at_utc": "2026-12-13T09:00:00Z",
-    "acquired": 21,
-    "new_16_item_complete": 12,
-    "complete_record_readback": 12,
-    "record_readback_including_partial": 19,
+    "acquired": 31,
+    "new_16_item_complete": 14,
+    "complete_record_readback": 14,
+    "record_readback_including_partial": 29,
     "prior_acquired_records_newly_registered": 0,
     "duplicates": 0,
-    "unresolved_attempts": 7,
+    "unresolved_attempts": 15,
     "originals_archived": 0,
     "site_published": 0,
     "site_published_prs": [],
     "reused_complete_record_readback": 0,
     "acquisition_hold_count": 2,
-    "elapsed_wall_seconds": 262,
-    "ready_registrations": 547,
-    "ready_not_selected": 547,
+    "elapsed_wall_seconds": 319,
+    "ready_registrations": 549,
+    "ready_not_selected": 549,
     "active_publication_pr": null,
-    "observed_at_utc": "2026-12-13T09:06:47.435Z"
+    "observed_at_utc": "2026-12-13T09:07:44.355Z"
   },
   "next_sources": [
     {
@@ -120105,8 +120119,8 @@
     "evidence_path": "excel-inspection/acquisition/saitama-pref-yearbook-2006-verified-20261212T175356683475-complete-0000.json",
     "archive_commit": "612baf64097612691f1126ce68bf28b1d0c1ecd3",
     "position": "公式一覧と既存SHA・URLを照合し次の未処理資料から再開",
-    "last_verified_commit": "73c1a42aa583258d50f2012faecf762dba79128c",
-    "last_verified_at_utc": "2026-12-13T09:06:42.078Z",
+    "last_verified_commit": "43715f7967ea1d848eb864e0431edcf9c9ac16ba",
+    "last_verified_at_utc": "2026-12-13T09:07:38.771Z",
     "registration_count": 151,
     "scanner_git_blob": "ea6bfaf0d9e35a5d5bfee6c8b2a9843e9dd3856c",
     "source_resume": {
@@ -120780,8 +120794,8 @@
         "already_recorded_incomplete": 0
       },
       "mie-pref-yearbook-2010": {
-        "last_confirmed_source_url": "https://www.pref.mie.lg.jp/common/content/000043248.xls",
-        "source_page": "https://www.pref.mie.lg.jp/DATABOX/46552004426.htm",
+        "last_confirmed_source_url": "https://www.pref.mie.lg.jp/common/content/000043238.xls",
+        "source_page": "https://www.pref.mie.lg.jp/DATABOX/46551004425.htm",
         "next_candidate": null,
         "detected_remaining": null,
         "listed_unopened_chapters": 14,
